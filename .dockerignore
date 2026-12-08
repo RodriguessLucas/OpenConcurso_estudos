@@ -10,3 +10,4 @@ dados/*.sqlite3*
 *.log
 
 dados/ia-config.json
+**/node_modules

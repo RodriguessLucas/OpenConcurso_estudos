@@ -196,3 +196,20 @@ Dentro de **Conexões de IA → Quais modelos usar?**, filtre opções locais, g
 ### Conectar sem campos técnicos
 
 Escolha um cartão em **Conectar IA**. Para **9Router**, informe URL e chave, carregue o catálogo e selecione seu combo pelo nome exato. Para Google, o login preparado abre o navegador; a preparação aceita um JSON e preenche os códigos automaticamente. **Usar chave do AI Studio** oferece o caminho por chave, sem cadastro OAuth. O aviso de bloqueio de organização do ChatGPT tem ajuda própria e alternativa de conexão; essa política precisa ser revista no ChatGPT. Veja o [passo a passo](docs/CONFIGURACAO_E_EXECUCAO.md#conexão-simples-e-9router).
+
+## Markdown, conversa e busca de questões
+
+As respostas da IA aparecem formatadas em Markdown no chat, nas análises salvas e no histórico: títulos, negrito, listas, tabelas, links e blocos de código. As bibliotecas estão incluídas no projeto, funcionam offline e o HTML é sanitizado antes da exibição.
+
+**Limpar conversa** remove mensagens, fontes, texto em edição e rascunhos de questões da conversa atual neste navegador. Preserva a questão de contexto, a conexão, as questões/explicações já salvas e o histórico de pedidos da aba IA. **Nova conversa** também começa sem mensagens e rascunhos.
+
+No banco de questões, sem filtros, a ordem é aleatória e fica estável ao responder, favoritar ou paginar. **Buscar** sem filtros sorteia uma nova ordem; com filtros, respeita a busca. A exclusão padrão das anuladas continua ativa. O seletor de referências da aba IA mostra até 20 questões aleatórias quando a busca está vazia e até 100 correspondências quando há um termo; **Buscar** atualiza a lista. A escolha de uma referência continua opcional e não dispara uma chamada à IA.
+
+Testes completos do frontend, incluindo Markdown e sanitização:
+
+```bash
+npm ci --prefix testes --ignore-scripts
+npm test --prefix testes
+```
+
+Node e essas dependências são usados apenas nos testes; o aplicativo continua sem etapa de build JavaScript. As versões e licenças do Markdown estão em `sistema/vendor/README.md`.

@@ -134,3 +134,13 @@ O código `3p_delegated_access_policy_denied`, acompanhado de “Sua organizaç�
 Restrições do plano, do espaço de trabalho e do aplicativo também podem se aplicar. Em conta pessoal sem essas opções, consulte o suporte do ChatGPT com o código do erro. Não é prova de que a senha ou o PKCE estejam errados.
 
 Na espera do oConcurso, clique em **Deu erro no navegador → Sim, mostrou esse bloqueio**. O app cancela a tentativa e oferece orientações e outra conexão. Se o provedor retornar o código ao callback, essa orientação aparece automaticamente. Quando o erro fica somente na página externa, o oConcurso não consegue ler essa página e não afirma detectar a restrição sozinho. Não há repetição automática de login diante de bloqueio de política.
+
+## Chat e busca
+
+As respostas da IA são renderizadas em Markdown sanitizado, com bibliotecas locais e sem depender de CDN. Código, tabelas, listas e títulos são preservados; imagens remotas, HTML ativo e protocolos de links perigosos não são exibidos.
+
+**Limpar conversa** limpa a conversa atual no navegador, inclusive fontes e rascunhos. Não apaga questões ou explicações já salvas, nem o histórico de pedidos armazenado pelo backend. A confirmação do botão informa esse alcance. A configuração do provedor e o contexto da questão permanecem disponíveis para continuar perguntando.
+
+O botão **Buscar** está no banco e no seletor de referências da aba IA. Sem filtros, o banco apresenta uma ordem aleatória estável e Buscar sorteia novamente. Com filtros, mantém os resultados correspondentes. Na aba IA, uma busca vazia apresenta até 20 referências aleatórias; um termo apresenta até 100 correspondências. Uma referência já escolhida permanece selecionada, mesmo fora dessa amostra. Não selecionar uma questão não escolhe contexto nem chama a API automaticamente.
+
+Para os testes de Markdown com DOM simulado: `npm ci --prefix testes --ignore-scripts` e `npm test --prefix testes`. As dependências de desenvolvimento não entram na imagem do app.

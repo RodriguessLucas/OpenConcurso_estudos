@@ -1,5 +1,5 @@
 const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict');
-let source=fs.readFileSync('sistema/providers.js','utf8')+'\n'+fs.readFileSync('sistema/oauth.js','utf8')+'\n'+fs.readFileSync('sistema/model-guide.js','utf8');
+let source=fs.readFileSync(__dirname+'/../sistema/providers.js','utf8')+'\n'+fs.readFileSync(__dirname+'/../sistema/oauth.js','utf8')+'\n'+fs.readFileSync(__dirname+'/../sistema/model-guide.js','utf8');
 let context={aiConfig:{connections:[]},esc:x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')};vm.createContext(context);vm.runInContext(source,context);
 let html=vm.runInContext('connectionsView({connections:[],googleOAuthConfigured:false})',context);for(let name of ['Continuar com ChatGPT','Entrar com Google','Entrar com OpenRouter','NVIDIA','Quais modelos usar?'])assert.ok(html.includes(name));
 let groups=vm.runInContext('MODEL_GUIDE.map(m=>m.group)',context);for(let group of ['free','paid','local'])assert.ok(groups.includes(group));

@@ -1,8 +1,12 @@
 const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict');
 const button={setAttribute(){}};
 const context={localStorage:{getItem(){return null},setItem(){}},document:{createElement(){return button},body:{append(){}}}};
-vm.createContext(context);vm.runInContext(fs.readFileSync('sistema/chat.js','utf8'),context);
+vm.createContext(context);vm.runInContext(fs.readFileSync(__dirname+'/../sistema/chat.js','utf8'),context);
 assert.equal(vm.runInContext('chatHistory([null,{role:"system",content:"Não transmitir"},{role:"user",content:"Dúvida"},{role:"assistant",content:"Resposta"}]).length',context),2);
 assert.equal(vm.runInContext('chatHistory(Array.from({length:20},()=>({role:"user",content:"x"}))).length',context),12);
 assert.equal(vm.runInContext('chatHistory([{role:"assistant",content:"x".repeat(15000)}])[0].content.length',context),12000);
 console.log('Histórico do chat limitado, papéis filtrados e mensagens truncadas corretamente.');
+vm.runInContext('var thread={question:"q1",config:{model:"modelo"},messages:[{role:"assistant",content:"Texto"}],references:[{reference:"R1"}],generated:{questions:[1]},latestRun:"run",reviewOpen:true,draft:"rascunho"};resetChatThread(thread)',context);
+assert.equal(vm.runInContext('thread.messages.length+thread.references.length',context),0);
+assert.equal(vm.runInContext('thread.generated',context),null);assert.equal(vm.runInContext('thread.latestRun',context),null);assert.equal(vm.runInContext('thread.reviewOpen',context),false);assert.equal(vm.runInContext('thread.question',context),'q1');assert.equal(vm.runInContext('thread.config.model',context),'modelo');
+console.log('Limpeza remove mensagens, referências e rascunhos, preservando contexto e conexão.');
