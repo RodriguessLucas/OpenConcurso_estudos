@@ -91,3 +91,46 @@ Fontes: [ChatGPT: registro e login](https://developers.openai.com/siwc/token-sha
 A seção **Quais modelos usar?** fica dentro de Conexões de IA, inclusive no chat. Tem filtros por local, API gratuita e API paga, uso sugerido, limitações, identificador do modelo e links oficiais. “Configurar provedor” prepara o cadastro; “Usar nesta conexão” só funciona se o ID estiver no catálogo da conexão selecionada. Não baixa modelos nem muda para uma API paga automaticamente.
 
 Sugestão inicial: Nemotron 3.5 Lightning pela NVIDIA para experimentar sem custo de API, DeepSeek Flash para uso pago diário, GPT Sol ou Claude Sonnet para revisão seletiva e Qwen 3.5 9B para testar localmente se houver memória suficiente. Isso é uma seleção editorial, não um benchmark nem promessa de qualidade de banca. Gratuidade de endpoints, cotas e preços foram consultados em 08/12/2026 e precisam ser reconfirmados no fornecedor. Veja também `docs/MODELOS_RECOMENDADOS.md`.
+
+## Conexão simples e 9Router
+
+A tela principal agora mostra cartões por serviço. Chaves de API, importação da configuração Google, preferências e detalhes ficam recolhidos; não é necessário entender Client ID ou secret para escolher uma conexão.
+
+Para o **9Router**:
+
+1. Deixe o 9Router rodando e conecte seus provedores no painel dele.
+2. Copie a chave gerada no painel do 9Router (não é a chave individual da OpenAI ou do Google).
+3. Salve seu combo em **Combos** e confira se a chave tem acesso a ele.
+4. No oConcurso, clique em **Conectar 9Router**, informe URL e chave e clique em **Carregar combos**.
+5. Selecione o nome em **Combos do 9Router** e confirme em **Usar esta conexão**. Se preferir um modelo individual, há um grupo separado.
+
+Endereço padrão da API:
+
+| Onde o backend oConcurso roda | URL do 9Router no mesmo PC |
+| --- | --- |
+| Docker (lançador padrão) | `http://host.docker.internal:20128/v1` |
+| Python diretamente no host | `http://127.0.0.1:20128/v1` |
+
+A porta pode ser outra na sua instalação; use a que o 9Router informa. O serviço precisa estar acessível ao backend. Se não responder pelo Docker, confira onde o 9Router está escutando; `localhost` dentro do contêiner aponta para o próprio contêiner. O app não altera a configuração de rede do 9Router.
+
+O catálogo vem de `GET /v1/models`, autenticado com sua chave. Entradas `owned_by: combo` aparecem como combos. O nome é enviado exatamente como retornado no campo `model` de `POST /v1/chat/completions`, sem acrescentar prefixos. O oConcurso não altera sua ordem de modelos, orçamento ou estratégia de fallback; isso é configurado no 9Router. Atualizar o catálogo não troca silenciosamente um combo que foi removido: o app pede outra seleção antes de enviar novos pedidos.
+
+Se o combo não aparecer, confira se ele foi salvo, se a chave permite acessá-lo e se é um combo de chat/texto. Atualize a lista da conexão. Não invente um ID de combo nem substitua pelo nome de um modelo do guia: a escolha precisa corresponder ao catálogo do seu roteador.
+
+[Documentação de combos do 9Router](https://github.com/decolua/9router/blob/master/gitbook/content/en/features/combos.md).
+
+## Google com menos passos
+
+**Entrar com Google** usa a configuração salva ou abre um passo de preparação. Importe o JSON de um cliente OAuth Desktop do aplicativo e clique em **Salvar e entrar com Google**. Client ID, secret e projeto são preenchidos pelo arquivo e ficam nas opções avançadas. Preparar o cliente no Google Cloud continua sendo um requisito do Google; o app não cria esse cadastro automaticamente nem usa a identidade OAuth de outro aplicativo.
+
+Para evitar a configuração OAuth, **Usar chave do AI Studio** mostra só os três passos: abrir AI Studio com Google, criar uma chave e colar no app. Também é possível conectar o Google no 9Router e usar seu combo pelo oConcurso. Esses são modos diferentes de autenticação; o app não apresenta chave de API como se fosse login OAuth.
+
+## Bloqueio de organização no ChatGPT
+
+O código `3p_delegated_access_policy_denied`, acompanhado de “Sua organização restringe o acesso”, indica uma restrição de autorização na conta/organização do ChatGPT. O aplicativo não consegue remover essa política. No navegador, consulte a orientação exibida e peça ao administrador para revisar:
+
+**Console de administração global → Acesso externo → Todos os softwares de código aberto (OSS) → Usar o plano do ChatGPT**.
+
+Restrições do plano, do espaço de trabalho e do aplicativo também podem se aplicar. Em conta pessoal sem essas opções, consulte o suporte do ChatGPT com o código do erro. Não é prova de que a senha ou o PKCE estejam errados.
+
+Na espera do oConcurso, clique em **Deu erro no navegador → Sim, mostrou esse bloqueio**. O app cancela a tentativa e oferece orientações e outra conexão. Se o provedor retornar o código ao callback, essa orientação aparece automaticamente. Quando o erro fica somente na página externa, o oConcurso não consegue ler essa página e não afirma detectar a restrição sozinho. Não há repetição automática de login diante de bloqueio de política.

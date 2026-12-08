@@ -192,3 +192,7 @@ O repositório foi criado após a implementação inicial. Os commits organizam 
 ## Guia de modelos no aplicativo
 
 Dentro de **Conexões de IA → Quais modelos usar?**, filtre opções locais, gratuitas e pagas. O guia inclui Nemotron/NVIDIA, Gemini, DeepSeek, GPT, Claude e modelos Ollama, com fontes, IDs e limitações. As sugestões não foram avaliadas em benchmark próprio. Veja [modelos recomendados](docs/MODELOS_RECOMENDADOS.md).
+
+### Conectar sem campos técnicos
+
+Escolha um cartão em **Conectar IA**. Para **9Router**, informe URL e chave, carregue o catálogo e selecione seu combo pelo nome exato. Para Google, o login preparado abre o navegador; a preparação aceita um JSON e preenche os códigos automaticamente. **Usar chave do AI Studio** oferece o caminho por chave, sem cadastro OAuth. O aviso de bloqueio de organização do ChatGPT tem ajuda própria e alternativa de conexão; essa política precisa ser revista no ChatGPT. Veja o [passo a passo](docs/CONFIGURACAO_E_EXECUCAO.md#conexão-simples-e-9router).
