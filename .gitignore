@@ -23,3 +23,6 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 node_modules/
+
+# Atalho gerado com caminhos particulares deste computador
+/oConcurso.desktop
