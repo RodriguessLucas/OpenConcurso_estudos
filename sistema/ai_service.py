@@ -67,8 +67,8 @@ def read_responses_stream(response):
  if not ''.join(parts).strip():raise ValueError('O ChatGPT não retornou texto.')
  return ''.join(parts)
 
-def complete(root,prompt):
- c=read_config(root)
+def complete(root,prompt,connection=None):
+ c=connection or read_config(root)
  if c.get('modelUnavailable'):raise ValueError('O combo/modelo selecionado não está mais disponível. Escolha outro na conexão antes de enviar pedidos.')
  import oauth_login
  provider=c['provider'];key=oauth_login.access_token(root,c);model=c.get('model','')

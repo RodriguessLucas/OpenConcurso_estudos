@@ -1,5 +1,5 @@
 import json,uuid,datetime
-import ai_service,knowledge,connections
+import ai_service,knowledge,connections,quality
 
 def handle(root,connect,read,body,port=8765):
  action=body.get('action')
@@ -12,6 +12,8 @@ def handle(root,connect,read,body,port=8765):
   raise ValueError('Ação de login inválida.')
  if str(action).startswith('connection-'):return connections.handle(root,body)
  if action=='config':return ai_service.save_config(root,body)
+ if action=='quality-start':return quality.start(root,connect,body.get('questions',[]),str(body.get('board',''))[:100])
+ if action=='quality-status':return quality.public(quality.get(connect,str(body.get('id',''))))
  data=read()['data'];q=next((q for q in data['questions'] if q['id']==body.get('question')),None);topic=next((t for t in data['topics'] if t['id']==body.get('topic')),None)
  if action not in ['generate','explain','ask','classify']:raise ValueError('Ação de IA inválida.')
  instruction=str(body.get('instruction',''))[:6000];count=body.get('count',3);settings=ai_service.read_config(root);references=[];weak=[]
@@ -69,9 +71,10 @@ def handle(root,connect,read,body,port=8765):
   safe_history.append({'role':message['role'],'content':message['content']})
  if safe_history:prompt+='\nConversa anterior (apenas contexto):\n'+json.dumps(safe_history,ensure_ascii=False)+'\nMensagem atual a responder: '+instruction
  if body.get('preview'):return {'prompt':prompt,'references':references,'weaknesses':weak}
- answer=ai_service.complete(root,prompt)
+ completion_config=ai_service.read_config(root)
+ answer=ai_service.complete(root,prompt,connection=completion_config)
  if not isinstance(answer,str) or not answer.strip():raise ValueError('O provedor retornou uma resposta vazia ou não textual.')
- config=ai_service.public_config(root);run=dict(id=str(uuid.uuid4()),action=action,createdAt=datetime.datetime.now(datetime.timezone.utc).isoformat(),provider=config['provider'],model=config['model'],topic=body.get('topic'),question=body.get('question'),instruction=instruction,response=answer,references=references,weaknesses=weak,messages=safe_history,bank='Banco próprio oConcurso' if action=='generate' else None)
+ config=ai_service.public_config(root);run=dict(id=str(uuid.uuid4()),action=action,createdAt=datetime.datetime.now(datetime.timezone.utc).isoformat(),provider=completion_config.get('provider',config['provider']),model=completion_config.get('model',config['model']),topic=body.get('topic'),question=body.get('question'),instruction=instruction,response=answer,references=references,weaknesses=weak,messages=safe_history,bank='Banco próprio oConcurso' if action=='generate' else None)
  with connect() as c:
   c.execute('CREATE TABLE IF NOT EXISTS ai_runs (id TEXT PRIMARY KEY, json TEXT NOT NULL)');c.execute('INSERT INTO ai_runs VALUES(?,?)',(run['id'],json.dumps(run,ensure_ascii=False)))
  if action=='generate':
@@ -85,6 +88,10 @@ def handle(root,connect,read,body,port=8765):
 
   except (ValueError,json.JSONDecodeError) as e:
    run.pop('questions',None);run['validationError']='Resposta salva, mas não foi validada como questões. Nada foi adicionado ao banco.'
+ if run.get('questions'):
+  try:run['qualityJob']=quality.start(root,connect,run['questions'],q.get('board','') if q else '')
+  except ValueError as error:run['qualityError']=str(error)
+ with connect() as c:c.execute('UPDATE ai_runs SET json=? WHERE id=?',(json.dumps(run,ensure_ascii=False),run['id']))
  return run
 
 def history(connect):

@@ -1,3 +1,5 @@
+A revisão visual e automática usa agora a [rubrica Concurso TI v2](../docs/CRITERIOS_DE_QUALIDADE.md). Os princípios abaixo continuam como referência.
+
 ### Critérios do banco próprio oConcurso — Concurso TI v1
 
 As questões geradas são identificadas como **Banco próprio · IA**, separadas de provas oficiais. Devem conter:
