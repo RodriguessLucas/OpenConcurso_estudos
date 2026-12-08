@@ -3,6 +3,7 @@
 .env.*
 !.env.example
 dados/ia-config.json
+client_secret*.json
 .aws/
 .codex/
 .agents/

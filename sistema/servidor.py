@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Aplicação pessoal local, sem dependências externas."""
+"""Aplicação pessoal local com SQLite e autenticação OAuth opcional."""
 import json, sqlite3, mimetypes, argparse, re, os, sys
 from pathlib import Path
 from http.server import HTTPServer, ThreadingHTTPServer, BaseHTTPRequestHandler
@@ -67,10 +67,28 @@ def validate(d):
 class Handler(BaseHTTPRequestHandler):
  def response(self,value,status=200):
   body=json.dumps(value,ensure_ascii=False).encode(); self.send_response(status); self.send_header('Content-Type','application/json; charset=utf-8'); self.send_header('Cache-Control','no-store'); self.send_header('Content-Length',str(len(body))); self.end_headers(); self.wfile.write(body)
+ def log_request(self,code='-',size='-'):
+  if self.path.startswith('/auth/'):
+   self.log_message('OAuth callback %s',str(code));return
+  super().log_request(code,size)
  def do_HEAD(self):
+  if self.path.startswith('/auth/'):return self.response({'error':'Use GET'},405)
   self.do_GET()
  def do_GET(self):
   path=self.path.split('?')[0]
+  if path=='/auth/callback':
+   import oauth_login
+   from urllib.parse import parse_qs,urlsplit
+   try:
+    raw=parse_qs(urlsplit(self.path).query,keep_blank_values=True,max_num_fields=20)
+    if any(len(v)!=1 for v in raw.values()):raise ValueError('Retorno de login inválido.')
+    oauth_login.finish(ROOT,{k:v[0] for k,v in raw.items()});ok=True
+   except ValueError:ok=False
+   self.send_response(303);self.send_header('Location','/auth/result?ok='+str(int(ok)));self.send_header('Cache-Control','no-store');self.send_header('Referrer-Policy','no-referrer');self.send_header('Content-Length','0');self.end_headers();return
+  if path=='/auth/result':
+   ok=self.path.endswith('?ok=1');message='Conta conectada' if ok else 'Login não concluído'
+   body=('<!doctype html><html lang=pt-BR><meta charset=utf-8><title>oConcurso · Login</title><h1>'+message+'</h1><p>Volte à janela do oConcurso para conferir o resultado e continuar. Esta aba pode ser fechada.</p></html>').encode()
+   self.send_response(200);self.send_header('Content-Type','text/html; charset=utf-8');self.send_header('Cache-Control','no-store');self.send_header('Referrer-Policy','no-referrer');self.send_header('Content-Security-Policy',"default-src 'none'; frame-ancestors 'none'");self.send_header('Content-Length',str(len(body)));self.end_headers();self.wfile.write(body);return
   if path=='/api/ai/config': return self.response(ai_service.public_config(ROOT))
   if path=='/api/ai/history': return self.response(ai_routes.history(connect))
   if path=='/api/health': return self.response({'ok':True})
@@ -118,7 +136,7 @@ class Handler(BaseHTTPRequestHandler):
    length=int(self.headers.get('Content-Length','0'))
    if not 0<length<=10_000_000: raise ValueError('Tamanho inválido')
    body=json.loads(self.rfile.read(length))
-   if self.path=='/api/ai':return self.response(ai_routes.handle(ROOT,connect,read,body))
+   if self.path=='/api/ai':return self.response(ai_routes.handle(ROOT,connect,read,body,self.server.server_port))
    if self.path=='/api/exams':
     read()
     with connect() as c:

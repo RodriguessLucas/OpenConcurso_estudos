@@ -14,7 +14,7 @@ def read_config(root):
  return {k:c.get(k,False) for k in ['localKnowledge','errorTraining','autoErrorDrafts']}|(selected or dict(provider='compatible',endpoint=PRESETS['compatible'],model='',key=''))
 def public_config(root):
  c=read_store(root);active=read_config(root)
- return {k:v for k,v in active.items() if k!='key'}|{'hasKey':bool(active.get('key')),'selected':c.get('selected',''),'connections':[{k:v for k,v in r.items() if k!='key'}|{'hasKey':bool(r.get('key'))} for r in c['connections']]}
+ return {k:v for k,v in active.items() if k not in ['key','oauth']}|{'hasKey':bool(active.get('key') or active.get('oauth',{}).get('accessToken')),'selected':c.get('selected',''),'googleOAuthConfigured':bool(c.get('googleOAuth',{}).get('clientId')),'connections':[{k:v for k,v in r.items() if k not in ['key','oauth']}|{'hasKey':bool(r.get('key') or r.get('oauth',{}).get('accessToken'))} for r in c['connections']]}
 def write_store(root,c):
  import tempfile
  p=config_path(root);p.parent.mkdir(parents=True,exist_ok=True)
@@ -42,27 +42,66 @@ def save_config(root,body):
  return write_store(root,c)
 class NoRedirect(urllib.request.HTTPRedirectHandler):
  def redirect_request(self,*args,**kwargs):raise ValueError('O provedor redirecionou a requisição; confira o endpoint configurado.')
+def read_responses_stream(response):
+ total=0;parts=[];event=[];completed=False
+ for raw in response:
+  total+=len(raw)
+  if total>2_000_000:raise ValueError('Resposta muito grande.')
+  line=raw.decode('utf-8').rstrip('\r\n')
+  if line.startswith('data:'):event.append(line[5:].lstrip());continue
+  if line or not event:continue
+  data='\n'.join(event);event=[]
+  if data=='[DONE]':continue
+  item=json.loads(data)
+  if not isinstance(item,dict):raise ValueError('Evento de resposta inválido.')
+  kind=item.get('type')
+  if kind=='response.output_text.delta':parts.append(item.get('delta',''))
+  elif kind=='response.completed':
+   completed=True
+   if not parts:parts=[p.get('text','') for o in item.get('response',{}).get('output',[]) if o.get('type')=='message' for p in o.get('content',[]) if p.get('type')=='output_text']
+  elif kind in ['response.failed','response.incomplete','error']:
+   code=item.get('code') or ((item.get('response') or {}).get('error') or {}).get('code')
+   if code in ['subscription_sharing_usage_limit_exceeded','subscription_sharing_usage_unavailable']:raise ValueError('O uso do plano ChatGPT está indisponível ou atingiu o limite. Confira os limites na sua conta ou selecione outra conexão.')
+   raise ValueError('O ChatGPT não concluiu a resposta. Tente novamente ou confira a conexão e os limites do plano.')
+ if not completed:raise ValueError('A resposta do ChatGPT foi interrompida antes da conclusão.')
+ if not ''.join(parts).strip():raise ValueError('O ChatGPT não retornou texto.')
+ return ''.join(parts)
+
 def complete(root,prompt):
- c=read_config(root);provider=c['provider'];key=c.get('key','');model=c.get('model','')
+ c=read_config(root)
+ import oauth_login
+ provider=c['provider'];key=oauth_login.access_token(root,c);model=c.get('model','')
  if not model:raise ValueError('Configure o modelo na aba IA.')
  if not key and provider!='ollama':raise ValueError('Informe a chave de API do provedor. Uma assinatura de chat não configura esta integração.')
- headers={'Content-Type':'application/json'};base=c['endpoint']
- if provider=='anthropic':
+ headers={'Content-Type':'application/json',**oauth_login.request_headers(c,key)};base=c['endpoint']
+ responses_api=base=='https://api.openai.com/v1' and model.startswith(('gpt-5','gpt-6','o1','o3','o4'))
+ if c.get('oauth',{}).get('kind')=='chatgpt':
+  url=base+'/responses';payload={'model':model,'input':[{'role':'user','content':prompt}],'store':False,'stream':True}
+ elif responses_api:
+  url=base+'/responses';payload={'model':model,'input':prompt,'store':False}
+ elif provider=='anthropic':
   url=base+'/messages';headers.update({'x-api-key':key,'anthropic-version':'2023-06-01'});payload={'model':model,'max_tokens':4096,'messages':[{'role':'user','content':prompt}]}
  elif provider=='gemini':
-  url=base+'/models/'+urllib.parse.quote(model,safe='')+':generateContent';headers['x-goog-api-key']=key;payload={'contents':[{'parts':[{'text':prompt}]}]}
+  url=base+'/models/'+urllib.parse.quote(model,safe='')+':generateContent';payload={'contents':[{'parts':[{'text':prompt}]}]}
  else:
   url=base+'/chat/completions';payload={'model':model,'messages':[{'role':'user','content':prompt}]}
   if key:headers['Authorization']='Bearer '+key
  try:
   request=urllib.request.Request(url,data=json.dumps(payload).encode(),headers=headers)
   with urllib.request.build_opener(NoRedirect()).open(request,timeout=90) as r:
+   if c.get('oauth',{}).get('kind')=='chatgpt':return read_responses_stream(r)
    raw=r.read(2_000_001)
    if len(raw)>2_000_000:raise ValueError('Resposta muito grande.')
    data=json.loads(raw)
+  if responses_api:
+   text='\n'.join(part.get('text','') for item in data.get('output',[]) if item.get('type')=='message' for part in item.get('content',[]) if part.get('type')=='output_text')
+   if data.get('status')!='completed' or not text.strip():raise ValueError('O modelo não concluiu uma resposta de texto. Confira limites e conexão.')
+   return text
   if provider=='anthropic':return '\n'.join(p.get('text','') for p in data['content'])
   if provider=='gemini':return '\n'.join(p.get('text','') for p in data['candidates'][0]['content']['parts'])
-  return data['choices'][0]['message']['content']
+  text=data['choices'][0]['message']['content']
+  if not isinstance(text,str) or not text.strip():raise ValueError('O modelo não retornou texto final. Tente um pedido menor ou outro modelo.')
+  return text
  except urllib.error.HTTPError as e:raise ValueError(f'O provedor retornou HTTP {e.code}. Confira modelo, chave, saldo e endpoint.') from None
  except (urllib.error.URLError,TimeoutError):raise ValueError('Não foi possível conectar ao provedor no prazo. Confira a configuração e a conexão.') from None
  except (KeyError,IndexError,TypeError,json.JSONDecodeError):raise ValueError('Resposta do provedor fora do formato esperado.') from None

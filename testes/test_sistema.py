@@ -14,6 +14,21 @@ class SystemTest(unittest.TestCase):
  def request(self,path,data=None,origin=None):
   req=urllib.request.Request(self.url+path,data=json.dumps(data).encode() if data else None,headers={'Content-Type':'application/json',**({'Origin':origin} if origin else {})})
   return urllib.request.urlopen(req)
+ def test_oauth_callback_is_clean_and_credentials_stay_server_side(self):
+  import oauth_login
+  from unittest.mock import patch
+  start=json.load(self.request('/api/ai',dict(action='oauth-start',kind='openrouter')))
+  pending=oauth_login.ATTEMPTS[start['ticket']]
+  self.assertIn(':'+str(self.server.server_port)+'/auth/callback',pending['redirect'])
+  url='/auth/callback?state='+pending['state']+'&code=private-callback-code'
+  with patch('oauth_login.http_json',return_value={'key':'private-issued-key'}),patch('connections.discover',return_value=['chat-test']),patch.object(mod.Handler,'log_message') as log:
+   with self.request(url) as response:
+    self.assertTrue(response.url.endswith('/auth/result?ok=1'));self.assertEqual(response.headers['Referrer-Policy'],'no-referrer');self.assertNotIn(b'private',response.read())
+   self.assertNotIn('private-callback-code',str(log.call_args_list))
+  status=json.load(self.request('/api/ai',dict(action='oauth-status',ticket=start['ticket'])))
+  self.assertEqual(status['status'],'connected')
+  config=json.load(self.request('/api/ai/config'));self.assertNotIn('private-issued-key',json.dumps(config));self.assertEqual(config['authType'],'oauth')
+  backup=json.load(self.request('/api/backup'));self.assertNotIn('private-issued-key',json.dumps(backup))
  def test_workflow_persistence_conflicts_backup(self):
   state=json.load(self.request('/api/state')); self.assertEqual(len(state['data']['topics']),47);self.assertGreater(len(state['data']['questions']),40)
   t=state['data']['topics'][0];t['status']='estudando';state['data']['sessions'].append(dict(id='s1',topic=t['id'],minutes=30,date='2026-12-08',notes='teste'));state['data']['reviews'].append(dict(id='r1',topic=t['id'],due='2026-12-09',done=False))

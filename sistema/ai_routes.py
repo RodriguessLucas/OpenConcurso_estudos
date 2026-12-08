@@ -1,8 +1,15 @@
 import json,uuid,datetime
 import ai_service,knowledge,connections
 
-def handle(root,connect,read,body):
+def handle(root,connect,read,body,port=8765):
  action=body.get('action')
+ if str(action).startswith('oauth-'):
+  import oauth_login
+  if action=='oauth-start':return oauth_login.start(root,body,port)
+  if action=='oauth-status':return oauth_login.status(str(body.get('ticket','')))
+  if action=='oauth-cancel':return oauth_login.status(str(body.get('ticket','')),cancel=True)
+  if action=='oauth-google-config':return oauth_login.save_google(root,body)
+  raise ValueError('Ação de login inválida.')
  if str(action).startswith('connection-'):return connections.handle(root,body)
  if action=='config':return ai_service.save_config(root,body)
  data=read()['data'];q=next((q for q in data['questions'] if q['id']==body.get('question')),None);topic=next((t for t in data['topics'] if t['id']==body.get('topic')),None)
