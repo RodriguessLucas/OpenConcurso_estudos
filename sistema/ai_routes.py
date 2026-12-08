@@ -11,6 +11,10 @@ def handle(root,connect,read,body,port=8765):
   if action=='oauth-google-config':return oauth_login.save_google(root,body)
   raise ValueError('Ação de login inválida.')
  if str(action).startswith('connection-'):return connections.handle(root,body)
+ if action in ['study-resources','youtube-config']:
+  import study_resources
+  if action=='youtube-config':return study_resources.configure(root,body)
+  return study_resources.handle(root,read,body)
  if action=='config':return ai_service.save_config(root,body)
  if action=='quality-start':return quality.start(root,connect,body.get('questions',[]),str(body.get('board',''))[:100])
  if action=='quality-status':return quality.public(quality.get(connect,str(body.get('id',''))))

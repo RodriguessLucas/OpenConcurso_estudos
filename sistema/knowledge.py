@@ -36,7 +36,8 @@ def search(root,query,limit=5):
    hits=words&terms(chunk)
    if not hits:continue
    score=len(hits)+.5*len(title_words&words)
-   matches.append((score,dict(title=item['title'],path=item['path'],url=item.get('url',''),chunk=index+1,text=chunk)))
+   page=content[:index*1400].count('\f')+1 if source.suffix=='.pdf' and '\f' in content else None
+   matches.append((score,dict(title=item['title'],path=item['path'],url=item.get('url',''),chunk=index+1,page=page,text=chunk)))
  matches.sort(key=lambda x:x[0],reverse=True);result=[];per_file={}
  for score,row in matches:
   if per_file.get(row['path'],0)>=2:continue
