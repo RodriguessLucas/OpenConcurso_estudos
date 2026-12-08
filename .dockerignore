@@ -1,0 +1,12 @@
+.git
+.agents
+.codex
+.aws
+materiais
+conteudos
+dados/backups
+dados/*.sqlite3*
+**/__pycache__
+*.log
+
+dados/ia-config.json
