@@ -32,5 +32,5 @@ if __name__=='__main__':
  unique={x['url']:x for x in items}
  print('Baixando',len(unique),'PDFs',flush=True)
  with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:result=list(pool.map(download,unique.values()))
- path=root/'dados/biblioteca.json';existing=json.loads(path.read_text());known={x['url']:x for x in existing};fresh=[x for x in result if x['url'] not in known];known.update({x['url']:x for x in result});path.write_text(json.dumps(list(known.values()),ensure_ascii=False,indent=2));(root/'dados/ultimo_lote_provas.json').write_text(json.dumps(fresh,ensure_ascii=False,indent=2))
+ path=root/'seeds/biblioteca.json';existing=json.loads(path.read_text());known={x['url']:x for x in existing};fresh=[x for x in result if x['url'] not in known];known.update({x['url']:x for x in result});path.write_text(json.dumps(list(known.values()),ensure_ascii=False,indent=2));(root/'seeds/ultimo_lote_provas.json').write_text(json.dumps(fresh,ensure_ascii=False,indent=2))
  print(json.dumps({'novos_baixados':sum(x['status']=='baixado' for x in fresh),'pendentes':[x['title'] for x in fresh if x['status']!='baixado']},ensure_ascii=False),flush=True)

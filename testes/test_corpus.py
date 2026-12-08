@@ -3,7 +3,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 class CorpusTest(unittest.TestCase):
  @classmethod
- def setUpClass(cls):cls.q=json.loads((ROOT/'dados/questoes.json').read_text());cls.byid={q['id']:q for q in cls.q}
+ def setUpClass(cls):cls.q=json.loads((ROOT/'seeds/questoes.json').read_text());cls.byid={q['id']:q for q in cls.q}
  def test_unique_ids_and_official_provenance(self):
   self.assertEqual(len(self.q),len(self.byid))
   for q in self.q:

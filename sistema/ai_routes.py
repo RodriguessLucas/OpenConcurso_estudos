@@ -20,7 +20,7 @@ def handle(root,connect,read,body,port=8765):
  if action=='generate' and (not isinstance(count,int) or not 1<=count<=10):raise ValueError('Gere de 1 a 10 questões por pedido.')
  context='Assunto: '+(topic['title'] if topic else 'Tecnologia da Informação')+'\nReferência fornecida pelo usuário:\n'+str(body.get('reference',''))[:16000]
  if body.get('material'):
-  library=json.loads((root/'dados/biblioteca.json').read_text());item=next((x for x in library if x.get('path')==body['material'] and x.get('status')=='baixado'),None)
+  library=json.loads((root/'seeds/biblioteca.json').read_text());item=next((x for x in library if x.get('path')==body['material'] and x.get('status')=='baixado'),None)
   if not item:raise ValueError('Material não encontrado na biblioteca.')
   from pathlib import Path
   path=(root/item['path']).resolve()

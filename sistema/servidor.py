@@ -6,11 +6,12 @@ from http.server import HTTPServer, ThreadingHTTPServer, BaseHTTPRequestHandler
 from datetime import datetime
 from contextlib import contextmanager
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-import exams, ai_service, ai_routes
+import exams, ai_service, ai_routes, seeding
 ROOT=Path(__file__).resolve().parents[1]
 DB=ROOT/'dados'/'estudos.sqlite3'
 @contextmanager
 def connect():
+ DB.parent.mkdir(parents=True,exist_ok=True)
  c=sqlite3.connect(DB)
  try:
   c.execute('CREATE TABLE IF NOT EXISTS estado (id INTEGER PRIMARY KEY CHECK(id=1), revision INTEGER NOT NULL, json TEXT NOT NULL)')
@@ -21,7 +22,7 @@ def connect():
  finally:c.close()
 
 def initial():
- return {'topics':json.loads((ROOT/'dados'/'conteudos.json').read_text()),'sessions':[],'questions':json.loads((ROOT/'dados'/'questoes.json').read_text()),'attempts':[],'reviews':[],'exams':[]}
+ return {'topics':seeding.topics(ROOT),'sessions':[],'questions':seeding.official_questions(ROOT),'attempts':[],'reviews':[],'exams':[]}
 def backup_old(c):
  old=c.execute('SELECT json FROM estado WHERE id=1').fetchone()
  if old:
@@ -30,7 +31,7 @@ def backup_old(c):
 def migrate(data):
  changed=False
  if 'exams' not in data:data['exams']=[];changed=True
- seeds=json.loads((ROOT/'dados'/'questoes.json').read_text());known={q['id']:q for q in data['questions']}
+ seeds=seeding.official_questions(ROOT);known={q['id']:q for q in data['questions']}
  for q in seeds:
   if q['id'] not in known:data['questions'].append(q);changed=True
   elif known[q['id']] != {**known[q['id']],**q}:
@@ -93,7 +94,7 @@ class Handler(BaseHTTPRequestHandler):
   if path=='/api/ai/history': return self.response(ai_routes.history(connect))
   if path=='/api/health': return self.response({'ok':True})
   if path=='/api/state': return self.response(read())
-  if path=='/api/library': return self.response(json.loads((ROOT/'dados'/'biblioteca.json').read_text()) if (ROOT/'dados'/'biblioteca.json').exists() else [])
+  if path=='/api/library': return self.response(json.loads((ROOT/'seeds'/'biblioteca.json').read_text()) if (ROOT/'seeds'/'biblioteca.json').exists() else [])
   if path=='/api/backup': return self.response({'version':1,**read()})
   from urllib.parse import unquote
   path=unquote(path)

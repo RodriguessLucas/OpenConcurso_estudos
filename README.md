@@ -2,7 +2,7 @@
 
 Aplicação pessoal para estudar tecnologia, com biblioteca offline, questões de provas oficiais, simulados com cronômetro, revisões e progresso persistente.
 
-Veja também [configuração, provedores e restauração da base](docs/CONFIGURACAO_E_EXECUCAO.md) e o [inventário da base incluída](dados/BASE_ATUAL.md).
+Veja também [configuração e execução](docs/CONFIGURACAO_E_EXECUCAO.md) e os [seeds públicos](seeds/README.md).
 
 ## Abrir pelo ícone
 
@@ -24,7 +24,7 @@ O menu segue o fluxo: **Estudar** (conteúdos, biblioteca e revisões), **Pratic
 docker compose up -d --build
 ```
 
-Abra **http://127.0.0.1:8765**. Frontend HTML/JS, backend Python e banco SQLite rodam juntos no serviço `oconcurso`. O SQLite é um banco em arquivo, não precisa de outro servidor. O contêiner roda sem root; a porta fica disponível apenas neste PC.
+Abra **http://127.0.0.1:8765**. Frontend HTML/JS, backend Python e banco SQLite rodam juntos no serviço `oconcurso`. O SQLite é criado no primeiro início a partir dos seeds oficiais; não existe banco de usuário pré-carregado na imagem ou no repositório. Não precisa de outro servidor. O contêiner roda sem root; a porta fica disponível apenas neste PC.
 
 ```bash
 docker compose ps
@@ -107,7 +107,7 @@ python3 scripts/atualizar_catalogo.py
 python3 scripts/salvar_copia_conteudos.py
 ```
 
-Execute sequencialmente. O backend incorpora novos IDs e atualiza os dados oficiais, preservando sessões, tentativas, simulados, favoritas e anotações pessoais. O resultado da extração fica em `dados/questoes.json`; o progresso do usuário é o SQLite. Os coletores iniciais de teoria são `coletar.py`, `complementar.py` e `expandir_ti.py`. Não execute o antigo `importar_bnb.py` para atualizar o banco completo: ele é apenas o importador inicial, restrito a itens textuais.
+Execute sequencialmente. O backend incorpora novos IDs e atualiza os dados oficiais, preservando sessões, tentativas, simulados, favoritas e anotações pessoais. O resultado da extração fica em `seeds/questoes.json`; o progresso do usuário é o SQLite. Os coletores iniciais de teoria são `coletar.py`, `complementar.py` e `expandir_ti.py`. Não execute o antigo `importar_bnb.py` para atualizar o banco completo: ele é apenas o importador inicial, restrito a itens textuais.
 
 Há documentos complementares de outras áreas nos cadernos completos (por exemplo, BCB Economia). O banco interativo prioriza os cadernos específicos de TI. Discursivas ficam nos PDFs e textos extraídos; não são corrigidas automaticamente.
 
@@ -187,7 +187,7 @@ Em **Assistente IA → Conexões de IA**, cole a chave e clique em **Conectar**.
 
 ## Histórico Git local
 
-O repositório foi criado após a implementação inicial. Os commits organizam o estado existente por assunto (referências, dados, backend, frontend, execução, testes e documentação), sem reconstruir artificialmente versões passadas. A partir desta base, novos ajustes recebem commits próprios. Chaves, logs, caches e o SQLite em uso são ignorados; a cópia versionada está em `dados/base-inicial.sqlite3`. Nenhum repositório remoto foi configurado.
+O repositório foi criado após a implementação inicial. Os commits organizam o estado existente por assunto (referências, dados, backend, frontend, execução, testes e documentação), sem reconstruir artificialmente versões passadas. A partir desta base, novos ajustes recebem commits próprios. Chaves, logs, caches e o SQLite em uso são ignorados; somente os seeds públicos em `seeds/` são compartilhados, sem banco de usuário pronto. Nenhum repositório remoto foi configurado.
 
 ## Guia de modelos no aplicativo
 
@@ -213,3 +213,11 @@ npm test --prefix testes
 ```
 
 Node e essas dependências são usados apenas nos testes; o aplicativo continua sem etapa de build JavaScript. As versões e licenças do Markdown estão em `sistema/vendor/README.md`.
+
+## Dados pessoais fora do Git
+
+Todo o conteúdo de `dados/` fica apenas no PC: banco SQLite, questões próprias, progresso, histórico de IA, chaves, conexões e backups. Apenas `dados/.gitkeep` é versionado para criar uma pasta vazia no clone. O diretório também é excluído do contexto de build Docker.
+
+O compartilhamento usa `seeds/`: questões oficiais, tópicos iniciais e catálogo público. O executável constrói a imagem, monta os seeds somente para leitura e o backend cria/atualiza o banco ao iniciar, preservando os registros pessoais existentes. Para validar: `python3 scripts/validar_seeds.py`. Para aplicar sem abrir a janela: `python3 scripts/aplicar_seeds.py`.
+
+Nunca exporte a base pessoal para o repositório. As cópias particulares existentes permanecem somente na pasta privada de backups. Restauração opcional: `python3 scripts/restaurar_base.py /caminho/backup-particular.sqlite3`, com o app encerrado; `--substituir` preserva antes uma cópia datada do banco local existente.

@@ -5,8 +5,8 @@ import servidor as mod
 class ExamsAPITest(unittest.TestCase):
  def test_exam_api_saves_grade_and_enforces_timeout(self):
   with tempfile.TemporaryDirectory() as tmp:
-   original_root,original_db=mod.ROOT,mod.DB;mod.ROOT=Path(tmp);mod.DB=mod.ROOT/'dados/test.sqlite3';(mod.ROOT/'dados').mkdir()
-   for f in ['conteudos.json','questoes.json','biblioteca.json']:(mod.ROOT/'dados'/f).write_bytes((original_root/'dados'/f).read_bytes())
+   original_root,original_db=mod.ROOT,mod.DB;mod.ROOT=Path(tmp);mod.DB=mod.ROOT/'dados/test.sqlite3';(mod.ROOT/'dados').mkdir();(mod.ROOT/'seeds').mkdir()
+   for f in ['conteudos.json','questoes.json','biblioteca.json']:(mod.ROOT/'seeds'/f).write_bytes((original_root/'seeds'/f).read_bytes())
    server=mod.HTTPServer(('127.0.0.1',0),mod.Handler);thread=threading.Thread(target=server.serve_forever,daemon=True);thread.start();url=f'http://127.0.0.1:{server.server_port}'
    def call(path,body=None):
     req=urllib.request.Request(url+path,data=json.dumps(body).encode() if body else None,headers={'Content-Type':'application/json'})

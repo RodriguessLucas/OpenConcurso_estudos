@@ -2,7 +2,7 @@ import json,sys,concurrent.futures
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).parent))
 from coletar import download
-root=Path(__file__).resolve().parents[1]; path=root/'dados/biblioteca.json'; data=json.loads(path.read_text())
+root=Path(__file__).resolve().parents[1]; path=root/'seeds/biblioteca.json'; data=json.loads(path.read_text())
 for x in data:
  if x['title']=='Docker conceitos': x['url']='https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/'
  if x['title'].startswith('BNDES 2024'):

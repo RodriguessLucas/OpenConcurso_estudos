@@ -38,19 +38,22 @@ As preferências de biblioteca local e treinos pelos erros valem para qualquer c
 
 As chaves ficam em `dados/ia-config.json`, com permissão 0600, e não são retornadas ao frontend, exportadas em backups do progresso ou versionadas no Git. O arquivo usa proteção por permissão do sistema, não criptografia. Login direto também está disponível para ChatGPT, Google/Gemini e OpenRouter; veja a seção correspondente abaixo. OTP é controlado pelo site de cada provedor. A conexão anterior é reconhecida como “Minha conexão”.
 
-## Dados incluídos e restauração
+## Seeds públicos e banco privado
 
-O repositório contém os JSONs canônicos em `dados/`, os PDFs e arquivos em `materiais/`, suas cópias e textos em `conteudos/`, e uma cópia consistente do SQLite atual em `dados/base-inicial.sqlite3`. Veja `dados/BASE_ATUAL.md` para o inventário e SHA-256.
+O repositório compartilha somente `seeds/questoes.json` (oficiais), `seeds/conteudos.json` (estado inicial), `seeds/biblioteca.json` (fontes públicas), o código e as cópias de referência em `materiais/` e `conteudos/`. Nenhum SQLite de usuário é distribuído.
 
-Para usar essa cópia em uma nova instalação, antes de abrir o app:
+O executável executa `docker compose up -d --build`, usando o cache de build. Os seeds são montados somente para leitura; a inicialização do backend cria o banco SQLite se ele não existir ou incorpora novos IDs/campos oficiais se já existir. Questões próprias, respostas, sessões, simulados, favoritas, notas, análises de IA e configurações locais permanecem preservados.
+
+Todo `dados/` é ignorado pelo Git e excluído do contexto de build; apenas `.gitkeep` cria o diretório vazio no clone. Não versionar banco, credenciais, progresso, exportações ou backups particulares. Os coletores operam nos arquivos públicos de `seeds/`, não exportam dados de usuários do SQLite.
 
 ```bash
-python3 scripts/restaurar_base.py
+# Validar somente o conteúdo compartilhável
+python3 scripts/validar_seeds.py
+# Aplicar explicitamente os seeds no banco local (também ocorre no início normal)
+python3 scripts/aplicar_seeds.py
 ```
 
-O script recusa substituir um banco existente. Para substituir deliberadamente, encerre primeiro o aplicativo/Compose e execute `python3 scripts/restaurar_base.py --substituir`; ele cria uma cópia datada do banco anterior antes de restaurar. Não copie o SQLite manualmente enquanto o app estiver gravando. Sem restauração, o primeiro acesso cria uma base nova a partir dos JSONs.
-
-`dados/estudos.sqlite3` é a base de trabalho, ignorada pelo Git. O snapshot versionado não se atualiza a cada resposta. Backups do progresso também podem ser feitos pela interface. Materiais são cópias de referências externas e conservam suas origens no catálogo; banco próprio e questões oficiais permanecem identificados separadamente.
+Para restaurar um backup SQLite particular, encerre o app e use `python3 scripts/restaurar_base.py /caminho/backup-particular.sqlite3`. O script recusa substituir uma base existente sem `--substituir`; quando usado, esse sinalizador cria primeiro uma cópia privada datada em `dados/backups/`. Os backups JSON do progresso continuam disponíveis na interface.
 
 ## Verificação
 

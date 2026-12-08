@@ -11,3 +11,9 @@ dados/*.sqlite3*
 
 dados/ia-config.json
 **/node_modules
+
+# Nunca enviar dados locais e credenciais ao contexto de build
+dados/
+**/*.sqlite
+**/*.sqlite3*
+**/*.db

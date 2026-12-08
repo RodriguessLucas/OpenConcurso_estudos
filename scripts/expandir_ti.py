@@ -13,4 +13,4 @@ for title,url,pattern in [('Engenharia de Software Moderna','https://engsoftmode
  except Exception as e:print(title,e,flush=True)
 with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:result=list(pool.map(download,{x['url']:x for x in items}.values()))
 # Ler o catálogo apenas ao concluir para preservar downloads de outro lote.
-path=root/'dados/biblioteca.json';existing=json.loads(path.read_text()); merged={x['url']:x for x in existing+result};path.write_text(json.dumps(list(merged.values()),ensure_ascii=False,indent=2));print('Novos materiais',len(result),'Falhas',[x['title'] for x in result if x['status']!='baixado'])
+path=root/'seeds/biblioteca.json';existing=json.loads(path.read_text()); merged={x['url']:x for x in existing+result};path.write_text(json.dumps(list(merged.values()),ensure_ascii=False,indent=2));print('Novos materiais',len(result),'Falhas',[x['title'] for x in result if x['status']!='baixado'])

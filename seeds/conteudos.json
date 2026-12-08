@@ -1,0 +1,378 @@
+[
+  {
+    "id": "t11",
+    "title": "Estruturas de controle, modularização e recursividade.",
+    "group": "Lógica de Programação, Estruturas de Dados e Algoritmos",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t12",
+    "title": "Programação Orientada a Objetos (POO): encapsulamento, herança, polimorfismo, abstração, interfaces, coesão e acoplamento.",
+    "group": "Lógica de Programação, Estruturas de Dados e Algoritmos",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t13",
+    "title": "Princípios SOLID e padrões de projeto (GoF: Criacionais, Estruturais e Comportamentais).",
+    "group": "Lógica de Programação, Estruturas de Dados e Algoritmos",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t14",
+    "title": "Estruturas de dados lineares e não lineares: arrays, listas encadeadas, pilhas, filas, árvores (binárias, AVL, B/B+), grafos e tabelas hash (hashing e tratamento de colisões).",
+    "group": "Lógica de Programação, Estruturas de Dados e Algoritmos",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t15",
+    "title": "Algoritmos de busca e ordenação (complexidade assintótica — notação Big-O).",
+    "group": "Lógica de Programação, Estruturas de Dados e Algoritmos",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t16",
+    "title": "Modelos de ciclo de vida: cascata, iterativo e incremental, espiral, prototipação.",
+    "group": "Engenharia de Software e Qualidade",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t17",
+    "title": "Metodologias ágeis: Scrum (papéis, eventos, artefatos), Kanban (fluxo, WIP), XP (Extreme Programming — pair programming, integração contínua, código coletivo).",
+    "group": "Engenharia de Software e Qualidade",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t18",
+    "title": "Engenharia de requisitos: elicitação, análise, especificação, validação e gestão de requisitos (histórias de usuário, critérios de aceitação).",
+    "group": "Engenharia de Software e Qualidade",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t19",
+    "title": "Métricas e estimativas: Análise de Pontos de Função (APF), Story Points e velocidade.",
+    "group": "Engenharia de Software e Qualidade",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t20",
+    "title": "Testes de software: níveis (unitário, integração, sistema, aceitação), tipos (funcional/caixa-preta, estrutural/caixa-branca, regressão, fumaça, carga/estresse), TDD, BDD e ATDD.",
+    "group": "Engenharia de Software e Qualidade",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t21",
+    "title": "Refatoração, revisão de código e gestão de débito técnico.",
+    "group": "Engenharia de Software e Qualidade",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t22",
+    "title": "Estilos arquiteturais: Monolítico, Camadas, Microsserviços, Arquitetura Orientada a Eventos (EDA), Arquitetura Hexagonal / Clean Architecture.",
+    "group": "Arquitetura de Software, Integração e DevOps",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t23",
+    "title": "Padrões de microsserviços e resiliência: API Gateway, Service Discovery, Circuit Breaker, Saga, CQRS, Bulkhead, Outbox Pattern.",
+    "group": "Arquitetura de Software, Integração e DevOps",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t24",
+    "title": "Integração e APIs: RESTful (verbos HTTP, códigos de status, idempotência), JSON, XML, GraphQL, gRPC e SOAP.",
+    "group": "Arquitetura de Software, Integração e DevOps",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t25",
+    "title": "Mensageria assíncrona: filas e tópicos (publish/subscribe), Apache Kafka e RabbitMQ.",
+    "group": "Arquitetura de Software, Integração e DevOps",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t26",
+    "title": "Contêineres e Orquestração: Docker (imagens, Dockerfile, volumes, redes) e conceitos de Kubernetes (Pods, Services, Deployments).",
+    "group": "Arquitetura de Software, Integração e DevOps",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t27",
+    "title": "Cultura e práticas DevOps: Integração Contínua (CI), Entrega Contínua (CD), controle de versão com Git (GitFlow, Trunk-Based Development).",
+    "group": "Arquitetura de Software, Integração e DevOps",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t28",
+    "title": "Java (ecossistema moderno, coleções, streams, tratamento de exceções) e Spring Boot (injeção de dependências, Spring MVC, Spring Data JPA, Spring Security).",
+    "group": "Linguagens, Frameworks e Desenvolvimento Web/Mobile",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t29",
+    "title": "JavaScript / TypeScript (ES6+, assincronismo com Promises/async-await, DOM, consumo de APIs) e desenvolvimento front-end moderno.",
+    "group": "Linguagens, Frameworks e Desenvolvimento Web/Mobile",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t30",
+    "title": "Python (estruturas nativas, manipulação de dados e scripts de automação).",
+    "group": "Linguagens, Frameworks e Desenvolvimento Web/Mobile",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t31",
+    "title": "Desenvolvimento móvel (nativo, híbrido e multiplataforma) e conceitos de RPA e plataformas Low-Code/No-Code.",
+    "group": "Linguagens, Frameworks e Desenvolvimento Web/Mobile",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t32",
+    "title": "Modelagem de dados: conceitual (DER), lógica e física.",
+    "group": "Bancos de Dados, Big Data e Governança de Dados",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t33",
+    "title": "Projeto relacional: chaves (primária, estrangeira, candidata), integridade referencial, dependência funcional e Normalização (1FN, 2FN, 3FN, BCNF).",
+    "group": "Bancos de Dados, Big Data e Governança de Dados",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t34",
+    "title": "SQL (ANSI): DDL, DML, DCL, TCL, joins, subconsultas, funções de agregação, views, triggers, stored procedures e otimização de consultas (índices B-Tree/Hash e planos de execução).",
+    "group": "Bancos de Dados, Big Data e Governança de Dados",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t35",
+    "title": "Gerenciamento de transações: propriedades ACID, controle de concorrência, bloqueios (locks) e níveis de isolamento (Read Uncommitted, Read Committed, Repeatable Read, Serializable — anomalias de leitura suja, não repetível e fantasma).",
+    "group": "Bancos de Dados, Big Data e Governança de Dados",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t36",
+    "title": "Bancos NoSQL: Teorema CAP, BASE, tipos (Chave-Valor, Documentos, Colunar, Grafos) e casos de uso.",
+    "group": "Bancos de Dados, Big Data e Governança de Dados",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t37",
+    "title": "Conceitos de Data Warehouse, Data Lake, ETL/ELT, Big Data e Governança de Dados (DAMA-DMBoK: qualidade, linhagem, catálogo e metadados).",
+    "group": "Bancos de Dados, Big Data e Governança de Dados",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t38",
+    "title": "Modelos de serviço em nuvem (IaaS, PaaS, SaaS, FaaS/Serverless) e modelos de implantação (pública, privada, híbrida, multicloud).",
+    "group": "Computação em Nuvem e Segurança de Aplicações",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t39",
+    "title": "Infrastructure as Code (IaC — conceitos de Terraform/Ansible) e escalabilidade (horizontal vs. vertical, auto scaling, load balancing).",
+    "group": "Computação em Nuvem e Segurança de Aplicações",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t40",
+    "title": "Segurança no desenvolvimento: OWASP Top 10 (Injeção SQL, XSS, CSRF, Quebra de Controle de Acesso, Exposição de Dados Sensíveis, SSRF).",
+    "group": "Computação em Nuvem e Segurança de Aplicações",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t41",
+    "title": "Autenticação e Autorização: OAuth 2.0, OpenID Connect (OIDC), JWT (JSON Web Token) e RBAC.",
+    "group": "Computação em Nuvem e Segurança de Aplicações",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t42",
+    "title": "Criptografia: simétrica, assimétrica, funções hash, assinatura digital, certificados digitais (ICP-Brasil) e TLS/HTTPS.",
+    "group": "Computação em Nuvem e Segurança de Aplicações",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t43",
+    "title": "Arquitetura de Computadores, Servidores e Armazenamento (SAN, NAS, RAID, backup e recuperação de desastres).",
+    "group": "Infraestrutura e Segurança",
+    "profile": "alternativo",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t44",
+    "title": "Sistemas Operacionais (Linux e Windows Server: administração, processos, memória, sistemas de arquivos, shell script).",
+    "group": "Infraestrutura e Segurança",
+    "profile": "alternativo",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t45",
+    "title": "Redes de Computadores (Modelo OSI, TCP/IP, endereçamento IPv4/IPv6, roteamento, VLANs, DNS, DHCP, HTTP/HTTPS, VPN, balanceadores de carga).",
+    "group": "Infraestrutura e Segurança",
+    "profile": "alternativo",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t46",
+    "title": "Segurança da Informação (Firewalls, WAF, IDS/IPS, SIEM, gestão de vulnerabilidades, normas ISO/IEC 27001 e 27002, LGPD).",
+    "group": "Infraestrutura e Segurança",
+    "profile": "alternativo",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t47",
+    "title": "Governança de TI (COBIT e ITIL v4), DevOps, ESB, mensageria e orquestração de contêineres em produção.",
+    "group": "Infraestrutura e Segurança",
+    "profile": "alternativo",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t1",
+    "title": "Compreensão e interpretação de textos; tipologia textual.",
+    "group": "Língua Portuguesa (Foco Padrão Cesgranrio)",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t2",
+    "title": "Ortografia oficial e acentuação gráfica.",
+    "group": "Língua Portuguesa (Foco Padrão Cesgranrio)",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t3",
+    "title": "Emprego das classes de palavras (especialmente conjunções, preposições e pronomes).",
+    "group": "Língua Portuguesa (Foco Padrão Cesgranrio)",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t4",
+    "title": "Sintaxe da oração e do período (coordenação e subordinação).",
+    "group": "Língua Portuguesa (Foco Padrão Cesgranrio)",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t5",
+    "title": "Concordância verbal e nominal; regência verbal e nominal.",
+    "group": "Língua Portuguesa (Foco Padrão Cesgranrio)",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t6",
+    "title": "Emprego do sinal indicativo de crase; colocação pronominal (próclise, mesóclise, ênclise); pontuação.",
+    "group": "Língua Portuguesa (Foco Padrão Cesgranrio)",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t7",
+    "title": "Estruturas lógicas, lógica sentencial e de primeira ordem (proposições, conectivos, tabelas-verdade, equivalências e negações — Leis de De Morgan).",
+    "group": "Raciocínio Lógico e Matemática Básica",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t8",
+    "title": "Lógica de argumentação e diagramas lógicos.",
+    "group": "Raciocínio Lógico e Matemática Básica",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t9",
+    "title": "Teoria dos conjuntos, análise combinatória (princípio fundamental da contagem, arranjo, permutação, combinação) e probabilidade.",
+    "group": "Raciocínio Lógico e Matemática Básica",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  },
+  {
+    "id": "t10",
+    "title": "Razão, proporção, porcentagem e noções básicas de matemática financeira (juros simples e compostos).",
+    "group": "Raciocínio Lógico e Matemática Básica",
+    "profile": "principal",
+    "status": "pendente",
+    "notes": ""
+  }
+]

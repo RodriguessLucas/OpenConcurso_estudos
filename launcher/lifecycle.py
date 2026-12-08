@@ -10,8 +10,7 @@ class DockerLifecycle:
   with self.log.open('a') as output:
    subprocess.run(['docker','compose','--project-name','oconcurso','--project-directory',str(self.root),'-f',str(self.root/'compose.yaml'),*args],cwd=self.root,stdout=output,stderr=subprocess.STDOUT,check=True,timeout=300)
  def start(self):
-  try:self.compose('up','-d','--no-build')
-  except subprocess.CalledProcessError:self.compose('up','-d','--build')
+  self.compose('up','-d','--build')
   deadline=time.monotonic()+60
   while time.monotonic()<deadline:
    try:

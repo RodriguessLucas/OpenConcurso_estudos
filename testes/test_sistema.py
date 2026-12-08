@@ -5,8 +5,8 @@ class SystemTest(unittest.TestCase):
  @classmethod
  def setUpClass(cls):
   cls.tmp=tempfile.TemporaryDirectory(); cls.original_root=mod.ROOT
-  mod.ROOT=Path(cls.tmp.name);(mod.ROOT/'dados').mkdir();(mod.ROOT/'sistema').mkdir()
-  for f in ['conteudos.json','questoes.json','biblioteca.json']:(mod.ROOT/'dados'/f).write_bytes((cls.original_root/'dados'/f).read_bytes())
+  mod.ROOT=Path(cls.tmp.name);(mod.ROOT/'dados').mkdir();(mod.ROOT/'seeds').mkdir();(mod.ROOT/'sistema').mkdir()
+  for f in ['conteudos.json','questoes.json','biblioteca.json']:(mod.ROOT/'seeds'/f).write_bytes((cls.original_root/'seeds'/f).read_bytes())
   (mod.ROOT/'sistema'/'index.html').write_text('painel');mod.DB=mod.ROOT/'dados/test.sqlite3'
   cls.server=mod.HTTPServer(('127.0.0.1',0),mod.Handler);cls.thread=threading.Thread(target=cls.server.serve_forever,daemon=True);cls.thread.start();cls.url=f'http://127.0.0.1:{cls.server.server_port}'
  @classmethod

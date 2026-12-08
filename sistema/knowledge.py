@@ -17,7 +17,7 @@ class TextParser(HTMLParser):
 def chunks(text,size=1600):
  for start in range(0,len(text),size-200):yield text[start:start+size]
 def search(root,query,limit=5):
- path=root/'dados/biblioteca.json'
+ path=root/'seeds/biblioteca.json'
  if not path.exists():return []
  words=terms(query)
  if not words:return []

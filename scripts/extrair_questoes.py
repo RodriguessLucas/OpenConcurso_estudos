@@ -1,8 +1,8 @@
 """Extração auditável de provas públicas. Guarda texto completo e liga cada item ao PDF/página."""
 import re,json,subprocess,hashlib,collections
 from pathlib import Path
-ROOT=Path(__file__).resolve().parents[1];LIB=json.loads((ROOT/'dados/biblioteca.json').read_text());OUT=ROOT/'conteudos/extraidos';OUT.mkdir(parents=True,exist_ok=True)
-TOPICS=json.loads((ROOT/'dados/conteudos.json').read_text())
+ROOT=Path(__file__).resolve().parents[1];LIB=json.loads((ROOT/'seeds/biblioteca.json').read_text());OUT=ROOT/'conteudos/extraidos';OUT.mkdir(parents=True,exist_ok=True)
+TOPICS=json.loads((ROOT/'seeds/conteudos.json').read_text())
 def find(fragment):return next(x for x in LIB if fragment in x.get('path',''))
 def text(item,layout=False):
  path=ROOT/item['path'];output=OUT/(path.stem+('-layout' if layout else '')+'.txt')
@@ -101,7 +101,7 @@ if cp and cg:
  added=extract(cp,26,60,ans,dict(key='caixa2024-rs-ti',institute='CAIXA',year=2024,board='Cesgranrio',exam='TBN TI - RS - caderno 1',answerItem=cg))
  for q in added:q['explanation']+=' Fac-símiles públicos hospedados no Qconcursos; gabarito alterado em 07/10/2024.';q['sourceHosting']='Cópia pública; documento da Cesgranrio'
  allq+=added
-(ROOT/'dados/questoes.json').write_text(json.dumps(allq,ensure_ascii=False,indent=2));(OUT/'relatorio_importacao.json').write_text(json.dumps(report,ensure_ascii=False,indent=2));print('TOTAL',len(allq),'ANULADAS',sum(q['annulled'] for q in allq),'PENDENTES',len(report))
+(ROOT/'seeds/questoes.json').write_text(json.dumps(allq,ensure_ascii=False,indent=2));(OUT/'relatorio_importacao.json').write_text(json.dumps(report,ensure_ascii=False,indent=2));print('TOTAL',len(allq),'ANULADAS',sum(q['annulled'] for q in allq),'PENDENTES',len(report))
 # Imagens das páginas originais, sem modificar o documento; preservam tabelas, código e figuras.
 for pdf in {q['pdf'] for q in allq}:
  folder=ROOT/'materiais/paginas'/Path(pdf).stem;folder.mkdir(parents=True,exist_ok=True)
@@ -112,4 +112,4 @@ for pdf in {q['pdf'] for q in allq}:
    for number in q['pdfPages']:
     file=next((f for f in folder.glob('pagina-*.jpg') if int(f.stem.split('-')[-1])==number),None)
     if file:q['images'].append('/'+str(file.relative_to(ROOT)))
-(ROOT/'dados/questoes.json').write_text(json.dumps(allq,ensure_ascii=False,indent=2))
+(ROOT/'seeds/questoes.json').write_text(json.dumps(allq,ensure_ascii=False,indent=2))

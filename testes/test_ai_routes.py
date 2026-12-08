@@ -7,7 +7,7 @@ import ai_routes
 class AIRoutesTest(unittest.TestCase):
  def test_prompt_preview_uses_reference_without_calling_provider(self):
   with tempfile.TemporaryDirectory() as tmp:
-   root=Path(tmp);(root/'dados').mkdir();(root/'materiais').mkdir();(root/'materiais/base.txt').write_text('Referência local: isolamento transacional.');(root/'dados/biblioteca.json').write_text(json.dumps([dict(path='materiais/base.txt',status='baixado',title='Referência SQL')]))
+   root=Path(tmp);(root/'dados').mkdir();(root/'seeds').mkdir();(root/'materiais').mkdir();(root/'materiais/base.txt').write_text('Referência local: isolamento transacional.');(root/'seeds/biblioteca.json').write_text(json.dumps([dict(path='materiais/base.txt',status='baixado',title='Referência SQL')]))
    @contextmanager
    def connect():
     with sqlite3.connect(root/'dados/test.db') as c:yield c

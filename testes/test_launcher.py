@@ -9,12 +9,13 @@ class LauncherTest(unittest.TestCase):
    manager=DockerLifecycle(Path(tmp));response=MagicMock();response.__enter__.return_value.read.return_value=b'{"ok":true}'
    with patch('lifecycle.subprocess.run') as run,patch('lifecycle.urllib.request.urlopen',return_value=response):
     manager.start();manager.stop();commands=[call.args[0] for call in run.call_args_list]
-   self.assertEqual(commands[0][-3:],['up','-d','--no-build']);self.assertEqual(commands[-1][-3:],['down','--timeout','15']);self.assertNotIn('--volumes',commands[-1])
- def test_missing_image_builds_before_starting(self):
+   self.assertEqual(commands[0][-3:],['up','-d','--build']);self.assertEqual(commands[-1][-3:],['down','--timeout','15']);self.assertNotIn('--volumes',commands[-1])
+ def test_launch_rebuild_failure_is_reported(self):
   with tempfile.TemporaryDirectory() as tmp:
-   manager=DockerLifecycle(Path(tmp));response=MagicMock();response.__enter__.return_value.read.return_value=b'{"ok":true}'
-   with patch.object(manager,'compose',side_effect=[subprocess.CalledProcessError(1,'docker'),None]) as compose,patch('lifecycle.urllib.request.urlopen',return_value=response):manager.start()
-   self.assertEqual(compose.call_args_list[-1].args,('up','-d','--build'))
+   manager=DockerLifecycle(Path(tmp))
+   with patch.object(manager,'compose',side_effect=subprocess.CalledProcessError(1,'docker')) as compose:
+    with self.assertRaises(subprocess.CalledProcessError):manager.start()
+   self.assertEqual(compose.call_args.args,('up','-d','--build'))
  def test_shutdown_failure_is_reported(self):
   with tempfile.TemporaryDirectory() as tmp:
    with patch('lifecycle.subprocess.run',side_effect=subprocess.CalledProcessError(1,'docker')):

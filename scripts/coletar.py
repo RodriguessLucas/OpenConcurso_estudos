@@ -60,8 +60,8 @@ def download(item):
  except Exception as e: item.update(status='pendente',error=str(e))
  item['consultado_em']='2026-12-08'; return item
 if __name__=='__main__':
- existing=json.loads((ROOT/'dados'/'biblioteca.json').read_text()) if (ROOT/'dados'/'biblioteca.json').exists() else []
+ existing=json.loads((ROOT/'seeds'/'biblioteca.json').read_text()) if (ROOT/'seeds'/'biblioteca.json').exists() else []
  unique={x['url']:x for x in existing+items}
  with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool: result=list(pool.map(download,unique.values()))
- (ROOT/'dados'/'biblioteca.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
+ (ROOT/'seeds'/'biblioteca.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
  print(json.dumps({'baixados':sum(x['status']=='baixado' for x in result),'pendentes':[{'titulo':x['title'],'erro':x.get('error')} for x in result if x['status']!='baixado']},ensure_ascii=False,indent=2))

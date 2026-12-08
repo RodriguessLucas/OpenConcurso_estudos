@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "description": "Dados públicos de referência. Sem progresso, credenciais ou questões próprias.",
+  "officialQuestions": 435,
+  "topics": 47,
+  "files": {
+    "questoes.json": "a1eca4650e4f71f0e7fdf1b5fd68b41c6b06260c77ad0aaa2158d3f0518b3722",
+    "conteudos.json": "06e36e7d1e9de0c3df231a4fdb951dedff20ce5761a26720900ed093aff8139e",
+    "biblioteca.json": "7a20132b207f3f23c8cbdb4ba525fe11626672f3f2de298b4ff83dc5de0d0fb5"
+  }
+}
