@@ -35,7 +35,7 @@ docker compose start
 
 O progresso fica em **`dados/estudos.sqlite3`**, com bind mount fora do contêiner. Recriar a imagem ou executar `docker compose down` preserva esse arquivo. Não apague a pasta `dados/`. O diretório `materiais/` é montado somente para leitura. O usuário do contêiner é UID/GID 1000; se mover para um PC com outro usuário, ajuste a propriedade das pastas ou o `user` no Compose para permitir gravação em `dados/`.
 
-Alternativa sem Docker, com Python 3.10+:
+Alternativa sem Docker, com Python 3.10+ (para OAuth, instale `python3 -m pip install -r requirements.txt`):
 
 ```bash
 ./iniciar.sh
@@ -179,7 +179,7 @@ Formato de importação de outra IA:
 
 ### Login rápido
 
-Nesta versão a conexão usa chave de API ou Ollama local; os links dos painéis oficiais estão na configuração rápida. Google/OTP não é um login universal para executar modelos. O [fluxo oficial Sign in with ChatGPT para apps locais](https://developers.openai.com/cookbook/articles/sign-in-with-chatgpt) pode permitir uso do plano em cenários elegíveis, mas requer integração própria e autorização das permissões de uso; ele **ainda não está implementado neste projeto**. Não há reaproveitamento de tokens do Codex ou da sua sessão de navegador.
+O app oferece login direto com **ChatGPT**, **Google/Gemini** e **OpenRouter**, além de chave de API e Ollama local. ChatGPT depende de elegibilidade e permissão de uso do plano; Google requer preparar o cliente OAuth do app uma vez. Veja o [guia de configuração](docs/CONFIGURACAO_E_EXECUCAO.md#login-direto-no-aplicativo). Não há reaproveitamento de tokens do Codex nem da sua sessão de navegador.
 
 ## Várias conexões de IA
 
@@ -188,3 +188,7 @@ Em **Assistente IA → Conexões de IA**, cole a chave e clique em **Conectar**.
 ## Histórico Git local
 
 O repositório foi criado após a implementação inicial. Os commits organizam o estado existente por assunto (referências, dados, backend, frontend, execução, testes e documentação), sem reconstruir artificialmente versões passadas. A partir desta base, novos ajustes recebem commits próprios. Chaves, logs, caches e o SQLite em uso são ignorados; a cópia versionada está em `dados/base-inicial.sqlite3`. Nenhum repositório remoto foi configurado.
+
+## Guia de modelos no aplicativo
+
+Dentro de **Conexões de IA → Quais modelos usar?**, filtre opções locais, gratuitas e pagas. O guia inclui Nemotron/NVIDIA, Gemini, DeepSeek, GPT, Claude e modelos Ollama, com fontes, IDs e limitações. As sugestões não foram avaliadas em benchmark próprio. Veja [modelos recomendados](docs/MODELOS_RECOMENDADOS.md).
