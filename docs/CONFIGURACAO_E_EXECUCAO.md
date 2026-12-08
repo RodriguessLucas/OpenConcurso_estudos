@@ -157,3 +157,15 @@ O relatório compara exemplos oficiais dos seeds e consulta trechos locais apena
 Depois de salvar, **Responder às questões salvas** abre o lote exato. A última resposta bloqueia uma nova marcação no banco até clicar em **Limpar questão**; isso não apaga tentativas passadas e não altera o funcionamento do cartão de respostas dos simulados. **Atividades IA** acompanha geração/revisão enquanto você navega. As páginas de visão geral, banco, erros e relatórios oferecem treino direcionado quando há erros/chutes recentes.
 
 Os trabalhos de revisão e relatórios ficam na tabela `quality_jobs` do SQLite particular. Nada é incluído em seeds, Git ou imagem. Reiniciar o backend interrompe a execução em andamento; a interface sinaliza essa condição na próxima consulta, sem repetir chamadas automaticamente.
+
+## Espaço integrado por conteúdo e vídeos
+
+Abra **Conteúdos → Abrir conteúdo** para estudar sem trocar de aba: materiais, questões, sessões, notas e revisões ficam reunidos. **Biblioteca → Vincular e estudar** cria uma associação manual quando a sugestão por termos não basta. Métricas de prática usam a última resposta por questão distinta; estudo mede minutos registrados; pontualidade usa somente revisões com datas válidas.
+
+**Localizar trechos exatos** é uma busca no PC. **IA: indicar o que ler** precisa de conexão e permissão para enviar trechos locais, oferecida explicitamente na tela. As páginas de PDF vêm dos marcadores do extrato, quando existentes, não da invenção do modelo.
+
+A busca direta no YouTube não exige chave. Para listar vídeos dentro do app, habilite **YouTube Data API v3** em seu projeto Google e salve sua chave na opção recolhida em Referências e vídeos do conteúdo. Ela é enviada à API oficial do YouTube no cabeçalho, guardada somente no arquivo privado de configuração e pode ser removida na tela. Não é a conexão OAuth de Gemini nem usa automaticamente sua chave de IA. A IA seleciona somente entre IDs recebidos do YouTube; sem a chave de busca, prepara apenas a consulta. Consulte [o guia completo](ESTUDO_INTEGRADO.md).
+
+### Aparência global dos selects
+
+Todos os campos de seleção, incluindo os criados em modais, usam `sistema/selects.js` e `sistema/selects.css`. A configuração central fica em `sistema/ui-config.js`: paletas clara/escura, largura e altura do menu e quantidade de opções que habilita a busca. Os textos longos quebram linha no menu; seleções múltiplas dispensam Ctrl/Cmd. O campo HTML original permanece responsável pelo valor e pela validação do formulário. Após alterações programáticas de valor sem evento `change`, use `OCSelect.refresh(campo)`.

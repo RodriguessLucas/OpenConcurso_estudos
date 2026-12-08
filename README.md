@@ -229,3 +229,13 @@ Ao gerar questões, uma revisão em conversa separada acontece em segundo plano:
 Depois de salvar, **Responder às questões salvas** abre somente esse lote no banco. Uma questão já respondida fica bloqueada; **Limpar questão** permite nova tentativa sem apagar o histórico. Esse desbloqueio fica salvo neste navegador até outra resposta. Os simulados mantêm seu fluxo próprio de marcação antes da finalização.
 
 Treinos baseados em erros/chutes têm sugestões na visão geral, banco, caderno de erros e relatórios. **Atividades IA** mostra geração, progresso da revisão, falhas e conclusão enquanto você navega, com atalho para abrir a revisão ou responder ao lote salvo. O histórico da aba IA também permite reabrir rascunhos gerados.
+
+## Modo escuro
+
+O botão de sol/lua na barra lateral, acima de **Seu progresso, no seu PC**, alterna os modos claro e escuro. A preferência fica salva neste navegador e é aplicada antes de carregar a interface. Sem uma escolha salva, o app acompanha o tema do sistema. O tema também se aplica ao chat, revisão de qualidade, formulários e notificações; os documentos originais preservam suas cores. Em telas pequenas, o botão permanece disponível após a navegação.
+
+## Conteúdos, biblioteca e revisões integrados
+
+Cada conteúdo agora tem um **espaço de estudo** com materiais relacionados, questões para responder na própria página, registro de sessão, anotações e agendamento/conclusão de revisões. Os cartões de conteúdos mostram métricas e prioridade; Revisões apresenta agenda, pendências, histórico e pontualidade. A biblioteca permite vincular uma referência e abrir o conteúdo correspondente.
+
+Os botões de referência local mostram trechos e origem; a IA pode sugerir o que ler. A busca de vídeos oferece consulta direta no YouTube e integração opcional com YouTube Data API v3 para listar resultados reais, sem inventar vídeos ou afirmar que foram assistidos. Veja [funcionamento, métricas, privacidade e configuração](docs/ESTUDO_INTEGRADO.md).
