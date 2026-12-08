@@ -221,3 +221,11 @@ Todo o conteúdo de `dados/` fica apenas no PC: banco SQLite, questões própria
 O compartilhamento usa `seeds/`: questões oficiais, tópicos iniciais e catálogo público. O executável constrói a imagem, monta os seeds somente para leitura e o backend cria/atualiza o banco ao iniciar, preservando os registros pessoais existentes. Para validar: `python3 scripts/validar_seeds.py`. Para aplicar sem abrir a janela: `python3 scripts/aplicar_seeds.py`.
 
 Nunca exporte a base pessoal para o repositório. As cópias particulares existentes permanecem somente na pasta privada de backups. Restauração opcional: `python3 scripts/restaurar_base.py /caminho/backup-particular.sqlite3`, com o app encerrado; `--substituir` preserva antes uma cópia datada do banco local existente.
+
+## Revisão visual, avaliação independente e prática
+
+Ao gerar questões, uma revisão em conversa separada acontece em segundo plano: uma chamada extra de API por questão. Abra **Revisar questões e qualidade** para ver um modal com a questão formatada, alternativas, gabarito, justificativas, exemplos oficiais e dez critérios de qualidade. É possível editar e reavaliar; a confirmação humana permanece necessária. Veja a [rubrica Concurso TI v2](docs/CRITERIOS_DE_QUALIDADE.md), incluindo limites, custos e ressalvas.
+
+Depois de salvar, **Responder às questões salvas** abre somente esse lote no banco. Uma questão já respondida fica bloqueada; **Limpar questão** permite nova tentativa sem apagar o histórico. Esse desbloqueio fica salvo neste navegador até outra resposta. Os simulados mantêm seu fluxo próprio de marcação antes da finalização.
+
+Treinos baseados em erros/chutes têm sugestões na visão geral, banco, caderno de erros e relatórios. **Atividades IA** mostra geração, progresso da revisão, falhas e conclusão enquanto você navega, com atalho para abrir a revisão ou responder ao lote salvo. O histórico da aba IA também permite reabrir rascunhos gerados.

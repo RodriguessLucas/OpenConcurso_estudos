@@ -147,3 +147,13 @@ As respostas da IA são renderizadas em Markdown sanitizado, com bibliotecas loc
 O botão **Buscar** está no banco e no seletor de referências da aba IA. Sem filtros, o banco apresenta uma ordem aleatória estável e Buscar sorteia novamente. Com filtros, mantém os resultados correspondentes. Na aba IA, uma busca vazia apresenta até 20 referências aleatórias; um termo apresenta até 100 correspondências. Uma referência já escolhida permanece selecionada, mesmo fora dessa amostra. Não selecionar uma questão não escolhe contexto nem chama a API automaticamente.
 
 Para os testes de Markdown com DOM simulado: `npm ci --prefix testes --ignore-scripts` e `npm test --prefix testes`. As dependências de desenvolvimento não entram na imagem do app.
+
+## Qualidade e prática de novas questões
+
+O botão de revisão abre um modal com enunciado, alternativas, gabarito, justificativas e critérios, sem exigir editar JSON. O backend avalia automaticamente rascunhos gerados em segundo plano, em uma chamada separada por questão e sem histórico da geração. Isso pode ter custo de API. O provedor/modelo é fixado no início; a conexão precisa continuar ativa para chamadas seguintes.
+
+O relatório compara exemplos oficiais dos seeds e consulta trechos locais apenas se essa preferência estiver habilitada. É uma avaliação auxiliar, não uma aprovação da banca. A revisão humana e eventuais ressalvas explícitas ficam registradas no banco particular. Consulte [critérios, pesos, limitações e custos](CRITERIOS_DE_QUALIDADE.md).
+
+Depois de salvar, **Responder às questões salvas** abre o lote exato. A última resposta bloqueia uma nova marcação no banco até clicar em **Limpar questão**; isso não apaga tentativas passadas e não altera o funcionamento do cartão de respostas dos simulados. **Atividades IA** acompanha geração/revisão enquanto você navega. As páginas de visão geral, banco, erros e relatórios oferecem treino direcionado quando há erros/chutes recentes.
+
+Os trabalhos de revisão e relatórios ficam na tabela `quality_jobs` do SQLite particular. Nada é incluído em seeds, Git ou imagem. Reiniciar o backend interrompe a execução em andamento; a interface sinaliza essa condição na próxima consulta, sem repetir chamadas automaticamente.
