@@ -26,3 +26,6 @@ node_modules/
 
 # Atalho gerado com caminhos particulares deste computador
 /oConcurso.desktop
+
+# Documento particular, mantido somente neste computador
+/docs/PROPOSTA_ACADEMICA.md

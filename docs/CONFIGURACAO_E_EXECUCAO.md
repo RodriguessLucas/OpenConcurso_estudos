@@ -18,7 +18,7 @@ docker compose logs --tail=50
 docker compose down
 ```
 
-Abra http://127.0.0.1:8765. Para usar a janela com ícone, execute `./oConcurso`: ela inicia o Compose e o encerra ao fechar ou clicar em Sair. O arquivo `oConcurso.desktop` contém caminhos deste PC; ajuste Exec, Path e Icon caso mova a pasta.
+Abra http://127.0.0.1:8765. Para usar a janela com ícone, execute `./oConcurso`: ela inicia o Compose e o encerra ao fechar ou clicar em Sair. Gere o atalho para este PC com `python3 scripts/instalar_atalho.py`. O arquivo local `oConcurso.desktop` não é versionado; gere novamente se mover a pasta.
 
 Sem Docker: `./iniciar.sh` (ou `./iniciar.sh --port 8766`). Não inicie as duas opções na mesma porta. O contêiner usa UID/GID 1000; a pasta `dados/` precisa ser gravável por esse usuário.
 
