@@ -35,6 +35,12 @@ class OAuthTest(unittest.TestCase):
    with self.assertRaises(ValueError):oauth.finish(self.root,dict(state=p['state'],error='access_denied'))
    remote.assert_not_called()
   self.assertFalse(ai.public_config(self.root)['connections'])
+ def test_policy_denial_is_actionable_and_never_retried(self):
+  r,p=self.begin()
+  with patch('oauth_login.http_json') as remote:
+   with self.assertRaises(ValueError):oauth.finish(self.root,dict(state=p['state'],error='access_denied',error_code='3p_delegated_access_policy_denied'))
+   remote.assert_not_called()
+  result=oauth.status(r['ticket']);self.assertEqual(result['errorCode'],'policy_denied');self.assertIn('administrador',result['message']);self.assertFalse(ai.public_config(self.root)['connections'])
  def test_google_requires_own_client_and_uses_project(self):
   with self.assertRaises(ValueError):self.begin('google')
   oauth.save_google(self.root,dict(clientId='app.apps.googleusercontent.com',clientSecret='secret-client',project='project-test'))

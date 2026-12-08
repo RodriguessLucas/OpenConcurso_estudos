@@ -5,6 +5,8 @@ ATTEMPTS={};LOCK=threading.RLock();REFRESH_LOCK=threading.RLock()
 RESOURCE='https://api.openai.com/v1'
 OPENAI_ISSUER='https://auth.openai.com'
 GOOGLE_TOKEN='https://oauth2.googleapis.com/token'
+class OAuthFailure(ValueError):
+ def __init__(self,message,code):super().__init__(message);self.code=code
 
 def http_json(url,payload=None,form=False,headers=None):
  headers=dict(headers or {})
@@ -100,7 +102,7 @@ def status(ticket,cancel=False):
    ATTEMPTS[ticket]={k:p[k] for k in ['created','kind']};ATTEMPTS[ticket].update(status='cancelled',message='Login cancelado.');p=ATTEMPTS[ticket]
   if p['status']=='pending' and time.time()-p['created']>600:
    ATTEMPTS[ticket]={k:p[k] for k in ['created','kind']};ATTEMPTS[ticket].update(status='expired',message='Login expirado. Inicie novamente.');p=ATTEMPTS[ticket]
-  return {k:p[k] for k in ['status','message'] if k in p}
+  return {k:p[k] for k in ['status','message','errorCode'] if k in p}
 
 def credentials(tokens,p,previous=None):
  previous=previous or {};token=tokens.get('access_token');expires=tokens.get('expires_in',3600)
@@ -121,7 +123,10 @@ def finish(root,query):
    ATTEMPTS[ticket]={'created':p['created'],'status':'expired','message':'Login expirado. Inicie novamente.'};raise ValueError('Login expirado.')
   p['status']='processing'
  try:
-  if query.get('error'):raise ValueError('Autorização não concluída. Você pode tentar entrar novamente pelo app.')
+  if query.get('error') or query.get('error_code'):
+   diagnostic=' '.join(str(query.get(k,'')) for k in ['error','error_code','error_description'])
+   if '3p_delegated_access_policy_denied' in diagnostic:raise OAuthFailure('A organização do ChatGPT bloqueou o uso do plano por este aplicativo. Peça ao administrador para revisar a permissão de acesso externo ou escolha outra conexão.','policy_denied')
+   raise ValueError('Autorização não concluída. Você pode tentar entrar novamente pelo app.')
   code=query.get('code')
   if not isinstance(code,str) or not code or len(code)>8192:raise ValueError('Código de autorização ausente ou inválido.')
   c=ai.read_store(root);old=next((r for r in c['connections'] if r['id']==p.get('oldId')),None)
@@ -166,7 +171,7 @@ def finish(root,query):
   return message
  except Exception as e:
   message=str(e) if isinstance(e,ValueError) else 'Não foi possível concluir o login. Tente novamente pelo app.'
-  with LOCK:ATTEMPTS[ticket]=dict(created=p['created'],status='error',message=message)
+  with LOCK:ATTEMPTS[ticket]=dict(created=p['created'],status='error',message=message,errorCode=getattr(e,'code','login_failed'))
   raise ValueError(message) from None
 
 def access_token(root,row):
