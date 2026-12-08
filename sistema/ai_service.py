@@ -14,7 +14,7 @@ def read_config(root):
  return {k:c.get(k,False) for k in ['localKnowledge','errorTraining','autoErrorDrafts']}|(selected or dict(provider='compatible',endpoint=PRESETS['compatible'],model='',key=''))
 def public_config(root):
  c=read_store(root);active=read_config(root)
- return {k:v for k,v in active.items() if k not in ['key','oauth']}|{'hasKey':bool(active.get('key') or active.get('oauth',{}).get('accessToken')),'selected':c.get('selected',''),'googleOAuthConfigured':bool(c.get('googleOAuth',{}).get('clientId')),'connections':[{k:v for k,v in r.items() if k not in ['key','oauth']}|{'hasKey':bool(r.get('key') or r.get('oauth',{}).get('accessToken'))} for r in c['connections']]}
+ return {k:v for k,v in active.items() if k not in ['key','oauth']}|{'hasKey':bool(active.get('key') or active.get('oauth',{}).get('accessToken')),'selected':c.get('selected',''),'routerEndpoint':'http://host.docker.internal:20128/v1' if os.path.exists('/.dockerenv') else 'http://127.0.0.1:20128/v1','googleOAuthConfigured':bool(c.get('googleOAuth',{}).get('clientId')),'connections':[{k:v for k,v in r.items() if k not in ['key','oauth']}|{'hasKey':bool(r.get('key') or r.get('oauth',{}).get('accessToken'))} for r in c['connections']]}
 def write_store(root,c):
  import tempfile
  p=config_path(root);p.parent.mkdir(parents=True,exist_ok=True)
@@ -69,6 +69,7 @@ def read_responses_stream(response):
 
 def complete(root,prompt):
  c=read_config(root)
+ if c.get('modelUnavailable'):raise ValueError('O combo/modelo selecionado não está mais disponível. Escolha outro na conexão antes de enviar pedidos.')
  import oauth_login
  provider=c['provider'];key=oauth_login.access_token(root,c);model=c.get('model','')
  if not model:raise ValueError('Configure o modelo na aba IA.')
