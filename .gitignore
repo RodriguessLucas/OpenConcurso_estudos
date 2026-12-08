@@ -1,0 +1,20 @@
+# Credenciais e configurações privadas
+.env
+.env.*
+!.env.example
+dados/ia-config.json
+.aws/
+.codex/
+.agents/
+# Estado de execução; a cópia versionada é dados/base-inicial.sqlite3
+dados/estudos.sqlite3*
+dados/backups/
+dados/interface.json
+dados/launcher.lock
+*.log
+# Arquivos gerados pelo Python e ferramentas
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store

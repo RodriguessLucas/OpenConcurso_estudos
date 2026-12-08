@@ -1,0 +1,1283 @@
+       3                                               Provas Objetivas
+                                                               - Manhã -
+                                                                                               BANCO NACIONAL DE DESENVOLVIMENTO ECONÔMICO E SOCIAL - BNDES
+                                                                                                  EDITAL No 01/2024 - SELEÇÃO PÚBLICA , DE 22 DE JULHO DE 2024
+
+
+
+
+           ANALISTA / Análise de Sistemas - Desenvolvimento
+                                      LEIA ATENTAMENTE AS INSTRUÇÕES ABAIXO.
+01 - O candidato recebeu do fiscal o seguinte material:
+     a) este Caderno de Questões, com o enunciado das 70 (setenta) questões objetivas, sem repetição ou falha, com a seguinte distribuição:
+
+                                                           Conhecimentos Básicos
+                              Conhecimentos
+                                                             Língua Portuguesa                   Língua Inglesa
+                               Transversais
+                          Questões        Pontuação       Questões        Pontuação        Questões            Pontuação
+                            1 a 20         1,0 cada         21 a 30        1,0 cada         31 a 35             1,0 cada
+                                20,0 pontos                      10,0 pontos                        5,0 pontos
+                                                         Conhecimentos Específicos
+                                          Questões                                         Pontuação
+                                           36 a 70                                          1,0 cada
+                                                                  35,0 pontos
+                                                     Pontuação Total da Prova: 70 pontos
+
+
+       b) Cartão-Resposta destinado às respostas das questões objetivas formuladas nas provas.
+02 - O candidato deve verificar se este material está em ordem e se o seu nome e o seu número de inscrição conferem com os que
+     aparecem no Cartão-Resposta. Caso não esteja e os dados não confiram, o fato deve ser IMEDIATAMENTE notificado ao fiscal.
+03 - Após a conferência, o candidato deverá assinar, no espaço próprio do Cartão-Resposta, com caneta esferográfica de tinta preta, fabri-
+     cada em material transparente.
+04 - O candidato deve ter muito cuidado com o Cartão-Resposta, para não o dobrar, amassar ou manchar. O Cartão-Resposta SOMENTE
+     poderá ser substituído se, no ato da entrega ao candidato, já estiver danificado.
+05 - Logo após a autorização para o início das provas, o candidato deve conferir se este Caderno de Questões está em ordem e com todas as
+     páginas. Caso não esteja nessas condições, o fato deve ser IMEDIATAMENTE notificado ao fiscal.
+06 - Para cada uma das questões objetivas, são apresentadas 5 (cinco) alternativas classificadas com as letras (A), (B), (C), (D) e (E); só uma
+     responde adequadamente ao quesito proposto. O candidato só deve assinalar UMA letra no Cartão-Resposta, preenchendo todo o espaço
+     compreendido entre os círculos, com caneta esferográfica de tinta preta, fabricada em material transparente, de forma contínua e densa.
+     A leitura óptica do Cartão-Resposta é sensível a marcas escuras; portanto, os campos de marcação devem ser preenchidos completamente,
+     sem deixar claros. A marcação em mais de uma alternativa anula a questão, mesmo que uma das respostas esteja correta.
+     Ex: A                          C          D            E
+07 - As questões objetivas são identificadas pelo número que se situa acima de seu enunciado.
+08 - SERÁ ELIMINADO desta Seleção Pública o candidato que:
+     a) for surpreendido, durante as provas, em qualquer tipo de comunicação com outro candidato ou utilizando máquinas de calcular ou
+         similares, livros, códigos, manuais, apostilas, impressos ou anotações;
+     b) portar ou usar, durante a realização das provas, aparelhos sonoros, fonográficos, de comunicação ou de registro, eletrônicos ou não,
+         tais como: agendas eletrônicas e/ou similares, gravadores, pen drive, mp3 player e/ou similar, fones de ouvido, chaves com alarme
+         ou com qualquer outro componente eletrônico, relógios de qualquer natureza, telefones celulares, microcomputadores portáteis e/ou
+         similares;
+     c) se ausentar da sala em que se realizam as provas levando consigo o Caderno de Questões e/ou o Cartão-Resposta;
+     d) se recusar a entregar o Caderno de Questões e/ou o Cartão-Resposta, quando terminar o tempo estabelecido;
+     e) não assinar a Lista de Presença e/ou o Cartão-Resposta;
+     Obs. O candidato só poderá ausentar-se do recinto das provas após 2 (duas) horas contadas a partir do efetivo início das mesmas. Por
+             motivos de segurança, o candidato NÃO poderá levar o caderno de questões, a qualquer momento.
+09 - O candidato deve reservar os 30 (trinta) minutos finais para marcar seu Cartão-Resposta. Os rascunhos e as marcações assinaladas no
+     Caderno de Questões NÃO serão levados em conta.
+10 - O tempo disponível para estas provas de questões objetivas é de 4 (quatro) horas, já incluído o tempo para a marcação do seu
+     Cartão-Resposta, findo o qual o candidato deverá, obrigatoriamente, entregar o Cartão-Resposta devidamente marcado e o Caderno de
+     Questões e assinar a Lista de Presença.
+11 - As questões e os gabaritos das Provas Objetivas serão divulgados a partir do primeiro dia útil após sua realização, no endereço eletrônico da
+     FUNDAÇÃO CESGRANRIO (http://www.cesgranrio.org.br).
+                                                                  BNDES
+
+          CONHECIMENTOS BÁSICOS                                            2
+                                                                           O desenvolvimento sustentável e a responsabilidade so-
+                                                                           cial de empresas e de indivíduos são conceitos largamen-
+    CONHECIMENTOS TRANSVERSAIS
+                                                                           te utilizados devido às questões socioambientais enfren-
+                                                                           tadas pela humanidade. O desenvolvimento passa, nesse
+1                                                                          sentido, por garantir os serviços ambientais e ecossistê-
+O Brasil, com sua riqueza natural, sua biodiversidade exu-                 micos necessários à manutenção da biodiversidade e da
+berante e seu protagonismo como nação em desenvolvi-                       qualidade de vida da humanidade.
+mento, visa liderar o combate ao aquecimento global e às
+                                                                           A gestão de resíduos vem sendo tema de primeira linha
+suas consequências avassaladoras para o Planeta Terra.
+                                                                           para a sustentabilidade porque
+Na Tabela a seguir, sumariza-se a contribuição de seto-
+res da economia brasileira para as emissões de gases do                    (A) evidencia os benefícios da sociedade de consumo a
+                                                                                partir das novas tecnologias.
+efeito estufa (GEE) do documento “Análise das emissões
+                                                                           (B) demonstra que a economia produz ativos necessários
+de gases de efeito estufa e suas implicações para as me-
+                                                                                ao bem-estar mundial.
+tas climáticas do Brasil - 2023”.
+                                                                           (C) sintetiza a necessidade da revisão dos padrões de
+                                                                                produção e de consumo.
+Setores                            2021             2022                   (D) estimula uma governança capaz de aumentar a extra-
+Mudança de uso do solo             52%              48%                         ção de recursos naturais.
+Agropecuária                       24%              27%                    (E) aborda os aspectos prioritários do ordenamento urba-
+Energia                            17%              18%
+                                                                                no sustentável.
+Resíduos                           4%               4%
+                                                                           3
+Total anual de emissão bruta                                               O Sistema Nacional de Unidades de Conservação, Lei
+                                   2,5 bilhões      2,3 bilhões
+de GEE
+                                                                           no 9.985/2000, em seu artigo 41, prevê a Reserva da
+     Disponível em: https://oc.eco.br/wp_content/uploads/2023/11/Re-       Biosfera, que é um modelo, adotado internacionalmente,
+     latorio-SEEG_gases_estufa_2023FINAL.pdf. Acesso em: 10 ago.           de gestão integrada, participativa e sustentável dos recur-
+     2024. Adaptado.
+                                                                           sos naturais.
+                                                                           A adoção desse modelo integrado para gestão dos recur-
+A partir da observação da tabela a respeito das emissões                   sos naturais objetiva preservar a diversidade biológica em
+de gases do efeito estufa do Brasil e do perfil brasileiro de              áreas de domínio
+emissões, identifica-se que                                                (A) público, em que não é permitido o desenvolvimento
+(A) o setor de energia se manteve estável por conta do                         de atividades de pesquisa nem o manejo dos recursos
+    investimento estatal em novas usinas de biodigestão.                       naturais.
+(B) a contribuição do setor de resíduos se deve prioritaria-               (B) privado, em que não é permitido o desenvolvimento
+    mente às emissões em áreas rurais.                                         de atividades de pesquisa nem o manejo dos recursos
+(C) a variação na contribuição das mudanças de solo se                         naturais.
+    deve prioritariamente à maior fiscalização das ocupa-                  (C) público ou privado, em que é permitido o desenvolvi-
+    ções agropecuárias no Cerrado.                                             mento de atividade de pesquisa, mas não o manejo
+                                                                               dos recursos naturais.
+(D) a variação na contribuição das mudanças de uso do
+                                                                           (D) público ou privado, com zonas de transição onde o
+    solo se deve prioritariamente à diminuição do desma-
+                                                                               manejo dos recursos naturais é planejado de modo
+    tamento na Amazônia.                                                       participativo.
+(E) as modificações nas legislações da gestão de resídu-                   (E) público ou privado, com zonas de amortecimento
+    os foram relevantes para a manutenção do patamar                           onde o manejo dos recursos naturais é planejado de
+    de emissões do setor.                                                      modo participativo.
+
+
+
+
+                                        O                                                                     O
+                                    H                                                                       H
+                                  N                                                                       N
+                               U                                                                        U
+                           SC                                                                        SC
+                         A                                                                        A
+                       R                                                                         R
+
+
+
+                                                                       2
+ PROVA 3 - ANALISTA / ANÁLISE DE SISTEMAS                                                                                   MANHÃ
+ - DESENVOLVIMENTO
+                                                           BNDES
+
+4                                                                   7
+Em outubro de 2023, o Brasil definiu sua Contribuição               O processo de elaboração de políticas públicas é conheci-
+Nacionalmente Determinada (NDC, sigla em inglês) para               do como “ciclo de políticas públicas”. Esse ciclo organiza
+a meta absoluta de emissões líquidas de gases de efei-              a vida de uma política pública em fases sequenciais e in-
+to estufa, para 2025, de 1,32 GtCO2e, que é consistente             terdependentes.
+com uma redução de 48,4% em comparação com 2005.                    É na fase de implementação de uma política pública que
+Essa ação do governo do Brasil busca                                ocorre a
+(A) reafirmar as metas brasileiras definidas na NDC do              (A) elaboração de propostas para a resolução de um pro-
+    ano 2020.                                                           blema.
+(B) rever a posição do governo brasileiro acerca do Proto-          (B) formulação de diferentes alternativas para soluções
+    colo de Kyoto.                                                      de problemas.
+(C) demonstrar compromisso com o Acordo de Paris.                   (C) priorização de um problema, com base em sua impor-
+(D) liderar pelo exemplo o grupo de países desenvolvidos.               tância e na capacidade do governo de atuar sobre ele.
+(E) equiparar suas metas às dos países em desenvolvi-               (D) utilização de indicadores para monitoramento da polí-
+    mento.                                                              tica pública.
+                                                                    (E) utilização de instrumentos, como a regulamentação, a
+5                                                                       desregulamentação e a legalização.
+No Relatório Mundial das Cidades 2022, publicado pelo
+Programa das Nações Unidas para Assentamentos Hu-                   8
+manos (ONU-Habitat), aponta-se que a população mun-                 Segundo o Tribunal de Contas da União, subsídio é trans-
+dial será 68% urbana até 2050. O relatório contém uma               ferência condicional de fundos pelo governo, em benefício
+visão abrangente sobre a realidade das cidades, as ten-             de outra parte, com a finalidade de influenciar o comporta-
+dências da política urbana e as perspectivas do desenvol-           mento dessa parte, para alcançar algum nível de atividade
+vimento urbano sustentável e a conclusão de que cidades             ou provisão. Há disposições preferenciais da legislação
+podem ser lugares mais equitativos, ecológicos e basea-             que concedem subsídios ou subvenções na forma de de-
+dos no conhecimento.                                                sembolsos efetivos realizados por meio das equalizações
+Nessa visão trazida pelo relatório e suas conclusões, há            de juros e preços e da assunção das dívidas decorrentes
+reconhecimento de que a(s)                                          de saldos de obrigações de responsabilidade do ente da
+(A) urbanização, como inimiga do meio ambiente, precisa             Federação, cujos valores constam do orçamento.
+    ser combatida e controlada.                                     Os subsídios concedidos por meio de tais disposições são
+(B) urbanização, fator inexorável da sociedade humana,              denominados
+    precisa privilegiar soluções baseadas na natureza.              (A) benefícios tributários
+(C) gestão das cidades precisa garantir equidade à popu-            (B) benefícios creditícios
+    lação no acesso aos recursos advindos do meio am-               (C) benefícios financeiros
+    biente.                                                         (D) desonerações tributárias
+(D) gestão das cidades precisa priorizar a expansão de              (E) renúncia de receita tributária
+    negócios em áreas litorâneas para propiciar interação
+    sociedade-natureza.                                             9
+(E) cidades inteligentes serão aquelas com ativos econô-            A atuação do BNDES ocorre principalmente através da
+    micos advindos do uso dos recursos naturais.
+                                                                    concessão de financiamentos e empréstimos para esti-
+                                                                    mular o desenvolvimento econômico do país.
+6
+Para o exercício de suas funções, o governo dispõe de               Os créditos oferecidos pelo BNDES
+um conjunto complexo de políticas: política fiscal, política        (A) são destinados às grandes empresas, enquanto as
+monetária, política externa, política industrial, política de           pequenas empresas devem acessar o mercado de
+renda, dentre outras.                                                   capitais doméstico.
+São instrumentos da política fiscal:                                (B) são concedidos de forma pró-cíclica durante crises
+(A) controle sobre a taxa de câmbio e incentivo à exporta-              econômicas.
+    ção de bens e serviços                                          (C) são destinados, majoritariamente, para o capital de
+(B) incentivos financeiros e incentivos creditícios para o              giro e para reestruturação e alongamento de passivos
+    setor de agropecuária                                               de grandes empresas.
+(C) alterações salariais e geração de empregos                      (D) têm prazos médios menores do que os do mercado
+(D) controle sobre as taxas de juros e controle sobre me-               financeiro doméstico.
+    canismos de crédito                                             (E) desconcentram a oferta de crédito e ampliam o aces-
+(E) alterações nos gastos governamentais e incentivos                   so de micro, pequenas e médias empresas (MPME)
+    fiscais                                                             ao financiamento.
+
+
+                                                                3
+    MANHÃ                                                                     PROVA 3 - ANALISTA / ANÁLISE DE SISTEMAS
+                                                                                                    - DESENVOLVIMENTO
+                                                         BNDES
+
+10
+Considere o gráfico sobre as contribuições para o crescimento da economia mundial de China, Índia, Estados Unidos e
+União Europeia (EUA + UE) e do resto do mundo.
+
+                                     Contribuições para o crescimento anual do PIB global
+                                              1970-2020 (em pontos percentuais)
+
+                          5
+
+
+                          4
+
+
+                          3
+
+
+                          2
+
+
+                          1
+
+
+                          0
+                                 1970          1980          1990           2000            2010
+
+
+                                 China          Índia            EUA + UE      Resto do Mundo
+
+
+
+A análise comparativa das informações contidas no gráfico conduz à seguinte conclusão:
+(A) o crescimento econômico da União Europeia foi o que mais contribuiu para o crescimento econômico mundial na dé-
+    cada de 1970.
+(B) a contribuição do crescimento econômico da China e da Índia cresceu, na mesma proporção, em termos de suas con-
+    tribuições para o crescimento econômico mundial a partir da década de 1990.
+(C) a contribuição do crescimento econômico dos Estados Unidos e da União Europeia para o crescimento econômico
+    mundial aumentou em 2010.
+(D) o resto do mundo ganhou participação em termos de suas contribuições para o crescimento econômico mundial nos
+    anos 2000.
+(E) a contribuição do crescimento econômico da China para o crescimento econômico mundial foi maior do que a contri-
+    buição do resto do mundo nos anos de 2010.
+
+11
+Considere as informações da Tabela a seguir sobre a taxa de desemprego de mulheres, a taxa de participação de mulhe-
+res no mercado de trabalho e a razão entre o salário médio feminino e o masculino.
+
+Variável                                                  2003      2004    2005   2006      2007    2008   2009   2011   2012
+Taxa de desemprego (em p.p.)                               4,5       4,9    5,1     4,6       4,7    4,4    4,9    4,2    3,6
+Taxa de participação (em p.p.)                            22,2      21,6    20,7   20,3       20,1   20,2   19,6   20,7   40,1
+Razão entre o salário médio feminino e o masculino        0,63      0,63    0,64   0,65       0,66   0,66   0,67   0,7    0,7
+
+De acordo com a leitura dos dados da Tabela, é possível concluir que:
+(A) o salário dos homens aumentou, em relação ao salário das mulheres, entre 2003 e 2012.
+(B) o salário dos homens em 2012 representa 70% do salário das mulheres.
+(C) o salário dos homens aumentou, em relação ao salário das mulheres, entre 2004 e 2007.
+(D) a taxa de participação das mulheres no mercado de trabalho aumentou entre 2003 e 2009.
+(E) a taxa de participação das mulheres no mercado de trabalho, no ano de 2012, pode ser considerada um outlier.
+
+
+
+                                                              4
+ PROVA 3 - ANALISTA / ANÁLISE DE SISTEMAS                                                                             MANHÃ
+ - DESENVOLVIMENTO
+                                                        BNDES
+
+12                                                               15
+Com o objetivo de expandir a capacidade exportadora              Uma pesquisa coletou as seguintes informações sobre as
+das empresas brasileiras, o BNDES atua com o produto             variáveis salário e hora extra:
+BNDES Exim Pós-embarque.
+Nas operações desse produto, o(s)                                                          Média          Desvio padrão
+(A) financiamento é destinado à comercialização dos pro-               Salário              500                 50
+    dutos estrangeiros no Brasil.                                     Hora extra            100                 20
+(B) financiamento é destinado à produção dos bens e ser-
+    viços para a exportação.                                     Considerando-se essas informações, no que diz respeito
+(C) BNDES é que assume a dívida em moeda estrangei-              à variação das variáveis salário e hora extra, conclui-se
+    ra.                                                          que:
+(D) valor desembolsado pelo BNDES ao exportador bra-
+    sileiro é uma antecipação do pagamento feito pelo im-        (A) a variável salário variou mais.
+    portador, que pode ser uma empresa estrangeira ou            (B) a variável hora extra variou mais.
+    um país.                                                     (C) a variação comparativa dessas variáveis pode ser me-
+(E) recursos são desembolsados no exterior, em dólares,              dida pelo desvio padrão.
+    para os exportadores brasileiros.                            (D) as variáveis tiveram a mesma variação.
+                                                                 (E) não é possível saber qual das variáveis sofreu maior
+                                                                     variação.
+13
+Os Bancos de Desenvolvimento (BD) são instituições his-
+toricamente relevantes para promover o desenvolvimento           16
+econômico e social de longo prazo, em países avançados           O uso de dados quantitativos e qualitativos é fundamental
+e em desenvolvimento.                                            para a compreensão e a análise da situação de um país,
+                                                                 servindo de importante subsídio à tomada de decisões.
+Essas instituições
+                                                                 Esses dados são mensurados a partir de diferentes va-
+(A) têm o lucro como medida principal de seus resultados.        riáveis.
+(B) têm como objetivo a melhoria do bem-estar social e
+                                                                 Sobre essas variáveis, verifica-se que
+     o desenvolvimento econômico e ambientalmente sus-
+     tentável.                                                   (A) estado civil, grau de instrução, região e salários são
+(C) têm a finalidade de substituir o financiamento privado           variáveis qualitativas.
+     dos investimentos.                                          (B) salários, idade, grau de instrução e estado civil são
+(D) perseguem estratégias de curto prazo, priorizando o              variáveis quantitativas.
+     crescimento econômico robusto.                              (C) número de filhos é uma variável quantitativa discreta.
+(E) selecionam os projetos somente pelo seu perfil finan-        (D) grau de instrução é uma variável qualitativa nominal.
+     ceiro.                                                      (E) região é uma variável quantitativa discreta.
+
+14                                                               17
+O BNDES conta com um portfólio de Modelos de Negó-               A avaliação de uma política pública é o processo de julga-
+cios alinhado com o momento econômico e as demandas              mento sobre o sucesso ou a falha de projetos que foram
+do país.                                                         colocados em prática.
+Quando a atuação do BNDES se dá por meio de Recur-               Nesse processo, o critério de avaliação de políticas públi-
+sos Não Reembolsáveis, ela ocorre mediante a                     cas que corresponde aos resultados sociais obtidos com
+                                                                 a redução do problema e com a melhoria do bem-estar da
+(A) concessão de financiamento, limites de crédito, em-
+                                                                 população é o critério de
+    préstimos e debêntures simples não conversíveis
+(B) gestão de recursos de terceiros                              (A) economicidade
+(C) provisão de fianças diretas e indiretas                      (B) eficiência administrativa
+(D) realização de investimentos diretos e de operações de        (C) equidade
+    mercado de capitais                                          (D) efetividade
+(E) estruturação de projetos e a coordenação de ofertas          (E) igualdade
+    públicas de distribuição de títulos
+
+                                  O                                                                O
+                                H                                                                 H
+                             N                                                                 N
+                           U                                                                 U
+                        SC                                                               SC
+                      A                                                                A
+                    R                                                                R
+
+                                                             5
+ MANHÃ                                                                     PROVA 3 - ANALISTA / ANÁLISE DE SISTEMAS
+                                                                                                 - DESENVOLVIMENTO
+                                                         BNDES
+
+18                                                                20
+Os programas sociais e de transferência de renda são              Considere o texto sobre a questão urbana no Brasil.
+considerados políticas públicas importantes para a dimi-
+                                                                    Em 2023, a Pesquisa Data Favela revelou que há mais
+nuição da pobreza absoluta e da pobreza em suas dife-
+                                                                    de 10 mil favelas espalhadas pelo Brasil. Se somadas,
+rentes dimensões, podendo variar segundo a idade, gê-
+                                                                    produziriam o terceiro maior estado em número de ha-
+nero, cultura e outros contextos sociais e econômicos.
+                                                                    bitantes, com movimentações financeiras de mais de
+É um programa de política pública voltado para a garantia
+                                                                    200 bilhões de reais (valor crescente em relação aos
+de renda:
+                                                                    últimos anos). Os dados do Data Favela revelam que,
+(A) Esporte e lazer nas cidades                                     nos últimos 10 anos, o número de favelas espalhadas
+(B) Tempo de aprender                                               pelo Brasil dobrou, aumentando o desafio territorial ur-
+(C) Benefício de Prestação Continuada                               bano e regional do país. Renato Meirelles, responsável
+(D) Academia da Saúde                                               pela pesquisa, compreende que “a favela é a expres-
+(E) Mais Médicos                                                    são demográfica das desigualdades sociais” e explica,
+                                                                    a partir disso, o crescimento tão significativo na última
+19
+                                                                    década: as condições de vida da população brasilei-
+O CRISP-DM (Cross-Industry Standard Process for Data
+                                                                    ra têm piorado, as reformas regressivas [...] arrastam
+Mining) é uma metodologia amplamente utilizada para a
+                                                                    a população para o mercado informal de emprego ou
+análise e mineração de dados. Ela fornece um framework
+                                                                    para o desemprego, trazem de volta a fome para a vida
+estruturado para realizar projetos de análise de dados, co-
+                                                                    de mais famílias e aumentam a procura por espaços de
+brindo desde a compreensão inicial do problema até a im-
+plementação das soluções. O ciclo CRISP-DM é compos-                moradia em territórios de favelas.
+to por seis etapas principais: (i) Compreensão do negócio;               Disponível em: https://www.ige.unicamp.br/lehg/o-censo-2022-
+(ii) Compreensão dos dados; (iii) Preparação dos dados;                  e-as-favelas-do-brasil/. Acesso em: 2 ago. 2024. Adaptado.
+(iv) Modelagem; (v) Avaliação; (vi) Desenvolvimento.
+Na fase de compreensão dos dados, as tarefas desempe-             Segundo o Censo 2022, as duas favelas mais populosas
+nhadas são:                                                       do país encontram-se, respectivamente, nos seguintes lu-
+                                                                  gares:
+(A) limpeza dos dados, tratando dados faltantes, corrigin-
+    do erros e removendo outliers.                                (A) Distrito Federal e Salvador, ampliados pela extensão
+(B) transformação e integração dos dados, com normali-                das cidades-satélites e da periferia urbana.
+    zação, agregação e criação de novas variáveis.                (B) Salvador e São Paulo, destacados pelo elevado nível
+(C) análise e entendimento das características dos dados              demográfico das regiões metropolitanas.
+    e de como eles se relacionam com os objetivos do              (C) Distrito Federal e Rio de Janeiro, situados no comple-
+    negócio.                                                          xo regional com a maior urbanização do país.
+(D) seleção de técnicas de modelagem apropriadas (re-             (D) Rio de Janeiro e Salvador, enriquecidos devido à fun-
+    gressão, classificação, clustering e outras).                     ção pretérita como capitais nacionais.
+(E) ajuste dos parâmetros dos modelos e validação dos             (E) São Paulo e Rio de Janeiro, proeminentes no comple-
+    resultados.                                                       xo regional mais industrializado do país.
+
+
+
+
+                                     O                                                                      O
+                                   H                                                                     H
+                                 N                                                                     N
+                              U                                                                      U
+                           SC                                                                   SC
+                         A                                                                    A
+                       R                                                                    R
+
+
+
+
+                                                              6
+ PROVA 3 - ANALISTA / ANÁLISE DE SISTEMAS                                                                                 MANHÃ
+ - DESENVOLVIMENTO
+                                                         BNDES
+
+             LÍNGUA PORTUGUESA                                        que costumamos usar, o tipo de carro que dirigimos,
+                                                                      dentre outras, tanto refletem quanto viabilizam nossas
+              O consumo como forma de                                 relações sociais”, diz o antropólogo. “Pessoas podem
+             expressão e de pertencimento                             ser classificadas pelas roupas que estão vestindo
+                                                                      ou pela decoração de suas casas, pelos serviços
+1         Você é o que você consome, queira ou não,                   que contratam, pelas comidas de que gostam, pelas
+     sendo consumista ou não. Dentro da lógica capitalista,           viagens que fazem durante as férias”.
+     a exemplo da frase dita pelo poeta Paulo Leminski            4        O porquê disso pode ser resumido a uma só
+     “Repara bem o que eu não digo”, você é até aquilo                questão: a vontade de pertencer a um nicho social
+     que deixa de consumir. Quem faz essa afirmação                   diferente. Não basta ser, é preciso ter, e, se possível,
+     é o antropólogo Everardo Rocha, que, há cerca de                 mostrar que tem.
+     40 anos, estuda a Antropologia do Consumo e da               5        Se consumir é importante para ser e se
+     Mídia. Em seu livro “O Paraíso do Consumo: Émile                 estabelecer na sociedade moderna, dispositivos que
+     Zola, a magia e os grandes magazines”, Rocha avalia              tornam isso particularmente evidente são as mídias
+     os impactos socioculturais do principal personagem               sociais, que servem como vitrines das vivências e
+     do livro, que é o “grande magazine” - tradução de                experimentações de cada um. “Nas redes sociais, o
+     “grand magasin”, como são chamadas as lojas de                   ritual é esse: usuários editam a sua própria imagem,
+     departamentos na França. Ele faz uma análise da                  de forma mais ou menos consciente, para construir
+     expansão das lojas de departamentos no século XIX                e manter relações naquele ambiente virtual. Em
+     e explica como ocorreu a consolidação do consumo                 conjunto, as fotos e os status compartilhados devem
+     na modernidade. “Os grandes magazines foram,                     significar aquilo que, em sociedade, geralmente
+     de fato, a virada fundamental que reuniu diversas                se considera adequado e interessante. Inclusive,
+     potencialidades para fazer do consumo um fenômeno                é comum ouvir alguém da ‘vida real’ se queixar do
+     central da nossa cultura”, afirma o antropólogo.
+                                                                      excesso de felicidade que todos parecem exibir
+2         De acordo com Rocha, passados mais de um
+                                                                      ali. Essa aparente perfeição é elaborada através
+     século e meio desde a inauguração do primeiro grande
+                                                                      de recorrentes posts de pés descalços na praia,
+     magazine em Paris, diversas características desse
+                                                                      reuniões com família e amigos, festas, infinitas
+     modelo de negócios continuam atuantes na cultura
+                                                                      viagens, shows de música, check-in em restaurantes,
+     de consumo que vivemos hoje. Por exemplo, as lojas
+     de departamentos do século XIX impulsionaram                     cinemas, pontos turísticos, aeroportos, e assim por
+     inovações no comércio da época que permanecem no                 diante. Retratos e selfies existem para o outro e,
+     nosso cotidiano presente, tais como: a exposição dos             em certo sentido, todas essas publicações são um
+     produtos em vitrines, a fixação e a exibição de preços           prolongamento da ‘vitrinização’ da vida social levada
+     em etiquetas, a criação de datas comemorativas e                 a efeito pelos grandes magazines do século XIX”.
+     promocionais, a incorporação de feriados religiosos e        6        Analisando o fenômeno do consumo desde
+     cívicos ao calendário de compras e a transformação               a época da inauguração dos primeiros grandes
+     das visitas às lojas em momentos de entretenimento.              magazines, no século XIX, Rocha afirma que,
+     “Esses empreendimentos contribuíram para dar forma               apesar do avanço tecnológico e da aceleração da
+     ao sistema de consumo moderno. Criaram espaços                   globalização, muitos dos rituais e dos valores de
+     de sociabilidade e ciclos que ritualizam as práticas             hoje já eram partilhados, de certa maneira, naquela
+     dos consumidores, fomentando datas especiais como                época e até antes dela. “As técnicas e os veículos
+     o ‘dia das mães’, ‘dia dos namorados’, as liquidações,           de comunicação mudaram, mas não certos hábitos,
+     a Black Friday, e assim por diante”, explica o                   formas de expressão e de relacionamento. Por
+     antropólogo. O pesquisador lembra ainda que “as                  exemplo, um artigo de um pesquisador de história da
+     atividades de consumo, até mesmo as compras                      arte mostra como, desde o início da modernidade,
+     corriqueiras, são revestidas de carga simbólica.                 a pintura de retratos e autorretratos se torna uma
+     Expressam afeto, materializam status e hierarquias               prática difundida não só entre monarcas e membros
+     sociais, estabelecem relacionamentos e a obrigação               da nobreza, mas também entre os burgueses em
+     de reciprocidade”.                                               ascensão, que, através dessa forma de divulgar a
+3         Para o antropólogo, na vida moderna, as                     si mesmos, queriam demonstrar poder, prestígio e
+     pessoas são identificadas e se reúnem, em larga                  conexões sociais. Em um tempo menos distante, na
+     medida, de acordo com suas práticas de consumo.                  minha juventude, não havia ainda a internet, mas
+     “Fazemos parte de grupos urbanos que se formam                   podíamos fazer amigos por correspondência, em
+     de acordo com gostos, estilos e poder aquisitivo; os             trocas de cartas, como hoje funcionam as mensagens
+     bens de consumo podem ser uma ponte ou um muro
+                                                                      em redes sociais on-line”.
+     entre as pessoas. Nossas escolhas e possibilidades
+                                                                  7        Quando perguntado sobre o futuro do nosso
+     de consumo, por exemplo, as marcas de roupas
+                                                                      consumo, Rocha diz que, como antropólogo, seria
+
+
+                                                              7
+    MANHÃ                                                                   PROVA 3 - ANALISTA / ANÁLISE DE SISTEMAS
+                                                                                                  - DESENVOLVIMENTO
+                                                                    BNDES
+
+     inconsequente tentar predizer o que veremos ao                           23
+     longo dos próximos anos: “Apesar da celeridade                           Na passagem “Rocha diz que, como antropólogo, seria
+     tecnológica, os processos de mudança cultural                            inconsequente tentar predizer o que veremos ao longo
+     são bem mais lentos do que se imagina. Em vários                         dos próximos anos” (parágrafo 7), o tempo verbal desta-
+     aspectos da cultura, podemos ver mudanças rápidas                        cado em negrito expressa uma noção de
+     quando olhamos, por exemplo, as tecnologias ou os                        (A) possibilidade
+     conteúdos de um filme ou de uma novela. Porém,                           (B) permissão
+     se olharmos pelo plano da estrutura narrativa dessa                      (C) obrigatoriedade
+     novela ou filme, podemos ver a permanência de                            (D) necessidade
+     valores que já estavam em filmes e novelas bem mais                      (E) compromisso
+     antigos. Os conteúdos podem mudar em ritmo muito
+     mais rápido do que os modelos que os sustentam”.                         24
+     KIFFER, Danielle. O consumo como forma de expressão e de per-            Na organização temática do texto, depois de explicar que
+     tencimento. Rio Pesquisa, ano 9, no 39, junho de 2017. Disponí-          as pessoas têm determinadas práticas de consumo devi-
+     vel em: https://siteantigo.faperj.br/downloads/revista/Rio_Pesqui-       do à sua vontade de pertencer a um nicho social, desen-
+     sa_39/Comportamento.pdf. Acesso em: 30 jul. 2024. Adaptado.              volve-se a ideia de que
+                                                                              (A) a exposição de produtos em vitrines foi uma inovação
+                                                                                  das lojas de departamentos do século XIX.
+21                                                                            (B) as mídias sociais servem como vitrines de vivências e
+Ao longo do texto, estabelece-se uma relação entre os                             experimentações de cada um, de modo que retratos e
+grandes magazines no século XIX e a consolidação do                               selfies existem para o outro.
+                                                                              (C) as pessoas são o que consomem e também aquilo
+consumo na modernidade.
+                                                                                  que deixam de consumir, de acordo com a lógica capi-
+Essa relação se baseia na ideia de que esses grandes                              talista.
+magazines                                                                     (D) os modelos de negócios dos grandes magazines do sé-
+(A) definiram grupos urbanos em função do poder aquisi-                           culo XIX continuam atuantes na cultura de consumo atual.
+    tivo dos consumidores.                                                    (E) cada um de nós faz parte de grupos urbanos que se for-
+(B) inauguraram a compra e a venda de produtos como                               mam de acordo com gostos, estilos e poder aquisitivo.
+    atividades de expressão de afeto.
+(C) conceberam espaços de venda como territórios de ex-                       25
+    pressão de identidades individuais.                                       Com relação à exigência do uso das vírgulas, conside-
+(D) elaboraram uma nova cultura de venda definidora de                        rando-se as regras de pontuação vigentes, respeita-se a
+    práticas de consumo que perduram até hoje.                                norma-padrão da língua portuguesa em:
+(E) criaram o exibicionismo que se reproduziu em diver-                       (A) A cultura do consumismo que se enraíza na socieda-
+    sas práticas modernas e contemporâneas.                                       de moderna, faz com que indivíduos, influenciados por
+                                                                                  propagandas, redes sociais e pela pressão do grupo
+22                                                                                priorizem a aquisição de bens materiais em detrimen-
+No texto, discute-se como as práticas de consumo defi-                            to de experiências.
+nidas no passado se relacionam com as do presente e                           (B) As práticas consumistas e as estratégias de marketing
+projetam, ao final, possibilidades para seu futuro.                               cada vez mais sofisticadas, fazem com que a obsoles-
+                                                                                  cência programada se torne uma norma, forçando os
+Acerca dessas relações temporais, no texto, afirma-se
+                                                                                  consumidores a substituir seus produtos com frequên-
+que as(os)
+                                                                                  cia, o que gera mais lixo e impacto ambiental.
+(A) redes sociais substituem hoje o lugar ocupado pelas                       (C) Com o aumento do poder aquisitivo em diversas par-
+    lojas de departamentos no passado.                                            tes do mundo, o consumismo torna-se uma ferramenta
+(B) novas tecnologias devem gerar futuramente mudan-                              para suprir carências emocionais, levando as pessoas
+    ças rápidas na cultura consumista de hoje.                                    a acreditarem que a felicidade pode ser comprada, o
+(C) experiências fundadas pelas lojas de departamentos                            que resulta em sentimentos constantes de frustração.
+    se contrapõem às práticas de consumo contemporâ-                          (D) O consumismo desenfreado, impulsionado pela in-
+    neas.                                                                         cessante busca por status leva as pessoas a adquirir
+(D) rituais e os valores que baseiam o consumismo con-                            produtos e serviços que muitas vezes não são neces-
+    temporâneo já existiam antes da criação das lojas de                          sários, o que alimenta a necessidade de um consumo
+    departamentos.                                                                ainda maior.
+(E) bens de consumo deixaram de ser prioridade em fun-                        (E) O consumismo, visto por muitos, como uma forma de
+    ção da inserção das mídias digitais na vida cotidiana                         expressão e identidade, acaba por condenar as pes-
+    dos consumidores.                                                             soas a um ciclo interminável de compras, dívidas e
+                                                                                  trabalho, fazendo, assim, com que esqueçamos o ver-
+                                                                                  dadeiro sentido da vida.
+
+
+                                                                          8
+ PROVA 3 - ANALISTA / ANÁLISE DE SISTEMAS                                                                                       MANHÃ
+ - DESENVOLVIMENTO
+                                                        BNDES
+
+26                                                               29
+Com relação à concordância verbal, considerando-se as            No segundo parágrafo, o trecho que se segue ao sinal
+regras vigentes, respeita-se a norma-padrão da língua            de dois pontos em “tais como: a exposição dos produtos
+portuguesa, no verbo destacado, em:                              em vitrines, a fixação e a exibição de preços em etique-
+(A) Futuramente, em nossa sociedade, haverão constan-            tas, a criação de datas comemorativas e promocionais, a
+    tes pressões para que as pessoas consumam cada               incorporação de feriados religiosos e cívicos ao calendá-
+    vez mais, já que o sucesso está diretamente ligado à         rio de compras e a transformação das visitas às lojas em
+    posse de bens materiais.                                     momentos de entretenimento.” exerce a função textual de
+(B) Alimentada pelo desejo de status e reconhecimento            (A) adição
+    social, a compulsão por compras, especialmente de            (B) causalidade
+    itens de luxo, têm-se intensificado, levando muitas          (C) consequência
+    pessoas a endividarem-se em busca de uma felicida-           (D) contraposição
+    de ilusória.                                                 (E) detalhamento
+(C) A crescente influência da publicidade e o constante
+    surgimento de novas tecnologias impulsionou o con-           30
+    sumismo, fazendo com que as pessoas adquiram pro-            No texto, o referente do termo em destaque está correta-
+    dutos desnecessários e acumulem dívidas.                     mente explicitado entre colchetes no
+(D) Fomentam o consumismo, de maneira desenfreada,
+                                                                 (A) primeiro parágrafo: “Quem faz essa afirmação é o an-
+    a constante inovação tecnológica e a incessante bus-
+                                                                     tropólogo Everardo Rocha, que, há cerca de 40 anos,
+    ca por status, o que também cria um ciclo vicioso de
+                                                                     estuda a Antropologia do Consumo e da Mídia” [afir-
+    insatisfação e desperdício.
+                                                                     mação]
+(E) A necessidade de adquirir novos produtos, mesmo
+                                                                 (B) primeiro parágrafo: “Em seu livro ‘O Paraíso do Con-
+    que desnecessários, estimulada por campanhas pu-
+                                                                     sumo: Émile Zola, a magia e os grandes magazines’,
+    blicitárias e pelas redes sociais, enraizaram novas
+                                                                     Rocha avalia os impactos socioculturais do principal
+    práticas de consumo na sociedade, o que criou um
+                                                                     personagem do livro” [Émile Zola]
+    ciclo interminável de consumo e insatisfação.
+                                                                 (C) primeiro parágrafo: “‘Os grandes magazines foram, de
+                                                                     fato, a virada fundamental que reuniu diversas poten-
+27                                                                   cialidades para fazer do consumo um fenômeno cen-
+A afirmação “Não basta ser, é preciso ter, e, se possível,           tral da nossa cultura’” [os grandes magazines]
+mostrar que tem.” (parágrafo 4) explica a valorização, na        (D) segundo parágrafo: “as lojas de departamentos do
+atualidade, da exposição por meio de                                 século XIX impulsionaram inovações no comércio da
+(A) criação de novos modelos de estratégias de negócios              época que permanecem no nosso cotidiano presente”
+(B) idas às lojas como oportunidades de entretenimento               [comércio da época]
+(C) publicações nas redes sociais, como retratos e selfies       (E) quinto parágrafo: “Em conjunto, as fotos e status com-
+(D) elaboração de vitrines atraentes nas lojas de depar-             partilhados devem significar aquilo que, em socieda-
+    tamentos                                                         de, geralmente se considera adequado e interessan-
+(E) estabelecimento de espaços de sociabilidade em cer-              te” [aquilo]
+    tas datas
+
+28
+Na defesa da tese a respeito da cultura de consumo, a
+palavra “vitrinização” (parágrafo 5) estabelece, no texto,
+uma analogia entre
+(A) datas comemorativas e visitas às lojas
+(B) celeridade tecnológica e mudança cultural                                                       O
+(C) grupos urbanos e inovações comerciais                                                        H
+                                                                                               N
+(D) redes sociais e grandes magazines do século XIX
+                                                                                            U
+                                                                                       SC
+(E) felicidade da vida real e compartilhamento de fotos
+
+                                                                                     A
+                                  O                                                R
+                                H
+                              N
+                            U
+                         SC
+                       A
+                     R
+
+
+                                                             9
+ MANHÃ                                                                     PROVA 3 - ANALISTA / ANÁLISE DE SISTEMAS
+                                                                                                 - DESENVOLVIMENTO
+                                                               BNDES
+
+                    LÍNGUA INGLESA                                           its true mission should be to boost people’s vitality
+                                                                             rather than protect them from death. In April 2020,
+    Regeneration: Why businesses are moving beyond                           the firm launched a 10-year plan to evolve the life
+       sustainability and thinking about regrowth                            insurance firm into a life regeneration company. This
+                                                                             strategy calls for prolonging the healthy life expectancy
+1
+                                                                             of its clients and vitalizing local communities across
+            Sustainability is out, regeneration is in. According             Japan where the firm operates. Meiji Yasuda is
+       to a 2019 survey by ReGenFriends, nearly 80%                          investing in new partnerships and technologies
+       of US consumers prefer “regenerative” brands to                       to promote preventive healthcare in Japan. For
+       “sustainable” brands. Gen Y and Z consumers find                      instance, it teamed up with the National Cerebral and
+       the notion of “sustainability” too passive. They want                 Cardiovascular Center in Japan to develop new digital
+       to buy from regenerative businesses that embody                       tools that can help its clients anticipate and prevent
+       and practice the three noble qualities found in all                   cardiovascular problems.
+       living systems: renewal, restoration and growth.                  6         To get buy-in from internal and external
+       Regeneration goes beyond sustainability by creating                   stakeholders, businesses should explain how
+       a deeper and wider socioeconomic impact.                              their triple regeneration strategy – the synergistic
+2           Sustainable brands strive to just do less harm                   revitalization of people, places and the planet –
+       to the planet. Regenerative businesses go beyond                      could yield great economic and social value for all
+       sustainability and fight to do more good to society                   stakeholders. Visionary food companies and apparel
+       and the planet. Specifically, regenerative firms seek                 makers like Danone, General Mills, Eileen Fisher,
+       to boost the health and vitality of people, places and                Illycaffè and Patagonia are investing in regenerative
+       the planet simultaneously in a synergistic manner.                    agriculture. They are doing it not only because it
+       In doing so, there is a growing body of evidence to                   drastically reduces water use and emissions, boosts
+       suggest that regenerative businesses can achieve                      soil fertility and improves animal welfare, but also
+       far better financial performance and impact than their                because it enhances the livelihoods of financially-
+       sustainability-focused peers.                                         challenged farmers.
+3           In the Amazon, we find an example of how                     7         Promising place-based economic development
+       regeneration works in practice. The murumuru is                       initiatives exist in disadvantaged communities
+       a palm tree that grows in the Amazon forest. The                      across the US that use a holistic approach to
+       Amazon’s indigenous peoples chop this palm tree                       regenerate people, places and the biodiversity
+       down and use its wood to produce and sell items                       altogether. By joining these initiatives, businesses
+       such as brooms. As it happens, we can obtain a                        can accelerate their own transition to a regenerative
+       highly moisturizing butter from the seeds of this palm                model. For instance, Reimagine Appalachia (RI) is a
+       tree, which is very efficient at repairing and renewing               multi-stakeholder coalition that aims to revitalize
+       damaged hair. The value of these seeds is seven                       abandoned coal mines and restore the natural
+       times greater than that of this palm tree’s wood. As                  ecosystems in Appalachia. RI is supporting the
+       such, people in the Amazon can generate seven times                   Appalachian Regional Reforestation Initiative, while
+       more economic value by preserving the murumuru                        also creating jobs and economic opportunities in the
+       tree than cutting it. Businesses are taking notice.                   region.
+       Natura, a Brazilian cosmetics firm, is collaborating              8         Given the climate urgency, it is time that
+       with Amazonian Indigenous people to ethically source                  businesses think and act beyond sustainability. They
+       murumuru butter for a variety of hair care products,                  must evolve into regenerative businesses that renew,
+       using their traditional farming techniques. This                      restore and grow people, places and the planet
+       mutually beneficial collaboration means indigenous                    synergistically.
+       communities are regenerating themselves and the
+       planet along three complementary dimensions:                          Available at: https://www.weforum.org/agenda/2024/06/businesses
+                                                                             -are-moving-beyond-sustainability-welcome-to-the-age-of-
+       economic, socio-cultural and environmental.                           regeneration/. Retrieved on: Jun 14, 2024. Adapted.
+4           But it’s not just natural ecosystems that can benefit
+       from prioritizing regeneration. Human ecosystems,
+       too, stand to benefit. Regenerative businesses also
+       strive to boost the health and vitality of individuals
+                                                                                                                 O
+       and communities, especially in aging societies.                                                        H
+                                                                                                            N
+       Take Japan, a country that is aging rapidly. 30% of                                               U
+       its population is already over 65. The average life
+                                                                                                     SC
+       expectancy of its citizens is 84 years. Sadly, longevity                                    A
+       doesn’t promise vitality.                                                                R
+5           Meiji Yasuda is Japan’s oldest largest life
+       insurance firm. During Covid-19, the firm realized that
+
+                                                                    10
+    PROVA 3 - ANALISTA / ANÁLISE DE SISTEMAS                                                                                    MANHÃ
+    - DESENVOLVIMENTO
+                                                           BNDES
+
+31                                                                   35
+The main purpose of the text is to                                   In the fragment of paragraph 7 “For instance, Reimagine
+(A) repudiate current criticism to sustainability carried out        Appalachia (RI) is a multi-stakeholder coalition that
+    by the actions of several well-known companies in                aims to revitalize abandoned coal mines and restore the
+    South America and in Asia.                                       natural ecosystems in Appalachia”, the term “for instance”
+(B) introduce a promising theory to address climate                  establishes cohesion by means of indicating a/an
+    change concerns that hasn’t been put to practice so              (A) result
+    far, in hopes that major companies and brands will               (B) example
+    apply it.                                                        (C) opposition
+(C) inform about a new trend among businesses around the             (D) condition
+    world that have striven to produce a more meaningful             (E) purpose
+    socioeconomic and environmental impact.
+(D) disavow worldwide firms’ defense of unnecessary
+    carbon emissions in order to produce socioeconomic
+    growth, in spite of environmental damage.
+(E) explain that regenerative brands act in diametrical
+    opposition to sustainable ones, since the concept of
+    regeneration presupposes environmental damage.
+
+32
+In the sentence of paragraph 1 “Regeneration goes
+beyond sustainability by creating a deeper and wider
+socioeconomic impact.”, the words “deeper” and “wider”
+are formed by the addition of a suffix.
+The same suffix is found in
+(A) delay
+(B) water
+(C) together
+(D) stronger
+                                                                                                          O
+(E) wired                                                                                              H
+                                                                                                     N
+                                                                                                  U
+                                                                                             SC
+33
+In the fragment of paragraph 2 “regenerative firms seek
+to boost the health and vitality of people, places and the                                 A
+planet simultaneously”, the term “simultaneously” means                                 R
+(A) at the same time
+(B) with different methods
+(C) during asymmetric periods
+(D) in specific opportunities
+(E) on a daily basis
+
+34
+In the section of paragraph 3 “The Amazon’s indigenous
+peoples chop this palm tree down and use its wood to
+produce and sell items such as brooms.”, the pronoun “its”
+refers to
+(A) brooms
+(B) items
+(C) chop
+(D) palm tree
+(E) indigenous peoples
+
+
+
+
+                                                                11
+ MANHÃ                                                                         PROVA 3 - ANALISTA / ANÁLISE DE SISTEMAS
+                                                                                                     - DESENVOLVIMENTO
+                                                      BNDES
+
+                                     CONHECIMENTOS ESPECÍFICOS
+
+36
+Um desenvolvedor está trabalhando em um sistema bancário que precisa lidar de forma consistente com dife-
+rentes tipos de contas, todas definidas como subclasses da classe ContaGenerica, como ContaCorrente e
+ContaPoupanca. Para isso, ele decide usar classes genéricas em Java para criar uma classe genérica TrataConta que
+só trataria subclasses da classe ContaGenerica.
+Considerando-se esse contexto, qual das seguintes opções inicia corretamente a definição da classe genérica desejada?
+(A) public class TrataConta<T extends ContaBancaria>
+(B) public class TrataConta<ContaBancaria>
+(C) public class TrataConta<T super ContaBancaria>
+(D) public class TrataConta {T ContaBancaria}
+(E) public class TrataConta<T implements ContaBancaria>
+
+37
+Um desenvolvedor Java 21 precisa implementar uma enumeração chamada DiaDaSemana, que representa os dias da
+semana, de forma a garantir que esteja acessível em todos os pacotes usados no sistema.
+Considerando-se esse contexto, qual extrato de código se deve usar para fazer essa implementação?
+(A) enum DiaDaSemana {SEGUNDA, TERCA, QUARTA, QUINTA, SEXTA, SABADO, DOMINGO}
+(B) enumeration DiaDaSemana {SEGUNDA, TERCA, QUARTA, QUINTA, SEXTA, SABADO, DOMINGO}
+(C) public enum DiaDaSemana {SEGUNDA, TERCA, QUARTA, QUINTA, SEXTA, SABADO, DOMINGO}
+(D) enum DiaDaSemana: {SEGUNDA, TERCA, QUARTA, QUINTA, SEXTA, SABADO, DOMINGO}
+(E) public enumeration DiaDaSemana {SEGUNDA, TERCA, QUARTA, QUINTA, SEXTA, SABADO, DOMINGO}
+
+38
+Um desenvolvedor JavaScript está atualizando um código legado que utiliza a classe Date para manipulação de datas e
+horas. Ele precisa substituir o código antigo por uma implementação moderna utilizando a nova Temporal API, introduzida
+no ECMAScript 2023. O código original contém a seguinte linha para criar uma data correspondente a 15 de agosto de
+2023:
+                                   const minhaData = new Date(2023, 7, 15);
+
+Qual linha de código corresponde à criação dessa mesma data, usando a Temporal API?
+(A) const minhaData = Temporal.Date.from({ year: 2023, month: 7, day: 15 });
+(B) const minhaData = Temporal.PlainDate.from({ year: 2023, month: 8, day: 15 });
+(C) const minhaData = new Temporal.PlainDate(15, 8, 2023);
+(D) const minhaData = new Date(2023, 8, 15);
+(E) const minhaData = Temporal.PlainDate(2023, 7, 15);
+
+39
+Um programador está desenvolvendo um sistema de controle de estoque no qual múltiplos threads precisam atualizar a
+quantidade de produtos simultaneamente. Para garantir que a quantidade de produtos seja atualizada corretamente sem
+causar inconsistências, ele precisa utilizar uma primitiva de sincronização específica.
+Considerando-se esse contexto, qual é a propriedade que caracteriza unicamente a primitiva de sincronização chamada
+‘mutex’ e que a qualifica para garantir a condição desejada?
+(A) Bloquear threads até que uma condição específica seja verdadeira.
+(B) Combinar exclusão mútua e variáveis de condição para gerenciar o acesso a recursos compartilhados.
+(C) Garantir que apenas um thread possa acessar o recurso de cada vez.
+(D) Permitir múltiplos threads acessarem o recurso até um limite definido.
+(E) Sincronizar a execução de múltiplos threads em pontos específicos do código.
+
+
+
+                                                          12
+ PROVA 3 - ANALISTA / ANÁLISE DE SISTEMAS                                                                    MANHÃ
+ - DESENVOLVIMENTO
+                                                        BNDES
+
+40                                                                42
+Uma equipe de desenvolvimento está trabalhando em um              Em uma aplicação financeira, um banco está implemen-
+sistema de gestão de pedidos, no qual é necessário im-            tando a autenticação multifatorial dos usuários junto com
+plementar uma transação que gera um relatório detalha-            um sistema de Controle de Acesso Baseado em Papéis
+do de vendas. Esse relatório contém informações sobre             (RBAC, sigla em inglês) para gerenciar as permissões
+as vendas do dia, agrupadas por categoria de produto,             desses mesmos usuários.
+cliente e vendedor. O usuário pode selecionar a data es-          Considerando-se esse contexto, quando implementado, o
+pecífica como entrada para gerar o relatório. O relatório         RBAC
+gerado não permite navegação ou consulta adicional e é            (A) atribuirá permissões baseadas em funções sem con-
+produzido para ser impresso.                                          siderar a identidade do usuário, enquanto a autentica-
+Dada a descrição da transação, qual tipo de ponto de fun-             ção atribuirá permissões diretamente aos usuários.
+ção deve ser contado?                                             (B) lidará exclusivamente com a autenticação dos usu-
+(A) Consulta Externa                                                  ários, garantindo que apenas usuários autenticados
+(B) Entrada Externa                                                   possam acessar a aplicação.
+(C) Impressão Externa                                             (C) será responsável por determinar as permissões dos
+(D) Relatório Externo                                                 usuários com base em seus papéis, enquanto a au-
+(E) Saída Externa                                                     tenticação verificará a identidade dos usuários antes
+                                                                      de atribuir esses papéis.
+41                                                                (D) será independente da autenticação, e ambos não se
+Uma empresa de tecnologia está desenvolvendo uma                      relacionarão na gestão de acesso.
+nova aplicação que será baseada em microsserviços e               (E) substituirá a necessidade de autenticação multifato-
+distribuída em vários servidores na nuvem. Os líderes do              rial, uma vez que os papéis já definem quem pode
+projeto decidiram usar uma solução com orquestração de                acessar a aplicação.
+contêineres e precisam explicar como essa solução fun-
+ciona para a equipe e para os clientes.                           43
+                                                                  Um desenvolvedor está trabalhando em um sistema onde
+Considerando-se esse contexto, como descrever as fun-             o padrão Façade está sendo usado para encapsular como
+cionalidades que caracterizam as ferramentas de contei-           um conjunto de objetos interage de forma fracamente
+nerização e de orquestração?                                      acoplada. Verificando as especificações, ele percebeu
+(A) Ferramentas de conteinerização, como Docker, são              que esse padrão não atendia os requisitos do projeto, já
+    responsáveis por criar e empacotar aplicações e suas          que era necessário um comportamento cooperativo e um
+    dependências em contêineres isolados, enquanto fer-           protocolo multidirecional, além de evitar que os objetos
+    ramentas de orquestração, como Kubernetes, geren-             interagissem de forma explícita uns com os outros.
+    ciam a distribuição, o escalonamento automático e a           Considerando-se esse contexto, o desenvolvedor deve
+    resiliência desses contêineres em um cluster de servi-        corrigir o sistema implementando o padrão
+    dores.                                                        (A) Bridge
+(B) Ferramentas de orquestração, como Docker, per-                (B) Composite
+    mitem criar e empacotar aplicações em contêineres             (C) Decorator
+    isolados, enquanto ferramentas de conteinerização,            (D) Mediator
+    como Kubernetes, gerenciam a distribuição e escalo-           (E) Strategy
+    namento desses contêineres em um ambiente de pro-
+    dução.                                                        44
+(C) Ferramentas de conteinerização, como Kubernetes,              Em um projeto de desenvolvimento de software, os de-
+    são responsáveis por gerenciar a distribuição e esca-         senvolvedores perceberam que, ao integrar diferentes
+    lonamento dos contêineres em um cluster, enquanto             módulos do sistema, o comportamento esperado não es-
+    ferramentas de orquestração, como Podman, criam e             tava sendo alcançado. Os desenvolvedores notaram que
+    empacotam as aplicações em contêineres isolados.              as funções individuais dentro de cada módulo não esta-
+(D) Ferramentas de orquestração, como Podman, criam               vam retornando os resultados esperados, mesmo antes
+    e empacotam contêineres isolados, enquanto ferra-             da integração.
+    mentas de conteinerização, como Docker, gerenciam
+    a escalabilidade e a resiliência dos contêineres em um        Para identificar a origem dos problemas e corrigi-los, de-
+    ambiente distribuído.                                         vem ser priorizados os testes de
+(E) Ferramentas de conteinerização, como Docker, são              (A) aceitação
+    usadas para criar uma rede de contêineres interliga-          (B) independência
+    dos, enquanto ferramentas de orquestração, como               (C) modularidade
+    Kubernetes, servem apenas para monitorar o desem-             (D) carga
+    penho dos contêineres em um cluster.                          (E) unidade
+
+
+
+                                                             13
+ MANHÃ                                                                      PROVA 3 - ANALISTA / ANÁLISE DE SISTEMAS
+                                                                                                  - DESENVOLVIMENTO
+                                                          BNDES
+
+45                                                                  48
+Analisando o projeto de um componente de software, uma              Uma empresa especializada em desenvolvimento de
+equipe de qualidade determinou que ele modificava dire-             software com metodologia ágil Scrum aceitou um contrato
+tamente os dados internos de outro componente.                      em que o tamanho do software desejado exige que seis
+Essa forma de acoplamento é conhecida como acopla-                  times trabalhem simultaneamente. Decidiu-se usar con-
+mento                                                               ceitos de Scaled Agile para seguir no projeto, o que exige
+(A) de comunicação                                                  práticas adicionais ao Scrum tradicional. Investigando as
+(B) de conteúdo                                                     possibilidades, a empresa escolheu implantar o Nexus,
+(C) de controle                                                     um framework de processo para múltiplos times Scrum
+(D) externo
+                                                                    trabalharem juntos. Para que sejam obtidos os melhores
+(E) funcional
+                                                                    resultados no projeto, é necessário implantar no modo de
+46                                                                  trabalho da empresa um novo papel (accountability), adi-
+Considere o seguinte código Python 3:                               cional aos três papéis do Scrum que ela já implementa,
+x = {'f': 1, 'g': 2, 'h': 1, 'i': 2, 'j': 3}                        com a finalidade de coordenar, de treinar e de supervisio-
+x = list(x.values())                                                nar a aplicação do Nexus e a operação do Scrum.
+x = set(x)                                                          Considerando-se esse contexto, é necessário criar o pa-
+x = sorted(x)                                                       pel (accountability)
+print(x)
+                                                                    (A) Dono da Integração Nexus
+Qual será o valor impresso pelo código?                             (B) Gerente de Produto Nexus
+(A) ['f', 'g', 'h', 'i', 'j']                                       (C) Nexus Boss
+(B) ['1', '1', '2', '2', '3']                                       (D) Planejador Integrado Nexus
+(C) ['f', 'g', 'h']                                                 (E) Time de Integração Nexus
+(D) [1, 2, 1, 2, 3]
+(E) [1, 2, 3]
+                                                                    49
+                                                                    A representação e a aritmética hexadecimal são ampla-
+47
+                                                                    mente utilizadas para realizar operações de adição em
+Um banco deve proteger seus servidores web contra ata-
+                                                                    sistemas de computação. Um exemplo importante é o cál-
+ques maliciosos, como DoS (Denial of Service) e tenta-
+                                                                    culo de endereços de memória.
+tivas de acesso não autorizado. A solução escolhida foi
+a implementação de um proxy reverso para melhorar a                 A soma em hexadecimal dos números inteiros e positivos
+segurança e a gestão do tráfego.                                    representados em hexadecimal por (3B7E)16 e (C8A5)16
+                                                                    resulta, na representação hexadecimal, em
+Considerando-se esse contexto, a forma de implementar
+o proxy reverso se caracteriza por                                  (A) (E393)16
+                                                                    (B) (66595)16
+(A) configurar um sistema que monitora o tráfego de rede
+                                                                    (C) (F3DB)16
+    em tempo real para detectar e alertar sobre atividades
+                                                                    (D) (10423)16
+    suspeitas ou maliciosas, sem bloquear imediatamente
+                                                                    (E) (03E3)16
+    o tráfego.
+(B) criar um canal de comunicação seguro e criptografa-
+                                                                    50
+    do entre os usuários e os servidores web, garantindo
+                                                                    Determinada empresa venceu a licitação de uma secreta-
+    que os dados transmitidos estejam protegidos contra
+                                                                    ria de transportes municipal para a implementação de um
+    interceptação e modificação.
+                                                                    software que faz o cálculo da melhor rota, dentre diversas
+(C) estabelecer uma rede privada para permitir que fun-
+                                                                    possíveis, para que o ônibus da prefeitura ligue os pontos
+    cionários acessem os servidores web do banco de
+                                                                    inicial e final da linha mais frequentada com distância per-
+    maneira segura e remota, protegendo os dados trans-
+    mitidos de interceptação externa.                               corrida mínima.
+(D) implantar um intermediário entre os usuários e os ser-          Nesse contexto, o responsável pelo projeto resolveu uti-
+    vidores web que recebe todas as solicitações dos usu-           lizar um algoritmo consagrado de caminho mínimo, o al-
+    ários, verifica a legitimidade dessas solicitações e, se        goritmo de
+    forem válidas, as encaminha para os servidores web.             (A) Bubblesort
+(E) implementar uma barreira de segurança que analisa               (B) Dijkstra
+    o tráfego de entrada e saída da rede para permitir ou           (C) Ford-Fulkerson
+    bloquear o acesso com base em um conjunto predefi-              (D) Kruskal
+    nido de regras.                                                 (E) Quicksort
+
+                                                               14
+ PROVA 3 - ANALISTA / ANÁLISE DE SISTEMAS                                                                             MANHÃ
+ - DESENVOLVIMENTO
+                                                       BNDES
+
+51                                                               54
+Uma empresa de TI investiu na compra de um novo                  A lógica fuzzy é uma extensão da lógica booleana. Embo-
+software de Gestão de Infraestrutura que ao ser aplicado         ra as técnicas de controle possam ser implementadas por
+gerou uma receita anual suplementar de R$ 445.890,00.            modelos matemáticos, as implementações baseadas na
+Em termos de custos desse investimento, houve aplica-
+                                                                 lógica fuzzy apresentam um melhor desempenho.
+ção de R$ 23.340,00 em marketing, de R$ 60.230,00 na
+compra de novas versões do sistema operacional, para             Qual é o aspecto fundamental da lógica fuzzy?
+todos os computadores da empresa, e de R$ 30.120,00
+em treinamento. Observaram-se também, no período                 (A) É ideal para sistemas em que as variáveis de entrada
+avaliado, gastos de R$ 10.080,00 em seleção de pessoal               têm limites bem definidos e não variam.
+na área de segurança patrimonial e de R$ 23.670,00 na            (B) Permite modelar situações em que os limites entre ca-
+aquisição de material de expediente e consumo na área                tegorias são difusos e não nitidamente definidos.
+financeira, valores estes que foram lançados em rubrica          (C) Requer que todas as regras sejam expressas em ter-
+de projetos já antigos da empresa.                                   mos de “se-então” para funcionar corretamente.
+Para esse caso, o Retorno sobre o Investimento (ROI, si-         (D) Utiliza sempre conjuntos crisp para representar valo-
+gla em inglês) no novo software de Gestão de Infraestru-             res de entrada e saída.
+tura foi de                                                      (E) Utiliza somente funções lineares para representar a
+(A) 101,20%                                                          pertinência dos elementos aos conjuntos fuzzy.
+(B) 202,40%
+(C) 228,90%                                                      55
+(D) 292,20%
+                                                                 Considere os seguintes algoritmos, todos com complexi-
+(E) 457,80%
+                                                                 dade assintótica O(n):
+52                                                               Algoritmo 1: executa uma iteração simples sobre uma lista
+Uma empresa está aplicando o ITIL em sua versão atual            de tamanho n.
+para trabalhar com seu desenvolvimento de serviços de
+                                                                 Algoritmo 2: executa duas iterações simples sobre uma
+TI. No momento, a empresa está definindo as métricas
+de mensuração para processos de transições de servi-             lista de tamanho n, uma após a outra.
+ço. O foco atual é a medição do número de reuniões do            Algoritmo 3: executa uma iteração simples sobre uma lista
+Change Advisory Board (CAB) e o número de Requests for           de tamanho n, mas a iteração interna realiza uma opera-
+Change (RFC) aceitos x rejeitados.                               ção constante que leva t_C tempo.
+Nesse caso, esses indicadores-chave de desempenho                Algoritmo 4: executa uma iteração sobre uma lista de ta-
+(KPI, sigla em inglês) do ITIL, usados para processos de         manho n e, dentro dessa iteração, realiza uma operação
+transições de serviço, auxiliam na(o)                            constante k vezes, em que o tempo total das operações é
+(A) gestão de ativos                                             k * t_D e(k * t_D > t_C).
+(B) gestão de mudança                                            Algoritmo 5: executa uma iteração simples sobre uma lista
+(C) gestão de capacidade de serviços                             de tamanho n, mas a iteração interna realiza uma opera-
+(D) planejamento de suporte                                      ção com complexidade O(1).
+(E) validação de testes
+                                                                 Qual dos algoritmos é menos eficiente em termos de tem-
+53                                                               po de execução, embora todos tenham a mesma comple-
+Uma empresa financeira está elaborando um projeto para           xidade assintótica O(n)?
+dar continuidade aos negócios de TI nas situações de
+                                                                 (A) Algoritmo 1
+recuperação de desastres, focando na parte de backup
+dos dados e na infraestrutura de TI. Para isso, a empresa        (B) Algoritmo 2
+permitirá que tais ações sejam sempre hospedadas em              (C) Algoritmo 3
+uma infraestrutura de nuvem, associada a um provedor             (D) Algoritmo 4
+de terceiros. Nesse modelo proposto, ocorrendo uma cri-          (E) Algoritmo 5
+se, esse provedor implementará e orquestrará o plano de
+recuperação de desastres, de modo a dar continuidade ao
+acesso e à funcionalidade dos sistemas, com o mínimo de
+interrupções nas operações.
+Esse tipo de recuperação de desastres utilizará o modelo                                         O
+                                                                                               H
+de serviços                                                                                  N
+                                                                                           U
+                                                                                        SC
+(A) IaaS
+(B) BaaS                                                                              A
+(C) DRaaS                                                                           R
+(D) DRVMaaS
+(E) PaaS
+
+                                                            15
+ MANHÃ                                                                     PROVA 3 - ANALISTA / ANÁLISE DE SISTEMAS
+                                                                                                 - DESENVOLVIMENTO
+                                                        BNDES
+
+56                                                                57
+Considere o seguinte código em uma linguagem de pro-              A seguir está descrito o trecho de código em uma lingua-
+gramação hipotética que possui função de hashing.                 gem de programação hipotética, em que a construção
+                                                                  “var” indica que o escopo da(s) variável(is) que ela decla-
+                                                                  ra é local ao bloco de comandos em que o “var” aparece.
+// Linguagem Hipotética (exemplo de hashing)
+class TabelaHash {                                                // Linguagem hipotética
+  constructor(size) {                                             function exemplo() {
+    this.size = size;                                               var a = 10;
+    this.table = new Array(size);
+  }                                                                   if (true) {
+                                                                        var a = 20;
+    hash(key) {                                                         console.log(a); // Saída 1
+      return key % this.size;                                         }
+    }
+                                                                      console.log(a); // Saída 2
+    inserir(key, value) {                                         }
+      const index = this.hash(key);
+      this.table[index] = value;                                  exemplo();
+    }                                                             Considerando-se esse código, o valor de a na Saída 1
+                                                                  será
+    buscar(key) {
+                                                                  (A) 10 e na Saída 2 será 20.
+      const index = this.hash(key);
+                                                                  (B) 20 e na Saída 2 será 10.
+      return this.table[index];
+                                                                  (C) 10 e na Saída 2 será 10.
+    }
+                                                                  (D) 20 e na Saída 2 será 20.
+}
+                                                                  (E) 20 e na Saída 2 será indefinido.
+
+const hashTable = new TabelaHash(10);                             58
+hashTable.inserir(15, "valor1");                                  Considere a semidistribuição de Solomonoff, uma ferra-
+hashTable.inserir(25, "valor2");                                  menta teórica usada em aprendizado de máquina que for-
+                                                                  nece uma maneira de priorizar hipóteses baseadas em
+console.log(hashTable.buscar(15)); // Saída 1                     sua complexidade. A semidistribuição de Solomonoff é
+console.log(hashTable.buscar(25)); // Saída 2                     particularmente relevante em cenários em que o objetivo
+console.log(hashTable.buscar(35)); // Saída 3                     é encontrar a hipótese mais simples que explique os da-
+                                                                  dos observados.
+-------
+                                                                  Diante desse cenário, verifica-se que a semidistribuição
+Considerando-se esse código, sobre o hashing, verifica-           de Solomonoff
+-se que a(o)                                                      (A) atribui maior probabilidade a hipóteses mais comple-
+(A) função de hash é responsável por transformar chaves               xas, incentivando a busca por modelos mais detalha-
+    distintas em índices distintos.                                   dos e precisos.
+(B) função de hash garante que todas as chaves serão              (B) considera todas as possíveis hipóteses igualmente
+    distribuídas uniformemente na tabela de hash.                     prováveis, ignorando a complexidade dos modelos.
+(C) tabela de hash pode usar qualquer função de hash,             (C) é computacionalmente eficiente e pode ser diretamen-
+    independentemente do tamanho da tabela.                           te aplicada em algoritmos de aprendizado de máquina
+(D) tabela de hash poderá sobrescrever o valor existente              para encontrar a hipótese mais provável.
+    com o novo valor se duas chaves tiverem o mesmo               (D) é usada para otimizar hiperparâmetros em redes neu-
+    valor de hash.                                                    rais profundas.
+(E) valor da chave anterior será mantido na tabela de hash        (E) pode ser vista como uma forma de regularização, pe-
+    se duas chaves resultarem no mesmo índice após a                  nalizando modelos mais complexos para favorecer
+    aplicação da função de hash.                                      explicações mais simples dos dados.
+
+
+
+
+                                                             16
+    PROVA 3 - ANALISTA / ANÁLISE DE SISTEMAS                                                                       MANHÃ
+    - DESENVOLVIMENTO
+                                                        BNDES
+
+59                                                                61
+Considere o seguinte código em uma linguagem de pro-              Considere que uma tabela, definida segundo o modelo re-
+gramação hipotética, onde tipos escalares são passados            lacional de dados, possui dados de pessoas físicas (cha-
+por valor e tipos dinâmicos por referência:                       ve primária: CPF).
+--------
+def modify_value(x):                                              PESSOA (CPF, nome, data-nascimento, email)
+   x = x + 10
+   return x                                                       O atributo RG (número do Registro Geral, principal docu-
+                                                                  mento de identificação de pessoas físicas no Brasil) preci-
+def modify_list(lst):                                             sa ser adicionado a essa tabela.
+  lst.append(10)
+                                                                  Diante disso, uma vez adicionado o atributo RG, verifica-se
+  return lst
+                                                                  que
+a=5                                                               (A) a chave primária da tabela passa a ser composta por
+b = [5]                                                               CPF e RG.
+                                                                  (B) a tabela passará a ter duas chaves primárias.
+modify_value(a)                                                   (C) o atributo CPF continuará a ser a chave primária.
+modify_list(b)                                                    (D) o atributo RG precisa ser necessariamente definido
+                                                                      como chave estrangeira.
+print(a) # Saída 1                                                (E) os domínios dos atributos CPF e RG precisam ser
+print(b) # Saída 2                                                    compatibilizados.
+----------
+Considerando-se esse código e também a passagem de                62
+valores por referência e por valor, verifica-se que               Para um Sistema Gerenciador de Banco de Dados
+(A) a é passado por valor, então a permanece 5, e b é             (SGBD), uma transação é um recurso que possui múlti-
+    passado por referência, então b se torna [5, 10].             plas finalidades no momento da execução de um conjunto
+(B) a é passado por valor, então a permanece 5, e b é             de comandos (por exemplo, em SQL) pelo SGBD.
+    passado por valor, então b permanece [5].                     Dentre essas finalidades, verifica-se que uma transação
+(C) a é passado por valor, então a se torna 15, e b é pas-        (A) realiza a transferência de recursos de uma conta SQL
+    sado por referência, então b se torna [5, 10].                    para outra.
+(D) a é passado por referência, então a se torna 15, e b          (B) permite agrupar vários comandos SQL de modo que ou
+    é passado por referência, então b se torna [5, 10].               todos são executados ou nenhum deles é executado.
+(E) a é passado por referência, então a se torna 15, e b é        (C) coordena a troca de prioridades entre uma transação
+    passado por valor, então b permanece [5].                         principal e outra secundária.
+                                                                  (D) combina vários comandos SELECT da SQL em ape-
+60                                                                    nas um antes da sua execução.
+Uma rede neural é um programa de aprendizado de má-               (E) atesta que nenhum dos comandos SQL informados foi
+quina que toma decisões utilizando processos que imitam               executado anteriormente, no mesmo dia.
+a forma como os neurônios biológicos funcionam.
+Com relação ao funcionamento, à aplicação e à modela-             63
+gem quando se utilizam redes neurais, verifica-se que             O Diagrama de Entidades e Relacionamentos (DER) é
+(A) as redes neurais profundas sempre convergem mais              uma ferramenta bastante conhecida e útil para a mode-
+    rapidamente do que redes neurais rasas devido à sua           lagem conceitual dos dados que um determinado sistema
+    maior capacidade de modelagem.                                de informação deve tratar.
+(B) as redes neurais não podem ser utilizadas para pro-           Em particular, os relacionamentos, representados por
+    blemas de regressão; elas são exclusivamente usa-             meio de losangos no DER, são utilizados para indicar que
+    das para problemas de classificação.
+                                                                  (A) atributos de uma entidade têm uma relação mais forte
+(C) a função de ativação ReLU (Rectified Linear Unit) é
+                                                                      entre si.
+    preferida em redes neurais profundas porque ajuda a
+                                                                  (B) atributos devem ser usados para identificar uma ins-
+    mitigar o problema do gradiente desaparecendo.
+                                                                      tância de uma entidade.
+(D) a regularização em redes neurais, como o dropout,
+    é usada para aumentar o sobreajuste (overfitting) ao          (C) dois, e apenas dois, relacionamentos estão relaciona-
+    treinamento.                                                      dos entre si.
+(E) o treinamento de redes neurais é independente da              (D) duas ou mais entidades estão relacionadas entre si.
+    função de ativação utilizada; qualquer função de ati-         (E) entidades compartilham os mesmos atributos identifi-
+    vação pode ser usada sem afetar o resultado.                      cadores.
+
+
+                                                             17
+  MANHÃ                                                                     PROVA 3 - ANALISTA / ANÁLISE DE SISTEMAS
+                                                                                                  - DESENVOLVIMENTO
+                                                         BNDES
+
+64
+Considere que um dos estados do Brasil resolveu executar obras de infraestrutura em um de seus principais rios. Esse rio
+percorre um trajeto desde a serra até o mar, passando por 15 municípios desse estado. Todo o percurso do rio foi segmen-
+tado em trechos que recebem as obras. Cada trecho pode ter uma ou mais obras, uma obra é realizada em apenas um
+trecho e em apenas um município. As obras em questão podem demorar de seis meses a dois anos. Mensalmente, todas
+as obras são avaliadas quanto ao seu valor executado (no mês) comparado ao respectivo valor orçado (para despesas no
+mesmo mês). Foram criadas quatro tabelas segundo o modelo relacional de dados (as chaves primárias estão sublinha-
+das; as chaves estrangeiras estão indicadas pelo sinal @ no início do nome do atributo):
+
+OBRA (ID-obra, @município, @trecho, @mês, valor-orçado, valor-executado)
+MUNICÍPIO (ID-município, nome, quantidade-habitantes, IDH)
+TRECHO (ID-trecho, extensão-em-km)
+TEMPO (ID-mês, mês-calendário, ano-calendário)
+
+Considere ainda os domínios de alguns atributos:
+MUNICÍPIO.quantidade-habitantes [1.000,10.000.000]
+TRECHO.extensão-em-km [10,1.000]
+TEMPO.mês-calendário [1,12]
+
+Por fim, considere as seguintes dependências funcionais (em que a notação A → B indica que A determina B):
+
+ID-município → quantidade-habitantes
+nome → IDH
+
+O modelo de dados apresentado com quatro tabelas, que implementa um modelo dimensional,
+(A) está incorreto pois OBRA.mês deveria apontar para TEMPO.mês-calendário.
+(B) não permite o drill down por município para os valores executado e orçado.
+(C) possui a tabela TRECHO que representa uma dimensão não aditiva.
+(D) possui uma tabela fato (OBRA).
+(E) é do tipo floco de neve.
+
+65
+Um dos indicadores mais utilizados para avaliação de políticas públicas em municípios brasileiros na área da saúde é a
+taxa de mortalidade infantil. Para essas políticas, também é importante acompanhar a quantidade de leitos hospitalares
+disponíveis. Considere três tabelas que representam um modelo dimensional:
+MUNICÍPIO (ID-município, @UF, @mês, taxa-mortalidade-infantil, qtd-leitos)
+TEMPO (ID-mês, mês-calendário, ano-calendário)
+ESTADO (sigla, nome, região)
+
+Esse modelo dimensional permite apresentar de um estado da federação, em um dos meses cadastrados, a
+(A) divisão da quantidade de leitos pela taxa de mortalidade infantil.
+(B) divisão da taxa de mortalidade infantil pela quantidade de leitos.
+(C) média da taxa de mortalidade infantil.
+(D) soma da taxa de mortalidade infantil.
+(E) soma da quantidade de leitos.
+
+66
+Um data lake é um repositório que pode armazenar grandes volumes de dados e de conjuntos de dados, sejam eles es-
+truturados, semiestruturados ou não estruturados.
+Um dos aspectos-chave de um data lake são os seus metadados, que
+(A) devem seguir o padrão American National Standards Institute (ANSI) já consagrado para metadados de data lakes.
+(B) descrevem completa e corretamente todos os dados persistidos.
+(C) precisam ser definidos antes da ingestão de dados.
+(D) podem ser consultados por meio do “information schema”.
+(E) podem ser parcialmente descobertos de forma automática.
+
+
+
+                                                             18
+ PROVA 3 - ANALISTA / ANÁLISE DE SISTEMAS                                                                     MANHÃ
+ - DESENVOLVIMENTO
+                                                      BNDES
+
+67                                                              70
+Um dos aspectos que estão no escopo da governança de            No momento da criação de uma tabela em um Sistema
+dados é a governança sobre a qualidade de dados.                Gerenciador de Banco de Dados (SGBD), por meio do
+Uma das características do monitoramento da qualidade           comando CREATE TABLE, definem-se regras para o con-
+dos dados utilizados por uma organização é que esse mo-         trole de integridade e para a garantia de qualidade dos da-
+nitoramento                                                     dos dessa tabela. Considere que W e Y são duas tabelas.
+                                                                A é um atributo de W, e B é um atributo de Y. Foi criada
+(A) ajuda na interoperabilidade de dados.
+                                                                corretamente uma cláusula CHECK no atributo A.
+(B) deve ser realizado apenas quando houver evidências
+    de que alguma tomada de decisão com base em da-             Essa cláusula permite verificar se o atributo A
+    dos foi tomada incorretamente.                              (A) tem valor único em todas as linhas da tabela W.
+(C) permite melhorar o controle do acesso aos dados.            (B) tem valor maior ou igual a zero.
+(D) pode ser realizado apenas a cada dez anos.                  (C) tem valor existente em uma ou mais linhas da tabela Y
+(E) requer a produção de indicadores, de modo a orientar            na coluna B.
+    a definição e a implementação de ações corretivas.          (D) inviabiliza o acesso a alguma linha da tabela Y.
+                                                                (E) está preenchido com algum valor ou não.
+68
+Considere um modelo conceitual representado por meio
+de um Diagrama de Entidades e Relacionamentos (DER)
+em que há uma entidade denominada PRÉDIO. Nesse
+contexto, um prédio pode ser de uso exclusivamente re-
+sidencial, exclusivamente comercial, de uso misto (resi-
+dencial e comercial), e apenas isso. No DER, a entidade
+PRÉDIO foi corretamente especializada em duas outras:
+RESIDENCIAL e COMERCIAL.
+Sendo assim, nesse DER, as duas especializações são
+(A) totais e sobrepostas
+(B) totais e parciais
+(C) totais e disjuntas
+(D) parciais e sobrepostas
+(E) parciais e disjuntas
+
+69
+No contexto de um Sistema Gerenciador de Ban-
+co de Dados (SGBD), é possível definir o nível de iso-                                             O
+                                                                                                 H
+lamento de uma transação por meio do comando                                                   N
+SET TRANSACTION ISOLATION LEVEL. Há vários ní-                                               U
+veis de isolamento possíveis.                                                             SC
+                                                                                        A
+Entre tais níveis encontra-se o SERIALIZABLE, que                                     R
+(A) configura o SGBD para modo de leitura de todas as
+    suas tabelas.
+(B) define que apenas uma transação será executada por
+    vez pelo SGBD.
+(C) garante o mais alto nível possível de isolamento de
+    uma transação.
+(D) permite a serialização de objetos JSON em uma tran-
+    sação.
+(E) prepara uma transação W para enviar dados a outra
+    transação Y.
+
+
+
+
+                                                           19
+ MANHÃ                                                                    PROVA 3 - ANALISTA / ANÁLISE DE SISTEMAS
+                                                                                                - DESENVOLVIMENTO
+

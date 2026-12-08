@@ -1,0 +1,358 @@
+                                                                                                   CEBRASPE – BNB – Edital: 2022
+
+                                   -- CONHECIMENTOS ESPECÍFICOS --
+Julgue o item a seguir, a respeito dos conceitos de passagem de       A respeito dos conceitos de função e avaliação de expressões,
+parâmetros, recursividade, conceitos básicos de programação           julgue os itens subsequentes.
+estruturada e orientada a objetos, métodos de ordenação, pesquisa     58 Considere o seguinte algoritmo.
+e hashing.
+                                                                           função real arredonda (real valor)
+51   Considere-se o seguinte algoritmo.                                         valor = inteiro ((valor)/8.0)*8
+                                                                                retorne valor
+     inteiro função func(inteiro n)
+     inicio                                                                real x
+     se (n == 4)                                                           x = (leia(“Digite um valor: “))
+     retorne n;                                                            escreva (arredonda(x))
+     senão
+     retorne 2*func(n+1);                                                A função arredonda(), presente no algoritmo precedente,
+     fim                                                                 retorna o arredondamento de um número de entrada para um
+                                                                         valor múltiplo de 8.
+     escreva(func(1));                                                59 As funções com operações modificadoras são funções que
+                                                                         alteram um conjunto de dados.
+     O resultado final do referido algoritmo é 16.                    60 Considere-se o algoritmo a seguir.
+
+No que se refere aos conceitos de ordenamento, julgue o seguinte           y = 0;
+item.                                                                      para i=1 até i<10
+                                                                                     y = y+i
+52   A complexidade de tempo do algoritmo bubble sort é do tipo
+     O(n×logn), logo, no caso desse algoritmo, o tempo de                  escreva (y)
+     execução aumenta exponencialmente com o acréscimo do
+     valor de n.                                                           O algoritmo escreverá, em tela, o número 10.
+                                                                      61   Considere o algoritmo a seguir.
+Julgue o próximo item, relativo aos conceitos de estrutura de
+dados.                                                                     a = 5
+                                                                           b = 55
+53   Os elementos de uma fila poderão ser retirados somente na             c = 555
+     ordem inversa em que foram inseridos, ou seja, respeitando-           maior = a
+     se o conceito last in, first out.                                     se maior > b então
+                                                                             maior = b
+Julgue os itens a seguir, relacionados aos conceitos de variáveis e        senão
+                                                                             se maior > c então
+constantes.                                                                     maior = c
+54 O intervalo que corresponde aos números –128 e +127                          menor = c
+   equivale aos possíveis valores de um número inteiro                       se menor < a então
+                                                                                menor = a
+   armazenado em uma variável que aloca dois bytes de                        senão
+   memória.                                                                     se menor < b então
+55 Em um algoritmo, uma constante é um número que, durante                         menor = b
+                                                                           outro = a + b + c - maior - menor
+   a execução do algoritmo, não é alterado.                                escreva(maior)
+                                                                           escreva(menor)
+No que se refere aos conceitos de avaliação das expressões,                escreva(outro)
+julgue os itens seguintes.
+56   Considerando-se o algoritmo                                           O resultado correto da execução do algoritmo precedente
+                                                                           será o seguinte.
+     q = -4^2 + (-4)^2
+                                                                           555
+     escreva(q),
+                                                                           5
+                                                                           55.
+   é correto afirmar que o algoritmo escreverá em tela o número       62   Assuma-se o seguinte algoritmo.
+   32.
+57 Considerando-se que a operação x << y desloque os bits da               dim a[3]
+                                                                           a[0]=1
+   variável x y vezes para a esquerda e que a operação x >> y              a[1]=10
+   desloque-os y vezes para a direita bem como assumindo-se                a[2]=101
+   que p seja uma variável alocada em um espaço de 2 bytes em              para i = 0 até 2
+                                                                             escreva(a[i]&3)
+   memória e, por fim, assumindo-se, ainda,
+                                                                           Considerando-se & como o operador binário E, é correto
+     p = (5<<1) + (4>>2)
+                                                                           afirmar que o resultado apresentado será o seguinte.
+     escreva(p),
+                                                                           1
+     é correto afirmar que o algoritmo escreverá em tela o número          2
+     11.                                                                   1
+                                                                                                  CEBRASPE – BNB – Edital: 2022
+Com relação à arquitetura de software, julgue os próximos itens.   No que diz respeito à elicitação e gerenciamento de requisitos,
+63 No padrão MVC, o componente de modelo gerencia as               histórias do usuário, requisitos e experiência do usuário bem
+   requisições dos usuários.                                       como protótipos e histórias de aceitação, julgue os itens que se
+64 Na arquitetura em camadas, os componentes da camada mais        seguem.
+   interna opera o sistema operacional, ao passo que os da
+                                                                   77   No     gerenciamento     de     requisitos,    uma   adequada
+   camada mais externa interagem com o usuário.
+65 Nos sistemas de versionamento de software, o repositório de
+                                                                        configuração, em particular, de uma especificação tem a
+   artefatos deverá manter as duas últimas versões para backup,         propriedade de ser imutável.
+   o que, por conseguinte, leva à exclusão das demais versões.     78   Em uma história de usuário, em que se deseja fazer login
+66 Em uma arquitetura orientada a eventos, o produtor                   com a impressão digital do cliente para o seu acesso à sua
+   identifica um evento que chega ao consumidor de forma                conta bancária, um exemplo correto de critério de aceitação
+   assíncrona.
+                                                                        é: dado que estou realizando login com minha digital,
+A respeito de DevOps, julgue os itens subsequentes.                     quando eu colocar o dedo cadastrado no leitor, então consigo
+67 A ferramenta puppet permite escrever e executar um                   acessar minha conta.
+   conjunto de diretivas para gerenciar a configuração de um
+                                                                   79   Um dos critérios de boa qualidade para uma história de
+   sistema, seja o operacional, seja uma aplicação.
+                                                                        usuário é o denominado critério pequeno, ou seja, aquele
+68 A organização que investir em DevOps deve estar preparada
+   para automatizar seus processos mediante a execução de               cujo desenvolvimento da história deve representar um
+   scripts pré-definidos.                                               trabalho desenvolvido dentro de um limite de tempo de
+69 Testes automatizados locais, atualização local a partir do           duração específica.
+   repositório central, novos testes automatizados locais e        80   Para capturar os requisitos da interface de um sistema, os
+   atualização do repositório central a partir do local são as
+                                                                        protótipos podem ser desenhados como mockups, mesmo
+   etapas de integração contínua.
+                                                                        que estes não permitam interações do usuário com a
+70 A recomendação da integração é contínua quando prevê que
+   cada desenvolvedor faça, no mínimo, um commit por                    execução das funcionalidades.
+   semana, atualizando o repositório central a partir do
+                                                                   Acerca dos conceitos de engenharia de softwares, métodos ágeis,
+   repositório local.
+                                                                   teste de software e estimativas, julgue os itens subsequentes.
+Acerca de contêineres, microsserviços e APIs, julgue os itens a
+                                                                   81   MVP (mínimo produto viável) é um protótipo do sistema
+seguir.
+                                                                        que é simples o suficiente para testar as características
+71 Os contêineres de software virtualizam o hardware físico da
+                                                                        técnicas de um produto bem como é o conceito de uma
+   máquina em que estão instalados para melhorar o seu
+   desempenho de execução.                                              solução utilizável e valiosa para o negócio.
+72 Ao conteinerizar uma aplicação, ela passa a ser executada de    82   Diferentemente do Scrum, o Kanban não prescreve
+   forma independente do sistema operacional e isolada de               interações com metas pré-definidas e de mesmo tamanho
+   outras aplicações, o que aumenta a sua eficiência.                   para a execução de atividades, como, por exemplo, as de
+73 JSON (JavaScript Object Notation) é uma linguagem de
+                                                                        planejamento, de desenvolvimento e de liberação.
+   programação utilizada para construir APIs.
+                                                                   83   Segundo o IFPUG, na contagem de pontos de função, o
+74 Usuários que recebem um código de status HTTP 4XX
+   podem refazer a solicitação mesmo sem alterar nada e ter             número de consultas externas (EQs) considera a quantidade
+   sucesso na próxima resposta.                                         de recuperação de dados gerados por dados derivados
+                                                                        matematicamente de arquivos de interface externa (EIFs).
+Acerca de conceitos e técnicas do projeto de software,
+desenvolvimento orientado por comportamento (BDD) e                84   Na seleção de casos para os testes de unidade, uma estratégia
+desenvolvimento guiado por testes (TDD), julgue os itens                eficaz é a do teste baseado em diretriz, em que os casos são
+subsequentes.                                                           escolhidos com base nas indicações geradas a partir de erros
+75 No desenvolvimento guiado por testes (TDD), utiliza-se uma           mais   comuns     identificados    no   desenvolvimento     dos
+   linguagem derivada do domínio do negócio para a definição
+                                                                        programas.
+   dos casos de testes, ao passo que, no desenvolvimento
+   orientado por comportamento (BDD), prioriza-se uma              85   O teste com base em casos de uso é um procedimento efetivo
+   linguagem de programação que apoie a correção na                     para se alcançar o resultado pretendido com um teste de
+   implementação dos cenários de uso.                                   integração do sistema.
+76 Durante um projeto de um software, caso haja algum              86   O teste automatizado usualmente é mais apropriado que o
+   eventual atraso no desenvolvimento do produto, a solução
+                                                                        teste manual quando a interface do usuário do aplicativo
+   com efeitos mais imediatos será a contratação, com urgência,
+   de mais programadores, a fim de que o cronograma de                  muda consideravelmente em prazos curtos e a automação de
+   execução do projeto mantenha-se em dia.                              teste ainda não está disponível.
+                                                                                           CEBRASPE – BNB – Edital: 2022
+Julgue os itens seguintes acerca de orientação a objetos e   Julgue os itens a seguir a respeito de HTML5 e CSS 3.
+linguagens de programação.
+87 Considere-se o seguinte código Python.                    89   A tag <article> é um dos novos elementos de seção em
+
+     class Animal():                                              HTML5 e é usada para representar um artigo. O conteúdo
+       def mamifero(self):
+          print (“possui mama”)                                   dentro da tag <article> é independente de outro conteúdo
+     class pombo(Animal):
+       def idade(self):                                           do site (mesmo que possa ser relacionado).
+          print (“define a idade pombo”)
+       def cor(self):                                        90   A tag <table> permite que uma tabela seja inserida em um
+          print (“define a cor pombo”)
+       def mamifero(self):                                        código HTML5.
+          print (“pombo não é mamifero”)
+     class coelho(Animal):
+       def idade(self):                                      Com relação aos conceitos de sistemas operacionais, julgue os
+          print (“define a idade do coelho”)
+       def cor(self):                                        seguintes itens.
+          print (“define a cor do coelho”)
+     class cavalo(Animal):                                   91   Low code foi criado para desenvolver interfaces que
+       def idade(self):
+          print (“define a idade do cavalo”)                      funcionassem sem alfabetização em nenhum idioma e,
+       def cor(self):
+          print (“define a cor do cavalo”)                        principalmente, sem alfabetização em inglês.
+     obj1 = coelho()
+     obj2 = pombo()                                          92   Threads permitem, em um processo, que várias execuções,
+     obj3 = cavalo()
+     for type in (obj1, obj2, obj3):                              em grande parte, independentes umas das outras, ocorram no
+          type.idade()
+          type.cor()                                              mesmo ambiente de processo.
+          type.mamifero()
+
+     O resultado da execução do código precedente será o     Julgue os itens subsequentes a respeito dos conceitos e noções de
+     seguinte.
+                                                             criptografia simétrica, criptografia assimétrica, assinatura e
+     define a idade do coelho
+     define a cor do coelho                                  certificação digital.
+     possui mama
+     define a idade pombo                                    93   Para validar o HTTP de um site, é necessário que este tenha
+     define a cor pombo
+     pombo não é mamífero                                         um certificado de segurança SSL (secure socket layer), o
+     define a idade do cavalo
+     define a cor do cavalo                                       qual é emitido por um validador de criptografia.
+     possui mama
+88   Considere-se o seguinte código JavaScript.              94   Existem vários modelos de ataque para esquemas de
+
+     <script>                                                     assinatura digital, classificados de acordo com os recursos
+     class Retangulo {
+       constructor(altura, largura) {                             disponíveis para o invasor e a capacidade visada por um
+          this.altura = altura;
+          this.largura = largura;                                 invasor, como CMA (chosen message attack). O adversário
+     }
+       // Getter                                                  pode escolher mensagens para que sejam assinadas, após
+       get area() {
+          return this.calcArea();                                 conhecer a chave pública do assinante.
+     }
+       // Method
+       calcArea() {
+                                                             Julgue o próximo item a respeito dos conceitos de Machine
+          return this.altura * this.largura;
+       }
+                                                             Learning.
+     }
+     class Quadrado extends Retangulo {                      95   Classificadores bayesianos são classificadores estatísticos
+       constructor (lado) {
+          super(lado,lado);                                       usados para predizer a probabilidade de pertinência de um
+       }
+     }                                                            objeto a determinada classe.
+     const quadrado = new Retangulo(10, 10);
+     const quad = new Quadrado(15);
+     console.log(quadrado.area);                             Julgue o item a seguir a respeito dos conceitos de RPA (robotic
+     console.log(quad.area);                                 process automation).
+     </script>
+                                                             96   RPA consiste num microcontrolador de 8 bits, com
+     O resultado da execução do código precedente será o
+     seguinte.                                                    componentes complementares, para facilitar a programação e
+     Erro: função area() não definida.                            a incorporação em outros circuitos.
+                                                                                               CEBRASPE – BNB – Edital: 2022
+Julgue o item seguinte a respeito de conceitos em Java.            No que se refere aos conceitos de modelagem de dados, julgue o
+                                                                   seguinte item.
+97   Considere-se o seguinte código.
+                                                                   101 Modelo físico é o modelo de dados que representa a estrutura
+     public class Fruta {
+                                                                       de dados de um banco de dados conforme vista pelo usuário
+                                                                       do sistema de gerenciamento de banco de dados.
+       private double fvalor;
+       private String fnome;                                       Julgue o item a seguir, a respeito do conceito de modelo
+       Fruta(double fPreco, String fNome)                          relacional de dados.
+       {                                                           102 Um modelo de dados relacional, cujo esquema é visto como
+          fvalor = fPreco;                                              um gráfico em que os tipos de relacionamento são arcos e os
+          fnome = fNome;                                                tipos de objetos são nós, é um modelo de banco de dados
+       }                                                                projetado como uma abordagem flexível para representar
+       Fruta(Fruta fruta)                                               objetos e seus relacionamentos.
+       {
+                                                                   Acerca da normalização das estruturas de dados, julgue o item
+          fvalor = fruta.fvalor;                                   que se segue.
+          fnome = fruta.fnome;
+                                                                   103 Na terceira forma normal, devem-se eliminar os campos que
+       }
+                                                                       podem ser obtidos pela equação de outros campos da mesma
+       double showPreco()                                              tabela.
+       {
+          return fvalor;                                           Em relação à integridade referencial, julgue o item subsequente.
+       }                                                           104 Denomina-se integridade referencial a declaração de um
+       String showNome()                                               atributo ou um conjunto de atributos para ser de um domínio
+       {                                                               específico para que se garanta que todas as operações
+          return fnome;                                                aplicadas sejam executas de forma íntegra ou desfeitas
+       }                                                               totalmente voltando ao estado anterior às aplicações das
+       public static void main(String args[])                          operações.
+       {                                                           Julgue o item a seguir, a respeito de modelagem dimensional.
+          Fruta f1 = new Fruta(399, “Laranja
+                                                                   105 As operações denominadas slicing consistem em selecionar
+     Lima”);                                                           valores específicos para certos intervalos, que são, então,
+          System.out.println(“Nome da fruta 1: “+                      exibidos em cima da tabulação cruzada e permitem que
+     f1.showNome());                                                   usuários vejam dados em qualquer nível de detalhamento
+          System.out.println(“Preco da fruta 1: “+                     desejado.
+     f1.showPreco());
+          Fruta f2 = new Fruta(f1);                                Julgue os itens que se seguem, acerca dos conceitos de linguagem
+       System.out.println(“Nome da fruta 2: “+
+                                                                   de consulta estruturada (SQL).
+     f2.showNome());                                               106 Considere-se a tabela e o script SQL a seguir.
+          System.out.println(“Preço da fruta 2: “+
+     f2.showPreco());
+                                                                       Tabela: colaboradores
+       }
+     }
+
+     O código apresentado não será compilado, pois há dois
+     métodos construtores.                                             SELECT avg(idade), sexo
+                                                                       FROM colaboradores
+Julgue o item a seguir a respeito de conceitos de algoritmos de        GROUP BY sexo
+escalonamento.
+                                                                       O resultado da consulta SQL é
+98   O algoritmo de escalonamento que proporciona os menores           avg(idade)          sexo
+     tempos médios de execução e de espera é conhecido como            15                  Feminino
+                                                                       32                  Masculino
+     menor tarefa primeiro, ou SJF (shortest job first).
+                                                                   107 A linguagem de manipulação de dados (DML) inclui
+Julgue o item a seguir, relativo aos conceitos de NoSQL.               instruções que modificam a estrutura de um banco de dados.
+
+99   Um sistema de armazenamento de valor-chave é um sistema       Julgue o item a seguir, a respeito de melhoria de desempenho de
+     que fornece uma maneira de armazenar ou atualizar um          banco de dados.
+     registro com uma chave associada e recuperar o registro com   108 Um índice de banco de dados é uma estrutura que deve
+                                                                       receber um ou mais atributos de uma relação que identificam
+     determinada chave.                                                uma única tupla.
+Julgue o item a seguir, a respeito do conceito de data lake.       No que se refere ao conceito de transações de bancos de dados,
+100 O termo data lake é usado para se referir a uma arquitetura    julgue o item seguinte.
+     em que os dados são armazenados em vários sistemas de         109 Em sistemas de bancos de dados, uma transação é a estrutura
+                                                                       do banco de dados destinada a garantir que o valor que
+     armazenamento de dados e em diferentes formatos, inclusive
+                                                                       aparece em uma relação para dado conjunto de atributos
+     em sistemas de arquivos, mas podem ser consultados em um          também apareça em determinado conjunto de atributos em
+     único sistema.                                                    outra relação.
+                                                                                    CEBRASPE – BNB – Edital: 2022
+Julgue o item a seguir, relativo a conceitos de governança de        Espaço livre
+dados e da metodologia do DAMA-DMBoK.
+110 O DAMA-DMBoK introduz a figura do mordomo de dados,
+    indivíduo cujo trabalho é administrar a propriedade ou os
+    dados de outra pessoa.
+
+Julgue os itens a seguir em relação aos conceitos de nuvens
+computacionais.
+111 A nuvem é um paradigma computacional baseado em um
+    reservatório de recursos virtualizados, facilmente utilizáveis
+    e acessíveis. Esses recursos podem ser dinamicamente
+    reconfigurados para ajustar à carga variável do sistema,
+    permitindo o uso otimizado desses.
+112 Na infraestrutura como serviço (IaaS), a precificação
+    classificada como transiente sofre forte influência nos custos
+    das instâncias contratadas, em razão de não haver garantia
+    quanto à disponibilidade futura da instância, recaindo, assim,
+    ao usuário a necessidade de implementar tratamento de
+    interrupções no fornecimento desses recursos.
+113 Em um ambiente multicloud, as ferramentas de orquestração
+    (chamadas de orquestrador de nuvem), podem agir como
+    gerentes dos diversos recursos de infraestrutura que uma
+    aplicação necessite e que estejam presentes em um ou mais
+    provedores.
+
+Julgue os itens a seguir, relacionados a elasticidade em
+computação em nuvem.
+114 A   elasticidade manual é feita por meio de APIs
+    disponibilizadas pelos provedores e disparadas manualmente
+    pelos usuários que podem monitorar as ações de elasticidade
+    que julgar pertinentes de serem ativadas.
+115 A elasticidade é uma característica essencial das plataformas
+    de nuvem, pois permite que a nuvem permaneça eficiente
+    quando há um aumento significativo no número de recursos
+    ou no número de usuário.
+
+Julgue os itens a seguir acerca de computação em nuvem.
+116 Na nomenclatura de nuvem computacional, uma região é um
+    subconjunto de recursos de computação dentro de uma zona
+    de disponibilidade que pode ter várias regiões. Entretanto
+    cada região só pode pertencer apenas a uma zona de
+    disponibilidade.
+117 Sky computing é deﬁnida como um nível acima da
+    computação em nuvem, uma vez que seus recursos são
+    dinamicamente provisionados em diversos provedores.
+118 Uma nuvem do tipo híbrida é a separação lógica de uma
+    parte de uma nuvem pública em uma nuvem privada.
+119 Infrastructure as code (IaC) consiste na utilização de uma
+    linguagem de codificação descritiva de alto nível cujo
+    objetivo é automatizar o provisionamento da infraestrutura
+    de TI.
+120 O acrônimo XaaS (everything as a service) tem sido usado
+    para identificar uma modalidade de serviços que é ofertada
+    em uma camada acima do modelo SaaS (software as a
+    service) nos ambientes multicloud.
+

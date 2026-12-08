@@ -1,0 +1,1373 @@
+PROVA
+                                                              Provas Objetiva e de Redação GABARITO
+   2
+                                                                                                                                           1
+                                                            Concurso Público - EDITAL No 01/2024/NM de 22 de fevereiro de 2024.
+                                                                      EDITAL No 07/2024/NM de 15 de maio de 2024.
+
+
+                          TÉCNICO BANCÁRIO NOVO - TECNOLOGIA DA INFORMAÇÃO
+                                         LEIA ATENTAMENTE AS INSTRUÇÕES ABAIXO.
+01 - ATENÇÃO: o candidato deve escrever seu nome, pondo uma letra em cada quadrícula, no espaço abaixo (não abreviar o primeiro e o último nomes).
+
+
+02 - O candidato recebeu do fiscal o seguinte material:
+     a) este Caderno de Questões, com o tema da Redação e 60 (sessenta) questões objetivas, sem repetição ou falha, assim distribuídas:
+                                                               CONHECIMENTOS BÁSICOS
+  Língua Portuguesa          Língua Inglesa        Matemática Financeira       Noções de Probabilidade e Estatística   Comportamentos Éticos e Compliance
+   Questões: 1 a 5          Questões: 6 a 10         Questões: 11 a 15                   Questões: 16 a 20                      Questões: 21 a 25
+    (1 ponto cada)           (1 ponto cada)           (1 ponto cada)                      (1 ponto cada)                         (1 ponto cada)
+    Total: 5 pontos          Total: 5 pontos          Total: 5 pontos                     Total: 5 pontos                        Total: 5 pontos
+                                                                      Total: 25 pontos
+                                                            CONHECIMENTOS ESPECÍFICOS
+                        Tecnologia da Informação                                                 Conhecimentos e Comportamentos Digitais
+                           Questões: 26 a 55                                                               Questões: 56 a 60
+                              (1 ponto cada)                                                                 (1 ponto cada)
+                             Total: 30 pontos                                                                Total: 5 pontos
+                                                                     Total: 35 pontos
+      b) um Cartão-Resposta destinado à marcação das respostas das questões objetivas formuladas nas provas cujo verso é a página para desenvol-
+         vimento da Redação, que vale até 100,0 (cem) pontos, o qual é denominado Cartão-Resposta/Página de Redação.
+03 - O candidato deve verificar se este material está em ordem e se o seu nome e número de inscrição conferem com os que aparecem no Cartão-Respos-
+     ta/Página de Redação. Caso tal não ocorra, o fato deve ser IMEDIATAMENTE notificado ao fiscal.
+04 - Após a conferência, o candidato deverá:
+     a) assinar no espaço próprio do Cartão-Resposta/Página de Redação, com caneta esferográfica de tinta preta, fabricada em material transparente.
+     b) transcrever, no espaço apropriado do seu Cartão-Resposta, com sua caligrafia usual, considerando as letras maiúsculas e minúsculas, a
+         seguinte frase:
+                                                                   Idioma das águas.
+    c) preencher, no espaço apropriado do seu Cartão-Resposta, o campo de marcação referente ao seguinte gabarito:
+                                                                           Gabarito 1
+05 - O candidato deve ter muito cuidado com o Cartão-Resposta/Página de Redação, para não o dobrar, amassar ou manchar. O Cartão-Resposta/
+     Página de Redação SOMENTE poderá ser substituído se, no ato da entrega ao candidato, já estiver danificado.
+06 - Logo após a autorização para o início das provas, o candidato deve conferir se este Caderno de Questões está em ordem e com todas as páginas.
+     Caso não esteja nessas condições, o fato deve ser IMEDIATAMENTE notificado ao fiscal.
+07 - Para cada uma das questões objetivas, são apresentadas 5 alternativas classificadas com as letras (A), (B), (C), (D) e (E); só uma responde
+     adequadamente ao quesito proposto. O candidato só deve assinalar UMA letra no Cartão-Resposta/Página de Redação, preenchendo todo o
+     espaço compreendido pelos círculos, com caneta esferográfica de tinta preta, fabricada em material transparente, de forma contínua e
+     densa. A leitura óptica do Cartão-Resposta/Página de Redação é sensível a marcas escuras; portanto, os campos de marcação devem ser
+     preenchidos completamente, sem deixar claros. A marcação em mais de uma alternativa anula a questão, mesmo que uma das respostas
+     esteja correta.
+     Exemplo: A            B           C         D         E
+08 - As questões objetivas são identificadas pelo número que se situa acima do seu enunciado.
+09 - Será eliminado deste Concurso Público o candidato que
+    a) for surpreendido, durante as provas, em qualquer tipo de comunicação com outro candidato;
+    b) portar ou usar, durante a realização das provas, aparelhos sonoros, fonográficos, de comunicação ou de registro, eletrônicos ou não, tais como
+       agendas, relógios de qualquer natureza, telefones celulares, microcomputadores portáteis e(ou) similares;
+    c) se ausentar da sala em que se realizam as provas levando consigo o Caderno de Questões e(ou) o Cartão-Resposta/Página de Redação;
+    d) se recusar a entregar o Caderno de Questões e(ou) o Cartão-Resposta/Página de Redação, quando terminar o tempo estabelecido;
+    e) não assinar a lista de presença e(ou) o Cartão-Resposta/Página de Redação;
+    f) deixar de transcrever corretamente, nos espaços próprios do Cartão-Resposta/Página de Redação, o número do gabarito e a frase constantes
+       na capa de seu Caderno de Questões.
+    Obs. O candidato só poderá ausentar-se do recinto das provas após duas horas contadas a partir do efetivo início das mesmas. Por motivos de
+          segurança, o candidato NÃO poderá levar o Caderno de Questões, a qualquer momento.
+10 - O candidato deve reservar os 30 (trinta) minutos finais para marcar seu Cartão-Resposta/Página de Redação. Os rascunhos e as marcações
+     assinaladas no Caderno de Questões NÃO serão levados em conta.
+11 - O tempo disponível para estas Provas Objetiva e de Redação é de 5 (cinco) horas, já incluído o tempo para marcação do Cartão-Resposta/
+     Página de Redação, findo o qual o candidato deverá, obrigatoriamente, entregar o Cartão-Resposta/Página de Redação, o Caderno de Questões
+     e assinar a Lista de Presença.
+12 - As questões e os gabaritos das Provas Objetivas serão divulgados a partir do primeiro dia útil após sua realização, na página da Fundação
+     Cesgranrio (www.cesgranrio.org.br).
+                                                CAIXA ECONÔMICA FEDERAL
+
+
+
+                                                          REDAÇÃO
+
+          O texto abaixo tem o objetivo de situar sua discussão e deve ser usado como motivador para a produção de
+   sua redação. Não o copie, tampouco copie qualquer texto desta prova.
+
+                              Etarismo e a marginalização dos idosos na era tecnológica
+
+           O etarismo é o preconceito atribuído às pessoas devido à idade. Em idosos, a pressuposição de falta
+   de capacidade física e cognitiva e a desconsideração de suas opiniões são as principais manifestações desse
+   julgamento, o que influencia em suas vivências diárias.
+           Também conhecida como velhofobia, essa discriminação acontece, muitas vezes, de maneira velada. As
+   placas de sinalização para assentos destinados à preferência de idade, por exemplo, costumam ter uma imagem
+   estereotipada de pessoas com mais de 60 anos.
+           Esse é um exemplo invisível e cotidiano do etarismo. Nas relações, muitas vezes, desprezamos as visões
+   de mundo de nossos avós, questionamos a tomada de decisão de um chefe por ele ser mais velho e “desatualizado”,
+   caçoamos de alguém que tenha dificuldade com aparelhos eletrônicos de última geração.
+           Quando o assunto é internet e tecnologia, essa situação se acentua ainda mais: são comuns memes nas
+   redes sociais brincando com o fato das gerações mais antigas não terem tanto domínio de aparelhos eletrônicos e
+   da própria internet.
+           No entanto, essa atitude deveria ser questionada: a acessibilidade tecnológica não se trata apenas da
+   inclusão de pessoas que tenham alguma dificuldade relacionada a problemas de saúde, mas também da inclusão
+   de pessoas que não estejam familiarizadas com o ambiente.
+           A autonomia, o respeito e o envelhecimento ativo são direitos de todos os cidadãos. Podemos olhar para
+   os idosos como velhos ultrapassados ou como ancestrais, que denunciam os erros das gerações anteriores e os
+   pontos positivos, ajudando-nos a traçar uma nova perspectiva no futuro.
+                   FERNANDES, F. C. Etarismo e a marginalização dos idosos na era tecnológica. Revista Forum. 15 jun. 2023. Disponível em:
+                   https://revistaforum.com.br/ciencia-e-tecnologia/2023/6/15/etarismo-marginalizao-dos-idosos-na-era-tecnologica-137742.
+                   html. Acesso em: 20 maio 2024.
+
+
+           Considerando a preocupação atual com o preconceito social e profissional que atinge as pessoas idosas,
+   elabore um texto dissertativo-argumentativo sobre o tema a seguir, justificando sua opinião com argumentos:
+
+           De que forma a sociedade pode respeitar e valorizar os saberes e os direitos dos idosos?
+
+
+
+
+No desenvolvimento do tema, o candidato deverá:
+a) demonstrar domínio da escrita-padrão;
+b) manter a abordagem nos limites da proposta;
+c) redigir o texto no modo dissertativo-argumentativo (não são aceitos textos narrativos nem poemas);
+d) demonstrar capacidade de seleção, organização e relação de argumentos, fatos e opiniões para defender seu ponto
+   de vista.
+
+Apresentação da Redação:
+I - O texto deverá ter de 25 a 30 linhas, mantendo-se no limite de espaço para a Redação.
+II - O texto definitivo deverá ser transcrito para a Página de Redação (o texto da folha de Rascunho não será considerado),
+      EM LETRA LEGÍVEL, com caneta esferográfica de tinta preta, fabricada em material transparente.
+III - A Redação não deve ser identificada, por meio de assinatura ou por qualquer outro sinal.
+
+
+
+
+                                                                   2
+ PROVA 2 - TÉCNICO BANCÁRIO NOVO                                                                                            GABARITO 1
+ - TECNOLOGIA DA INFORMAÇÃO
+                                  CAIXA ECONÔMICA FEDERAL
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+
+                                                          O
+________________________________________________________________________________________________
+
+                                                       H
+                                                    N
+________________________________________________________________________________________________
+
+
+                                                   U
+________________________________________________________________________________________________
+
+
+
+                                          SC
+________________________________________________________________________________________________
+
+
+                                       A
+________________________________________________________________________________________________
+
+                                   R
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+
+                                               3
+ GABARITO 1                                                     PROVA 2 - TÉCNICO BANCÁRIO NOVO
+                                                                    - TECNOLOGIA DA INFORMAÇÃO
+                                                    CAIXA ECONÔMICA FEDERAL
+
+           CONHECIMENTOS BÁSICOS                                                 tado, entre outras, defender a concorrência, dispo-
+                                                                                 nibilizar e divulgar canais e processos eficazes para
+                                                                                 a proteção do consumidor de serviços financeiros,
+                LÍNGUA PORTUGUESA                                                regular e supervisionar os fornecedores de serviços
+                                                                                 financeiros.
+                                                                            8          Aos fornecedores de serviços financeiros atribui-
+               O que é cidadania financeira?
+                                                                                 -se, por exemplo, o papel de oferecer opções de ser-
+                                                                                 viços que se adéquem às capacidades e aos interes-
+1           Cidadania financeira é o exercício de direitos e
+                                                                                 ses do perfil do consumidor e informar de maneira
+      deveres que permite ao cidadão gerenciar bem seus
+                                                                                 transparente, simples e conveniente aquilo que é ver-
+      recursos financeiros, o que significa planejar o uso de
+                                                                                 dadeiramente relevante para que o cidadão decida
+      seus recursos, gerenciar o uso de crédito e poupar
+                                                                                 de forma livre e consciente.
+      ativamente.
+                                                                            9          Aos varejistas é atribuído o papel de informar de
+2           O termo “cidadania” é usualmente associado à
+                                                                                 maneira simples as características e os riscos das
+      Grécia antiga. Contudo, o significado atribuído hoje
+                                                                                 opções de pagamento disponíveis ao cliente e favo-
+      ao conceito chega a ser oposto ao que ele significa-
+                                                                                 recer que ele use seus recursos financeiros de forma
+      va àquela época, na qual nem todos eram cidadãos.
+                                                                                 consciente.
+      A cidadania estava limitada aos integrantes de uma
+                                                                            10         E, por fim, os cidadãos têm, entre outros, o papel
+      elite, que, entre eles, estavam em pé de igualdade e
+                                                                                 de denunciar às autoridades competentes indícios de
+      participavam das decisões que afetavam o coletivo.
+                                                                                 fraude ou golpe, irregularidades ou condutas abusi-
+      Estavam excluídos desse grupo homens não inte-
+                                                                                 vas que podem afetar outros cidadãos e dar atenção
+      grantes da elite, estrangeiros e todas as mulheres.
+                                                                                 à gestão das finanças pessoais e do crédito, buscan-
+3           Hoje, quando se fala em cidadania, vêm à men-
+                                                                                 do aprender técnicas e usar instrumentos que melho-
+      te palavras como “igualdade”, “direitos”, “deveres”,
+                                                                                 rem ou facilitem essa gestão.
+      “participação” e “nacionalidade”. Na definição atual
+                                                                            11         Mesmo sendo projeto de longo prazo, é possível
+      do conceito, herdou-se da Grécia antiga a ideia de
+                                                                                 enxergar possíveis caminhos para que o Brasil conti-
+      exercício do poder na esfera pública, por meio, por
+                                                                                 nue avançando na promoção da cidadania financeira
+      exemplo, da participação em eleições e audiências
+                                                                                 de sua população.
+      públicas. Contudo, além de perder seu caráter elitista,
+      estendendo-se à quase totalidade dos residentes de                          BANCO CENTRAL DO BRASIL. O que é cidadania financeira?
+                                                                                  2018. Disponível em: https://www.bcb.gov.br/content/cidadania-
+      um país, o escopo da “cidadania” ampliou-se signifi-                        financeira/documentos_cidadania/Informacoes_gerais/conceito
+      cativamente, passando a abarcar, além dos direitos                          _cidadania_financeira.pdf. Acesso em: 20 maio 2024. Adaptado.
+      políticos (participação no governo da coisa pública),
+      os direitos civis (direito à vida, direitos de ir e vir, liber-
+      dade de consciência e expressão, direito à justiça) e
+      sociais (moradia, trabalho, saúde, educação).
+4           O desenvolvimento da cidadania financeira se                    1
+      dá por meio de um contexto de educação e inclusão                     Com base nas ideias apresentadas no texto, verifica-se
+      financeiras, de proteção ao consumidor de serviços                    que a “cidadania financeira” é um(a)
+      financeiros e de participação no diálogo sobre o sis-                 (A) conceito associado à vida política da Grécia antiga.
+      tema financeiro.                                                      (B) direito necessário à participação no estado-nação.
+5           Em termos de resultados, espera-se que o cida-                  (C) prática que envolve a ação de diferentes agentes.
+      dão tenha melhores condições de concretizar a cida-                   (D) privilégio das pessoas mais ricas da sociedade.
+      dania financeira em seu dia a dia, como detalhado a                   (E) responsabilidade exclusiva do consumidor.
+      seguir: ter acesso a serviços financeiros adequados
+      às suas necessidades; contar com ambiente de ne-
+      gócios que gere confiança, com informações simples
+      e mecanismos de solução de conflitos; ter oportuni-
+      dade de desenvolver capacidades e autoconfiança
+      para gerenciar bem seus recursos financeiros; e ter
+      canais para participar do debate sobre o funciona-                                                          O
+                                                                                                                H
+      mento do sistema financeiro.                                                                           N
+            Diversos grupos de atores têm um papel a de-                                                   U
+                                                                                                       SC
+6
+      sempenhar na promoção da cidadania financeira,
+                                                                                                    A
+      cabendo destacar o Estado, os fornecedores de ser-                                          R
+      viços financeiros, os varejistas, a imprensa, os in-
+      fluenciadores, os educadores e os cidadãos.
+7           A título de ilustração, cabe às instituições do Es-
+
+
+                                                                        4
+    PROVA 2 - TÉCNICO BANCÁRIO NOVO                                                                                           GABARITO 1
+    - TECNOLOGIA DA INFORMAÇÃO
+                                            CAIXA ECONÔMICA FEDERAL
+
+2                                                                 4
+De acordo com a ordem das ideias apresentadas no texto,           No texto, o referente da expressão em destaque está cor-
+observa-se que, depois de apresentar o papel a ser de-            retamente explicitado entre colchetes no
+sempenhado pelos fornecedores de serviços financeiros             (A) parágrafo 2: “A cidadania estava limitada aos integran-
+para a promoção da cidadania financeira, o texto se refere            tes de uma elite, que, entre eles, estavam em pé de
+à ideia de que                                                        igualdade e participavam das decisões que afetavam
+(A) a definição atual do conceito de cidadania ampliou-               o coletivo.” [cidadãos]
+    -se e perdeu o seu caráter elitista, abarcando direitos       (B) parágrafo 2: “Estavam excluídos desse grupo homens
+    civis, políticos e sociais.                                       não integrantes da elite, estrangeiros e todas as mu-
+(B) a educação e a inclusão financeiras, a proteção ao                lheres.” [integrantes de uma elite]
+    consumidor de serviços financeiros e a participação           (C) parágrafo 5: “ter acesso a serviços financeiros ade-
+    no diálogo sobre o sistema financeiro fazem parte do              quados às suas necessidades” [cidadania financeira]
+    desenvolvimento da cidadania financeira.                      (D) parágrafo 9: “favorecer que ele use seus recursos fi-
+(C) o cidadão tem o papel de denunciar às autoridades                 nanceiros de forma consciente.” [varejistas]
+    condutas abusivas que podem afetar outros cidadãos,           (E) parágrafo 10: “buscando aprender técnicas e usar ins-
+    comprometendo a cidadania financeira.                             trumentos que melhorem ou facilitem essa gestão.”
+(D) as instituições do Estado devem proteger o consumi-               [condutas abusivas]
+    dor de serviços financeiros e supervisionar os forne-
+    cedores desses serviços.                                      5
+(E) o significado atribuído atualmente ao conceito de cida-       Considere o seguinte trecho do segundo parágrafo: “A ci-
+    dania é distinto do conceito grego, porque se excluíam        dadania estava limitada aos integrantes de uma elite, que,
+    homens não integrantes da elite, estrangeiros e mu-           entre eles, estavam em pé de igualdade e participavam
+    lheres.                                                       das decisões que afetavam o coletivo. Estavam excluídos
+                                                                  desse grupo homens não integrantes da elite, estrangei-
+3                                                                 ros e todas as mulheres.”
+Considerando-se as regras de acentuação gráfica vigen-            A relação que se estabelece entre os dois períodos pode
+tes, respeita o Acordo Ortográfico vigente a grafia da pa-        ser expressa pela locução conjuntiva
+lavra destacada em:                                               (A) dessa forma
+(A) A inclusão da disciplina educação financeira nas es-          (B) desde que
+    colas tem de por fim ao drama de diversas famílias de         (C) no entanto
+    nosso país.                                                   (D) para que
+(B) Muitas pessoas ainda não tem, hoje em dia, consci-            (E) tal como
+    ência de seus direitos no que se refere ao universo
+    financeiro.
+(C) O cuidado com os hábitos desenvolvidos em relação
+    ao controle financeiro precisa ser uma prática de fre-
+    quencia constante.
+(D) Os pais e os professores cumprem diferentes papeis
+    na construção dos processos de educação financeira
+    das crianças.
+(E) O esforço de construção de uma rotina de cuidados
+    financeiros cotidianos é ainda um ato heroico de pou-
+    cos brasileiros.
+                                                                                                      O
+                                                                                                   H
+                                                                                                 N
+                                                                                               U
+                                                                                            SC
+                                                                                          A
+                                                                                        R
+                                   O
+                                 H
+                               N
+                             U
+                          SC
+                       A
+                      R
+
+
+
+
+                                                              5
+    GABARITO 1                                                                      PROVA 2 - TÉCNICO BANCÁRIO NOVO
+                                                                                        - TECNOLOGIA DA INFORMAÇÃO
+                                              CAIXA ECONÔMICA FEDERAL
+
+                 LÍNGUA INGLESA                                          Post notes that in response to similar letters sent
+                                                                         last year: “In a previous statement to The Post, the
+McDonald’s and Wendy’s investors group demands                           company said the child-labor violations don’t reflect
+     fixes to franchisee child labor issues                              the experience of most teenagers working in ‘age-
+                                                                         appropriate roles and looking for meaningful jobs in
+                                                                         their local communities.’”
+1        A group of shareholders in fast food chains                 6         At least the companies’ investors are showing
+    McDonald’s and Wendy’s wrote fiery letters to the                    some self-awareness: They understand that press
+    companies, saying child labor violations at franchises               coverage of the problems they mention in their letters
+    are hurting the brand. In separate letters to the                    is bad for business. Indeed, child labor has come
+    boards at the two restaurant chains, the investors                   into focus because of harrowing stories like those
+    reference The Washington Post reporting on child                     covered in the Post, but this issue is also in the news
+    labor at McDonald’s and Wendy’s franchises as                        because conservative officials nationwide have been
+    the reason for leadership to take urgent action. In                  rolling back child labor regulations. So it’s smart
+    essence, the investors argue that news coverage and                  business, morally just and politically prudent to want
+    increased public scrutiny of possible labor violations               to disassociate one’s company from the exploitative
+    threaten the companies’ bottom lines. Both letters                   practices laid out in these letters.
+    were coordinated by the SOC Investment Group, an                       Available at: https://www.msnbc.com/the-reidout/reidout-blog/
+    organization that manages union pensions.                              mcdonalds-wendys-investors-child-labor-rcna151722. Retrieved
+2        The McDonald’s investors say they represent                       on: May 14, 2024. Adapted.
+    over $2.2 trillion in assets. Their letter highlights that
+    McDonald’s has had more than 2,300 child labor
+    violations at more than 13,000 restaurants since
+    2013, according to the Post’s reporting. And though              6
+    these took place at franchised restaurants rather                The main purpose of the text is to
+    than corporate-owned ones, they say the board is                 (A) acknowledge exploitative practices carried out
+    responsible for a “lack of oversight” that “exposes                  at McDonald’s and Wendy’s franchises, due to
+    shareholders to reputational and legal risks associated              shareholder demands.
+    with repeated violations of child labor law.” The                (B) criticize McDonald’s and Wendy’s refusal to comply
+    letter demands the board institute a zero-tolerance                  with shareholder demands that could result in child
+    policy with regard to child labor at franchises, that it             labor law violation.
+    empower an internal committee to oversee human                   (C) demonstrate that shareholder demands have put
+    rights issues, and that an independent human rights                  McDonald’s and Wendy’s reputation and financial
+    review of franchisees be released in December.                       status at risk.
+3        The letter sent to Wendy’s is very similar. The             (D) refute potential human rights violations in McDonald’s
+    group of investors claim to represent $429.5 million in              and Wendy’s franchises, in spite of shareholder
+    assets, and their letter also cites the Washington Post              demands.
+    investigation, which found that Wendy’s franchises               (E) report on shareholder demands for McDonald’s and
+    have had some of the most child labor violations                     Wendy’s to address child labor violations in their
+                                                                         franchises.
+    per restaurant in the fast food industry since 2020.
+    Citing Labor Department data, the Post found that
+    Wendy’s franchises averaged nine violations per 100              7
+                                                                     In paragraph 1 of the text, the expression in bold in the
+    restaurants, placing it among the top ten fast-food
+                                                                     excerpt “the investors reference The Washington Post
+    chains. The Wendy’s investors’ demands are nearly
+                                                                     reporting (...) as the reason for leadership to take urgent
+    identical to those in the McDonald’s letter, including
+                                                                     action” conveys the idea that the investors require the
+    the release of an independent report, but with the
+                                                                     leadership to
+    addition of annual progress reports thereafter.
+                                                                     (A) renounce altogether.
+4        Both letters cite an Alabama lawsuit, which
+                                                                     (B) act immediately.
+    names Wendy’s and McDonald’s restaurants
+                                                                     (C) apologize soon.
+    among hundreds of employers allegedly relying on
+                                                                     (D) run away.
+    prison labor, to express concern that the respective
+                                                                     (E) change eventually.
+    boards are failing to “mitigate risks to the Company’s
+    reputation.”
+5        Neither company immediately responded to
+    MSNBC’s request for comment. The Washington
+
+
+                                                                 6
+PROVA 2 - TÉCNICO BANCÁRIO NOVO                                                                                       GABARITO 1
+- TECNOLOGIA DA INFORMAÇÃO
+                                              CAIXA ECONÔMICA FEDERAL
+
+8                                                                             MATEMÁTICA FINANCEIRA
+In the fragment of paragraph 4 of the text “Both letters cite
+an Alabama lawsuit”, the word “both” could be replaced,             11
+with no change in meaning, by                                       Sabe-se que R$ 1.200,00 foram capitalizados a partir de
+(A) some                                                            uma taxa constante de juros simples mensais de 3%, du-
+(B) about                                                           rante n meses. Ao final do enésimo mês, o montante obti-
+(C) the two                                                         do foi de R$ 1.920,00.
+(D) part of                                                         Qual é o valor de n?
+(E) only
+                                                                    (A) 58
+                                                                    (B) 36
+9                                                                   (C) 20
+In the excerpt of paragraph 5 “the child-labor violations           (D) 13
+don’t reflect the experience of most teenagers working in           (E) 3
+‘age-appropriate roles and looking for meaningful jobs in
+their local communities’”, the pronoun “their” refers to
+                                                                    12
+(A) teenagers                                                       Uma sequência numérica possui termo geral representa-
+(B) jobs
+                                                                    do por an, onde n indica um número natural. Sabe-se que
+(C) violations
+(D) roles                                                           a1 = 3, a2 = -2 e an = an-2- an-1, para todo n ≥ 3.
+(E) experience
+                                                                    O termo a7 dessa sequência é
+10                                                                  (A) 7
+In the fragment of paragraph 6 of the text “So it’s smart           (B) - 7
+business, (...) to want to disassociate one’s company from          (C) - 50
+the exploitative practices”, the word “so” indicates a/an           (D) 31
+                                                                    (E) - 31
+(A) opposition
+(B) condition
+(C) supposition                                                     13
+(D) proportion                                                      Um cliente investiu uma determinada quantia em um fun-
+(E) conclusion                                                      do prefixado, a uma taxa de juro de 13% ao ano, no re-
+                                                                    gime de juros compostos. Após exatos 4 anos, resgatou
+                                                                    todo o montante da aplicação, pagando de imposto de
+                                                                    renda a quantia de R$ 18.900,00. O imposto de renda (IR)
+                                                                    cobrado no momento do resgate é calculado aplicando-
+                                                                    -se um percentual sobre os juros proporcionados pelo in-
+                                                                    vestimento, ou seja, sobre a diferença entre o montante
+                                                                    e o principal. Esse percentual depende do tempo que o
+                                                                    dinheiro ficou investido, conforme mostrado na Tabela a
+                                                                    seguir.
+
+                                                                         Prazo do investimento          Alíquota do IR
+                                                                             Até 180 dias                   22,5%
+                                     O
+                                  H                                      Entre 181 e 360 dias               20,0%
+                                N
+                              U                                          Entre 361 e 720 dias               17,5%
+                          SC
+                        A                                                 A partir de 720 dias              15,0%
+                      R
+                                                                    Considerando-se apenas as premissas apresentadas, o
+                                                                    valor investido, em reais, pelo cliente nessa aplicação foi
+                                                                    de, aproximadamente,
+
+                                                                    (A) 180.000,00                                  Dado
+                                                                    (B) 200.000,00                                  1,134 = 1,63
+                                                                    (C) 210.000,00                                  1,135 = 1,84
+                                                                    (D) 189.000,00
+                                                                    (E) 126.000,00
+
+
+                                                                7
+    GABARITO 1                                                                        PROVA 2 - TÉCNICO BANCÁRIO NOVO
+                                                                                          - TECNOLOGIA DA INFORMAÇÃO
+                                            CAIXA ECONÔMICA FEDERAL
+
+14                                                                       NOÇÕES DE PROBABILIDADE
+Uma empresa comprou um equipamento, em junho de
+2023, em 12 prestações mensais e iguais de R$ 46.305,00,
+                                                                              E ESTATÍSTICA
+no sistema PRICE, a uma taxa de juro de 5% ao mês, com           16
+a primeira prestação com vencimento para julho de 2023,          Instituições financeiras realizam empréstimos na ex-
+vencendo sempre no mesmo dia de cada mês. Na data de             pectativa de receberem de volta o valor do empréstimo
+vencimento da prestação de março de 2024, a empresa              acrescido de juros. Nem sempre, todavia, o cliente paga
+resolveu quitar as parcelas de março, abril, maio e junho,       ao banco o valor que lhe é devido, e isso se denomina
+desse mesmo ano.                                                 inadimplência. A probabilidade de um cliente inadimplir
+Considerando-se o desconto racional composto, o valor,           varia de acordo com as características do cliente, como
+em reais, de quitação da dívida relativa a essas 4 parce-        renda, idade ou se o cliente possui casa própria. Quando
+las, em março de 2024, é igual a                                 um cliente solicita um empréstimo, um modelo matemá-
+(A) 185.220,00                                                   tico utiliza essas características para estimar a probabili-
+                                                                 dade de o cliente inadimplir. Essa probabilidade estimada
+(B) 183.220,00
+                                                                 será usada para classificar o cliente conforme o seu ris-
+(C) 172.405,00
+                                                                 co de crédito. Esse risco pode variar de AA (para clientes
+(D) 170.305,00
+                                                                 cuja probabilidade de inadimplir é quase nula), passando
+(E) 168.320,00
+                                                                 por B, C, D, E, F, G e finalmente H, à medida que a pro-
+                                                                 babilidade de inadimplência vai aumentando. Segundo a
+15                                                               apresentação de resultados do terceiro trimestre de 2023,
+Uma empresa tem duas promissórias a receber, no va-              a Caixa Econômica Federal tem 92,7% de sua carteira
+lor de R$ 50.000,00 cada uma. A primeira será paga               com risco de crédito entre AA e C e encerrou 2023 com
+daqui a 30 dias e a outra daqui a 60 dias, contados a            uma inadimplência de 2,16%.
+partir de hoje. O Banco W ofereceu uma proposta de fi-
+                                                                 A variável risco de crédito descrita acima é uma variável
+car com as promissórias e pagar hoje, para a empresa, a
+quantia de R$ 90.000,00. O Banco Y ofereceu pagar hoje           (A) escalar
+R$ 95.000,00 pelas duas promissórias. Nos dois casos,            (B) discreta
+os bancos receberão as promissórias dos devedores, em            (C) contínua
+suas respectivas datas.                                          (D) nominal
+                                                                 (E) ordinal
+Considerando-se juros compostos e apenas essas pre-
+missas, a diferença entre a maior e a menor taxa de juro         17
+mensal cobrada nessa situação é igual a                          Em uma agência de um banco comercial, 20% das con-
+(A) 3,54%                                   Dado
+                                                                 tas-correntes são contas conjuntas, isto é, contas que
+(B) 3,68%                                                        possuem dois ou mais titulares.
+(C) 3,82%                                     205 = 14, 3        Considerando-se que um gerente dessa agência adminis-
+(D) 4,32%                                                        tra 4 contas, qual é a probabilidade de que a maioria das
+                                              215 = 14, 7
+(E) 4,64%                                                        contas que esse gerente administra sejam contas conjun-
+                                                                 tas?
+                                                                 (A) 0,16%
+                                                                 (B) 0,80%
+                                                                 (C) 2,56%
+                                                                 (D) 2,72%
+                                                                 (E) 2,76%
+
+                                                                 18
+                                  O
+                                H                                Um grupo de 100 funcionários de uma empresa ganhou
+                             N                                   na Mega-Sena, e o prêmio foi dividido igualmente entre
+                           U
+                        SC
+                                                                 esses funcionários e depositado em suas respectivas
+                      A                                          contas-correntes.
+                    R                                            Considerando-se as medidas de dispersão dos saldos
+                                                                 dessas contas, a única dessas medidas que foi alterada
+                                                                 após o depósito do prêmio da Mega-Sena foi a(o)
+                                                                 (A) média, que aumentou.
+                                                                 (B) amplitude, que aumentou.
+                                                                 (C) distância interquartílica, que aumentou.
+                                                                 (D) desvio padrão, que aumentou.
+                                                                 (E) coeficiente de variação, que foi reduzido.
+
+                                                             8
+ PROVA 2 - TÉCNICO BANCÁRIO NOVO                                                                              GABARITO 1
+ - TECNOLOGIA DA INFORMAÇÃO
+                                            CAIXA ECONÔMICA FEDERAL
+
+19
+Um banco comercial avalia solicitações de empréstimo a partir de um modelo estatístico que utiliza variáveis como renda,
+idade, estado civil e tempo no emprego atual para estimar a probabilidade de o cliente ficar inadimplente. O banco está
+atualizando o modelo estatístico atual e, com esse intuito, fez um levantamento do perfil demográfico dos clientes inadim-
+plentes. Na Tabela a seguir, observa-se a fração de clientes inadimplentes para cada estado civil e renda mensal, medida
+em termos de número de salários mínimos (SM). Não existem observações coincidentes com os extremos das classes.
+
+                         Renda em SM
+                                       De 1 a 5 SM De 5 a 10 SM De 10 a 20 SM Acima de 20 SM
+                  Estado civil
+                   Solteiro               0,040           0,030          0,020             0,010
+                   Casado                 0,200           0,150          0,100             0,050
+                   Divorciado             0,140           0,105          0,070             0,035
+                   Viúvo                  0,020           0,015          0,010             0,005
+
+Sabendo-se que um cliente inadimpliu, a probabilidade de esse cliente ganhar menos do que 10 salários mínimos e ser
+solteiro, divorciado ou viúvo é
+(A) 0,30                   (B) 0,35              (C) 0,40                 (D) 0,45               (E) 0,50
+
+
+
+
+20
+O Fundo de Garantia do Tempo de Serviço (FGTS), ad-
+ministrado pela Caixa Econômica Federal (CEF), é um
+fundo que almeja proteger o trabalhador que for demitido
+sem justa causa. Na Tabela a seguir, encontram-se os re-
+sultados desse fundo entre 2016 e 2022, bem como os
+valores distribuídos aos trabalhadores nesse período. To-
+dos os valores estão em bilhões de reais.
+
+     Ano     Resultado total     Resultado distribuído
+     2016         14,6                    7,3
+     2017         12,5                    6,2
+     2018         12,2                   12,2                                                        O
+                                                                                                   H
+     2019         11,3                    7,5
+                                                                                                N
+     2020          8,5                    8,1                                                 U
+     2021         13,3                   13,2                                            SC
+                                                                                      A
+     2022         12,8                   12,7
+                                                                                    R
+Um superintendente da CEF deseja saber qual é a fração
+do Resultado total que foi distribuído. Para isso, calculou
+quanto a média do Resultado distribuído representava em
+relação à mediana do Resultado total, no período apre-
+sentado na Tabela.
+A razão entre a média do Resultado distribuído e a media-
+na do Resultado total é, aproximadamente,
+(A) 88%
+(B) 77%
+(C) 66%
+(D) 55%
+(E) 44%
+
+
+                                                              9
+ GABARITO 1                                                                       PROVA 2 - TÉCNICO BANCÁRIO NOVO
+                                                                                      - TECNOLOGIA DA INFORMAÇÃO
+                                             CAIXA ECONÔMICA FEDERAL
+
+         COMPORTAMENTOS ÉTICOS                                      23
+                                                                    A regulamentação do Banco Central do Brasil sobre a po-
+             E COMPLIANCE                                           lítica, os procedimentos e os controles internos, visando
+                                                                    à prevenção do sistema financeiro para a prática dos cri-
+21
+                                                                    mes de “lavagem” ou ocultação de bens, direitos e valo-
+As instituições financeiras devem estruturar procedimen-
+                                                                    res, estabelece regras para comunicação de operações
+tos de monitoramento e seleção de operações que pos-
+                                                                    em espécie.
+sam configurar indícios de ocorrência dos crimes de “lava-
+gem” ou ocultação de bens, direitos e valores.                      Conforme a Circular Bacen no 3.978/2020, as instituições
+Segundo a Carta Circular no 4.001/2020, incluem-se nas              financeiras devem comunicar ao Conselho de Controle de
+hipóteses para procedimentos de monitoramento e sele-               Atividades Financeiras (COAF) a(s)
+ção as situações relacionadas às operações em espécie               (A) solicitação, por meio eletrônico, de provisionamento
+em moeda estrangeira, com cartões pré-pagos em moeda                     de saques em espécie de valor igual ou superior a
+estrangeira e com cheques de viagem que envolvam                         R$ 20.000,00 por não clientes.
+(A) negociações de moeda estrangeira em espécie ou de               (B) solicitação, por qualquer meio, de provisionamento
+    cheques de viagem denominados em moeda estran-                       de saques em espécie de valor igual ou superior a
+    geira, compatíveis com a natureza da operação.                       R$ 30.000,00 por não clientes.
+(B) negociações envolvendo taxas de câmbio com varia-               (C) operações de pagamentos, exclusivamente por meio
+    ção não significativa em relação às praticadas pelo                  de cheque, contra pagamento em espécie, de valor
+    mercado.                                                             igual ou superior a R$ 30.000,00.
+(C) utilização, carga ou recarga de cartão pré-pago, em
+                                                                    (D) operações de depósito ou aporte em espécie ou
+    valor compatível com a capacidade financeira, ativida-
+                                                                         saque em espécie de valor igual ou superior a
+    de ou perfil do cliente.
+                                                                         R$ 50.000,00.
+(D) utilização de uma única fonte de recursos para carga
+                                                                    (E) operações de recebimentos, exclusivamente por meio
+    e recarga de cartões pré-pagos.
+                                                                         de PIX, contra pagamento em espécie, de valor igual
+(E) carga e recarga de cartões pré-pagos, seguidas ime-
+    diatamente por saques em caixas eletrônicos.                         ou superior a R$ 10.000,00.
+
+22                                                                  24
+                        o
+A Lei Complementar n 105/2001 dispõe sobre o sigilo                 Um colaborador do sistema da Caixa Econômica Federal
+das operações de instituições financeiras. Sendo assim,             (CEF) é nomeado para participar de comissão que busca
+impõe às instituições financeiras a conservação de sigilo           conciliar conflitos existentes nas várias equipes de tra-
+em suas operações ativas, passivas e em seus serviços               balho, eliminando os problemas que podem afetar o am-
+prestados.                                                          biente e a produtividade. Em um desses eventos, verifica
+                                                                    conflito entre normas de conduta existentes no âmbito da
+Segundo essa lei, constitui violação do dever de sigilo a(o)
+                                                                    Caixa Econômica Federal e normas previstas no Código
+(A) troca de informações entre instituições financeiras,            de Ética de outras subsidiárias.
+    para fins cadastrais, inclusive por intermédio de cen-
+                                                                    No caso em que há disposições conflitantes entre o Có-
+    trais de risco, observadas as normas baixadas pelo
+                                                                    digo de Ética, Conduta e Integridade das Subsidiárias e o
+    Conselho Monetário Nacional e pelo Banco Central do
+                                                                    Código da CEF, fica estabelecido que
+    Brasil.
+(B) revelação de informações sigilosas sem o consenti-              (A) prevalece o Código da CEF.
+    mento expresso dos interessados, nas hipóteses le-              (B) prevalece o Código da subsidiária.
+    gais em que esse consentimento é requerido.                     (C) ocorre a conciliação entre os dois códigos.
+(C) comunicação, às autoridades competentes, da práti-              (D) ocorre a mediação entre os dois códigos.
+    ca de ilícitos penais ou administrativos, abrangendo            (E) ocorre a intervenção da Diretoria.
+    o fornecimento de informações sobre operações que
+    envolvam recursos provenientes de qualquer prática              25
+    criminosa.                                                      Ao avistar um antigo desafeto aproximar-se da entrada da
+(D) fornecimento de informações constantes de cadastro              agência bancária, o gerente da instituição financeira acio-
+    de emitentes de cheques sem provisão de fundos e de             na o sensor da porta giratória, a fim de retê-lo e submetê-
+    devedores inadimplentes a entidades de proteção ao              -lo a uma embaraçosa situação de revista pessoal.
+    crédito, observadas as normas baixadas pelo Conselho            A conduta do gerente bancário, de acordo com os princí-
+    Monetário Nacional e pelo Banco Central do Brasil.              pios constitucionais da Administração Pública,
+(E) fornecimento de dados financeiros e de pagamentos,
+                                                                    (A) respeita o princípio da segurança institucional.
+    relativos a operações de crédito e obrigações de pa-
+                                                                    (B) respeita o princípio da eficiência.
+    gamento adimplidas ou em andamento de pessoas
+    naturais ou jurídicas, a gestores de bancos de dados,           (C) contraria o princípio da hierarquia.
+    para formação de histórico de crédito, nos termos de            (D) contraria o princípio da publicidade.
+    lei específica.                                                 (E) contraria o princípio da impessoalidade.
+
+
+                                                               10
+ PROVA 2 - TÉCNICO BANCÁRIO NOVO                                                                                GABARITO 1
+ - TECNOLOGIA DA INFORMAÇÃO
+                                            CAIXA ECONÔMICA FEDERAL
+
+      CONHECIMENTOS ESPECÍFICOS                                   28
+                                                                  Um programador está participando de um projeto de um
+                                                                  sistema on-line via web com a tecnologia JEE8 e seguin-
+      TECNOLOGIA DA INFORMAÇÃO                                    do os padrões de projeto recomendados. Ele percebeu a
+                                                                  necessidade de um mecanismo que centralize o proces-
+26                                                                samento de todas as requisições dos clientes, permitindo
+Ao ser questionado sobre aspectos importantes da efici-           uma gestão unificada de segurança, logging, tratamento
+ência do modelo físico em um Sistema de Gerenciamento             de erros e redirecionamento das requisições para os res-
+de Banco de Dados (SGBD), um profissional da área res-            pectivos handlers de serviços, de modo a fornecer uma
+saltou que uma ação para tornar esse modelo físico mais           abordagem consistente para modificar facilmente os flu-
+eficiente é                                                       xos de navegação sem impactar os serviços individuais.
+(A) fazer uma normalização extrema de todas as tabelas            Considerando-se esse contexto, qual o padrão de projeto
+     em um banco de dados.                                        JEE8 adequado?
+(B) criar muitos índices em todas as tabelas em um ban-           (A) Data Access Object (DAO)
+     co de dados, independentemente do tamanho desse              (B) Front Controller
+     banco de dados.                                              (C) Factory
+(C) ter um modelo físico bem projetado, reduzindo o nú-           (D) Observer
+     mero de junções necessárias em consultas frequen-            (E) Service Locator
+     tes.
+(D) fazer uma desnormalização total de todas as tabelas           29
+     em um banco de dados, independentemente das con-             Em uma empresa de comércio eletrônico, a equipe de de-
+     sultas executadas.                                           senvolvimento está buscando maneiras de integrar os sis-
+(E) alocar grandes espaços de armazenamento para to-              temas de pedidos, de inventário e de pagamento. O geren-
+     das as tabelas em um banco de dados.                         te de projetos sugere o uso do padrão REST para facilitar
+                                                                  essa integração, por ser considerado uma abordagem efi-
+                                                                  caz e robusta para projetar Interfaces de Programação de
+27                                                                Aplicativos (API — Application Program Interface) que per-
+Durante uma reunião para o estabelecimento de tecno-              mitem a comunicação entre sistemas distribuídos na web.
+logias a serem utilizadas em um projeto de desenvolvi-            Uma das características do padrão REST é a de ser um(a)
+mento de um portal de notícias, o técnico responsável foi         (A) conjunto de ferramentas utilizado para testar a perfor-
+questionado sobre o que é a tecnologia Angular e quais                mance de aplicativos web.
+são as suas capacidades.                                          (B) protocolo de comunicação utilizado para transferência
+O técnico respondeu ao questionamento, esclarecendo                   de arquivos entre servidores.
+que Angular é um(a)                                               (C) framework utilizado para criar interfaces gráficas de
+(A) framework desenvolvido especificamente para rodar                 usuário.
+    em dispositivos móveis, permitindo a criação de apli-         (D) estilo arquitetônico que define um conjunto de restri-
+    cativos nativos com desempenho superior e acesso                  ções para o design de sistemas distribuídos.
+    direto às funcionalidades do hardware.                        (E) linguagem de programação utilizada para desenvolver
+(B) sistema gerenciador de banco de dados NoSQL, pro-                 aplicativos web.
+    jetado para oferecer escalabilidade e flexibilidade na
+    gestão de grandes volumes de dados, sendo ideal
+    para aplicações web modernas que exigem armaze-
+    namento não relacional.
+(C) linguagem de programação baseada em Java, otimi-
+    zada para o desenvolvimento de aplicações empre-                                                   O
+                                                                                                     H
+    sariais complexas e que proporciona um ecossistema
+                                                                                                  N
+    rico em bibliotecas e frameworks para acelerar o de-
+                                                                                               U
+                                                                                           SC
+    senvolvimento.
+(D) plataforma robusta de desenvolvimento front-end ba-
+                                                                                        A
+    seada em TypeScript que facilita a criação de Single
+    Page Applications (SPAs), fornecendo recursos como
+                                                                                      R
+    two-way data binding, modularidade e injeção de de-
+    pendência.
+(E) tecnologia exclusiva para desenvolvimento de back-end,
+    oferecendo um ambiente unificado para a criação de
+    serviços web e APIs, semelhante ao que frameworks
+    como Express.js fazem no contexto do Node.js.
+
+                                                             11
+ GABARITO 1                                                                         PROVA 2 - TÉCNICO BANCÁRIO NOVO
+                                                                                        - TECNOLOGIA DA INFORMAÇÃO
+                                            CAIXA ECONÔMICA FEDERAL
+
+30                                                                 32
+Para cientistas de dados, usar bibliotecas de Python 3.9           Um grupo de pesquisadores dispõe de uma verba para
+é crucial, mas também desafiador. A variedade e a cons-            desenvolver um software específico para coleta de da-
+tante evolução das opções exigem domínio das diferentes            dos em campo por usuários especialistas. Esse software
+sintaxes e funcionalidades. Além disso, é fundamental oti-         deverá ser composto por um módulo web ("sala de
+mizar o desempenho e garantir a interoperabilidade entre           controle") e um aplicativo móvel ("app mobile"). Após lici-
+essas bibliotecas. Dominar esse ecossistema é uma ha-              tação, contratam uma empresa, que produz uma primei-
+bilidade essencial para extrair insights significativos dos        ra versão dos módulos. Durante um mês, esses usuários
+dados.                                                             testam um conjunto de características do software nos
+                                                                   dois módulos em seus locais de trabalho, registrando os
+No processo de escolha, o cientista de dados deverá
+                                                                   erros encontrados. Ao final do processo, o líder do grupo
+atentar que a biblioteca
+                                                                   consolida e reporta os problemas à empresa contrata-
+(A) NumPy oferece rotinas de tratamento de dados como              da, solicitando correções. A cada nova versão liberada
+    groupby, merge e join, e que a Matplotlib fornece exe-         pela empresa, os usuários executam um novo conjunto
+    cução eficiente em transformadores, CPUs, GPUs e               de testes, considerando os erros anteriores como resol-
+    TPUs.                                                          vidos. Esse processo se repetirá mensalmente durante
+(B) Pandas oferece estruturas de dados e algoritmos es-            um ano, prazo do contrato.
+    paciais para tratamento de imagens multidimensio-              A situação relatada exemplifica a execução de teste
+    nais, e que a Matplotlib fornece suporte para redes
+                                                                   (A) alfa
+    neurais profundas.
+                                                                   (B) beta
+(C) PyTorch adota o modelo computacional dinâmico                  (C) de regressão
+    (Define-by-Run), e que a TensorFlow utiliza o modelo           (D) de segurança
+    estático (Define-and-Run).                                     (E) de unidade
+(D) Scikit-learn oferece tensores para geração de autova-
+    lores e autovetores, e que a Pandas fornece um sis-
+                                                                   33
+    tema de diferenciação automática de computação de
+                                                                   Um desenvolvedor web está criando um website e precisa
+    gradientes.                                                    organizar dados em uma tabela. Para isso, ele deve deci-
+(E) TensorFlow oferece suporte a diversos tipos de dados,          dir o tamanho das colunas, sendo importante que enten-
+    tais como JSON e SQL, e que a SciPy nativamente de-            da as opções disponíveis em HTML 4.01 para fazer essa
+    senha múltiplos gráficos dentro de uma mesma figura.           escolha corretamente e garantir uma boa experiência de
+                                                                   usuário.
+31
+                                                                   Das opções oferecidas pelo padrão HTML 4.01, uma das
+Uma equipe de desenvolvimento de software de uma or-
+                                                                   formas de se especificar a largura da coluna de uma tabe-
+ganização de grande porte enfrentava questionamentos               la é a especificação
+internos acerca de sua capacidade de resposta. Como
+                                                                   (A) alinhada, que determina a posição dos elementos da
+as demandas por reparos dos softwares existentes bem
+                                                                       coluna em função da posição do seu cabeçalho.
+como o desenvolvimento de novas soluções mantinham
+                                                                   (B) fixa, dada por um número de pixels que permite ren-
+uma tendência de crescimento, o gestor de Tecnologia da
+                                                                       derização estática.
+Informação decidiu controlar o progresso das atividades
+                                                                   (C) percentual, que utiliza a fração do espaço horizontal
+de desenvolvimento de software de suas equipes utili-
+                                                                       disponível para cada coluna da tabela.
+zando o método Kanban, com o objetivo de aumentar a                (D) proporcional, que se relaciona com partes do espaço
+produtividade do setor, tornando as entregas aos clientes              vertical requerido por uma tabela.
+internos mais produtivas e eficazes.                               (E) referencial, que utiliza os parâmetros default especifi-
+Nesse contexto, o gestor considerou adequada a escolha                 cados no cabeçalho do documento HTML.
+do Kanban por esse método
+(A) limitar o número de tarefas concomitantes (limites
+    WIP – Work In Progress).
+(B) manter a equipe envolvida em um processo isolada e
+    focada na sua entrega.
+(C) praticar a programação em pares na reunião diária em                                               O
+                                                                                                     H
+    pé do Kanban (standup meeting).                                                                N
+(D) produzir como saída de cada coluna do quadro                                                 U
+    Kanban um cartão CRC-sprint.                                                             SC
+                                                                                           A
+(E) projetar o diagrama de colaboração das funcionalida-                                 R
+    des e o respectivo diagrama de objetos.
+
+
+                                                              12
+ PROVA 2 - TÉCNICO BANCÁRIO NOVO                                                                                GABARITO 1
+ - TECNOLOGIA DA INFORMAÇÃO
+                                           CAIXA ECONÔMICA FEDERAL
+
+34
+Considere que uma equipe de desenvolvimento está implementando uma aplicação de banco de dados e deseja garantir
+a qualidade do software através de várias técnicas de teste e controle de qualidade. A seguir é apresentado um trecho de
+código em Java que implementa a função addRecord, que adiciona um novo registro ao banco de dados.
+
+public static boolean addRecord(String nome) {
+        if (nome.isEmpty()) {
+            return false;
+        }
+
+          String sql = "INSERT INTO pessoa (nome) VALUES (?)";
+
+          try (Connection conn = DriverManager.getConnection(URL, USER, PASSWORD);
+               PreparedStatement pstmt = conn.prepareStatement(sql)) {
+
+                pstmt.setString(1, nome);
+                pstmt.executeUpdate();
+                return true;
+
+          } catch (SQLException e) {
+              System.out.println(e.getMessage());
+              return false;
+          }
+     }
+
+A equipe de desenvolvimento decidiu aplicar diferentes tipos de testes e técnicas de controle de qualidade no desenvolvi-
+mento e na manutenção dessa função, para garantir que o código funcione corretamente e sem falhas.
+Considerando-se a situação apresentada, qual é o tipo de teste ou de técnica de controle que a equipe de desenvolvimento
+deve realizar e sua respectiva finalidade?
+(A) Análise estática, para executar o código e identificar defeitos em tempo de execução, permitindo a detecção de bugs
+    que ocorrem durante a execução da função addRecord.
+(B) Teste de unidade na função addRecord apenas, sem necessidade de testes de integração ou de aceitação, para ga-
+    rantir que o código atenda aos requisitos especificados.
+(C) Teste de regressão, para garantir que alterações no código não introduzam novos defeitos em funcionalidades existen-
+    tes, sendo essencial quando a função addRecord é modificada ou ampliada.
+(D) Teste alfa, realizado pelos usuários finais em um ambiente real de produção, para garantir que a função addRecord
+    funcione corretamente antes do lançamento oficial do software.
+(E) Desenvolvimento dirigido por testes (TDD), uma prática em que os testes de aceitação são escritos após a implemen-
+    tação da função addRecord para verificar se ela atende aos requisitos de negócio.
+
+35
+Ao realizar a tarefa de migrar um sistema de gerenciamento de dados para um novo data warehouse, durante o processo
+de modelagem conceitual e física de dados, a equipe responsável por essa migração deve tomar algumas decisões.
+Ao tomar essas decisões, a equipe deve considerar alguns pontos pertinentes a essa tarefa, como o fato de que
+(A) a normalização de dados é um processo que visa eliminar redundâncias e dependências anômalas, frequentemente
+    resultando na criação de várias tabelas menores inter-relacionadas.
+(B) a técnica de particionamento de dados é desnecessária em um sistema de Big Data, devido à capacidade de armaze-
+    namento massivo e ao poder de processamento dos sistemas modernos.
+(C) o principal propósito dos índices em um data warehouse é garantir a integridade dos dados, que podem ser corrompi-
+    dos durante processamentos paralelos.
+(D) o SQL é uma linguagem procedural que permite a definição de loops e de estruturas condicionais complexas dentro de
+    consultas de banco de dados.
+(E) cada entidade, na modelagem entidade-relacionamento (ER), deve sempre ter uma chave composta para garantir a
+    integridade referencial no modelo de dados.
+
+
+
+
+                                                           13
+ GABARITO 1                                                                      PROVA 2 - TÉCNICO BANCÁRIO NOVO
+                                                                                     - TECNOLOGIA DA INFORMAÇÃO
+                                            CAIXA ECONÔMICA FEDERAL
+
+36                                                                38
+Uma empresa está planejando migrar sua aplicação mo-              Uma empresa de software, buscando tornar-se mais
+nolítica para uma arquitetura de microsserviços, visando          competitiva, resolveu adotar um modelo referência de
+melhorar a escalabilidade e a manutenção do sistema.              qualidade de software em sua rotina de trabalho. Para
+Durante esse processo, diversas estratégias e conceitos           escolher o modelo mais adequado ao seu perfil, avaliou
+precisam ser considerados.                                        as características de dois modelos: o Capability Maturity
+Considerando as arquiteturas de software, as estratégias          Model Integration (CMMI) e o de Melhora de Processos
+de migração e os ambientes de nuvem, os responsáveis              de Software Brasileiro (MPS-BR).
+por essa migração devem estar cientes de que                      Ao compararem esses dois modelos, levando em consi-
+(A) a arquitetura Model-View-Controller (MVC) é uma               deração seus conceitos básicos, objetivos, disciplinas,
+    abordagem eficaz para dividir uma aplicação monolí-           formas de representação e níveis de capacidade e ma-
+    tica em componentes mais gerenciáveis, facilitando a          turidade, os responsáveis pela empresa constataram que
+    migração para uma arquitetura de microsserviços.              (A) o CMMI é representado por uma estrutura contínua
+(B) a computação serverless é uma estratégia recomenda-                para representar a maturidade dos processos de
+    da para ambientes onde a aplicação requer controle rí-             software, enquanto o MPS-BR adota exclusivamente
+    gido de recursos e configuração detalhada do servidor.             uma estrutura em estágios para essa representação.
+(C) a migração de uma arquitetura monolítica para uma             (B) o CMMI é um modelo norte-americano utilizado in-
+    arquitetura de microsserviços pode ser feita de forma              ternacionalmente, enquanto o MPS-BR é um modelo
+    rápida e simples, pois os serviços são independentes               brasileiro desenvolvido especificamente para atender
+    e não requerem integração contínua.                                às necessidades de pequenas e médias empresas
+(D) a segurança compartilhada é um conceito exclusivo                  nacionais, sendo usado apenas no Brasil.
+    das arquiteturas monolíticas, onde a segurança é geri-        (C) ambos têm como objetivo principal a certificação de
+    da por uma única camada de defesa que protege toda                 produtos de software, garantindo que cada produto
+    a aplicação.                                                       atenda aos requisitos específicos de qualidade.
+(E) cada serviço, na arquitetura de microsserviços, pode          (D) ambos visam à melhoria contínua dos processos de
+    ser desenvolvido, implantado e escalado de forma in-               desenvolvimento de software e utilizam uma aborda-
+    dependente, o que facilita a adaptação às variações de             gem disciplinada para definir, implementar e gerenciar
+    carga e a implementação de novas funcionalidades.                  processos de software.
+                                                                  (E) ambos apresentam cinco níveis de maturidade, que
+37                                                                     indicam em que etapa os processos estão, sendo
+Considere a implementação do seguinte algoritmo em                     os níveis do CMMI representados pelos números de
+Swift:                                                                 1 a 5, e os do MPS-BR, representados pelas letras A,
+                                                                       B, C, D e E.
+func run(_ array: inout [Int]) {
+    let n = array.count
+                                                                  39
+    for i in 0..<n-1 {
+                                                                  A modelagem conceitual de um Data Warehouse (DW)
+        var minIndex = i
+                                                                  pressupõe a definição de fatos e dimensões.
+        for j in i+1..<n {
+            if array[j] < array[minIndex] {                       A dimensão que sempre está presente em qualquer DW
+                 minIndex = j                                     é a dimensão de
+            }                                                     (A) cliente
+        }                                                         (B) geolocalização
+        if minIndex != i {                                        (C) movimentação
+            array.swapAt(i, minIndex)                             (D) produto
+        }                                                         (E) tempo
+    }
+}
+var numbers = [64, 25, 12, 22, 11]
+run(&numbers)
+print(numbers)
+                                                                                                     O
+Esse código é uma implementação de                                                                 H
+                                                                                                 N
+(A) busca sequencial                                                                           U
+(B) busca binária                                                                           SC
+                                                                                         A
+(C) bubble sort                                                                         R
+(D) selection sort
+(E) insertion sort
+
+                                                             14
+ PROVA 2 - TÉCNICO BANCÁRIO NOVO                                                                              GABARITO 1
+ - TECNOLOGIA DA INFORMAÇÃO
+                                                 CAIXA ECONÔMICA FEDERAL
+
+40                                                                   41
+O Modelo Relacional de Dados utiliza conceitos como                  Os sistemas gerenciadores de banco de dados (SGBD)
+tabelas, atributos, linhas, chave primária e chave estran-           relacionais possuem diversos componentes.
+geira.                                                               Um componente que todos SGBD têm é o otimizador, que
+Em particular, nesse modelo, todo atributo de tabela pos-            tem por objetivo
+sui um domínio que define                                            (A) agrupar gatilhos que possuem condições semelhantes
+(A) se o atributo faz parte de uma chave primária.                       de ativação.
+(B) que todo valor que o atributo venha a possuir é valor            (B) ajustar o conjunto ótimo de restrições de integridade.
+    de uma chave primária em outra tabela.                           (C) criar um plano para que a execução de uma consulta
+(C) qual é a área do conhecimento à qual o atributo se                   seja rápida.
+    refere.                                                          (D) melhorar o desempenho de novas definições de ta-
+(D) qual é o conjunto de possíveis valores para o atributo.              belas.
+(E) todos os tipos de dados que o atributo possa vir a su-           (E) tornar uma atualização de dados a mais rápida pos-
+    portar.                                                              sível.
+
+
+
+
+42
+Durante o desenvolvimento de um software com programação orientada a objetos (OOP), chegou-se à conclusão de que
+era preciso criar uma classe que representasse um jogador de futebol. Tal classe deveria possuir uma função pública
+rating() que usasse as estatísticas da temporada para retornar a avaliação do jogador, em uma escala de 0 a 10. Utilizan-
+do os princípios de OOP, foi sugerido deixar o software pronto para ser utilizado com um número qualquer de modalida-
+des desportivas, cujas funções rating() serão calculadas, cada uma, com suas fórmulas específicas, criando uma classe
+genérica Jogador e uma classe específica para cada modalidade (JogadorFutebol, JogadorVolei, etc.), todas contendo sua
+versão da função rating().
+O diagrama de classes da situação descrita é apresentado a seguir.
+
+
+                                                             Jogador
+
+                                                     #rating():inteiro
+
+
+
+
+                                     JogadorVolei                             JogadorFutebol
+
+                                - Atributos...                           - Atributos...
+
+                                + rating():inteiro                       + rating():inteiro
+
+
+
+
+O princípio de OOP que está sendo usado nesse exemplo é o de
+(A) singleton, pois a classe Jogador só pode ter um único objeto.
+(B) herança, pois a classe Jogador herda da classe JogadorVolei.
+(C) encapsulamento, pois todos os dados da classe e suas funções são públicos.
+(D) sobrecarga, pois as funções rating() recebem parâmetros diferentes dentro de uma mesma classe.
+(E) polimorfismo, pois a mesma função pode ter comportamento distinto em objetos de classes diferentes.
+
+
+                                                                15
+ GABARITO 1                                                                               PROVA 2 - TÉCNICO BANCÁRIO NOVO
+                                                                                              - TECNOLOGIA DA INFORMAÇÃO
+                                           CAIXA ECONÔMICA FEDERAL
+
+43
+A biblioteca NumPy traz diversas funcionalidades para auxiliar o programador a lidar com matrizes. Suponha que um pro-
+gramador precise escrever um trecho de código, em Python, que crie uma matriz 3X3 para armazenar os números inteiros
+de 1 até 9 de forma ordenada, que exiba essa matriz na tela, que calcule a média desses números e que imprima o valor
+dessa média na tela.
+O trecho de código que executa essas operações, na ordem apresentada, é
+(A) import numpy as np
+    m=np.matrix('1 2 3 4 5 6 7 8 9')
+    print(m)
+    print(m.max())
+(B) import numpy as np
+    m=np.matrix('1 2 3;4 5 6;7 8 9')
+    print(m)
+    print(m.mean())
+(C) m=matrix('1 2 3; 4 5 6; 7 8 9')
+    print(m)
+    print(m.std())
+(D) m=[[1,2,3],[4,5,6],[7,8,9]]
+    print(m)
+    import numpy as np
+    print(m.mean())
+(E) m=[1,2,3,4,5,6,7,8,9]
+    print (m)
+    print(m[0]+m[1]+m[2]+m[3]+m[4]+m[5]+m[6]+m[7]+m[8])
+
+
+
+
+44                                                               45
+Em uma empresa de tecnologia, a equipe de desenvolvi-            Durante um treinamento em uma empresa de software,
+mento está trabalhando em um grande projeto de software          um arquiteto de soluções está explicando os conceitos de
+que exige um rigoroso controle de versões e de mudan-            arquitetura de referência e de arquitetura de solução para
+ças. Durante uma sessão de treinamento, o gerente de             desenvolvedores iniciantes, assegurando que todos ab-
+configuração quer garantir que todos os membros da               sorvam os fundamentos corretos acerca desses temas.
+equipe compreendam os conceitos fundamentais e as                Dentre os conceitos a serem transmitidos nesse treina-
+práticas de gerência de configuração.                            mento, NÃO se inclui o seguinte:
+A respeito desses temas, ele esclarece que, em relação           (A) arquitetura de referência pode desconsiderar aspec-
+ao desenvolvimento de softwares, a gerência de configu-              tos de interoperabilidade, pois seu foco é apenas em
+ração                                                                componentes isolados.
+(A) é responsável por testar os softwares para encontrar         (B) arquitetura de referência pode incluir padrões e dire-
+    defeitos antes da entrega.                                       trizes que ajudam a garantir a qualidade e a eficiência
+(B) envolve apenas a documentação das funcionalidades                das soluções desenvolvidas.
+    dos softwares, sem se preocupar com as mudanças.             (C) arquitetura de referência é um modelo genérico que
+(C) tem como prática essencial garantir que todas as mu-             fornece uma base comum para desenvolver soluções
+    danças no código dos softwares sejam registradas e               específicas, facilitando a reutilização e a consistência.
+    acompanhadas de uma justificativa, permitindo rastre-        (D) arquitetura de solução é a aplicação específica de
+    abilidade e controle de versões.                                 uma arquitetura de referência para resolver um pro-
+(D) tem como principal objetivo estimar o tempo e os re-             blema concreto de negócio.
+    cursos necessários para o desenvolvimento de novas           (E) arquitetura de solução deve detalhar componentes
+    funcionalidades nos softwares.                                   específicos, tecnologias e padrões utilizados para
+(E) concentra-se, exclusivamente, no controle de acesso              atender às necessidades do projeto.
+    aos repositórios de código dos softwares, sem impac-
+    tar outras áreas do desenvolvimento.
+
+
+                                                            16
+ PROVA 2 - TÉCNICO BANCÁRIO NOVO                                                                              GABARITO 1
+ - TECNOLOGIA DA INFORMAÇÃO
+                                             CAIXA ECONÔMICA FEDERAL
+
+46                                                                  49
+A ordenação de dados é crucial na ciência da computa-               Pilhas são estruturas de dados do tipo LIFO (last-in
+ção, permitindo busca eficiente e melhorando a perfor-              first-out), nas quais o último elemento a ser inserido será
+mance de algoritmos. Além disso, facilita a visualização e          o primeiro a ser retirado. Assim, uma pilha permite acesso
+a interpretação dos dados, preparando-os para operações             a apenas um item de dados: o último inserido.
+futuras. Em interfaces de usuário, a ordenação melhora a            O tempo de execução da operação POP (desempilhar)
+usabilidade, pois organiza os dados de forma relevante              em uma pilha com n elementos é
+para os usuários. Nesse contexto, considere que se quer
+ordenar um pequeno conjunto de dados que já está quase              (A) linear e igual a O(n)
+totalmente ordenado.                                                (B) constante e igual a O(1)
+O algoritmo de ordenação mais eficiente para essa tarefa            (C) quadrático e igual a O(n2)
+é a(o)                                                              (D) exponencial e igual a O(2n)
+(A) busca binária                                                   (E) logarítmico e igual a O(log(n))
+(B) busca sequencial
+(C) ordenação por seleção                                           50
+(D) ordenação por inserção                                          Uma representação de inteiros amplamente utilizada é o
+(E) método da bolha                                                 complemento de dois, que tem a vantagem de ter apenas
+                                                                    uma representação para o valor inteiro zero. Suponha o
+47                                                                  valor inteiro 11111111 que se encontra representado em
+O Processo Unificado (UP) é uma metodologia de desen-               complemento de dois com oito bits.
+volvimento de software que fornece um processo disci-               O valor inteiro correspondente na base decimal é o
+plinado na atribuição de tarefas e responsabilidades em             (A) 127
+uma organização de desenvolvimento de software. Seu                 (B) 0
+principal objetivo é garantir a produção de software de alta        (C) -1
+qualidade que atenda às necessidades dos usuários fi-               (D) -127
+nais, respeitando prazos e orçamentos.                              (E) -128
+Nessa metodologia, quais são as quatro fases do ciclo de
+vida de um projeto?                                                 51
+(A) Iniciação, Desenvolvimento, Teste e Implantação                 Um usuário precisa armazenar um arquivo de vídeo num
+(B) Planejamento, Execução, Controle e Encerramento                 pen drive que será lido no sistema operacional Windows 10.
+(C) Requisitos, Design, Implementação e Manutenção                  O tamanho do arquivo é 8 GB, e o tamanho físico do
+(D) Análise, Projeto, Codificação e Teste                           pen drive é 16 GB. Para poder gravar o arquivo de vídeo
+                                                                    no pen drive, o usuário deve fazer uma formatação lógica
+(E) Concepção, Elaboração, Construção e Transição
+                                                                    nesse dispositivo.
+48                                                                  Uma opção de sistema de arquivos que admite um ar-
+O Bubble Sort é um algoritmo de ordenação que recebe                quivo de 8 GB de tamanho e que pode ser lido de forma
+como entrada uma lista de elementos e produz uma lista              nativa no sistema operacional Windows 10 é o
+ordenada de acordo com determinado critério. É adequa-              (A) FAT16
+do para listas pequenas, quase ordenadas, ou quando a               (B) FAT32
+simplicidade do algoritmo é uma prioridade. Considere o             (C) EXT2
+uso do Bubble Sort para uma ordenação ascendente da                 (D) EXT4
+seguinte lista:                                                     (E) NTFS
+            [54, 26, 93, 17, 77, 31, 44, 55, 20].
+                                                                    52
+Nesse caso, quantas trocas serão feitas na terceira varre-          A localização do operando fonte de uma instrução é de-
+dura (iteração)?                                                    terminada pelo modo de endereçamento adotado pela
+(A) 2                                                               instrução. Num desses modos, a instrução tem, em vez
+(B) 3                                                               de um endereço da memória principal, um campo de en-
+(C) 4                                                               dereço que se refere a um registrador, e esse registrador
+(D) 5                                                               contém o operando.
+(E) 6                                                               Esse modo de endereçamento é o endereçamento
+                                                                    (A) imediato
+                                                                    (B) direto
+                                                                    (C) indireto
+                                                                    (D) por registrador
+                                                                    (E) indireto por registrador
+
+
+                                                               17
+ GABARITO 1                                                                           PROVA 2 - TÉCNICO BANCÁRIO NOVO
+                                                                                          - TECNOLOGIA DA INFORMAÇÃO
+                                            CAIXA ECONÔMICA FEDERAL
+
+53
+A sincronização é um mecanismo que garante a comu-
+nicação entre processos concorrentes e o acesso a re-
+cursos compartilhados. Dentre as soluções para sin-
+cronização, a exclusão mútua impede que dois ou mais
+processos acessem o mesmo recurso no mesmo instante.
+A implementação da exclusão mútua usa semáforos do
+tipo mutex, que assumem APENAS
+(A) dois valores, por exemplo, 0 e 1
+(B) três valores, por exemplo, 0, 1 e -1
+(C) quatro valores, por exemplo, 0, 1, -1 e -2
+(D) cinco valores, por exemplo, 0, 1, -1, -2 e -3
+(E) seis valores, por exemplo, 0, 1, -1, -2, -3 e -4
+
+54
+O endereço virtual é uma abstração de endereço utilizada
+nos programas e na referência a seus dados. Um meca-
+nismo de mapeamento deve ser utilizado para traduzir o
+endereço virtual para um endereço físico. A tarefa de tra-
+dução deve ser realizada por hardware para não compro-
+meter a performance.
+A unidade responsável pela tarefa de tradução é a
+(A) FPU
+(B) MMU
+(C) Cache L1
+(D) Cache L2
+                                                                                   O
+(E) Cache L3                                                                    H
+                                                                               N
+                                                                            U
+                                                                          SC
+55
+O SUSE Linux Enterprise Server 15 SP2 fornece um gran-
+de conjunto de ferramentas que podem ser usadas para                   A
+customizar vários aspectos do sistema. Em particular, há              R
+uma ferramenta de linha de comando usada para o ge-
+renciamento de pacotes que permite instalar, atualizar ou
+remover pacotes.
+Essa ferramenta é a
+(A) rsync
+(B) systemd
+(C) journalctl
+(D) chronyc
+(E) zypper
+
+
+
+
+                                                             18
+ PROVA 2 - TÉCNICO BANCÁRIO NOVO                                                       GABARITO 1
+ - TECNOLOGIA DA INFORMAÇÃO
+                                           CAIXA ECONÔMICA FEDERAL
+
+                         CONHECIMENTOS E COMPORTAMENTOS DIGITAIS
+
+56
+Uma instituição bancária está buscando melhorar a experiência do consumidor (CX) que utiliza seus serviços digitais e,
+para isso, essa instituição está implementando várias estratégias e ferramentas para otimizar a interação do cliente com
+seus produtos e serviços.
+Qual das seguintes ações é mais eficaz para melhorar a experiência do consumidor em serviços digitais dessa instituição
+bancária?
+(A) Aumentar o número de funcionalidades no aplicativo móvel, garantindo que todos os serviços possíveis estejam dispo-
+    níveis, mesmo que seja necessário despriorizar a usabilidade.
+(B) Focar em personalizar a experiência do cliente através de recomendações baseadas em seu comportamento e em seu
+    histórico de uso, utilizando análise de dados para oferecer serviços relevantes.
+(C) Implementar um sistema de autenticação multifatorial que exija múltiplos passos, garantindo a segurança máxima,
+    pois, segundo os princípios de CX, o esforço em segurança deve ser apresentado como prioridade.
+(D) Limitar os pontos de contato com o cliente a interações por meio de canais automatizados, para economizar custos
+    operacionais.
+(E) Desenvolver um design de interface que mantenha a estética tradicional e não busque inovação, oferecendo maior
+    estabilidade ao cliente.
+
+57
+Uma empresa está interessada em alinhar suas operações aos princípios do desenvolvimento sustentável, aderindo ao
+Pacto Global da ONU e aos Objetivos de Desenvolvimento Sustentável (ODS). O gestor de sustentabilidade dessa empre-
+sa está encarregado de implementar essas diretrizes, focando as áreas mais relevantes para a empresa.
+A ação que pode ser adotada para alinhar a empresa aos ODS e os respectivos ODS aos quais essa empresa se alinha
+ao adotá-la são:
+
+(A)   Aumentar o uso de embalagens descartáveis, utili-     ODS 14 (Vida na Água) e ODS 15 (Vida Terrestre)
+      zando principalmente materiais plásticos reciclados
+(B)   Expandir as operações de mineração de recursos        ODS 11 (Cidades e Comunidades Sustentáveis) e
+      naturais com práticas sustentáveis                    ODS 12 (Consumo e Produção Responsáveis)
+
+(C)   Investir em energias renováveis quando houver         ODS 7 (Energia Acessível e Limpa) e
+      incentivos fiscais                                    ODS 11 (Cidades e Comunidades Sustentáveis)
+(D)   Priorizar a contratação de mão de obra local em       ODS 9 (Indústria, Inovação e Infraestrutura) e
+      áreas desfavorecidas                                  ODS 10 (Redução das Desigualdades)
+(E)   Implementar práticas de economia circular, reci-      ODS 12 (Consumo e Produção Responsáveis) e
+      clando componentes eletrônicos e incentivando o       ODS 9 (Indústria, Inovação e Infraestrutura)
+      uso de materiais sustentáveis em seus produtos
+
+58
+Uma empresa está revisando suas práticas de definição de metas utilizando a metodologia de Objectives and Key Results
+(OKR). Durante um workshop, os gestores aprenderam sobre diferentes tipos de Resultados-Chave (Key Results) e como
+eles podem ser aplicados para medir o progresso de maneira eficaz e abrangente.
+Considerando-se os Resultados-Chave utilizados na metodologia de OKR, aqueles do tipo
+(A) baseline (referência) são metas aspiracionais que a empresa espera alcançar, indicadas como um índice ou taxa dire-
+    triz de crescimento ou decréscimo.
+(B) health (bem-estar) estabelecem uma faixa mínima aceitável de desempenho, que descreve adequadamente valores
+    aceitáveis de um Resultado-Chave.
+(C) milestone (marcos) indicam quantitativamente progressos importantes ou realizações significativas ao longo do cami-
+    nho para atingir um objetivo maior.
+(D) negative (negativo) empregam palavras como crescimento, aumento e construção, com vistas a evitar comportamen-
+    tos de fronteira.
+(E) positive (positivo) e threshold (limite) são usados de forma intercambiável, pois ambos medem o progresso em direção
+    aos objetivos sem distinção clara.
+
+
+                                                            19
+  GABARITO 1                                                                     PROVA 2 - TÉCNICO BANCÁRIO NOVO
+                                                                                     - TECNOLOGIA DA INFORMAÇÃO
+                                            CAIXA ECONÔMICA FEDERAL
+
+59
+Um dos desafios enfrentados pelas organizações no sé-
+culo XXI é a crescente complexidade dos problemas que
+lhes são apresentados. Uma opção para que as organi-
+zações possam ser eficientes e eficazes é a utilização do
+pensamento computacional, por suas características pe-
+culiares.
+O pensamento computacional caracteriza-se pela(o)
+(A) pensamento recursivo, pelo pensamento orientado
+    à mitigação de problemas e pelo uso do raciocínio
+    heurístico na busca de uma solução.
+(B) conceitualização, ou seja, por adotar as especifica-
+    ções utilizadas na codificação de um programa de
+    computador, com base em apenas um nível de abs-
+    tração, para a resolução do problema apresentado.
+(C) habilidade para seguir, de forma mecanizada, as es-
+    pecificações explicitadas nas rotas e nos protocolos
+    de solução para o problema apresentado.
+(D) isolamento das questões referentes ao problema
+    apresentado e tratamento puramente matemático
+    dessas questões.
+(E) promoção, no ser humano, de um modo de pensa-
+    mento similar ao de computadores, pela utilização da
+    forma binária de tratamento de dados na resolução do
+    problema apresentado.
+
+60                                                                                 O
+                                                                                H
+Uma empresa de telecomunicações estava enfrentando
+                                                                               N
+dificuldades com a satisfação dos clientes devido a falhas                  U
+                                                                          SC
+frequentes no atendimento ao cliente e na gestão dos ser-
+viços prestados. Para resolver esses problemas, a empre-
+                                                                       A
+sa decidiu adotar a abordagem de Design de Serviço, e a
+equipe de gestão, após entender os princípios fundamen-
+                                                                      R
+tais dessa abordagem, deverá implementar mudanças efi-
+cazes que melhorem a experiência dos clientes.
+Uma possível solução para os problemas apresentados,
+utilizando a abordagem de Design de Serviço, seria
+(A) conceber o projeto do serviço como uma sequência
+     de ações independentes, centrada nos aspectos téc-
+     nicos.
+(B) aplicar essa abordagem de forma conservadora e
+     convencional, promovendo a iteração do protótipo de
+     um serviço rumo à sua implementação.
+(C) envolver exclusivamente os stakeholders e os técni-
+     cos diretamente interessados no desenho do projeto
+     do serviço, a fim de preservar a essência do serviço.
+(D) equilibrar, de modo sustentável, as necessidades de
+     todos os stakeholders ao longo do serviço e a intera-
+     ção com todas as facetas do negócio.
+(E) isolar as necessidades do usuário, a prototipação de
+     ideias e a evidenciação de valores intangíveis da rea-
+     lidade física ou digital para o sucesso da empreitada.
+
+
+
+
+                                                              20
+ PROVA 2 - TÉCNICO BANCÁRIO NOVO                                                       GABARITO 1
+ - TECNOLOGIA DA INFORMAÇÃO
+             O
+          H
+         N
+      U
+    SC
+ A
+R
+

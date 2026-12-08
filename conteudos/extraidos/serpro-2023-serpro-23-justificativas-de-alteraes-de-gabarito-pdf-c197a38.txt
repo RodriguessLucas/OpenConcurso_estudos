@@ -1,0 +1,34 @@
+SERVIÇO FEDERAL DE PROCESSAMENTO DE DADOS – SERPRO
+CONCURSO PÚBLICO PARA O PREENCHIMENTO DE VAGAS E A FORMAÇÃO DE
+CADASTRO DE RESERVA PARA O CARGO DE ANALISTA – ESPECIALIZAÇÃO:
+TECNOLOGIA
+Justificativas de alteração do gabarito de itens
+(com base no caderno de prova modelo disponível no site do Cebraspe)
+CARGO: ANALISTA – ESPECIALIZAÇÃO: TECNOLOGIA
+CONHECIMENTOS BÁSICOS
+ITEM GABARITO PRELIMINAR GABARITO DEFINITIVO SITUAÇÃO
+12 C - Deferido com anulação
+A redação do item extrapola o que consta no texto.
+26 C - Deferido com anulação
+O uso do termo “innate impossibility” prejudicou o julgamento objetivo do item.
+CONHECIMENTOS ESPECÍFICOS
+ITEM GABARITO PRELIMINAR GABARITO DEFINITIVO SITUAÇÃO
+60 C - Deferido com anulação
+O trecho “o acesso está disponível para qualquer um” prejudicou o julgamento objetivo do item.
+66 C - Deferido com anulação
+A ausência de informações relevantes na redação do item prejudicou seu julgamento objetivo.
+67 E - Deferido com anulação
+O item possibilita mais de uma interpretação, fato que prejudicou seu julgamento objetivo.
+72 C - Deferido com anulação
+A quebra indevida de linha no código fornecido pode causar erro de sintaxe, fato que prejudicou o julgamento
+objetivo do item.
+89 E - Deferido com anulação
+A ausência de informações relevantes na redação do item prejudicou seu julgamento objetivo.
+91 E - Deferido com anulação
+O item possibilita mais de uma interpretação, fato que prejudicou seu julgamento objetivo.
+93 E - Deferido com anulação
+O item possibilita mais de uma interpretação, fato que prejudicou seu julgamento objetivo.
+106 C - Deferido com anulação
+O uso do termo “factories” em vez de “factors” prejudicou o julgamento objetivo do item.
+107 E - Deferido com anulação
+O uso do termo “factories” em vez de “factors” prejudicou o julgamento objetivo do item.

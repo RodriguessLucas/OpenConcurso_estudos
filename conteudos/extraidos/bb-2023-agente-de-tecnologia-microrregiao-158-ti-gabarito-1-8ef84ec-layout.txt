@@ -1,0 +1,1679 @@
+                     BANCO DO BRASIL
+                                                                                                                                              SELEÇÃO EXTERNA 2022 / 001
+                                                                                                  GABARITO 1                                   EDITAL No 01 - 2022/001 BB,
+                                                                                                                                              DE 22 DE DEZEMBRO DE 2022
+
+
+                    AGENTE DE TECNOLOGIA - Microrregião 158 - TI
+                                      LEIA ATENTAMENTE AS INSTRUÇÕES ABAIXO.
+01 - ATENÇÃO: o candidato deve escrever seu nome, pondo uma letra em cada quadrícula, no espaço abaixo (não abreviar o primeiro e o último nomes).
+
+
+02 - O candidato recebeu do fiscal o seguinte material:
+   a) este caderno, com o tema da Redação e 70 questões objetivas, sem repetição ou falha, assim distribuídas:
+                                                                    CONHECIMENTOS BÁSICOS
+          Língua Portuguesa                           Língua Inglesa                          Matemática                    Atualidades do Mercado Financeiro
+      Questões           Pontuação             Questões            Pontuação          Questões            Pontuação            Questões            Pontuação
+       1 a 10          1,5 ponto cada           11 a 15          1,0 ponto cada        16 a 20          1,5 ponto cada          21 a 25          1,0 ponto cada
+           Total: 15,0 pontos                        Total: 5,0 pontos                      Total: 7,5 pontos                        Total: 5,0 pontos
+                                                                         Total: 32,5 pontos
+                                                             CONHECIMENTOS ESPECÍFICOS
+             Probabilidade e Estatística                        Conhecimentos Bancários                            Tecnologia da Informação
+          Questões                  Pontuação                Questões                   Pontuação              Questões                  Pontuação
+           26 a 30                1,5 ponto cada              31 a 35                 1,5 ponto cada            36 a 70                1,5 ponto cada
+                   Total: 7,5 pontos                                   Total: 7,5 pontos                                Total: 52,5 pontos
+                                                                     Total: 67,5 pontos
+   b) um CARTÃO-RESPOSTA destinado à marcação das respostas das questões objetivas formuladas nas provas cujo verso é a página para desenvolvimen-
+      to da Redação, que vale até 100,0 pontos, o qual é denominado CARTÃO-RESPOSTA/PÁGINA DE REDAÇÃO.
+03 - O candidato deve verificar se este material está em ordem e se o seu nome e número de inscrição conferem com os que aparecem no CARTÃO-RESPOSTA/
+       PÁGINA DE REDAÇÃO. Caso tal não ocorra, o fato deve ser IMEDIATAMENTE notificado ao fiscal.
+04 - Após a conferência, o candidato deverá assinar, no espaço próprio do CARTÃO-RESPOSTA/PÁGINA DE REDAÇÃO, com caneta esferográfica de
+       tinta preta, fabricada em material transparente.
+05 - Assim que receber o seu CADERNO DE QUESTÕES, o candidato deve:
+      a) transcrever, no espaço apropriado do seu CARTÃO-RESPOSTA, com sua caligrafia usual, considerando as letras maiúsculas e
+      minúsculas, a seguinte frase:
+                                                                              Verdes matas.
+        b) preencher, no espaço apropriado do seu CARTÃO-RESPOSTA, o campo de marcação referente ao seguinte gabarito:
+                                                                                Gabarito 1
+06 - No CARTÃO-RESPOSTA/PÁGINA DE REDAÇÃO, a marcação das letras correspondentes às respostas certas deve ser feita cobrindo a letra e
+     preenchendo todo o espaço compreendido pelos círculos, com caneta esferográfica de tinta preta, fabricada em material transparente, de forma
+     contínua e densa. A leitura ótica do CARTÃO-RESPOSTA/PÁGINA DE REDAÇÃO é sensível a marcas escuras, portanto, os campos de marcação
+     devem ser preenchidos completamente, sem deixar claros.
+        Exemplo:
+07 - O candidato deve ter muito cuidado com o CARTÃO-RESPOSTA/PÁGINA DE REDAÇÃO, para não o DOBRAR, AMASSAR ou MANCHAR. O CARTÃO-
+      RESPOSTA/PÁGINA DE REDAÇÃO SOMENTE poderá ser substituído se, no ato da entrega ao candidato, já estiver danificado.
+08 - Imediatamente após a autorização para o início das provas, o candidato deve conferir se este CADERNO DE QUESTÕES está em ordem e com todas as
+      páginas. Caso não esteja nessas condições, o fato deve ser IMEDIATAMENTE notificado ao fiscal.
+09 - Para cada uma das questões objetivas, são apresentadas 5 alternativas classificadas com as letras (A), (B), (C), (D) e (E); só uma responde adequada-
+      mente ao quesito proposto. O candidato só deve assinalar UMA RESPOSTA: a marcação em mais de uma alternativa anula a questão, MESMO QUE
+      UMA DAS RESPOSTAS ESTEJA CORRETA.
+10 - As questões objetivas são identificadas pelo número que se situa acima de seu enunciado.
+11 - SERÁ ELIMINADO da presente Seleção Externa o candidato que:
+    a) for surpreendido, durante as provas, em qualquer tipo de comunicação com outro candidato;
+    b) se utilizar, durante a realização das provas, de aparelhos sonoros, fonográficos, de comunicação ou de registro, eletrônicos ou não, tais como agendas, relógios
+    de qualquer natureza, notebook, transmissor de dados e mensagens, máquina fotográfica, telefones celulares, pagers, microcomputadores portáteis e/ou similares;
+    c) se ausentar da sala em que se realizam as provas levando consigo o CADERNO DE QUESTÕES e/ou o CARTÃO-RESPOSTA/PÁGINA DE REDAÇÃO;
+    d) se recusar a entregar o CADERNO DE QUESTÕES e/ou o CARTÃO-RESPOSTA/PÁGINA DE REDAÇÃO, quando terminar o tempo estabelecido;
+    e) não assinar a LISTA DE PRESENÇA e/ou o CARTÃO-RESPOSTA/PÁGINA DE REDAÇÃO;
+    f) deixar de transcrever corretamente, nos espaços próprios do CARTÃO-RESPOSTA/PÁGINA DE REDAÇÃO, o número do gabarito e a frase constantes
+    na capa de seu CADERNO DE QUESTÕES.
+    Obs: Iniciadas as provas, o candidato só poderá retirar-se da sala após decorridas 2 (duas) horas do efetivo início das mesmas e não poderá levar o
+    CADERNO DE QUESTÕES, a qualquer momento.
+12 - O candidato deve reservar os 30 (trinta) minutos finais para marcar seu CARTÃO-RESPOSTA/PÁGINA DE REDAÇÃO. Os rascunhos e as marcações
+      assinaladas no CADERNO DE QUESTÕES NÃO SERÃO LEVADOS EM CONTA.
+13 - O candidato deve, ao terminar as provas, entregar ao fiscal este CADERNO DE QUESTÕES, o CARTÃO-RESPOSTA/PÁGINA DE REDAÇÃO e ASSINAR
+      A LISTA DE PRESENÇA.
+14 - O TEMPO DISPONÍVEL PARA ESTAS PROVAS DE QUESTÕES OBJETIVAS E DE REDAÇÃO É DE 5 (CINCO) HORAS, incluído o tempo para a mar-
+      cação do seu CARTÃO-RESPOSTA/PÁGINA DE REDAÇÃO, findo o qual o candidato deverá, obrigatoriamente, entregar o CADERNO DE QUESTÕES
+      e o CARTÃO-RESPOSTA/PÁGINA DE REDAÇÃO.
+15 - As questões e os gabaritos das Provas Objetivas serão divulgados no primeiro dia útil após a realização das mesmas, no endereço eletrônico da
+      FUNDAÇÃO CESGRANRIO (http://www.cesgranrio.org.br).
+                                                  BANCO DO BRASIL
+
+
+
+                                                       REDAÇÃO
+
+         Utilize o texto a seguir como motivador para a produção de sua redação. Não o copie.
+
+                   Qualidade no atendimento ao cliente como fator de crescimento empresarial
+
+
+             A qualidade no atendimento ao cliente é fator de crescimento empresarial, pois o mundo dos negócios
+    está em constante progresso. Para sobreviver nesse mercado competitivo, é necessário que a empresa apresen-
+    te diferenciais, buscando oferecer benefícios que possam atrair, reter, satisfazer e fidelizar seus clientes. Para
+    alcançar tais objetivos, é preciso sempre entender o consumidor, de modo que ele venha a sentir confiança nos
+    produtos e nos serviços oferecidos.
+           Assim, é essencial que as organizações tenham um bom relacionamento com seus clientes, que consi-
+    gam identificar quais são as suas necessidades, evitando, dessa forma, a insatisfação, para manter uma relação
+    duradoura.
+                      LACERDA, Idelma. Qualidade no atendimento ao cliente como fator de crescimento empresarial. Disponível em:
+                      https://monografias.brasilescola.uol.com.br. Acesso em: 16 out. 2022. Adaptado.
+
+
+           No texto, recomenda-se que as empresas sejam cuidadosas na relação com seus clientes. Considerando
+    os aspectos apresentados, elabore um texto dissertativo-argumentativo, em que você discuta o seguinte tema:
+
+
+                 A importância de um bom atendimento aos clientes nas instituições financeiras.
+
+
+
+
+No desenvolvimento do tema, o candidato deverá
+a) demonstrar domínio da escrita-padrão;
+b) manter a abordagem nos limites da proposta;
+c) redigir o texto no modo dissertativo-argumentativo (não serão aceitos textos narrativos nem poemas);
+d) demonstrar capacidade de selecionar, organizar e relacionar argumentos, fatos e opiniões para defender seu ponto
+   de vista.
+
+Apresentação da Redação
+a) O texto deverá ter de 25 a 30 linhas, mantendo-se no limite do espaço para a Redação.
+b) O texto definitivo deverá ser transcrito para a Folha de Redação (o texto da folha de Rascunho não será considerado),
+   em letra legível, com caneta esferográfica, fabricada em material transparente, e com tinta preta.
+c) A Redação não deve ser identificada, por meio de assinatura ou por qualquer outro sinal.
+
+
+
+
+                                                               2
+AGENTE DE TECNOLOGIA - Microrregião 158 -TI                                                                         GABARITO 1
+                                     BANCO DO BRASIL
+
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+
+                                                          O
+________________________________________________________________________________________________
+
+                                                       H
+                                                    N
+________________________________________________________________________________________________
+
+
+                                                   U
+________________________________________________________________________________________________
+
+
+
+                                          S C
+________________________________________________________________________________________________
+
+
+                                       A
+________________________________________________________________________________________________
+
+                                   R
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+________________________________________________________________________________________________
+
+
+                                               3
+ GABARITO 1                                              AGENTE DE TECNOLOGIA - Microrregião 158 -TI
+                                                         BANCO DO BRASIL
+
+            CONHECIMENTOS BÁSICOS                                           1
+                                                                            O trecho do texto que resume o objetivo do “empreende-
+                LÍNGUA PORTUGUESA                                           dorismo social” é
+                                                                            (A) “A meta é transformar uma realidade, promover o
+              Empreendedorismo social:                                          bem-estar da sociedade e agregar valor com cunho
+       um caminho para quem quer mudar o mundo                                  social”. (parágrafo 1)
+                                                                            (B) “os empreendimentos sociais analisam seu desempe-
+1           Ainda que não exista uma concepção única so-                        nho a partir do impacto social gerado por sua atua-
+       bre o empreendedorismo social, de forma geral, o                         ção”. (parágrafo 2)
+       conceito está relacionado ao ato de empreender ou                    (C) “ser inovadora; realizável; autossustentável; contar
+       inovar com o objetivo de alavancar causas sociais e                      com a participação de diversos segmentos da socie-
+       ambientais. A meta é transformar uma realidade, pro-                     dade”. (parágrafo 4)
+       mover o bem-estar da sociedade e agregar valor com
+                                                                            (D) “Quem tem interesse de atuar nessa área precisa tra-
+       cunho social.
+                                                                                balhar em grupo e formar parcerias”. (parágrafo 5)
+2           Um empreendedor social produz bens e servi-
+                                                                            (E) “o profissional precisa ter flexibilidade e vontade de
+       ços que irão impactar positivamente a comunidade
+                                                                                explorar, pois é possível que ele acabe exercendo um
+       em que ele está inserido e solucionar algum proble-
+       ma ou necessidade daquele grupo. Apesar de poder                         papel que não seja necessariamente na sua área de
+       ter retorno financeiro, os empreendimentos sociais                       formação”. (parágrafo 6)
+       analisam seu desempenho a partir do impacto social
+       gerado por sua atuação.                                              2
+3           Vale ressaltar que, apesar de apresentarem mui-                 O texto explica que o empreendedorismo social se dife-
+       tas similaridades, empreendedorismo social e negó-                   rencia do conceito de negócio social porque o primeiro
+       cio social não são sinônimos. O empreendedorismo                     procura
+       social cria valor por meio da inovação, que gera uma                 (A) criar profissionais especializados na sua área de atu-
+       transformação social. O foco não é o retorno financei-                   ação.
+       ro, mas a resolução de problemas sociais e o impacto                 (B) excluir do processo a parcela mais carente da popu-
+       positivo. Enquanto isso, os negócios sociais seguem                      lação.
+       a lógica tradicional do mercado, porém com a ambi-                   (C) seguir a lógica tradicional do mercado de ações.
+       ção de gerar valor social.
+                                                                            (D) ter como objetivo produzir retorno financeiro.
+4           Cinco características também são essenciais
+                                                                            (E) transformar a sociedade por meio da inovação.
+       para a iniciativa: ser inovadora; realizável; autos-
+       sustentável; contar com a participação de diversos
+       segmentos da sociedade, incluindo as pessoas im-
+                                                                            3
+       pactadas; e promover impacto social com resultados                   No trecho “está relacionado ao ato de empreender ou ino-
+       mensuráveis.                                                         var com o objetivo de alavancar causas sociais e ambien-
+5           Quem tem interesse de atuar nessa área preci-                   tais” (parágrafo 1), a palavra destacada pode ser substitu-
+       sa trabalhar em grupo e formar parcerias, saber lidar                ída, sem prejuízo do sentido do texto, por
+       bem com as pessoas e buscar formas de trazer resul-                  (A) comprovar
+       tados de impacto social.                                             (B) defender
+6           Além disso, o profissional precisa ter flexibilidade            (C) impulsionar
+       e vontade de explorar, pois é possível que ele acabe                 (D) modificar
+       exercendo um papel que não seja necessariamen-                       (E) subsidiar
+       te na sua área de formação, ou que sua atuação se
+       transforme rapidamente, por conta do dinamismo e                     4
+       das necessidades do negócio.                                         No trecho “Ainda que não exista uma concepção única
+         MENDES, T. Empreendedorismo social: um caminho para                sobre o empreendedorismo social” (parágrafo 1), a ex-
+         quem quer mudar o mundo. Na prática, 7 jul. 2022. Disponível
+         em: https://www.napratica.org.br/empreendedorismo-social/.         pressão destacada pode ser substituída, sem prejuízo do
+         Acesso em: 2 set. 2022. Adaptado.                                  sentido do texto, por
+                                                                            (A) À medida que
+                                                                            (B) Contanto que
+                                                                            (C) De modo que
+                                                                            (D) Mesmo que
+                                                                            (E) Por causa de
+
+
+                                                                        4
+    AGENTE DE TECNOLOGIA - Microrregião 158 -TI                                                                         GABARITO 1
+                                                BANCO DO BRASIL
+
+5                                                                9
+No trecho “Ainda que não exista uma concepção única”             O emprego da vírgula atende às exigências da norma-
+(parágrafo 1), a palavra destacada pode ser substituída,         -padrão da língua portuguesa em:
+sem prejuízo do sentido do texto, por                            (A) A execução de novas tarefas em um supermercado,
+(A) compreensão                                                      envolve a disposição dos funcionários de aceitarem
+(B) conciliação                                                      as mudanças propostas pelo RH.
+(C) convivência                                                  (B) Ao consultar os fornecedores de produtos para suas
+(D) capacidade                                                       lojas, os responsáveis por esse departamento devem
+(E) semelhança                                                       ser cuidadosos.
+                                                                 (C) A escolha do funcionário para proferir uma palestra
+6                                                                    em nome da empresa, compete à administração da
+A palavra destacada atende às exigências de concor-                  instituição.
+dância de acordo com a norma-padrão da língua portu-             (D) O profissional interessado em mudanças na sua área
+guesa em:                                                            de atuação deve estudar, com antecedência as suas
+                                                                     possibilidades de crescimento.
+(A) A administração de empresas de tecnologia e o                (E) Para desenvolver projetos cabe ao gerente da orga-
+    marketing profissional estão envolvidos na promoção              nização, a iniciativa de implementar novas técnicas à
+    de novos negócios na área econômica.                             disposição dos empreendedores.
+(B) A assistência social às pessoas carentes e os cui-
+    dados com o aparecimento de novas doenças são                10
+    necessárias para manter a saúde da população.                O pronome oblíquo destacado foi colocado na posição
+(C) A iniciativa de implementar mudanças nas empresas e          correta, segundo as exigências da norma-padrão da lín-
+    o sucesso ao alcançar êxito são comemoradas pelos            gua portuguesa, em:
+    funcionários.
+                                                                 (A) A área da saúde não encontra-se atendida em regiões
+(D) O financiamento de projetos e a assistência aos ne-
+                                                                     afastadas dos grandes centros urbanos nem em co-
+    cessitados, desejadas pelos empreendedores sociais,
+                                                                     munidades que vivem nas periferias das cidades.
+    precisam da atenção redobrada dos responsáveis.
+                                                                 (B) A preocupação com o meio ambiente tem sido um dos
+(E) A vacinação de toda a população e a intensificação
+                                                                     segmentos mais relevantes do empreendedorismo
+    dos estudos sobre a pandemia devem ser implemen-
+                                                                     social, porque destina-se a transformar positivamente
+    tados pelas autoridades.                                         a sociedade.
+                                                                 (C) Governantes que têm como missão viabilizar o aces-
+7                                                                    so universal à educação pública de qualidade sempre
+No trecho “os empreendimentos sociais analisam seu de-               preocupam-se com ações de inovação e empreende-
+sempenho” (parágrafo 2), a palavra destacada se refere a             dorismo.
+(A) problema                                                     (D) Para uma iniciativa de empreendedorismo destina-
+(B) comunidade                                                       da à formação de educadores tornar-se produtiva, é
+(C) daquele grupo                                                    preciso identificar as necessidades do público-alvo de
+(D) retorno financeiro                                               cada comunidade.
+(E) empreendimentos sociais                                      (E) Quando os profissionais que atuam na área de empre-
+                                                                     endedorismo social sentem-se desanimados, é preci-
+8                                                                    so que eles avaliem todo o progresso que ajudaram a
+De acordo com a norma-padrão da língua portuguesa, o                 desenvolver.
+uso do acento grave indicativo da crase é obrigatório na
+palavra destacada em:
+(A) A descrição detalhada de um empreendimento a ser
+    realizado é uma necessidade para a aprovação de
+    sua realização.
+(B) A divulgação do concurso levou muitas pessoas a se                                               O
+                                                                                                  H
+    candidatarem a vaga mais concorrida na empresa.                                              N
+                                                                                              U
+(C) A tentativa de obter a isenção fiscal é buscada a todo                                  SC
+    custo pelos responsáveis da instituição.                                             A
+                                                                                        R
+(D) O sucesso de uma empresa deve ser atribuído a ges-
+    tores competentes.
+(E) O uso de recursos digitais levou os jovens estudiosos
+    a uma nova forma de aprendizagem em diferentes
+    áreas.
+
+
+                                                             5
+    GABARITO 1                                                           AGENTE DE TECNOLOGIA - Microrregião 158 -TI
+                                                  BANCO DO BRASIL
+
+                 LÍNGUA INGLESA                                       8        The “gold standard” let governments create a
+                                                                          fixed price for this precious metal that was tied directly
+               From Bartering to Bitcoin                                  to the value of their currency. In the United States, the
+                                                                          idea took root in the late 17th century, and it spread to
+                                               By Rich Beattie            Europe in the 19th century. But confidence in the gold
+1        What we call “money” has always been a moving                    standard crumbled during World War I, and it soon
+    target. It changes appearance and value. Here are                     became apparent that in order to thrive, currencies
+    five key developments in the history of money that                    needed the freedom to fluctuate dynamically against
+    have impacted how we earn, save and spend today.                      each other. The gold standard was dropped in the
+2        Cash Cows - Before humans had money, they                        United States in 1933, and a global economy started
+    had stuff. In ancient times, when you had stuff other                 to take shape.
+    people wanted, you bartered it for stuff you wanted.              9        The E-Buck Stops Here? - Cows, cowries,
+    Around 9000 BC, the most popular commodities                          coins, paper, gold: Money has always had a physical
+    included things like cattle, sheep and camels. This                   presence. But today, it is quickly evolving into
+    was fine when people bartered close to home, but                      numbers that float through the ether. This modern
+    bulky creatures are cumbersome and difficult to                       era of money began in 1946 with the first bank-issued
+    transport. As people started to venture farther afield                charge card. Credit cards followed some 12 years
+    to trade, a more portable option became essential.                    later, still related to dollars. However, technology, with
+3        In 1200 BC people started using cowries—the                      cryptocurrencies like Bitcoin, is changing the world’s
+    shells of marine mollusks taken from oceans. They                     definition of “money.”
+    were recognized as precious, and their use spread                10        Now, social media companies and entire
+    across Asia, Africa, Oceania and Europe. Having                       countries are considering digital currencies of their
+    been in use for centuries — even into the 20th century                own. Meanwhile, artificial intelligence is growing ever-
+    in some places—cowries win the prize as the world’s                   smarter, and perhaps one day soon your budget and
+    longest-running currency.                                             expenses will be managing themselves. The debate
+4        Three Coins in the Fountain - The issue with                     rages about exactly where we are headed, but with
+    bartering became assigning value: Just how much                       history as our guide, the one thing we can absolutely
+    was a cowrie or a cow worth? So, agreeing on the                      count on is the inevitability of change.
+    value of money became essential. It was the Lydians,                    Available at: https://www.synchronybank.com/blog/brief-history-
+                                                                            -of-money/. Retrieved on: Sept 10, 2022. Adapted.
+    around 600 BC, who get credit for a critical step in this
+    process: fashioning the first known coins, which were            11
+    made of a gold and silver alloy.                                 The main purpose of the text is to
+5        The metal used to make a coin—along with its                (A) present a brief history of money.
+    weight—was important, as it denoted the money’s                  (B) relate the history of money with wars.
+    value. Moreover, as coins gained popularity, so did the          (C) regret society’s attitude regarding money.
+    idea of adorning them with locally inspired designs.             (D) deny the importance of money to humankind.
+    Coins were money, but they now doubled as a historic             (E) describe the relevance of money in the world.
+    record. Eventually, they took on even more uses:
+    People flipped them to make decisions and tossed                 12
+    them into wells while making wishes. They may be                 In the fragment in the fourth paragraph of the text, “It was
+    used less in 2020, but coins have been an integral               the Lydians, around 600 BC, who get credit for a critical
+    part of our culture for centuries.                               step in this process: fashioning the first known coins,
+6        The Paper Chase - Coins were obviously lighter              which were made of a gold and silver alloy” the words in
+    and easier to transport than cows, but carrying bags             bold refer respectively to:
+    of heavy metal still wasn’t very practical. China’s Tang
+                                                                     (A) BC – coins
+    Dynasty, in the seventh century, came up with a smart            (B) 600 BC – first
+    solution, namely, paper money. It was super-light and            (C) 600 BC – coins
+    could feature even richer designs than coins, and it             (D) Lydians – coins
+    promised a certain amount of purchasing power.                   (E) Lydians – known
+7        Gold Rush - One of the problems, though, was
+    that counterfeiters had great success with paper bills.
+    The bigger problem came when governments faced
+    economic crises; it was far too easy to print more                                                       O
+                                                                                                           H
+    paper money, which led to skyrocketing inflation.                                                    N
+                                                                                                       U
+    Paper needed a backup—something universally                                                    SC
+    valued yet not easily replicated. Something like gold.                                       A
+                                                                                               R
+
+                                                                 6
+AGENTE DE TECNOLOGIA - Microrregião 158 -TI                                                                              GABARITO 1
+                                                 BANCO DO BRASIL
+
+13
+In the sixth paragraph of the text, the author mentions that
+paper money first circulated in
+(A) Italy
+(B) China
+(C) England
+(D) Australia
+(E) Germany
+
+14
+In the fragment in the seventh paragraph of the text “One
+of the problems, though, was that counterfeiters had great
+success with paper bills”, the word in bold is associated
+with the idea of
+(A) time
+(B) addition
+(C) condition
+(D) emphasis
+(E) opposition
+
+15
+In the tenth paragraph, the author of the text predicts that
+there are chances artificial intelligence will be able to
+(A) manage bank accounts.
+(B) prevent money changes.
+                                                                                               O
+(C) eliminate exchange rates.
+                                                                                            H
+(D) control financial resources.
+                                                                                         N
+(E) avoid inflation and corruption.
+                                                                                     U
+                                                                                SC
+                                                                             A
+                    MATEMÁTICA                                            R
+16
+Um grande banco formará uma comissão que será co-
+mandada por três de suas funcionárias, Alice, Beatriz e
+Carla. Nessa comissão, uma delas será a presidente, ou-
+tra será a gerente, e outra, a coordenadora. A distribuição
+desses cargos deverá, necessariamente, considerar as
+quatro seguintes restrições:
+I)   Se Carla for a gerente, então Beatriz terá de ser a
+     presidente;
+II) Se Alice for a presidente, então Carla terá de ser a
+     gerente;
+III) Se Beatriz não for a coordenadora, então Alice terá de
+     ser a gerente;
+IV) Se Carla for a coordenadora, então Beatriz terá de ser
+     a gerente.
+
+Nessas circunstâncias, os respectivos cargos de Alice,
+Beatriz e Carla serão
+(A) gerente, coordenadora e presidente
+(B) gerente, presidente e coordenadora
+(C) coordenadora, presidente e gerente
+(D) presidente, gerente e coordenadora
+(E) presidente, coordenadora e gerente
+
+                                                               7
+     GABARITO 1                                                    AGENTE DE TECNOLOGIA - Microrregião 158 -TI
+                                                 BANCO DO BRASIL
+
+17                                                                20
+Uma fábrica vende mensalmente 200 malas a R$ 300,00               Agora, são H horas e M minutos. Considerando-se ape-
+cada. O departamento de vendas trabalha com a hipóte-             nas as 24 horas do dia de hoje, 3/7 do tempo que já se
+se de que cada aumento de R$ 10,00 no preço de cada               passou correspondem exatamente ao tempo que falta
+mala implica a venda mensal de 20 malas a menos. Por              para a meia-noite.
+exemplo, em um mês em que cada mala foi vendida por               Dessa forma, H + M é igual a
+R$ 320,00, foram vendidas 160 malas. Suponha que a
+                                                                  (A) 19
+hipótese esteja correta e que, em um determinado mês,
+                                                                  (B) 24
+cada mala foi vendida por (300 + 10x) reais, sendo x o nú-
+                                                                  (C) 37
+mero inteiro de aumentos de R$ 10,00, tal que 0 < x < 10.
+                                                                  (D) 64
+Nesse mês, com a venda dessas malas, o valor y, em                (E) 96
+reais, arrecadado, em função de x, é dado por
+(A) y = - 200x2 - 5800x + 63600
+(B) y = - 200x2 - 4000x + 63600
+(C) y = - 200x2 - 5800x + 60000
+(D) y = - 200x2 - 4800x + 60800
+(E) y = - 200x2 - 4000x + 60000
+
+18
+No primeiro dia de agosto, foram registradas 180 reclama-
+ções em um órgão de defesa do consumidor. No segundo
+dia, foram registradas 184 reclamações.
+Supondo-se que há reclamações todos os dias e que                                                      O
+cada dia tenha 4 reclamações a mais do que o dia ante-
+                                                                                                    H
+rior, durante todos os 31 dias do mês de agosto, o total de
+                                                                                                N
+reclamações registradas será igual a
+                                                                                             U
+                                                                                       SC
+(A) 7.108
+
+                                                                                    A
+(B) 7.440
+
+                                                                                 R
+(C) 7.860
+(D) 8.184
+(E) 8.880
+
+19
+Em um pacote, há algumas cédulas de R$ 10,00,
+algumas de R$ 20,00, algumas de R$ 50,00 e nada mais.
+Ao todo, são 68 cédulas, que totalizam R$ 1.380,00.
+Sabe-se que, contando só as cédulas de R$ 50,00,
+obtém-se R$ 550,00, e contando só as cédulas de
+R$ 20,00, obtém-se R$ 520,00.
+Nesse pacote, o número de cédulas de R$ 10,00 é igual a
+(A) 26
+(B) 31
+(C) 37
+(D) 39
+(E) 42
+
+
+
+
+                                   O
+                                H
+                               N
+                            U
+                          SC
+                       A
+                      R
+
+
+                                                              8
+ AGENTE DE TECNOLOGIA - Microrregião 158 -TI                                                              GABARITO 1
+                                               BANCO DO BRASIL
+
+              ATUALIDADES                                       25
+         DO MERCADO FINANCEIRO                                  No sistema financeiro contemporâneo, o uso de tecnolo-
+                                                                gias blockchain é considerado revolucionário, porque
+21                                                              (A) possibilita o armazenamento e compartilhamento de
+A principal característica dos bancos exclusivamente di-            dados de forma distribuída, criptografada e sem a in-
+gitais é a                                                          termediação de terceiros.
+                                                                (B) envolve múltiplos intermediários financeiros, mas
+(A) oferta de produtos e serviços por meio digital.
+                                                                    mantém a centralização das informações em apenas
+(B) oferta de serviços por meio de agências bancárias.              um deles.
+(C) oferta de todos os serviços operados pelos bancos           (C) permite a quebra do sigilo inerente às transações fi-
+    múltiplos.                                                      nanceiras.
+(D) ausência de operações com moeda estrangeira.                (D) elimina as práticas ilegais em curso nas transações fi-
+(E) cobrança de taxas similares às cobradas pelos ban-              nanceiras, por meio do uso de linguagem criptografada.
+    cos tradicionais.                                           (E) privilegia a linguagem analógica, em detrimento da di-
+                                                                    gital.
+22
+No Sistema Financeiro Nacional, identificam-se os ban-
+cos-sombra (shadow banks) como bancos que
+(A) possuem diversos tipos de carteiras em suas opera-
+    ções ativas.
+(B) se especializam em transações financeiras como ban-
+    cos estrangeiros.
+(C) se concentram em transações financeiras no mercado
+    local.
+(D) realizam operações financeiras à margem do sistema
+    de regulação e supervisão do Banco Central do Brasil.
+(E) se originam a partir de indivíduos que se associam
+    para prestar serviços financeiros a seus associados.
+                                                                                                        O
+23
+                                                                                                     H
+Ao longo das crises financeiras agudas, em que se obser-
+                                                                                                 N
+vam elevada incerteza e temor em relação à solvência de
+                                                                                             U
+                                                                                       SC
+empresas e bancos, a extrema preferência por liquidez
+tende a fazer com que os agentes econômicos aumentem
+as práticas de entesouramento.
+                                                                                    A
+Nesse contexto, a moeda assume, precipuamente, a fun-
+ção de
+                                                                                R
+(A) meio de financiamento dos investimentos
+(B) meio de troca
+(C) unidade de conta
+(D) escambo
+(E) reserva de valor
+
+24
+A economia digital propiciou a criação de um modelo de
+negócios em que uma empresa gerencia uma plataforma
+digital por meio da qual diversas empresas, concorren-
+tes ou não, ofertam e vendem produtos e serviços on-line
+num ambiente que se assemelha a um shopping virtual.
+A plataforma digital descrita acima é denominada
+(A) startup
+(B) marketplace
+(C) fintech
+(D) mobile banking
+(E) internet banking
+
+                                                            9
+ GABARITO 1                                                             AGENTE DE TECNOLOGIA - Microrregião 158 -TI
+                                              BANCO DO BRASIL
+
+                                      CONHECIMENTOS ESPECÍFICOS
+
+                                      PROBABILIDADE E ESTATÍSTICA
+
+26
+A distribuição das alturas dos atletas de vôlei de uma determinada seleção é normal. Sabe-se que 5% dos atletas têm
+altura superior a 200 cm, e 2,5% têm altura inferior a 192,8 cm.
+O desvio padrão, em centímetros, dessa distribuição é de, aproximadamente,
+(A) 2                                                             Dado
+(B) 4                                                             Considere que:
+(C) 8
+                                                                  • a variável aleatória Z tem distribuição normal padrão (Z ~ N(0;1));
+(D) 16
+                                                                  • Prob (Z > 1,64) = 5%; e
+(E) 64
+                                                                  • Prob (Z > 1,96) = 2,5% .
+
+
+
+
+27                                                              29
+Uma população é formada por quatro números, quais               Considere que, em uma agência bancária, o tempo médio
+sejam, 2, 5, 10, 15, de modo que a média vale 8, e a            que um cliente aguardou para começar a ser atendido,
+variância, 24,5.                                                na primeira semana de um determinado mês de 2022, foi
+Considerando-se todas as possíveis amostras aleatórias          de 8min 30s e, na semana seguinte, esse tempo médio
+simples, com reposição, de tamanho 2 dessa população,           passou para 5min 30s. Considere, ainda, que na primeira
+a variância da distribuição amostral das médias é de            semana foram atendidos 2.700 clientes, e na segunda se-
+                                                                mana, 1.350 clientes.
+(A) 3,50
+(B) 4,94                                                        O tempo médio de espera para um cliente começar a ser
+(C) 12,25                                                       atendido no caixa, considerando essas duas semanas, foi
+(D) 24,50                                                       de, aproximadamente,
+(E) 32,67                                                       (A) 5min 50s
+                                                                (B) 6min 30s
+28                                                              (C) 6min 50s
+Após uma festa de casamento, a anfitriã percebeu que            (D) 7min 30s
+foram esquecidos quatro telefones celulares. Na manhã           (E) 7min 50s
+seguinte, enviou uma mensagem para o grupo de convi-
+dados pelo WhatsApp sobre o esquecimento, e apenas              30
+quatro pessoas não responderam, fazendo com que ela             Para melhorar a educação financeira de seus clientes
+presumisse, corretamente, que estas quatro pessoas se-          quanto ao uso do crédito, um banco contratou uma em-
+riam os proprietários dos telefones. Para devolvê-los, a        presa de análise de risco, que classifica os clientes quan-
+anfitriã preparou quatro envelopes, cada um contendo um         to à propensão de usar o cheque especial, em dois tipos:
+dos endereços desses quatro proprietários. Ato contínuo,        A e B, sendo o tipo A propenso a usar o cheque especial,
+colocou aleatoriamente cada celular em um envelope e os         e o tipo B, a não usar o cheque especial. Para uma de-
+despachou para uma entrega expressa.                            terminada agência, um estudo da empresa mostrou que a
+A probabilidade de que apenas um desses quatro convi-           probabilidade de um cliente tipo A usar o cheque especial,
+dados tenha recebido o seu próprio celular é de                 em um intervalo de um ano, é de 80%. Já para o tipo B, a
+                                                                probabilidade de usar é de 10%, no mesmo intervalo de
+(A) 3/4
+                                                                tempo. Considere que, nessa agência, 30% dos clientes
+(B) 2/3
+                                                                são considerados do tipo A.
+(C) 1/2
+(D) 3/8                                                         Nesse contexto, se um cliente entrou no cheque especial,
+(E) 1/3                                                         a probabilidade de que seja do tipo A, é de, aproximada-
+                                                                mente,
+                                  O
+                               H                                (A) 65%
+                              N
+                           U                                    (B) 70%
+                         SC                                     (C) 77%
+                      A
+                     R                                          (D) 82%
+                                                                (E) 85%
+
+
+                                                           10
+ AGENTE DE TECNOLOGIA - Microrregião 158 -TI                                                                          GABARITO 1
+                                                  BANCO DO BRASIL
+
+       CONHECIMENTOS BANCÁRIOS                                       34
+                                                                     Considere-se a execução, em determinado ano, do orça-
+31                                                                   mento público consolidado do Brasil.
+Ao decidir pela aplicação em um ativo financeiro, os in-
+                                                                     Se, no final desse mesmo ano, o total das despesas pri-
+vestidores levam em conta a chamada taxa de juros real
+                                                                     márias relativas a gastos em custeio e investimento – ex-
+ex-ante.
+                                                                     cluídas as despesas de juros incidentes sobre o estoque
+Se eles considerarem a taxa de juros SELIC, o índice da
+                                                                     da dívida pública – tiver sido superior ao total das receitas
+taxa de juros real ex-ante para os próximos 12 meses é
+                                                                     de impostos arrecadados, o governo brasileiro terá fecha-
+entendido como o índice da
+                                                                     do o ano com
+(A) SELIC nominal esperada para os próximos 12 meses,
+    descontado o índice da variação cambial esperada                 (A) déficit fiscal primário
+    para os próximos 12 meses.                                       (B) déficit fiscal nominal
+(B) SELIC nominal esperada para os próximos 12 meses,                (C) superávit fiscal primário
+    descontado o índice da inflação esperada para os pró-            (D) superávit fiscal nominal
+    ximos 12 meses.                                                  (E) orçamento equilibrado
+(C) SELIC nominal acumulada nos últimos 12 meses, des-
+    contado o índice de variação cambial acumulada nos               35
+    últimos 12 meses.                                                Um pesquisador na área de finanças públicas e privadas
+(D) SELIC nominal acumulada nos últimos 12 meses, des-               atua, também, como consultor de negócios. Em determi-
+    contado o índice da inflação acumulada nos últimos 12            nado momento, recebe proposta para assessorar empre-
+    meses.                                                           sário que deseja constituir sociedade para negociar infor-
+(E) SELIC nominal acumulada nos últimos 12 meses, des-               mações constantes de dados de instituições financeiras.
+    contado o índice de impostos acumulados nos últimos              Tal atividade não é autorizada pela legislação.
+    12 meses, incidentes sobre os rendimentos do ativo.
+                                                                     O pesquisador aduz que, consoante a Lei Complementar
+32                                                                   no 105/2001, devem observar o sigilo em suas operações
+As operações diárias de compra e venda de divisas es-                ativas e passivas e serviços prestados diversas institui-
+trangeiras (dólares, euros, libras esterlinas, dentre outras)        ções financeiras, dentre as quais administradoras de
+são parte integrante do mercado                                      (A) imóveis urbanos
+(A) monetário                                                        (B) locação de móveis
+(B) cambial                                                          (C) empréstimo de automóveis
+(C) acionário                                                        (D) bens antigos de raridade comprovada
+(D) creditício                                                       (E) mercado de balcão organizado
+(E) de trabalho
+
+33
+A equação da paridade dos juros, a descoberto, estabe-
+lece que:
+taxa de juros interna – taxa de juros externa = expecta-
+tivas de depreciação da moeda nacional em relação ao
+Dólar americano + risco-país
+                                                                                                               O
+                                                                                                           H
+Admita-se que a deterioração de indicadores macroeco-
+nômicos fundamentais no Brasil, como o déficit fiscal e o
+déficit em transações correntes do balanço de pagamen-
+                                                                                                        N
+tos, provoque o aumento do risco-país e a fuga de capitais
+                                                                                                     U
+                                                                                             SC
+estrangeiros do Brasil.
+
+                                                                                          A
+Se a equação de paridade dos juros for aplicada ao caso
+brasileiro, supondo-se que todos os demais indicadores
+econômicos permaneçam constantes, para que os influ-
+xos de capitais estrangeiros no Brasil voltem a se estabi-
+                                                                                       R
+lizar, será necessário
+(A) aumentar o risco-país.
+(B) aumentar a taxa de juros externa.
+(C) aumentar a taxa de juros interna.
+(D) reduzir a taxa de juros interna.
+(E) depreciar o Real brasileiro em relação ao Dólar ameri-
+     cano.
+
+
+                                                                11
+  GABARITO 1                                                                  AGENTE DE TECNOLOGIA - Microrregião 158 -TI
+                                                BANCO DO BRASIL
+
+                                       TECNOLOGIA DA INFORMAÇÃO
+
+
+36
+Analise o código a seguir, feito em Python com o Scikit-learn.
+
+import numpy as np
+import sklearn.linear_model as skl
+base = np.array([1, 2, 3, 4, 5, 6])
+x = base.reshape((-1, 1))
+y = base*2+3
+
+# a fazer
+print('a', model.coef_[0])
+print('b', model.intercept_)
+
+A partir desse código, um programador quer obter os parâmetros a e b da equação y = ax + b, por meio de uma regressão
+linear, usando, para isso, os dados nos vetores x e y definidos no programa.
+Qual linha de código deve substituir o comentário # a fazer de modo a realizar essa regressão linear?
+(A) model = skl.lr(x, y)
+(B) model = skl.lr().fit(x, y)
+(C) model = skl.LinearRegression(x, y)
+(D) model = skl.LinearRegression([x, y])
+(E) model = skl.LinearRegression().fit(x, y)
+
+37
+Em um programa em Swift, o programador deseja incluir o resultado de uma operação dentro de uma string.
+Nesse contexto, considere o seguinte código:
+
+let quantidade = 4
+let valor = 10
+
+Dado o código acima, o programador deseja uma string saida cujo valor seja
+
+"valor total = 40"
+
+Para isso, o programador deve utilizar o seguinte fragmento de código Swift:
+(A) let saida := "valor total = \(quantidade*valor)"
+(B) let saida := "valor total = \{quantidade*valor}"
+(C) let saida = "valor total = %[quantidade*valor]"
+(D) let saida = "valor total = \(quantidade*valor)"
+(E) let saida = "valor total = \[quantidade*valor]"
+
+38
+Um programador foi instruído pelo seu gerente a implementar, em Java, uma classe MemoriaCalculoVenda que imple-
+mentasse a interface MemoriaCalculo, já criada pela organização e que representa as exigências da organização para
+classes que implementam memórias de cálculo.
+Nesse cenário, com que fragmento de código o programador deve começar, de forma correta, a implementação da classe?
+(A) class MemoriaCalculoVenda extends MemoriaCalculo
+(B) class MemoriaCalculoVenda implements MemoriaCalculo
+(C) class MemoriaCalculoVenda imports MemoriaCalculo
+(D) class MemoriaCalculoVenda inherits MemoriaCalculo
+(E) class MemoriaCalculoVenda uses MemoriaCalculo
+
+
+
+
+                                                            12
+ AGENTE DE TECNOLOGIA - Microrregião 158 -TI                                                           GABARITO 1
+                                                BANCO DO BRASIL
+
+39                                                                42
+No processo de aprendizagem de máquina, busca-se                  Sabendo que existe, na organização em que trabalha,
+identificar padrões compreensíveis em bases de dados.             uma base de dados formada por uma grande tabela que
+Desse modo, supõe-se a existência de uma hierarquia de            contém apenas o id do cliente e colunas do tipo booleano
+três níveis: a base, com os itens elementares, captados e         indicando se um cliente possuía ou já tinha possuído cada
+armazenados por recursos de Tecnologia da Informação;             produto da organização, um funcionário de TI resolveu di-
+o nível intermediário, no qual esses itens são processa-          vidir os clientes em grupos apenas com base nessa infor-
+dos, com significados e contextos bem definidos; e o nível        mação, utilizando aprendizado de máquina.
+mais alto, contendo os padrões ou os conjuntos cuja for-          Para essa tarefa, o funcionário de TI deve utilizar o apren-
+mulação pode envolver ou relacionar os níveis inferiores.         dizado de máquina
+Os três níveis dessa hierarquia, listados, respectivamen-         (A) independente
+te, da base para o nível mais alto, são:                          (B) não supervisionado
+(A) conhecimento, informação e dado                               (C) por recompensa
+(B) dado, conhecimento e informação                               (D) por reforço
+(C) dado, informação e conhecimento                               (E) supervisionado
+(D) informação, conhecimento e dado
+(E) informação, dado e conhecimento                               43
+                                                                  Organizações modernas estão sujeitas a uma grande
+40                                                                quantidade de dados, principalmente se tratam com gran-
+Analise com atenção o código a seguir, escrito em                 des quantidades de clientes. Muitas das demandas de
+TypeScript 4.0.                                                   tecnologia de informação a que essas organizações estão
+                                                                  submetidas passaram a ser organizadas e tratadas dentro
+function segredo(a: number[]) {                                   do conceito de Big Data.
+    return a.map(x=>x*2);                                         Além do grande volume de dados, o Big Data, em sua
+}                                                                 definição original, considera também a(s) seguinte(s)
+                                                                  propriedade(s):
+console.log(segredo([1,2,3]));
+                                                                  (A) falta de qualidade, apenas
+                                                                  (B) variedade, apenas
+O que será exibido no console quando o código acima for
+                                                                  (C) velocidade, apenas
+executado?
+                                                                  (D) variedade e velocidade
+(A) "Executed JavaScript Failed:"                                 (E) velocidade e falta de qualidade
+(B) [2, 4, 6]
+(C) [6]
+                                                                  44
+(D) 6
+                                                                  Ao fazer a preparação para analisar dados em um banco
+(E) 12
+                                                                  de dados típico de Big Data, um profissional de TI per-
+                                                                  cebeu que o número de atributos, ou colunas, era mui-
+41                                                                to maior do que poderia processar com a ferramenta de
+Uma organização decidiu monitorar a opinião do público            análise disponível, sendo necessário, portanto, utilizar
+sobre ela nas redes sociais. Para isso, processou as men-         uma técnica de redução de dados para prepará-los para
+sagens com referências ao seu nome, a fim de possibilitar         análise.
+o uso de uma técnica de processamento de linguagem
+                                                                  Uma técnica indicada, nesse caso, é a
+natural conhecida como análise de sentimentos.
+                                                                  (A) Amostragem Aleatória
+Após transformar cada mensagem em uma string, um dos
+                                                                  (B) Amostragem Estratificada
+passos importantes nessa técnica é a tokenização, que
+                                                                  (C) Análise de Componentes Principais
+consiste em
+                                                                  (D) Deduplicação
+(A) colocar todos os caracteres da mensagem em minús-             (E) Imputação
+    culas.
+(B) colocar todos os verbos da mensagem no infinitivo.
+(C) dividir o texto da mensagem em palavras isoladas.
+                                                                                                      O
+(D) eliminar todos os marcadores HTML ou XML da men-                                                H
+                                                                                                  N
+    sagem.                                                                                      U
+(E) substituir todos os caracteres acentuados da mensa-                                      SC
+                                                                                           A
+    gem por suas versões sem acento.                                                     R
+
+
+
+
+                                                             13
+ GABARITO 1                                                               AGENTE DE TECNOLOGIA - Microrregião 158 -TI
+                                               BANCO DO BRASIL
+
+45
+Ao programar em Python com Pandas, é possível usar máscaras para selecionar linhas específicas, de acordo com um
+padrão.
+Nesse cenário, analise o seguinte código:
+
+import pandas as pd
+data = {'x':[1,2,3], 'y':[3, 7, 11], 'z': [False, True, False]}
+df = pd.DataFrame(data)
+m = df['z'] == False
+ef = df[m]
+# a fazer
+print(ff)
+
+Ao executar esse código, deseja-se obter a seguinte saída:
+
+     x    y
+0    1    3
+2    3   11
+
+O fragmento de código que deve substituir o comentário # a fazer para obter a saída desejada é
+(A) ff = ef['x','y']
+(B) ff = ef[] == 'x' or 'y'
+(C) ff = ef[['x','y']]
+(D) ff = ef.cols('x','y')
+(E) ff = ef.cols(['x','y'])
+
+
+
+
+46                                                                48
+Um programador recebeu a incumbência de desenvolver               Durante o desenvolvimento de uma aplicação mobile em
+uma aplicação móvel segundo a API 30 do Android, cor-             Java para Android, um programador detectou a necessi-
+respondente ao Android 11. Seguindo as melhores práti-            dade de alterar o texto de um widget da classe TextView,
+cas, cada tela dessa aplicação, incluindo sua funcionali-         chamado resultado, para "Sucesso!".
+dade, foi construída como um módulo único e autônomo,             Para realizar essa ação, esse programador deve usar o
+totalmente independente de outros módulos similares.              seguinte fragmento de código:
+Esse módulo único e autônomo é conhecido como                     (A) TextView resultado = "Sucesso!";
+(A) activity                                                      (B) resultado := "Sucesso!";
+(B) content provider                                              (C) resultado.setValue("Sucesso!");
+(C) fragment                                                      (D) resultado.setText("Sucesso!");
+(D) intent                                                        (E) resultado = TextView.setValue("Sucesso!");
+(E) manifest
+                                                                  49
+47                                                                Ansible é uma ferramenta configurável por playbooks, es-
+O React Native 0.59 introduziu o conceito de Hooks.               critos em YAML.
+Entre os Hooks, tem-se o usestate, que permite                    Um playbook é composto de
+(A) calcular o estado de um CEP ou ZIP de acordo com o            (A) plays, que são sequências de modules que, por sua
+    Locale.                                                            vez, chamam tasks.
+(B) chamar estados específicos do engine React para al-           (B) plays, que são sequências de tasks que, por sua vez,
+    terar seu comportamento.                                           chamam modules.
+(C) declarar uma classe que segue o padrão de design              (C) tasks, que são sequências de modules que, por sua
+    state.                                                             vez, chamam plays.
+(D) criar uma enumeration que representa estados.                 (D) tasks, que são sequências de plays que, por sua vez,
+(E) manter um estado local em uma função de um compo-                  chamam modules.
+    nente funcional.                                              (E) modules, que são sequências de tasks que, por sua
+                                                                       vez, chamam play.
+
+
+                                                             14
+ AGENTE DE TECNOLOGIA - Microrregião 158 -TI                                                                GABARITO 1
+                                                BANCO DO BRASIL
+
+50                                                                53
+Kotlin é uma linguagem de programação usada no desen-             Uma empresa de investimentos financeiros busca iden-
+volvimento Android.                                               tificar novas oportunidades de negócio para pessoas
+Entre suas características, está um grau de compatibilida-        jurídicas, em especial dentre aquelas que têm como ca-
+de com Java, que permite                                          racterística a adoção de governança ambiental, social e
+(A) chamar funções feitas em Java, apenas, mas não                corporativa (conhecida como ESG, uma sigla em inglês).
+    permite que suas funções Kotlin sejam chamadas por            Considere que existe um banco de dados nessa empresa
+    Java.                                                         com as seguintes tabelas (todas as chaves primárias são
+(B) ler dados que foram salvos por apps Java, apenas.             numéricas):
+(C) ler e escrever dados que podem ser lidos e escritos           Empresa (CNPJ, razaoSocial, endereco)
+    por apps Java, apenas.                                        Caracteristica (cod, sigla, nome)
+(D) ter suas funções chamadas por Java, apenas, mas               Tem (CNPJ, cod)
+    não consegue chamar funções feitas em Java.
+(E) construir apps com código parcialmente em Java e              Que comando SELECT do SQL retorna apenas o CNPJ
+    parcialmente em Kotlin, sem restrições.                       e a razão social das empresas que não têm "ESG" como
+                                                                  característica?
+51                                                                (A) SELECT *
+A seguir, é apresentado um fragmento de código em                     FROM Empresa
+Python.                                                               WHERE Caracteristica.Sigla <> 'ESG'
+import numpy as np                                                (B) SELECT E.CNPJ, E.razaoSocial
+b = np.array([[1,2,3,5]])                                             FROM Empresa E
+c = b.transpose()                                                     JOIN Tem T ON (E.CNPJ = T.CNPJ)
+print(b.dot(c),sum(b),sum(c))                                         WHERE Tem.cod = 'ESG'
+                                                                  (C) SELECT E.CNPJ, E.razaoSocial
+O fragmento de código acima provoca a seguinte saída:                 FROM Empresa E
+(A) 39 [11] [11]                                                      JOIN Tem T ON (E.CNPJ = T.CNPJ)
+(B) 39 [1 2 3 5] 11                                                   JOIN Caracteristica C ON (C.cod = T.cod)
+(C) [39] [1 2 3 5] 11                                                 WHERE C.nome <> 'ESG'
+(D) [[39]] [11] [11]
+                                                                  (D) SELECT E.CNPJ, E.razaoSocial
+(E) [[39]] [1 2 3 5] [11]
+                                                                      FROM Empresa E
+                                                                      WHERE E.CNPJ NOT IN (
+52
+                                                                         SELECT T.CNPJ
+Considere uma empresa que possui dados de clientes,
+                                                                         FROM Tem T
+todos bem definidos e estruturados (ex: CPF, nome,
+                                                                         JOIN Caracteristica C ON (T.cod = C.cod)
+e-mail, endereço), armazenados em um banco de dados
+                                                                         WHERE C.sigla = 'ESG'
+relacional. Uma oportunidade surge para a empresa
+                                                                      )
+enriquecer esse banco de dados com dados de outra
+natureza, porém não muito bem definidos e pouco                   (E) SELECT Empresa.*
+estruturados.                                                         FROM Empresa, Tem
+Uma solução pode ser adotar um banco de dados                         WHERE Empresa.CNPJ = Tem.cod
+NoSQL, de tal forma que:                                              AND Tem.cod <> 'ESG'
+(A) a ausência de um esquema de dados bem definido
+                                                                  54
+    para os dados necessários de um cliente possa ser
+                                                                  Um banco de dados (BD) persiste dados de forma organi-
+    corretamente modelada e implementada em um ge-
+                                                                  zada e controlada. Em adição, um BD deve prover recur-
+    renciador de banco de dados adequado.
+                                                                  sos para permitir que consultas que necessitem de velo-
+(B) a linguagem SQL utilizada para acesso aos dados dos
+                                                                  cidade (baixo tempo de resposta) no acesso aos dados
+    clientes possa ser substituída por outra linguagem de
+                                                                  possam ter um bom desempenho.
+    acesso a dados organizados em tabelas segundo o
+    modelo relacional, porém com maior eficiência.                Um dos recursos que um profissional de tecnologia da
+(C) esse novo banco de dados relacional possa ser me-             informação tem à disposição para configurar um BD, de
+    lhorado, com os dados não muito bem definidos, sem            modo a melhorar o desempenho de consultas seleciona-
+    um esquema rígido.                                            das, é a criação de
+(D) o gerenciador de banco de dados relacional utilizado          (A) regras de integridade
+    possa ser atualizado para uma versão mais recente,            (B) visões não materializadas
+    que não utilize a linguagem SQL.                              (C) índices
+(E) os atributos que hoje representam chaves primárias e          (D) sequências
+    estrangeiras sejam mais bem controlados.                      (E) gatilhos
+
+                                                             15
+ GABARITO 1                                                               AGENTE DE TECNOLOGIA - Microrregião 158 -TI
+                                             BANCO DO BRASIL
+
+55
+O banco de dados de uma empresa que comercializa seguros pessoais possui as seguintes tabelas:
+
+Pessoa (email, nome, unidadeFederativaNascimento, faixaEtaria)
+UF (sigla, nome)
+Faixa (nome, menorIdade, maiorIdade)
+
+A coluna "unidadeFederativaNascimento" da tabela Pessoa é uma chave estrangeira que referencia a coluna "sigla" da
+tabela UF; a coluna "faixaEtaria" da tabela Pessoa é uma chave estrangeira que aponta para a coluna "nome" da tabela
+Faixa.
+
+A tabela Faixa possui os seguintes dados:
+
+                 nome                               menorIdade                               maiorIdade
+                Jovens                           - não informada -                               19
+                Adultos                                  20                                      59
+                Idosos                                   60                               - não informada -
+
+Considere o seguinte comando:
+
+SELECT COUNT(*)
+FROM Pessoa P, Faixa F
+WHERE P.faixaEtaria = F.nome
+AND P.unidadeFederativaNascimento = 'RJ'
+AND F.maiorIdade <= 19
+
+Esse comando SQL
+(A) apresenta quantas são as pessoas que estão na tabela Pessoa, que são jovens e que nasceram no estado do Rio de
+    Janeiro.
+(B) apresenta o nome e o email de jovens nascidos no Rio de Janeiro.
+(C) agrupa pessoas por faixa etária e mostra quantos são os grupos com pessoas nascidas no Rio de Janeiro.
+(D) realiza uma operação equivalente à união de dois outros comandos SQL.
+(E) agrupa pessoas por UF e mostra quantos são os grupos com jovens.
+
+
+
+
+56                                                            57
+O banco de dados de uma empresa de investimentos fi-          Um Sistema Gerenciador de Banco de Dados (SGBD) é
+nanceiros possui as seguintes tabelas:                        um software bastante utilizado em empresas que preci-
+                                                              sam armazenar, tratar e utilizar dados em geral. O SGBD
+Empresa (CNPJ, razaoSocial, endereco)                         é especializado em realizar atividades relacionadas aos
+UF (sigla, nome)                                              dados.
+                                                              Uma das várias funcionalidades que um SGBD pode exe-
+O que o comando SQL "SELECT CNPJ, sigla FROM                  cutar é
+Empresa, UF" recupera desse banco de dados?
+                                                              (A) alertar os administradores da infraestrutura de TI de
+(A) A sigla da UF das sedes das empresas cadastradas.             uma empresa quando há vírus circulando na rede.
+(B) Alguns pares de CNPJ e sigla, onde o nome da UF é         (B) controlar que usuários podem ter acesso a que dados.
+    igual à razão social da empresa.                          (C) estimular os gestores de uma empresa a compartilhar
+(C) O CNPJ das empresas cadastradas cuja sigla de UF              dados em benefício de todos.
+    esteja na tabela UF.                                      (D) garantir a sequência de execução de programas, em
+(D) Pares de CNPJ e sigla de todas as empresas cadas-             especial quando há dependências de dados entre
+    tradas com as UFs de suas respectivas sedes.                  eles.
+(E) Todos os pares de CNPJ e sigla possíveis, de todas        (E) identificar que dados importantes ao processo deci-
+    as empresas e de todas as UFs cadastradas.                    sório de uma empresa estão ausentes e deveriam ser
+                                                                  coletados.
+
+
+                                                         16
+ AGENTE DE TECNOLOGIA - Microrregião 158 -TI                                                              GABARITO 1
+                                               BANCO DO BRASIL
+
+58
+A CNAE (Classificação Nacional de Atividades Econômicas), de responsabilidade do IBGE, possui códigos que são utili-
+zados para caracterizar as atividades econômicas das empresas no Brasil. Por exemplo: empresas da área de construção
+de edifícios utilizam o CNAE de código 4120-4/00 para caracterizar a sua atividade econômica principal. Considere que
+existe um banco de dados em uma empresa, que concede empréstimos a outras empresas, com as seguintes tabelas:
+
+Empresa (CNPJ, razaoSocial, endereco, atividade)
+CNAE (codigo, descricao)
+
+A coluna "atividade" da tabela Empresa é uma chave estrangeira que referencia a coluna "codigo" da tabela CNAE.
+Que comando SELECT do SQL retorna apenas o CNPJ e a razão social das empresas cuja atividade econômica principal
+é a construção de edifícios (código 4120-4/00)?
+(A) SELECT *
+    FROM Empresa E, CNAE C
+    WHERE E.atividade = C.codigo
+(B) SELECT *
+    FROM Empresa
+    WHERE atividade = 'construção de edifícios'
+(C) SELECT CNPJ, razaoSocial
+    FROM CNAE
+    WHERE codigo = '4120-4/00'
+(D) SELECT CNPJ, razaoSocial
+    FROM Empresa E, CNAE C
+    WHERE E.atividade = C.codigo
+    AND C.codigo = 'construção de edifícios'
+(E) SELECT CNPJ, razaoSocial
+    FROM Empresa
+    WHERE atividade = '4120-4/00'
+
+
+
+
+59                                                             60
+Considere um cenário no qual uma empresa de investi-           O código abaixo está em linguagem TypeScrip, cuja tipa-
+mentos financeiros tenha realizado uma campanha para           gem é estática.
+que seus colaboradores indicassem outras pessoas que
+pudessem vir a estar interessadas em seus produtos e           let fraseLegal = 'Bom dia!';
+                                                               fraseLegal = 9.5;
+serviços. Esses colaboradores também foram estimula-
+dos a informar a sua ligação com as pessoas indicadas          Analisando o código apresentado, tem-se que a TypeScrip
+(ex: amigo, irmão, primo) e as eventuais ligações entre
+                                                               (A) não realiza a inferência de tipo, por isso, o código
+as pessoas indicadas. Estes relacionamentos são impor-
+                                                                   apresentado vai rodar sem erro.
+tantes para a definição da próxima campanha dessa em-          (B) realiza a inferência de tipo, por isso, o código apresen-
+presa.                                                             tado vai rodar sem erro.
+O banco de dados NoSQL mais indicado para representar          (C) realiza a inferência de tipo, por isso, aceita a atribuição
+esses dados é o que utiliza o modelo                               do tipo number para um tipo string sem gerar erro de
+(A) chave/valor                                                    compilação do código apresentado.
+                                                               (D) realiza a inferência de tipo, por isso, não aceita a
+(B) orientado a colunas
+                                                                   atribuição do tipo number para um tipo string, o que
+(C) orientado a documentos                                         vai gerar um erro de compilação do código apresen-
+(D) orientado a grafos                                             tado.
+(E) relacional                                                 (E) não diferencia valores ponto flutuante (decimal) de va-
+                                                                   lores inteiros, por isso, o código apresentado vai rodar
+                                                                   sem erro.
+
+
+
+
+                                                          17
+ GABARITO 1                                                             AGENTE DE TECNOLOGIA - Microrregião 158 -TI
+                                                BANCO DO BRASIL
+
+61
+Em uma base de dados (dataset) com avaliações sobre a qualidade de um determinado produto, o campo stars tem um
+valor de 1 a 5. Na fase de pré-processamento, decidiu-se criar o campo sentimento com valores bom ou ruim, e utilizando-se
+da biblioteca NumPy, escreveu-se o comando abaixo:
+
+dataset['sentimento'] = np.where(dataset['stars'] >= 4, 'bom', 'ruim')
+
+Quanto aos valores do campo sentimento, o referido comando atribuirá o valor
+(A) bom, para stars entre 2 e 5
+(B) bom, para stars 4 e 5
+(C) bom, para stars 3 e 4
+(D) ruim, para stars 4 e 5
+(E) ruim, para stars entre 1 e 4
+
+62
+Um profissional de TI está trabalhando com um grande banco de dados (Big Data), realizando uma análise prévia da base
+de dados, com o objetivo de identificar anomalias ou resultados raros, de forma a tratá-los ou descartá-los para utilização.
+Esse profissional está realizando a seguinte tarefa:
+(A) Agrupamento dos dados
+(B) Análise de associações dos dados
+(C) Análise de segmentação dos dados
+(D) Análise de outliers (pontos fora da curva) ou detecção de desvios
+(E) Classificação dos dados e das anomalias
+
+63
+Para entender como o algoritmo de busca binária se comporta, um estudante de computação resolveu inserir um comando
+System.out.printf() em um método chamado busca. Esse método, escrito em Java, realiza uma busca binária em
+um array de números inteiros, ordenados de forma ascendente. O objetivo do printf é exibir, no console, o valor de cada
+elemento do array visitado pelo algoritmo de busca binária.
+
+Para testar o código que criou, o estudante escreveu o método main a seguir.
+
+
+public class Main {
+
+  public static void main(String[] args) {
+		int lista[]={5,18,27,33,44,49,54,67,69,72,79,86,87,92};
+		
+		      // o array lista possui 14 elementos
+		
+		busca(78, lista);
+  }
+
+  public static int busca(int val,int lista[]) {
+		
+		      // código relativo ao algoritmo de busca binária
+  }
+}
+
+
+O que será exibido no console quando o método main for executado?
+(A) 54 79 69 72
+(B) 49 72 86 79
+(C) 54 86 69 72 79
+(D) 67 86 72 79
+(E) 54 79 67 69 72
+
+
+
+                                                            18
+ AGENTE DE TECNOLOGIA - Microrregião 158 -TI                                                                 GABARITO 1
+                                            BANCO DO BRASIL
+
+64
+Sejam as seguintes classes Java, que ocupam arquivos separados:
+
+public class CAx {
+      protected int a;
+      protected int b;
+
+ public CAx() {
+		a*=2;
+		b*=3;
+ }
+
+ {
+		a=1;
+		b=2;
+ }
+
+ public int op1(int x) {
+		return op2(x)+op3(x)+b;
+ }
+
+ public int op2(int x) {
+		return x+a;
+ }
+
+  public static int op3(int x) {
+		return x*2;
+  }
+}
+
+public class CBy extends CAx {
+      protected int a;
+
+ public CBy() {
+		a+=3;
+		b+=3;
+ }
+
+ public int op2(int x) {
+		return x-a;
+ }
+
+  public static int op3(int x) {
+		return x*3;
+  }
+}
+
+
+public class Main {
+      public static void main(String[] args) {
+		          CAx o=new CBy();
+		
+		System.out.println(o.op1(2));
+      }
+}
+
+
+O que será exibido no console quando o método main for executado?
+(A) 10                 (B) 12                  (C) 14                  (D) 18                  (E) 20
+
+
+                                                        19
+ GABARITO 1                                                         AGENTE DE TECNOLOGIA - Microrregião 158 -TI
+                                            BANCO DO BRASIL
+
+65
+Considere as seguintes classes Java, que ocupam arquivos separados:
+
+public class Pa {
+      String x,y,z;
+      String r="vazio";
+
+  public Pa(String s1,String s2, String s3) throws Exception {
+		x=s1;
+		y=s2;
+		z=s3;
+		
+		try {
+			           if(x==null || y==null || z==null)
+				throw new Exception();
+		}
+		      catch(Exception e) {
+			z="a";
+			throw e;
+		}
+		finally {
+			if(x==null)
+				x="***";
+			if(y==null)
+				y="***";
+			if(z==null)
+				z="***";
+		}
+  }
+
+  public String get() {
+		return r;		
+  }
+}
+
+public class Qb extends Pa {
+
+  public Qb(String s1,String s2, String s3) throws Exception {
+		super(s1,s2,s3);
+		r=x+y+z;
+  }
+}
+
+public class Main {
+
+   public static void main(String[] args) {
+		Pa o=null;
+		
+		try {
+			o=new Qb("a"," ","c");
+		}
+		       catch (Exception e) {
+			System.out.print(“***Erro***“);
+		}
+		finally {
+			if(o!=null)
+				System.out.print(o.get());
+			      }		
+		 }
+}
+
+
+                                                       20
+ AGENTE DE TECNOLOGIA - Microrregião 158 -TI                          GABARITO 1
+                                                BANCO DO BRASIL
+
+O que será exibido no console quando o método main for executado?
+(A) ac
+(B) a***a
+(C) a***c
+(D) ***Erro***
+(E) vazio
+
+66
+A Figura a seguir exibe o conteúdo de três pilhas: P1, P2 e P3.
+
+
+
+
+Admita que um método Java, chamado exibePilha, receba essas três pilhas como parâmetros e execute os seguintes
+passos:
+
+1. Cria duas pilhas auxiliares, A1 e A2, inicialmente vazias;
+2. Remove um elemento de P1 e o insere em A1. Em seguida, remove um elemento de P2 e o insere em A1. Repete
+   esses dois procedimentos até que P1 e P2 fiquem, ambas, vazias;
+3. Remove um elemento de P3 e o insere em A1. Repete esse procedimento até que P3 fique vazia;
+4. Remove um elemento de A1 e o insere em A2. Repete esse procedimento até que A1 fique vazia;
+5. Remove um elemento de A2 e o exibe no console. Repete esse procedimento 4 vezes.
+
+O que será exibido no console, quando o método exibePilha for executado, tendo P1, P2 e P3 sido passadas como
+parâmetros?
+(A) 10 15 25 28
+(B) 10 25 30 40
+(C) 15 10 28 25
+(D) 20 35 34 40
+(E) 40 34 30 60
+
+
+
+                                                                     O
+                                                                  H
+                                                                 N
+                                                             U
+                                                          SC
+                                                        A
+                                                      R
+
+
+
+                                                            21
+ GABARITO 1                                                              AGENTE DE TECNOLOGIA - Microrregião 158 -TI
+                                              BANCO DO BRASIL
+
+67
+Um estudante de computação decidiu escrever um método Java para exibir, no console, em pré-ordem, os valores dos
+nós de uma árvore binária recebida como parâmetro. Ao executar esse método, os seguintes valores foram exibidos no
+console:
+
+                                                 80 84 55 76 72
+
+Considerando os valores exibidos, qual árvore foi recebida como parâmetro?
+
+
+
+
+(A)
+
+
+
+
+(B)
+
+
+
+
+(C)
+
+
+
+
+                                                         22
+ AGENTE DE TECNOLOGIA - Microrregião 158 -TI                                                        GABARITO 1
+              BANCO DO BRASIL
+
+
+
+
+(D)
+
+
+
+
+(E)
+
+
+
+
+                             O
+                          H
+                         N
+                     U
+                  SC
+                A
+              R
+
+
+                    23
+ GABARITO 1                   AGENTE DE TECNOLOGIA - Microrregião 158 -TI
+                                                    BANCO DO BRASIL
+
+68
+A Figura abaixo exibe um diagrama E-R que contém duas entidades (ET1 e XT2) e uma relação (S).
+
+
+
+
+Admita a existência de um banco de dados relacional composto pelos conjuntos ET1 e XT2, oriundos do mapeamento das
+entidades ET1 e XT2. Parte do estado atual desse banco de dados é definido pelos seguintes conjuntos:
+
+ET1={e1,e2,e4}
+
+XT2={t1,t2,t3}
+
+Qual conjunto completa o banco de dados em questão, de modo a atender a todas as regras relativas à relação S?
+
+(A) S={ }
+(B) S={ (e1,t1), (e2,t2), (e2,t3) }
+(C) S={ (e1,t1), (e2,t2), (e4,t1) }
+(D) S={ (e1,t1), (e1,t2), (e4,t3), (e4,t2) }
+(E) S={ (e1,t3), (e2,t2), (e4,t1) }
+
+
+69
+Considere o seguinte diagrama E-R:
+
+
+
+
+Foi criado um conjunto de tabelas relacionais, a partir do modelo E-R acima. Uma vez que as regras de transformações de
+entidades e relações para tabelas relacionais independem dos tipos de dados dos atributos, todos os atributos do modelo
+E-R acima foram tratados como itens de dados do tipo cadeia de caracteres (TEXT).
+
+As tabelas resultantes são as seguintes:
+
+CREATE TABLE TX (
+     X1		         TEXT		                       NOT NULL,
+     X2		         TEXT		                       NOT NULL,
+     X3		         TEXT		                       NOT NULL,
+     PRIMARY KEY (X1));
+
+CREATE TABLE EY (
+     Y1		         TEXT		                       NOT NULL,
+     Y2		         TEXT		                       NOT NULL,
+     PRIMARY KEY (Y1));
+
+
+                                                           24
+ AGENTE DE TECNOLOGIA - Microrregião 158 -TI                                                            GABARITO 1
+                                             BANCO DO BRASIL
+
+Qual transformação da relação Rel irá preservar a semântica do diagrama E-R apresentado?
+
+(A)
+  CREATE TABLE REL (
+  X1		        TEXT		       NOT NULL,
+  Y1		        TEXT		       NOT NULL,
+  R1		        TEXT		       NOT NULL,
+  R2		        TEXT		       NOT NULL,
+  PRIMARY KEY (X1, Y1),
+  FOREIGN KEY (X1)
+		      REFERENCES TX (X1),
+  FOREIGN KEY (Y1)
+		      REFERENCES EY (Y1));
+
+(B)
+  CREATE TABLE REL (
+  X1		        TEXT		       NOT NULL,
+  Y1		        TEXT		       NOT NULL,
+  R1		        TEXT		       NOT NULL,
+  R2		        TEXT		       NOT NULL,
+  PRIMARY KEY (X1, R1),
+  FOREIGN KEY (X1)
+		      REFERENCES TX (X1),
+  FOREIGN KEY (Y1)
+		      REFERENCES EY (Y1));
+
+(C)
+  CREATE TABLE REL (
+  X1		        TEXT		       NOT NULL,
+  Y1		        TEXT		       NOT NULL,
+  R1		        TEXT		       NOT NULL,
+  R2		        TEXT		       NOT NULL,
+  PRIMARY KEY (Y1, R1),
+  FOREIGN KEY (X1)
+		      REFERENCES TX (X1),
+  FOREIGN KEY (Y1)
+		      REFERENCES EY (Y1));
+
+(D)
+  CREATE TABLE REL (
+  X1		        TEXT		        NOT NULL,
+  Y1		        TEXT		        NOT NULL,
+  R1		        TEXT		        NOT NULL,
+  R2		        TEXT		        NOT NULL,
+  PRIMARY KEY (X1, Y1, R1),
+  FOREIGN KEY (X1)
+		      REFERENCES TX (X1),
+  FOREIGN KEY (Y1)
+		      REFERENCES EY (Y1));
+
+(E)
+  CREATE TABLE REL (
+  X1		        TEXT		       NOT NULL,
+  Y1		        TEXT		       NOT NULL,
+  R1		        TEXT		       NOT NULL,
+  R2		        TEXT		       NOT NULL,
+  PRIMARY KEY (R1),
+  FOREIGN KEY (X1)
+		      REFERENCES TX (X1),
+  FOREIGN KEY (Y1)
+		      REFERENCES EY (Y1));
+
+
+
+                                                        25
+ GABARITO 1                                                         AGENTE DE TECNOLOGIA - Microrregião 158 -TI
+                                               BANCO DO BRASIL
+
+70
+Um método Java, chamado converte, deve receber uma string (str) como parâmetro e retornar uma string igual a str, exceto
+pelas letras minúsculas, que devem ser convertidas em letras maiúsculas.
+
+Exemplo:
+
+String recebida: "Abc $12d"
+String retornada: "ABC $12D"
+
+Qual método realiza essa tarefa?
+
+(A) public static String converte(String str) {
+		String r=" ";
+		int i=0;
+		
+		do {
+			char x=str.charAt(i);
+			if(Character.isLowerCase(x))
+				r=r.concat(Character.toString(Character.toUpperCase(x)));
+			else
+				r=r.concat(Character.toString(x));
+			i++;
+		        } while(i < str.length());
+		return r;
+    }
+
+
+(B) public static String converte(String str) {
+		String r=null;
+		int i=0;
+		
+		        while(i < str.length()) {
+			char x=str.charAt(i);
+			if(Character.isLowerCase(x))
+				r=r.concat(Character.toString(Character.toUpperCase(x)));
+			else
+				r=r.concat(Character.toString(x));
+			i++;
+		}
+		return r;
+    }
+
+(C) public static String converte(String str) {
+		String r=null;
+		int i=0;
+		
+		        while(i < str.length()) {
+			if(str[i].isLowerCase(x))
+				r=r.concat(Character.toString(Character.toUpperCase(str[i])));
+			else
+				r=r.concat(Character.toString(str[i]));
+			i++;
+		}
+		return r;
+    }
+
+
+
+
+                                                          26
+ AGENTE DE TECNOLOGIA - Microrregião 158 -TI                                                             GABARITO 1
+                          BANCO DO BRASIL
+
+(D) public static String converte(String str) {
+		String r=" ";
+		
+		        for(char x : str)
+			if(Character.isLowerCase(x))
+				r=r.concat(Character.toString(Character.toUpperCase(x)));
+			else
+				r=r.concat(Character.toString(x));
+		
+		return r;
+    }
+
+
+(E) public static String converte(String str) {
+		String r=" ";
+		
+		        for(int i=0; i < str.length(); i++)
+			if(Character.isLowerCase(str.charAt(i)))
+				r=r+Character.toUpperCase(str.charAt(i));
+			else
+				r=r+str.charAt(i);
+		
+		return r;
+    }
+
+
+
+
+                                         O
+                                      H
+                                     N
+                                  U
+                              SC
+                            A
+                          R
+
+
+
+
+                                27
+ GABARITO 1                               AGENTE DE TECNOLOGIA - Microrregião 158 -TI
+

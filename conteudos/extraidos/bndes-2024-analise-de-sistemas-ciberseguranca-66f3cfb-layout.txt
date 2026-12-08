@@ -1,0 +1,216 @@
+          PROVA 15 - ANALISTA - ANÁLISE DE SISTEMAS - CIBERSEGURANÇA
+
+
+                                     Padrões de Resposta
+Questão no 1
+
+   O candidato deverá ser capaz de analisar o gráfico e sua legenda, apontando:
+        Os menores investimentos em 2024 da ONU como, por exemplo, sendo: ODS 14 – Vida na
+          Água (0,3%); ODS 7 – Energia Limpa e Acessível (0,7%); ODS 12 – Consumo e Produção
+          Responsáveis (1,8%). (ODS: Objetivos de Desenvolvimento Sustentável)
+        O gráfico revela que as áreas com maiores investimentos são aquelas diretamente
+          relacionadas aos desenvolvimentos socioculturais e econômicos, bem como à garantia de
+          direitos humanos, tais como: ODS 16- Paz, Justiça e Instituições Eficazes (18,9%); ODS 17
+          – Parceiras e Meios de Implementação (11,9%); ODS 2 – Fome zero e agricultura sustentável;
+          ODS 8 – Trabalho descente e desenvolvimento econômico.
+        Conforme o mapa de hierarquias, alguns ODS apesar de receberem menores investimentos,
+          todos destacam-se pela interdependência com algum ODS que possui um percentual de
+          investimento um pouco maior.
+        Além de identificar e contrastar os menores e maiores percentuais, qualquer associação e
+          interdependência entre os aspectos social, econômico, cultural ou ambiental entre os ODS
+          será positivamente avaliada.
+
+   O candidato deverá ser capaz de analisar o gráfico e sua legenda, apontando:
+        No Brasil, o perfil de redução nas emissões de gases de efeito estufa (GEE) per capita
+          apresenta queda entre 2008 e 2012 atrelada ao aumento de fontes renováveis na matriz
+          energética, diminuição das taxas de desmatamento, e medidas para proteger a Amazônia.
+        Os EUA possuem o maior indicador per capita de emissões de GEE no mundo, mas
+          apresentam reduções graduais a partir do mesmo período, apesar de possuírem emissões
+          nos setores de energia e uso solo.
+        Em contraste, para o mesmo período, o indicador per capita de emissões da China mantém
+          taxas de crescimento em função da matriz energética e mantém práticas de determinados
+          setores econômicos, tornando-se o maior emissor do mundo.
+
+   Duas possíveis ações de organizações do setor financeiro no Brasil em termos de Política de
+    Responsabilidade Social, Ambiental e Climática (PRSAC), que, dentre outras, podem relacionar-se
+    a:
+        Gestão Responsável: quantidade de inovações nas operações e quantidade de parcerias
+          visando novas práticas na cadeia de fornecedores.
+        Inclusão e Empreendedorismo: quantidade de produtos e serviços voltados à educação e à
+          inclusão financeira e melhoria da gestão financeira de micro e pequenos empreendedores.
+        Energias Renováveis e Infraestrutura: taxa de crescimento do financiamento para transição
+          energética; quantidade de financiamentos concedidos para investimento em infraestrutura de
+          saneamento básico e projetos de cidades sustentáveis.
+        Incentivo ao mercado de ativos ambientais: percentual de projetos de fomento voltados ao
+          desenvolvimento econômico e à conservação. Montante investido em instrumentos
+          financeiros de lastro verde, como créditos de carbono.
+        Apoio financeiro e não financeiro às culturas sustentáveis: percentual de carteiras de
+          investimentos em culturas sustentáveis (exemplos: cacau, açaí, castanha). Quantidade de
+          fomentos em linhas de financiamento diferenciadas.
+        Mudanças climáticas: percentual da carteira (políticas de crédito e investimentos de longo
+          prazo) que incorpora e avalia impactos das mudanças climáticas.
+        Ações de diversidade, equidade e inclusão voltadas para questões de gênero, raça e PcD.
+
+
+
+                                                                                (Valor 10,0 pontos)
+Questão no 2
+Espera-se que o candidato descreva as etapas apresentadas abaixo.
+
+   a) Processo de verificação da integridade e da autenticidade.
+          Ler a chave pública (chave criptográfica RSA) presente no certificado digital da
+           autoridade certificadora, emissora do certificado digital do signatário do documento
+           digital.
+          Usar a chave pública da autoridade certificadora para decriptar a assinatura digital do
+           certificado digital do signatário do documento digital, recuperando o código de
+           verificação de integridade original (padrão de hash sha256) do certificado digital do
+           signatário.
+          Calcular o código de verificação de integridade corrente do certificado digital do
+           signatário, usando o padrão de hash sha256.
+          Comparar o código de verificação de integridade original com o código de verificação
+           de integridade corrente. Se os códigos forem iguais, o certificado digital do signatário
+           do documento digital passará no teste de integridade e autenticidade. Caso contrário,
+           não passará no teste.
+                                                                              (Valor 5,0 pontos)
+
+
+   b) Processo de verificação da situação de revogação.
+          Ler o endereço URL da lista de certificados revogados (LCR) presente no campo
+           Pontos de Distribuição da Lista de Certificados Revogados do certificado digital do
+           signatário do documento digital.
+          Baixar a lista de certificados revogados do endereço URL da LCR.
+          Verificar a integridade e autenticidade da LCR baixada, usando a chave pública da
+           autoridade certificadora emissora do certificado digital do signatário do documento
+           digital. Se a verificação de integridade e autenticidade da LCR for positiva, então
+           pode-se seguir para a etapa final.
+          Buscar o número de série do certificado digital do signatário do documento digital na
+           LCR baixada. Se o certificado estiver presente na LCR, então a situação (status) de
+           revogação do certificado é REVOGADO. Caso contrário, a situação (status) é NÃO
+           REVOGADO.
+
+                                                                            (Valor 5,0 pontos)
+Questão no 3
+Espera-se que o candidato aborde os aspectos apresentados a seguir.
+   a) Vulnerabilidade de injeção SQL
+          Quando um adversário fornece o valor ' OR '1'='1 para ambos os argumentos
+            username e password, esses valores são concatenados posicionalmente na string
+            """SELECT * FROM users WHERE username = '%s' AND password =
+            '%s'""", resultando na string """SELECT * FROM users WHERE username =
+            '' OR '1'='1' AND password = '' OR '1'='1'""", que, por sua vez, é
+            atribuída à variável sql_query.
+          A expressão lógica da cláusula WHERE da consulta SQL resultará em True para
+            todos os registros da tabela users do banco de dados.
+          A variável user_reg não será nula, o que fará com que a expressão not user_reg seja
+            avaliada como False, e, como consequência, a variável Auth_Boolean receberá o
+            valor True.
+                                                                                (Valor 5,0 pontos)
+
+      b) Alterações para mitigar o ataque de injeção SQL (duas abordagens possíveis)
+          Para mitigar o ataque de injeção SQL realizado com a manipulação maliciosa dos
+             argumentos username e password dessa função, esses argumentos não devem ser
+             concatenados posicionalmente (interpolados) na string da consulta SQL, mas sim
+             operar como argumentos da consulta SQL através de prepared statement.
+          Devemos retirar as aspas simples da consulta SQL e realizar a atribuição da string
+             sql_query da seguinte forma:
+             sql_query = """SELECT * FROM users WHERE username = %s AND
+             password = %s"""
+          E passar os argumentos username e password como uma tupla para o método
+             cursor.execute()                    da                 seguinte            forma:
+             cursor.execute(sql_query,(username,password))
+          Como consequência, os valores fornecidos em username e password não irão
+             deturpar a consulta SQL, o que anula o efeito da tentativa de injeção SQL.
+
+                                                     OU
+            Para mitigar o ataque de injeção SQL realizado com a manipulação maliciosa dos
+             argumentos username e password dessa função, deve-se fazer uma sanitização que
+             adicione caracteres de ESCAPE nos valores dos argumentos de modo a neutralizar
+             o efeito de caracteres que possam deturpar a consulta SQL sem, no entanto, limitar
+             o conjunto de caracteres válidos. Não se deve fazer filtragem de caracteres pois isso
+             enfraquece as senhas em função da redução do conjunto de caracteres válidos.
+            Podemos definir uma tabela de tradução de caracteres especiais para caracteres com
+             ESCAPE da seguinte forma:
+             escape_table = str.maketrans({"'": r"\'","-": r"\-",
+             "]": r"\]","\\": r"\\","^": r"\^", "$": r"\$","*": r"\*",
+             ".": r"\."})
+            E realizar a tradução dos caracteres durante a interpolação com o valor atribuído a
+             string sql_query,da seguinte forma:
+             sql_query = """SELECT * FROM users WHERE username = '%s' AND
+             password = '%s'"""%(username.translate(escape_table),
+             password.translate(escape_table))
+            Com essa solução, a chamada ao método cursor.execute(sql_query) se
+             mantém inalterada pois a sanitização adequada dos argumentos username e
+             password evita a deturpação da consulta SQL, o que anula o efeito da tentativa de
+             injeção SQL.
+                                                                            (Valor 5,0 pontos)
+Questão no 4
+
+  Espera-se que o candidato aborde os aspectos apresentados a seguir.
+
+
+     a) Tipos de computação em nuvem
+
+            As nuvens públicas fornecem recursos, como computação, armazenamento, rede,
+             ambientes de desenvolvimento e aplicativos acessíveis pela Internet, que são
+             alocados de forma isolada e protegida, embora compartilhem a mesma infraestrutura
+             de hardware e software. Elas pertencem a provedores de serviços de nuvem
+             terceirizados, como o Google Cloud, Amazon Web Services (AWS) e Microsoft Azure,
+             sendo por eles executadas.
+
+            As nuvens privadas são criadas, executadas e usadas por uma única organização,
+             normalmente localizada na própria organização (on-premise) ou implantadas na
+             infraestrutura de terceiros através da alocação de recursos dedicados à organização.
+             Elas proporcionam maior controle, personalização e segurança de dados, mas têm
+             custos e limitações de recursos semelhantes, associados aos ambientes de TI
+             tradicionais.
+
+            As nuvens híbridas são ambientes que mesclam pelo menos um ambiente de
+             computação particular (infraestrutura de TI tradicional ou nuvem privada) com uma ou
+             mais nuvens públicas. Elas aproveitam os recursos e os serviços de diferentes
+             ambientes de computação para melhor adequar as cargas de trabalho e o custo da
+             operação.
+
+                                                                             (Valor: 9,0 pontos)
+
+
+     b) IaaS e Saas
+
+            No serviço de IaaS, o cliente aluga uma máquina virtual (VM) e tem a
+             responsabilidade de fazer a instalação, configuração e manutenção de toda a
+             infraestrutura de operação da qual um software depende, enquanto o provedor de
+             IaaS é responsável por manter apenas o hardware, a conectividade de rede e a
+             segurança física.
+
+            No serviço de SaaS, o cliente apenas usa o serviço do software contratado, enquanto
+             o provedor de SaaS fica responsável por tudo que é necessário para manter a
+             operação do software contratado.
+
+                                                                              (Valor: 1,0 ponto)
+Questão no 5
+
+
+  a) DDoS e DRDoS
+
+     No DDoS, os zumbis escravos (botnet), que estão sob o controle do adversário, são
+     comandados a atacarem diretamente o sistema-alvo, ou seja, o fluxo de dados malicioso
+     gerado pelos zumbis escravos é enviado diretamente para o sistema-alvo para provocar a
+     sua inundação. No DRDoS, os zumbis escravos (botnet), em vez de atacarem o sistema-
+     alvo diretamente, iniciam um ataque indireto que engaja outros nós de rede que não estão
+     comprometidos pelo adversário, chamados refletores. Os zumbis escravos se disfarçam
+     como o sistema-alvo e geram um fluxo de dados malicioso para os refletores. Por
+     acreditarem que o fluxo de dados recebido é do sistema-alvo, os refletores geram um fluxo
+     de dados de resposta destinado ao sistema-alvo, provocando a inundação do sistema-alvo.
+
+                                                                           (Valor 7,0 pontos)
+
+
+  b) Fluxo de mensagens
+
+     Os zumbis escravos enviarão mensagens TCP SYN para os refletores e não receberão
+     resposta dessa mensagem pois fazem spoofing do endereço IP do sistema-alvo. Os
+     refletores enviarão mensagens TCP SYN/ACK para o sistema-alvo, por acreditarem que a
+     mensagem TCP SYN foi enviada pelo sistema-alvo. E o sistema-alvo enviará a mensagem
+     TCP RST para os refletores em resposta às mensagens TCP SYN/ACK que forem
+     recebidas.
+
+                                                                           (Valor 3,0 pontos)
+

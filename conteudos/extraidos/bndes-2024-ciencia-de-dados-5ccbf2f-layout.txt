@@ -1,0 +1,182 @@
+                        PROVA 21 - ANALISTA - CIÊNCIA DE DADOS
+                                     Padrões de Resposta
+Questão no 1
+
+   O candidato deverá ser capaz de analisar o gráfico e sua legenda, apontando:
+        Os menores investimentos em 2024 da ONU como, por exemplo, sendo: ODS 14 – Vida na
+          Água (0,3%); ODS 7 – Energia Limpa e Acessível (0,7%); ODS 12 – Consumo e Produção
+          Responsáveis (1,8%). (ODS: Objetivos de Desenvolvimento Sustentável)
+        O gráfico revela que as áreas com maiores investimentos são aquelas diretamente
+          relacionadas aos desenvolvimentos socioculturais e econômicos, bem como à garantia de
+          direitos humanos, tais como: ODS 16- Paz, Justiça e Instituições Eficazes (18,9%); ODS 17
+          – Parceiras e Meios de Implementação (11,9%); ODS 2 – Fome zero e agricultura sustentável;
+          ODS 8 – Trabalho descente e desenvolvimento econômico.
+        Conforme o mapa de hierarquias, alguns ODS apesar de receberem menores investimentos,
+          todos destacam-se pela interdependência com algum ODS que possui um percentual de
+          investimento um pouco maior.
+        Além de identificar e contrastar os menores e maiores percentuais, qualquer associação e
+          interdependência entre os aspectos social, econômico, cultural ou ambiental entre os ODS
+          será positivamente avaliada.
+
+   O candidato deverá ser capaz de analisar o gráfico e sua legenda, apontando:
+        No Brasil, o perfil de redução nas emissões de gases de efeito estufa (GEE) per capita
+          apresenta queda entre 2008 e 2012 atrelada ao aumento de fontes renováveis na matriz
+          energética, diminuição das taxas de desmatamento, e medidas para proteger a Amazônia.
+        Os EUA possuem o maior indicador per capita de emissões de GEE no mundo, mas
+          apresentam reduções graduais a partir do mesmo período, apesar de possuírem emissões
+          nos setores de energia e uso solo.
+        Em contraste, para o mesmo período, o indicador per capita de emissões da China mantém
+          taxas de crescimento em função da matriz energética e mantém práticas de determinados
+          setores econômicos, tornando-se o maior emissor do mundo.
+
+   Duas possíveis ações de organizações do setor financeiro no Brasil em termos de Política de
+    Responsabilidade Social, Ambiental e Climática (PRSAC), que, dentre outras, podem relacionar-se
+    a:
+        Gestão Responsável: quantidade de inovações nas operações e quantidade de parcerias
+          visando novas práticas na cadeia de fornecedores.
+        Inclusão e Empreendedorismo: quantidade de produtos e serviços voltados à educação e à
+          inclusão financeira e melhoria da gestão financeira de micro e pequenos empreendedores.
+        Energias Renováveis e Infraestrutura: taxa de crescimento do financiamento para transição
+          energética; quantidade de financiamentos concedidos para investimento em infraestrutura de
+          saneamento básico e projetos de cidades sustentáveis.
+        Incentivo ao mercado de ativos ambientais: percentual de projetos de fomento voltados ao
+          desenvolvimento econômico e à conservação. Montante investido em instrumentos
+          financeiros de lastro verde, como créditos de carbono.
+        Apoio financeiro e não financeiro às culturas sustentáveis: percentual de carteiras de
+          investimentos em culturas sustentáveis (exemplos: cacau, açaí, castanha). Quantidade de
+          fomentos em linhas de financiamento diferenciadas.
+        Mudanças climáticas: percentual da carteira (políticas de crédito e investimentos de longo
+          prazo) que incorpora e avalia impactos das mudanças climáticas.
+        Ações de diversidade, equidade e inclusão voltadas para questões de gênero, raça e PcD.
+
+
+
+                                                                                (Valor 10,0 pontos)
+Questão no 2
+
+
+  a) O candidato deverá explicar que:
+
+           uma proposta para ser atrativa deve render, no mínimo, a taxa de juros equivalente à
+            rentabilidade das aplicações correntes e de pouco risco. Esta é, portanto, a Taxa
+            Mínima de Atratividade (TMA).
+
+           como a Taxa Mínima de Atratividade da empresa é 6%, qualquer projeto de
+            investimento com retorno superior a 6% seria viável.
+
+        Justificativa:
+        No caso dos projetos 1 e 2, as duas alternativas apresentam TIR maior do que a TMA e,
+        portanto, ambas seriam atrativas para a empresa.
+
+                                                                              (Valor: 2,0 pontos)
+
+
+  b) O candidato deverá explicar que:
+
+           o método da TIR permite analisar a viabilidade dos projetos financeiros, a partir da
+            estimativa inicial e de retorno.
+
+           pelo método da TIR, os dois projetos são viáveis.
+
+        Justificativa:
+        Quanto maior for o percentual da TIR, mais indicado é o investimento. Assim, os dois
+        projetos são viáveis porque a TIR é positiva e maior do que a TMA.
+
+
+                                                                              (Valor: 4,0 pontos)
+
+
+  c) O candidato deverá explicar que o Valor Presente Líquido (VPL) é um método aplicado para
+     identificar o valor presente de pagamentos futuros, excluindo a taxa de custo de capital.
+
+
+     O VPL do Projeto 1 é R$ 2.933,00
+     O VPL do Projeto 2 é R$ 1.982,00
+
+     Isso demonstra que o Projeto 1 é a melhor alternativa, pois seu VPL é maior.
+
+
+                                                                              (Valor: 4,0 pontos)
+Questão no 3
+
+
+
+     Justiça e equidade
+     Espera-se que o candidato aborde os aspectos apresentados a seguir.
+
+     Justiça refere-se à garantia de tratamento imparcial e igualitário para todos os indivíduos,
+     independentemente de suas características pessoais, como cor da pele, gênero ou etnia. No
+     contexto de sistemas de reconhecimento facial, a justiça implica que a tecnologia deve ser
+     projetada e utilizada de maneira a evitar discriminação ou preconceitos que possam levar a
+     resultados injustos.
+
+     Equidade envolve o reconhecimento de que diferentes grupos de pessoas podem ter
+     necessidades distintas e, portanto, podem exigir abordagens diferenciadas para garantir
+     resultados justos. Enquanto a justiça enfoca a igualdade de tratamento, a equidade enfoca
+     a igualdade de resultados, levando em consideração as desigualdades preexistentes.
+
+     No contexto de um sistema de reconhecimento facial utilizado para controlar a entrada em
+     um prédio público, é fundamental que os princípios de justiça e equidade sejam
+     rigorosamente aplicados, de maneira imparcial, garantindo que o sistema seja igualmente
+     preciso para todos. Grupos mais vulneráveis a erros desses sistemas requerem medidas
+     específicas para corrigir essas disparidades, como ajustes nos algoritmos ou verificações
+     adicionais.
+
+                                                                           (Valor: 10,0 pontos)
+Questão no 4
+
+
+
+
+  a) Gráfico de dispersão
+
+
+
+
+                                                                             (Valor: 4,0 pontos)
+
+
+  b) Classificação e justificativa
+
+     O algoritmo KNN com K=3 classifica um ponto novo de acordo com a classe mais
+      frequente nos 3 pontos mais próximos a ele.
+
+     Observando-se o gráfico, é possível ver que o ponto (8,8) é mais próximo de (8,9), (9,7) e
+      (6,8), com distâncias respectivas 1, √2 e 2. O quarto ponto mais próximo é o (7,6) e d=√5.
+
+     (8,8) é classificado como positivo.
+
+     Observando-se o gráfico, é possível ver que o ponto (2,3) é mais próximo de (1,2) (3,3) e
+      (4,4), com distâncias respectivas 1, √2 e √5.
+
+     O ponto (2,3) é classificado como positivo.
+
+     Além da distância euclidiana, podem ser usadas outras.
+
+                                                                             (Valor: 6,0 pontos)
+Questão no 5
+
+
+Espera-se que o candidato siga o modelo XML, conforme descrito abaixo.
+
+<?xml version="1.0" encoding="UTF-8"?>
+<macroeconomia>
+  <pais>Brasil</pais>
+  <ano>2023</ano>
+  <indicadores>
+    <PIB>
+      <valor>3.1</valor>
+      <unidade>trilhões USD</unidade>
+    </PIB>
+    <inflacao>
+      <valor>4.5</valor>
+      <unidade>percentual</unidade>
+    </inflacao>
+    <desemprego>
+      <valor>8.2</valor>
+      <unidade>percentual</unidade>
+    </desemprego>
+  </indicadores>
+</macroeconomia>
+                                                                         (Valor: 10,0 pontos)
+

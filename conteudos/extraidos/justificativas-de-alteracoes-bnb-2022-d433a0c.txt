@@ -1,0 +1,34 @@
+BANCO DO NORDESTE DO BRASIL S.A. (BNB)
+CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE
+CADASTRO DE RESERVA NO CARGO DE ESPECIALISTA TÉCNICO – ANALISTA DE
+SISTEMAS DO BANCO DO NORDESTE DO BRASIL
+Justificativas de alteração do gabarito de itens
+(com base no caderno de prova modelo disponível no site do Cebraspe)
+CONHECIMENTOS GERAIS PARA OS CARGO 1 E 2
+ITEM GABARITO PRELIMINAR GABARITO DEFINITIVO SITUAÇÃO
+28 C - Deferido com anulação
+A redação do item prejudicou seu julgamento objetivo.
+CARGO 1: ESPECIALISTA TÉCNICO – ANALISTA DE SISTEMAS – PERFIL 1: DESENVOLVIMENTO DE SISTEMAS
+ITEM GABARITO PRELIMINAR GABARITO DEFINITIVO SITUAÇÃO
+51 C E Deferido com alteração
+O resultado final do referido algoritmo é 32, não 16.
+54 C E Deferido com alteração
+A redação do item prejudicou seu julgamento objetivo.
+55 E C Deferido com alteração
+De fato, em um algoritmo, uma constante é um número que, durante a execução do algoritmo, não é alterado.
+87 C - Deferido com anulação
+O acento na expressão “pombo não é mamifero”no resultado da execução do código precedente prejudicou o julgamento
+objetivo do item.
+104 E - Deferido com anulação
+O erro de grafia na expressão “executadas” na redação do item prejudicou seu julgamento objetivo.
+117 C - Deferido com anulação
+A cobrança do item extrapola o conteúdo programático previsto no edital do certame.
+120 E - Deferido com anulação
+A cobrança do item extrapola o conteúdo programático previsto no edital do certame.
+CARGO 2: ESPECIALISTA TÉCNICO – ANALISTA DE SISTEMAS – PERFIL 2: INFRAESTRUTURA E SEGURANÇA DA
+INFORMAÇÃO
+ITEM GABARITO PRELIMINAR GABARITO DEFINITIVO SITUAÇÃO
+85 C - Deferido com anulação
+O erro de grafia no vocábulo “mesmos”, na redação do item, prejudicou seu julgamento objetivo.
+98 C - Deferido com anulação
+O uso da expressão “mediação” em vez de “medição” na redação do item prejudicou seu julgamento objetivo.

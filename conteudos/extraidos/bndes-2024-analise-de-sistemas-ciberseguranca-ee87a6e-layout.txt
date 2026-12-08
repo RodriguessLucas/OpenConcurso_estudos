@@ -1,0 +1,1234 @@
+      2                                                Provas Objetivas
+                                                               - Manhã -
+                                                                                               BANCO NACIONAL DE DESENVOLVIMENTO ECONÔMICO E SOCIAL - BNDES
+                                                                                                  EDITAL No 01/2024 - SELEÇÃO PÚBLICA , DE 22 DE JULHO DE 2024
+
+
+
+
+            ANALISTA / Análise de Sistemas - Cibersegurança
+                                      LEIA ATENTAMENTE AS INSTRUÇÕES ABAIXO.
+01 - O candidato recebeu do fiscal o seguinte material:
+     a) este Caderno de Questões, com o enunciado das 70 (setenta) questões objetivas, sem repetição ou falha, com a seguinte distribuição:
+
+                                                           Conhecimentos Básicos
+                              Conhecimentos
+                                                             Língua Portuguesa                   Língua Inglesa
+                               Transversais
+                          Questões        Pontuação       Questões        Pontuação        Questões            Pontuação
+                            1 a 20         1,0 cada         21 a 30        1,0 cada         31 a 35             1,0 cada
+                                20,0 pontos                      10,0 pontos                        5,0 pontos
+                                                         Conhecimentos Específicos
+                                          Questões                                         Pontuação
+                                           36 a 70                                          1,0 cada
+                                                                  35,0 pontos
+                                                     Pontuação Total da Prova: 70 pontos
+
+
+       b) Cartão-Resposta destinado às respostas das questões objetivas formuladas nas provas.
+02 - O candidato deve verificar se este material está em ordem e se o seu nome e o seu número de inscrição conferem com os que
+     aparecem no Cartão-Resposta. Caso não esteja e os dados não confiram, o fato deve ser IMEDIATAMENTE notificado ao fiscal.
+03 - Após a conferência, o candidato deverá assinar, no espaço próprio do Cartão-Resposta, com caneta esferográfica de tinta preta, fabri-
+     cada em material transparente.
+04 - O candidato deve ter muito cuidado com o Cartão-Resposta, para não o dobrar, amassar ou manchar. O Cartão-Resposta SOMENTE
+     poderá ser substituído se, no ato da entrega ao candidato, já estiver danificado.
+05 - Logo após a autorização para o início das provas, o candidato deve conferir se este Caderno de Questões está em ordem e com todas as
+     páginas. Caso não esteja nessas condições, o fato deve ser IMEDIATAMENTE notificado ao fiscal.
+06 - Para cada uma das questões objetivas, são apresentadas 5 (cinco) alternativas classificadas com as letras (A), (B), (C), (D) e (E); só uma
+     responde adequadamente ao quesito proposto. O candidato só deve assinalar UMA letra no Cartão-Resposta, preenchendo todo o espaço
+     compreendido entre os círculos, com caneta esferográfica de tinta preta, fabricada em material transparente, de forma contínua e densa.
+     A leitura óptica do Cartão-Resposta é sensível a marcas escuras; portanto, os campos de marcação devem ser preenchidos completamente,
+     sem deixar claros. A marcação em mais de uma alternativa anula a questão, mesmo que uma das respostas esteja correta.
+     Ex: A                          C          D            E
+07 - As questões objetivas são identificadas pelo número que se situa acima de seu enunciado.
+08 - SERÁ ELIMINADO desta Seleção Pública o candidato que:
+     a) for surpreendido, durante as provas, em qualquer tipo de comunicação com outro candidato ou utilizando máquinas de calcular ou
+         similares, livros, códigos, manuais, apostilas, impressos ou anotações;
+     b) portar ou usar, durante a realização das provas, aparelhos sonoros, fonográficos, de comunicação ou de registro, eletrônicos ou não,
+         tais como: agendas eletrônicas e/ou similares, gravadores, pen drive, mp3 player e/ou similar, fones de ouvido, chaves com alarme
+         ou com qualquer outro componente eletrônico, relógios de qualquer natureza, telefones celulares, microcomputadores portáteis e/ou
+         similares;
+     c) se ausentar da sala em que se realizam as provas levando consigo o Caderno de Questões e/ou o Cartão-Resposta;
+     d) se recusar a entregar o Caderno de Questões e/ou o Cartão-Resposta, quando terminar o tempo estabelecido;
+     e) não assinar a Lista de Presença e/ou o Cartão-Resposta;
+     Obs. O candidato só poderá ausentar-se do recinto das provas após 2 (duas) horas contadas a partir do efetivo início das mesmas. Por
+             motivos de segurança, o candidato NÃO poderá levar o caderno de questões, a qualquer momento.
+09 - O candidato deve reservar os 30 (trinta) minutos finais para marcar seu Cartão-Resposta. Os rascunhos e as marcações assinaladas no
+     Caderno de Questões NÃO serão levados em conta.
+10 - O tempo disponível para estas provas de questões objetivas é de 4 (quatro) horas, já incluído o tempo para a marcação do seu
+     Cartão-Resposta, findo o qual o candidato deverá, obrigatoriamente, entregar o Cartão-Resposta devidamente marcado e o Caderno de
+     Questões e assinar a Lista de Presença.
+11 - As questões e os gabaritos das Provas Objetivas serão divulgados a partir do primeiro dia útil após sua realização, no endereço eletrônico da
+     FUNDAÇÃO CESGRANRIO (http://www.cesgranrio.org.br).
+                                                                  BNDES
+
+          CONHECIMENTOS BÁSICOS                                            2
+                                                                           O desenvolvimento sustentável e a responsabilidade so-
+                                                                           cial de empresas e de indivíduos são conceitos largamen-
+    CONHECIMENTOS TRANSVERSAIS
+                                                                           te utilizados devido às questões socioambientais enfren-
+                                                                           tadas pela humanidade. O desenvolvimento passa, nesse
+1                                                                          sentido, por garantir os serviços ambientais e ecossistê-
+O Brasil, com sua riqueza natural, sua biodiversidade exu-                 micos necessários à manutenção da biodiversidade e da
+berante e seu protagonismo como nação em desenvolvi-                       qualidade de vida da humanidade.
+mento, visa liderar o combate ao aquecimento global e às
+                                                                           A gestão de resíduos vem sendo tema de primeira linha
+suas consequências avassaladoras para o Planeta Terra.
+                                                                           para a sustentabilidade porque
+Na Tabela a seguir, sumariza-se a contribuição de seto-
+res da economia brasileira para as emissões de gases do                    (A) evidencia os benefícios da sociedade de consumo a
+                                                                                partir das novas tecnologias.
+efeito estufa (GEE) do documento “Análise das emissões
+                                                                           (B) demonstra que a economia produz ativos necessários
+de gases de efeito estufa e suas implicações para as me-
+                                                                                ao bem-estar mundial.
+tas climáticas do Brasil - 2023”.
+                                                                           (C) sintetiza a necessidade da revisão dos padrões de
+                                                                                produção e de consumo.
+Setores                            2021             2022                   (D) estimula uma governança capaz de aumentar a extra-
+Mudança de uso do solo             52%              48%                         ção de recursos naturais.
+Agropecuária                       24%              27%                    (E) aborda os aspectos prioritários do ordenamento urba-
+Energia                            17%              18%
+                                                                                no sustentável.
+Resíduos                           4%               4%
+                                                                           3
+Total anual de emissão bruta                                               O Sistema Nacional de Unidades de Conservação, Lei
+                                   2,5 bilhões      2,3 bilhões
+de GEE
+                                                                           no 9.985/2000, em seu artigo 41, prevê a Reserva da
+     Disponível em: https://oc.eco.br/wp_content/uploads/2023/11/Re-       Biosfera, que é um modelo, adotado internacionalmente,
+     latorio-SEEG_gases_estufa_2023FINAL.pdf. Acesso em: 10 ago.           de gestão integrada, participativa e sustentável dos recur-
+     2024. Adaptado.
+                                                                           sos naturais.
+                                                                           A adoção desse modelo integrado para gestão dos recur-
+A partir da observação da tabela a respeito das emissões                   sos naturais objetiva preservar a diversidade biológica em
+de gases do efeito estufa do Brasil e do perfil brasileiro de              áreas de domínio
+emissões, identifica-se que                                                (A) público, em que não é permitido o desenvolvimento
+(A) o setor de energia se manteve estável por conta do                         de atividades de pesquisa nem o manejo dos recursos
+    investimento estatal em novas usinas de biodigestão.                       naturais.
+(B) a contribuição do setor de resíduos se deve prioritaria-               (B) privado, em que não é permitido o desenvolvimento
+    mente às emissões em áreas rurais.                                         de atividades de pesquisa nem o manejo dos recursos
+(C) a variação na contribuição das mudanças de solo se                         naturais.
+    deve prioritariamente à maior fiscalização das ocupa-                  (C) público ou privado, em que é permitido o desenvolvi-
+    ções agropecuárias no Cerrado.                                             mento de atividade de pesquisa, mas não o manejo
+                                                                               dos recursos naturais.
+(D) a variação na contribuição das mudanças de uso do
+                                                                           (D) público ou privado, com zonas de transição onde o
+    solo se deve prioritariamente à diminuição do desma-
+                                                                               manejo dos recursos naturais é planejado de modo
+    tamento na Amazônia.                                                       participativo.
+(E) as modificações nas legislações da gestão de resídu-                   (E) público ou privado, com zonas de amortecimento
+    os foram relevantes para a manutenção do patamar                           onde o manejo dos recursos naturais é planejado de
+    de emissões do setor.                                                      modo participativo.
+
+
+
+
+                                        O                                                                     O
+                                    H                                                                       H
+                                  N                                                                       N
+                               U                                                                        U
+                           SC                                                                        SC
+                         A                                                                        A
+                       R                                                                         R
+
+
+
+                                                                       2
+ PROVA 2 - ANALISTA / ANÁLISE DE SISTEMAS                                                                                   MANHÃ
+ - CIBERSEGURANÇA
+                                                           BNDES
+
+4                                                                   7
+Em outubro de 2023, o Brasil definiu sua Contribuição               O processo de elaboração de políticas públicas é conheci-
+Nacionalmente Determinada (NDC, sigla em inglês) para               do como “ciclo de políticas públicas”. Esse ciclo organiza
+a meta absoluta de emissões líquidas de gases de efei-              a vida de uma política pública em fases sequenciais e in-
+to estufa, para 2025, de 1,32 GtCO2e, que é consistente             terdependentes.
+com uma redução de 48,4% em comparação com 2005.                    É na fase de implementação de uma política pública que
+Essa ação do governo do Brasil busca                                ocorre a
+(A) reafirmar as metas brasileiras definidas na NDC do              (A) elaboração de propostas para a resolução de um pro-
+    ano 2020.                                                           blema.
+(B) rever a posição do governo brasileiro acerca do Proto-          (B) formulação de diferentes alternativas para soluções
+    colo de Kyoto.                                                      de problemas.
+(C) demonstrar compromisso com o Acordo de Paris.                   (C) priorização de um problema, com base em sua impor-
+(D) liderar pelo exemplo o grupo de países desenvolvidos.               tância e na capacidade do governo de atuar sobre ele.
+(E) equiparar suas metas às dos países em desenvolvi-               (D) utilização de indicadores para monitoramento da polí-
+    mento.                                                              tica pública.
+                                                                    (E) utilização de instrumentos, como a regulamentação, a
+5                                                                       desregulamentação e a legalização.
+No Relatório Mundial das Cidades 2022, publicado pelo
+Programa das Nações Unidas para Assentamentos Hu-                   8
+manos (ONU-Habitat), aponta-se que a população mun-                 Segundo o Tribunal de Contas da União, subsídio é trans-
+dial será 68% urbana até 2050. O relatório contém uma               ferência condicional de fundos pelo governo, em benefício
+visão abrangente sobre a realidade das cidades, as ten-             de outra parte, com a finalidade de influenciar o comporta-
+dências da política urbana e as perspectivas do desenvol-           mento dessa parte, para alcançar algum nível de atividade
+vimento urbano sustentável e a conclusão de que cidades             ou provisão. Há disposições preferenciais da legislação
+podem ser lugares mais equitativos, ecológicos e basea-             que concedem subsídios ou subvenções na forma de de-
+dos no conhecimento.                                                sembolsos efetivos realizados por meio das equalizações
+Nessa visão trazida pelo relatório e suas conclusões, há            de juros e preços e da assunção das dívidas decorrentes
+reconhecimento de que a(s)                                          de saldos de obrigações de responsabilidade do ente da
+(A) urbanização, como inimiga do meio ambiente, precisa             Federação, cujos valores constam do orçamento.
+    ser combatida e controlada.                                     Os subsídios concedidos por meio de tais disposições são
+(B) urbanização, fator inexorável da sociedade humana,              denominados
+    precisa privilegiar soluções baseadas na natureza.              (A) benefícios tributários
+(C) gestão das cidades precisa garantir equidade à popu-            (B) benefícios creditícios
+    lação no acesso aos recursos advindos do meio am-               (C) benefícios financeiros
+    biente.                                                         (D) desonerações tributárias
+(D) gestão das cidades precisa priorizar a expansão de              (E) renúncia de receita tributária
+    negócios em áreas litorâneas para propiciar interação
+    sociedade-natureza.                                             9
+(E) cidades inteligentes serão aquelas com ativos econô-            A atuação do BNDES ocorre principalmente através da
+    micos advindos do uso dos recursos naturais.
+                                                                    concessão de financiamentos e empréstimos para esti-
+                                                                    mular o desenvolvimento econômico do país.
+6
+Para o exercício de suas funções, o governo dispõe de               Os créditos oferecidos pelo BNDES
+um conjunto complexo de políticas: política fiscal, política        (A) são destinados às grandes empresas, enquanto as
+monetária, política externa, política industrial, política de           pequenas empresas devem acessar o mercado de
+renda, dentre outras.                                                   capitais doméstico.
+São instrumentos da política fiscal:                                (B) são concedidos de forma pró-cíclica durante crises
+(A) controle sobre a taxa de câmbio e incentivo à exporta-              econômicas.
+    ção de bens e serviços                                          (C) são destinados, majoritariamente, para o capital de
+(B) incentivos financeiros e incentivos creditícios para o              giro e para reestruturação e alongamento de passivos
+    setor de agropecuária                                               de grandes empresas.
+(C) alterações salariais e geração de empregos                      (D) têm prazos médios menores do que os do mercado
+(D) controle sobre as taxas de juros e controle sobre me-               financeiro doméstico.
+    canismos de crédito                                             (E) desconcentram a oferta de crédito e ampliam o aces-
+(E) alterações nos gastos governamentais e incentivos                   so de micro, pequenas e médias empresas (MPME)
+    fiscais                                                             ao financiamento.
+
+
+                                                                3
+    MANHÃ                                                                     PROVA 2 - ANALISTA / ANÁLISE DE SISTEMAS
+                                                                                                     - CIBERSEGURANÇA
+                                                         BNDES
+
+10
+Considere o gráfico sobre as contribuições para o crescimento da economia mundial de China, Índia, Estados Unidos e
+União Europeia (EUA + UE) e do resto do mundo.
+
+                                     Contribuições para o crescimento anual do PIB global
+                                              1970-2020 (em pontos percentuais)
+
+                          5
+
+
+                          4
+
+
+                          3
+
+
+                          2
+
+
+                          1
+
+
+                          0
+                                 1970          1980          1990           2000            2010
+
+
+                                 China          Índia            EUA + UE      Resto do Mundo
+
+
+
+A análise comparativa das informações contidas no gráfico conduz à seguinte conclusão:
+(A) o crescimento econômico da União Europeia foi o que mais contribuiu para o crescimento econômico mundial na dé-
+    cada de 1970.
+(B) a contribuição do crescimento econômico da China e da Índia cresceu, na mesma proporção, em termos de suas con-
+    tribuições para o crescimento econômico mundial a partir da década de 1990.
+(C) a contribuição do crescimento econômico dos Estados Unidos e da União Europeia para o crescimento econômico
+    mundial aumentou em 2010.
+(D) o resto do mundo ganhou participação em termos de suas contribuições para o crescimento econômico mundial nos
+    anos 2000.
+(E) a contribuição do crescimento econômico da China para o crescimento econômico mundial foi maior do que a contri-
+    buição do resto do mundo nos anos de 2010.
+
+11
+Considere as informações da Tabela a seguir sobre a taxa de desemprego de mulheres, a taxa de participação de mulhe-
+res no mercado de trabalho e a razão entre o salário médio feminino e o masculino.
+
+Variável                                                  2003      2004    2005   2006      2007    2008   2009   2011   2012
+Taxa de desemprego (em p.p.)                               4,5       4,9    5,1     4,6       4,7    4,4    4,9    4,2    3,6
+Taxa de participação (em p.p.)                            22,2      21,6    20,7   20,3       20,1   20,2   19,6   20,7   40,1
+Razão entre o salário médio feminino e o masculino        0,63      0,63    0,64   0,65       0,66   0,66   0,67   0,7    0,7
+
+De acordo com a leitura dos dados da Tabela, é possível concluir que:
+(A) o salário dos homens aumentou, em relação ao salário das mulheres, entre 2003 e 2012.
+(B) o salário dos homens em 2012 representa 70% do salário das mulheres.
+(C) o salário dos homens aumentou, em relação ao salário das mulheres, entre 2004 e 2007.
+(D) a taxa de participação das mulheres no mercado de trabalho aumentou entre 2003 e 2009.
+(E) a taxa de participação das mulheres no mercado de trabalho, no ano de 2012, pode ser considerada um outlier.
+
+
+
+                                                              4
+ PROVA 2 - ANALISTA / ANÁLISE DE SISTEMAS                                                                             MANHÃ
+ - CIBERSEGURANÇA
+                                                        BNDES
+
+12                                                               15
+Com o objetivo de expandir a capacidade exportadora              Uma pesquisa coletou as seguintes informações sobre as
+das empresas brasileiras, o BNDES atua com o produto             variáveis salário e hora extra:
+BNDES Exim Pós-embarque.
+Nas operações desse produto, o(s)                                                          Média          Desvio padrão
+(A) financiamento é destinado à comercialização dos pro-               Salário              500                 50
+    dutos estrangeiros no Brasil.                                     Hora extra            100                 20
+(B) financiamento é destinado à produção dos bens e ser-
+    viços para a exportação.                                     Considerando-se essas informações, no que diz respeito
+(C) BNDES é que assume a dívida em moeda estrangei-              à variação das variáveis salário e hora extra, conclui-se
+    ra.                                                          que:
+(D) valor desembolsado pelo BNDES ao exportador bra-
+    sileiro é uma antecipação do pagamento feito pelo im-        (A) a variável salário variou mais.
+    portador, que pode ser uma empresa estrangeira ou            (B) a variável hora extra variou mais.
+    um país.                                                     (C) a variação comparativa dessas variáveis pode ser me-
+(E) recursos são desembolsados no exterior, em dólares,              dida pelo desvio padrão.
+    para os exportadores brasileiros.                            (D) as variáveis tiveram a mesma variação.
+                                                                 (E) não é possível saber qual das variáveis sofreu maior
+                                                                     variação.
+13
+Os Bancos de Desenvolvimento (BD) são instituições his-
+toricamente relevantes para promover o desenvolvimento           16
+econômico e social de longo prazo, em países avançados           O uso de dados quantitativos e qualitativos é fundamental
+e em desenvolvimento.                                            para a compreensão e a análise da situação de um país,
+                                                                 servindo de importante subsídio à tomada de decisões.
+Essas instituições
+                                                                 Esses dados são mensurados a partir de diferentes va-
+(A) têm o lucro como medida principal de seus resultados.        riáveis.
+(B) têm como objetivo a melhoria do bem-estar social e
+                                                                 Sobre essas variáveis, verifica-se que
+     o desenvolvimento econômico e ambientalmente sus-
+     tentável.                                                   (A) estado civil, grau de instrução, região e salários são
+(C) têm a finalidade de substituir o financiamento privado           variáveis qualitativas.
+     dos investimentos.                                          (B) salários, idade, grau de instrução e estado civil são
+(D) perseguem estratégias de curto prazo, priorizando o              variáveis quantitativas.
+     crescimento econômico robusto.                              (C) número de filhos é uma variável quantitativa discreta.
+(E) selecionam os projetos somente pelo seu perfil finan-        (D) grau de instrução é uma variável qualitativa nominal.
+     ceiro.                                                      (E) região é uma variável quantitativa discreta.
+
+14                                                               17
+O BNDES conta com um portfólio de Modelos de Negó-               A avaliação de uma política pública é o processo de julga-
+cios alinhado com o momento econômico e as demandas              mento sobre o sucesso ou a falha de projetos que foram
+do país.                                                         colocados em prática.
+Quando a atuação do BNDES se dá por meio de Recur-               Nesse processo, o critério de avaliação de políticas públi-
+sos Não Reembolsáveis, ela ocorre mediante a                     cas que corresponde aos resultados sociais obtidos com
+                                                                 a redução do problema e com a melhoria do bem-estar da
+(A) concessão de financiamento, limites de crédito, em-
+                                                                 população é o critério de
+    préstimos e debêntures simples não conversíveis
+(B) gestão de recursos de terceiros                              (A) economicidade
+(C) provisão de fianças diretas e indiretas                      (B) eficiência administrativa
+(D) realização de investimentos diretos e de operações de        (C) equidade
+    mercado de capitais                                          (D) efetividade
+(E) estruturação de projetos e a coordenação de ofertas          (E) igualdade
+    públicas de distribuição de títulos
+
+                                  O                                                                O
+                                H                                                                 H
+                             N                                                                 N
+                           U                                                                 U
+                        SC                                                               SC
+                      A                                                                A
+                    R                                                                R
+
+                                                             5
+ MANHÃ                                                                     PROVA 2 - ANALISTA / ANÁLISE DE SISTEMAS
+                                                                                                  - CIBERSEGURANÇA
+                                                         BNDES
+
+18                                                                20
+Os programas sociais e de transferência de renda são              Considere o texto sobre a questão urbana no Brasil.
+considerados políticas públicas importantes para a dimi-
+                                                                    Em 2023, a Pesquisa Data Favela revelou que há mais
+nuição da pobreza absoluta e da pobreza em suas dife-
+                                                                    de 10 mil favelas espalhadas pelo Brasil. Se somadas,
+rentes dimensões, podendo variar segundo a idade, gê-
+                                                                    produziriam o terceiro maior estado em número de ha-
+nero, cultura e outros contextos sociais e econômicos.
+                                                                    bitantes, com movimentações financeiras de mais de
+É um programa de política pública voltado para a garantia
+                                                                    200 bilhões de reais (valor crescente em relação aos
+de renda:
+                                                                    últimos anos). Os dados do Data Favela revelam que,
+(A) Esporte e lazer nas cidades                                     nos últimos 10 anos, o número de favelas espalhadas
+(B) Tempo de aprender                                               pelo Brasil dobrou, aumentando o desafio territorial ur-
+(C) Benefício de Prestação Continuada                               bano e regional do país. Renato Meirelles, responsável
+(D) Academia da Saúde                                               pela pesquisa, compreende que “a favela é a expres-
+(E) Mais Médicos                                                    são demográfica das desigualdades sociais” e explica,
+                                                                    a partir disso, o crescimento tão significativo na última
+19
+                                                                    década: as condições de vida da população brasilei-
+O CRISP-DM (Cross-Industry Standard Process for Data
+                                                                    ra têm piorado, as reformas regressivas [...] arrastam
+Mining) é uma metodologia amplamente utilizada para a
+                                                                    a população para o mercado informal de emprego ou
+análise e mineração de dados. Ela fornece um framework
+                                                                    para o desemprego, trazem de volta a fome para a vida
+estruturado para realizar projetos de análise de dados, co-
+                                                                    de mais famílias e aumentam a procura por espaços de
+brindo desde a compreensão inicial do problema até a im-
+plementação das soluções. O ciclo CRISP-DM é compos-                moradia em territórios de favelas.
+to por seis etapas principais: (i) Compreensão do negócio;               Disponível em: https://www.ige.unicamp.br/lehg/o-censo-2022-
+(ii) Compreensão dos dados; (iii) Preparação dos dados;                  e-as-favelas-do-brasil/. Acesso em: 2 ago. 2024. Adaptado.
+(iv) Modelagem; (v) Avaliação; (vi) Desenvolvimento.
+Na fase de compreensão dos dados, as tarefas desempe-             Segundo o Censo 2022, as duas favelas mais populosas
+nhadas são:                                                       do país encontram-se, respectivamente, nos seguintes lu-
+                                                                  gares:
+(A) limpeza dos dados, tratando dados faltantes, corrigin-
+    do erros e removendo outliers.                                (A) Distrito Federal e Salvador, ampliados pela extensão
+(B) transformação e integração dos dados, com normali-                das cidades-satélites e da periferia urbana.
+    zação, agregação e criação de novas variáveis.                (B) Salvador e São Paulo, destacados pelo elevado nível
+(C) análise e entendimento das características dos dados              demográfico das regiões metropolitanas.
+    e de como eles se relacionam com os objetivos do              (C) Distrito Federal e Rio de Janeiro, situados no comple-
+    negócio.                                                          xo regional com a maior urbanização do país.
+(D) seleção de técnicas de modelagem apropriadas (re-             (D) Rio de Janeiro e Salvador, enriquecidos devido à fun-
+    gressão, classificação, clustering e outras).                     ção pretérita como capitais nacionais.
+(E) ajuste dos parâmetros dos modelos e validação dos             (E) São Paulo e Rio de Janeiro, proeminentes no comple-
+    resultados.                                                       xo regional mais industrializado do país.
+
+
+
+
+                                     O                                                                      O
+                                   H                                                                     H
+                                 N                                                                     N
+                              U                                                                      U
+                           SC                                                                   SC
+                         A                                                                    A
+                       R                                                                    R
+
+
+
+
+                                                              6
+ PROVA 2 - ANALISTA / ANÁLISE DE SISTEMAS                                                                                 MANHÃ
+ - CIBERSEGURANÇA
+                                                         BNDES
+
+             LÍNGUA PORTUGUESA                                        que costumamos usar, o tipo de carro que dirigimos,
+                                                                      dentre outras, tanto refletem quanto viabilizam nossas
+              O consumo como forma de                                 relações sociais”, diz o antropólogo. “Pessoas podem
+             expressão e de pertencimento                             ser classificadas pelas roupas que estão vestindo
+                                                                      ou pela decoração de suas casas, pelos serviços
+1         Você é o que você consome, queira ou não,                   que contratam, pelas comidas de que gostam, pelas
+     sendo consumista ou não. Dentro da lógica capitalista,           viagens que fazem durante as férias”.
+     a exemplo da frase dita pelo poeta Paulo Leminski            4        O porquê disso pode ser resumido a uma só
+     “Repara bem o que eu não digo”, você é até aquilo                questão: a vontade de pertencer a um nicho social
+     que deixa de consumir. Quem faz essa afirmação                   diferente. Não basta ser, é preciso ter, e, se possível,
+     é o antropólogo Everardo Rocha, que, há cerca de                 mostrar que tem.
+     40 anos, estuda a Antropologia do Consumo e da               5        Se consumir é importante para ser e se
+     Mídia. Em seu livro “O Paraíso do Consumo: Émile                 estabelecer na sociedade moderna, dispositivos que
+     Zola, a magia e os grandes magazines”, Rocha avalia              tornam isso particularmente evidente são as mídias
+     os impactos socioculturais do principal personagem               sociais, que servem como vitrines das vivências e
+     do livro, que é o “grande magazine” - tradução de                experimentações de cada um. “Nas redes sociais, o
+     “grand magasin”, como são chamadas as lojas de                   ritual é esse: usuários editam a sua própria imagem,
+     departamentos na França. Ele faz uma análise da                  de forma mais ou menos consciente, para construir
+     expansão das lojas de departamentos no século XIX                e manter relações naquele ambiente virtual. Em
+     e explica como ocorreu a consolidação do consumo                 conjunto, as fotos e os status compartilhados devem
+     na modernidade. “Os grandes magazines foram,                     significar aquilo que, em sociedade, geralmente
+     de fato, a virada fundamental que reuniu diversas                se considera adequado e interessante. Inclusive,
+     potencialidades para fazer do consumo um fenômeno                é comum ouvir alguém da ‘vida real’ se queixar do
+     central da nossa cultura”, afirma o antropólogo.
+                                                                      excesso de felicidade que todos parecem exibir
+2         De acordo com Rocha, passados mais de um
+                                                                      ali. Essa aparente perfeição é elaborada através
+     século e meio desde a inauguração do primeiro grande
+                                                                      de recorrentes posts de pés descalços na praia,
+     magazine em Paris, diversas características desse
+                                                                      reuniões com família e amigos, festas, infinitas
+     modelo de negócios continuam atuantes na cultura
+                                                                      viagens, shows de música, check-in em restaurantes,
+     de consumo que vivemos hoje. Por exemplo, as lojas
+     de departamentos do século XIX impulsionaram                     cinemas, pontos turísticos, aeroportos, e assim por
+     inovações no comércio da época que permanecem no                 diante. Retratos e selfies existem para o outro e,
+     nosso cotidiano presente, tais como: a exposição dos             em certo sentido, todas essas publicações são um
+     produtos em vitrines, a fixação e a exibição de preços           prolongamento da ‘vitrinização’ da vida social levada
+     em etiquetas, a criação de datas comemorativas e                 a efeito pelos grandes magazines do século XIX”.
+     promocionais, a incorporação de feriados religiosos e        6        Analisando o fenômeno do consumo desde
+     cívicos ao calendário de compras e a transformação               a época da inauguração dos primeiros grandes
+     das visitas às lojas em momentos de entretenimento.              magazines, no século XIX, Rocha afirma que,
+     “Esses empreendimentos contribuíram para dar forma               apesar do avanço tecnológico e da aceleração da
+     ao sistema de consumo moderno. Criaram espaços                   globalização, muitos dos rituais e dos valores de
+     de sociabilidade e ciclos que ritualizam as práticas             hoje já eram partilhados, de certa maneira, naquela
+     dos consumidores, fomentando datas especiais como                época e até antes dela. “As técnicas e os veículos
+     o ‘dia das mães’, ‘dia dos namorados’, as liquidações,           de comunicação mudaram, mas não certos hábitos,
+     a Black Friday, e assim por diante”, explica o                   formas de expressão e de relacionamento. Por
+     antropólogo. O pesquisador lembra ainda que “as                  exemplo, um artigo de um pesquisador de história da
+     atividades de consumo, até mesmo as compras                      arte mostra como, desde o início da modernidade,
+     corriqueiras, são revestidas de carga simbólica.                 a pintura de retratos e autorretratos se torna uma
+     Expressam afeto, materializam status e hierarquias               prática difundida não só entre monarcas e membros
+     sociais, estabelecem relacionamentos e a obrigação               da nobreza, mas também entre os burgueses em
+     de reciprocidade”.                                               ascensão, que, através dessa forma de divulgar a
+3         Para o antropólogo, na vida moderna, as                     si mesmos, queriam demonstrar poder, prestígio e
+     pessoas são identificadas e se reúnem, em larga                  conexões sociais. Em um tempo menos distante, na
+     medida, de acordo com suas práticas de consumo.                  minha juventude, não havia ainda a internet, mas
+     “Fazemos parte de grupos urbanos que se formam                   podíamos fazer amigos por correspondência, em
+     de acordo com gostos, estilos e poder aquisitivo; os             trocas de cartas, como hoje funcionam as mensagens
+     bens de consumo podem ser uma ponte ou um muro
+                                                                      em redes sociais on-line”.
+     entre as pessoas. Nossas escolhas e possibilidades
+                                                                  7        Quando perguntado sobre o futuro do nosso
+     de consumo, por exemplo, as marcas de roupas
+                                                                      consumo, Rocha diz que, como antropólogo, seria
+
+
+                                                              7
+    MANHÃ                                                                   PROVA 2 - ANALISTA / ANÁLISE DE SISTEMAS
+                                                                                                   - CIBERSEGURANÇA
+                                                                    BNDES
+
+     inconsequente tentar predizer o que veremos ao                           23
+     longo dos próximos anos: “Apesar da celeridade                           Na passagem “Rocha diz que, como antropólogo, seria
+     tecnológica, os processos de mudança cultural                            inconsequente tentar predizer o que veremos ao longo
+     são bem mais lentos do que se imagina. Em vários                         dos próximos anos” (parágrafo 7), o tempo verbal desta-
+     aspectos da cultura, podemos ver mudanças rápidas                        cado em negrito expressa uma noção de
+     quando olhamos, por exemplo, as tecnologias ou os                        (A) possibilidade
+     conteúdos de um filme ou de uma novela. Porém,                           (B) permissão
+     se olharmos pelo plano da estrutura narrativa dessa                      (C) obrigatoriedade
+     novela ou filme, podemos ver a permanência de                            (D) necessidade
+     valores que já estavam em filmes e novelas bem mais                      (E) compromisso
+     antigos. Os conteúdos podem mudar em ritmo muito
+     mais rápido do que os modelos que os sustentam”.                         24
+     KIFFER, Danielle. O consumo como forma de expressão e de per-            Na organização temática do texto, depois de explicar que
+     tencimento. Rio Pesquisa, ano 9, no 39, junho de 2017. Disponí-          as pessoas têm determinadas práticas de consumo devi-
+     vel em: https://siteantigo.faperj.br/downloads/revista/Rio_Pesqui-       do à sua vontade de pertencer a um nicho social, desen-
+     sa_39/Comportamento.pdf. Acesso em: 30 jul. 2024. Adaptado.              volve-se a ideia de que
+                                                                              (A) a exposição de produtos em vitrines foi uma inovação
+                                                                                  das lojas de departamentos do século XIX.
+21                                                                            (B) as mídias sociais servem como vitrines de vivências e
+Ao longo do texto, estabelece-se uma relação entre os                             experimentações de cada um, de modo que retratos e
+grandes magazines no século XIX e a consolidação do                               selfies existem para o outro.
+                                                                              (C) as pessoas são o que consomem e também aquilo
+consumo na modernidade.
+                                                                                  que deixam de consumir, de acordo com a lógica capi-
+Essa relação se baseia na ideia de que esses grandes                              talista.
+magazines                                                                     (D) os modelos de negócios dos grandes magazines do sé-
+(A) definiram grupos urbanos em função do poder aquisi-                           culo XIX continuam atuantes na cultura de consumo atual.
+    tivo dos consumidores.                                                    (E) cada um de nós faz parte de grupos urbanos que se for-
+(B) inauguraram a compra e a venda de produtos como                               mam de acordo com gostos, estilos e poder aquisitivo.
+    atividades de expressão de afeto.
+(C) conceberam espaços de venda como territórios de ex-                       25
+    pressão de identidades individuais.                                       Com relação à exigência do uso das vírgulas, conside-
+(D) elaboraram uma nova cultura de venda definidora de                        rando-se as regras de pontuação vigentes, respeita-se a
+    práticas de consumo que perduram até hoje.                                norma-padrão da língua portuguesa em:
+(E) criaram o exibicionismo que se reproduziu em diver-                       (A) A cultura do consumismo que se enraíza na socieda-
+    sas práticas modernas e contemporâneas.                                       de moderna, faz com que indivíduos, influenciados por
+                                                                                  propagandas, redes sociais e pela pressão do grupo
+22                                                                                priorizem a aquisição de bens materiais em detrimen-
+No texto, discute-se como as práticas de consumo defi-                            to de experiências.
+nidas no passado se relacionam com as do presente e                           (B) As práticas consumistas e as estratégias de marketing
+projetam, ao final, possibilidades para seu futuro.                               cada vez mais sofisticadas, fazem com que a obsoles-
+                                                                                  cência programada se torne uma norma, forçando os
+Acerca dessas relações temporais, no texto, afirma-se
+                                                                                  consumidores a substituir seus produtos com frequên-
+que as(os)
+                                                                                  cia, o que gera mais lixo e impacto ambiental.
+(A) redes sociais substituem hoje o lugar ocupado pelas                       (C) Com o aumento do poder aquisitivo em diversas par-
+    lojas de departamentos no passado.                                            tes do mundo, o consumismo torna-se uma ferramenta
+(B) novas tecnologias devem gerar futuramente mudan-                              para suprir carências emocionais, levando as pessoas
+    ças rápidas na cultura consumista de hoje.                                    a acreditarem que a felicidade pode ser comprada, o
+(C) experiências fundadas pelas lojas de departamentos                            que resulta em sentimentos constantes de frustração.
+    se contrapõem às práticas de consumo contemporâ-                          (D) O consumismo desenfreado, impulsionado pela in-
+    neas.                                                                         cessante busca por status leva as pessoas a adquirir
+(D) rituais e os valores que baseiam o consumismo con-                            produtos e serviços que muitas vezes não são neces-
+    temporâneo já existiam antes da criação das lojas de                          sários, o que alimenta a necessidade de um consumo
+    departamentos.                                                                ainda maior.
+(E) bens de consumo deixaram de ser prioridade em fun-                        (E) O consumismo, visto por muitos, como uma forma de
+    ção da inserção das mídias digitais na vida cotidiana                         expressão e identidade, acaba por condenar as pes-
+    dos consumidores.                                                             soas a um ciclo interminável de compras, dívidas e
+                                                                                  trabalho, fazendo, assim, com que esqueçamos o ver-
+                                                                                  dadeiro sentido da vida.
+
+
+                                                                          8
+ PROVA 2 - ANALISTA / ANÁLISE DE SISTEMAS                                                                                       MANHÃ
+ - CIBERSEGURANÇA
+                                                        BNDES
+
+26                                                               29
+Com relação à concordância verbal, considerando-se as            No segundo parágrafo, o trecho que se segue ao sinal
+regras vigentes, respeita-se a norma-padrão da língua            de dois pontos em “tais como: a exposição dos produtos
+portuguesa, no verbo destacado, em:                              em vitrines, a fixação e a exibição de preços em etique-
+(A) Futuramente, em nossa sociedade, haverão constan-            tas, a criação de datas comemorativas e promocionais, a
+    tes pressões para que as pessoas consumam cada               incorporação de feriados religiosos e cívicos ao calendá-
+    vez mais, já que o sucesso está diretamente ligado à         rio de compras e a transformação das visitas às lojas em
+    posse de bens materiais.                                     momentos de entretenimento.” exerce a função textual de
+(B) Alimentada pelo desejo de status e reconhecimento            (A) adição
+    social, a compulsão por compras, especialmente de            (B) causalidade
+    itens de luxo, têm-se intensificado, levando muitas          (C) consequência
+    pessoas a endividarem-se em busca de uma felicida-           (D) contraposição
+    de ilusória.                                                 (E) detalhamento
+(C) A crescente influência da publicidade e o constante
+    surgimento de novas tecnologias impulsionou o con-           30
+    sumismo, fazendo com que as pessoas adquiram pro-            No texto, o referente do termo em destaque está correta-
+    dutos desnecessários e acumulem dívidas.                     mente explicitado entre colchetes no
+(D) Fomentam o consumismo, de maneira desenfreada,
+                                                                 (A) primeiro parágrafo: “Quem faz essa afirmação é o an-
+    a constante inovação tecnológica e a incessante bus-
+                                                                     tropólogo Everardo Rocha, que, há cerca de 40 anos,
+    ca por status, o que também cria um ciclo vicioso de
+                                                                     estuda a Antropologia do Consumo e da Mídia” [afir-
+    insatisfação e desperdício.
+                                                                     mação]
+(E) A necessidade de adquirir novos produtos, mesmo
+                                                                 (B) primeiro parágrafo: “Em seu livro ‘O Paraíso do Con-
+    que desnecessários, estimulada por campanhas pu-
+                                                                     sumo: Émile Zola, a magia e os grandes magazines’,
+    blicitárias e pelas redes sociais, enraizaram novas
+                                                                     Rocha avalia os impactos socioculturais do principal
+    práticas de consumo na sociedade, o que criou um
+                                                                     personagem do livro” [Émile Zola]
+    ciclo interminável de consumo e insatisfação.
+                                                                 (C) primeiro parágrafo: “‘Os grandes magazines foram, de
+                                                                     fato, a virada fundamental que reuniu diversas poten-
+27                                                                   cialidades para fazer do consumo um fenômeno cen-
+A afirmação “Não basta ser, é preciso ter, e, se possível,           tral da nossa cultura’” [os grandes magazines]
+mostrar que tem.” (parágrafo 4) explica a valorização, na        (D) segundo parágrafo: “as lojas de departamentos do
+atualidade, da exposição por meio de                                 século XIX impulsionaram inovações no comércio da
+(A) criação de novos modelos de estratégias de negócios              época que permanecem no nosso cotidiano presente”
+(B) idas às lojas como oportunidades de entretenimento               [comércio da época]
+(C) publicações nas redes sociais, como retratos e selfies       (E) quinto parágrafo: “Em conjunto, as fotos e status com-
+(D) elaboração de vitrines atraentes nas lojas de depar-             partilhados devem significar aquilo que, em socieda-
+    tamentos                                                         de, geralmente se considera adequado e interessan-
+(E) estabelecimento de espaços de sociabilidade em cer-              te” [aquilo]
+    tas datas
+
+28
+Na defesa da tese a respeito da cultura de consumo, a
+palavra “vitrinização” (parágrafo 5) estabelece, no texto,
+uma analogia entre
+(A) datas comemorativas e visitas às lojas
+(B) celeridade tecnológica e mudança cultural                                                       O
+(C) grupos urbanos e inovações comerciais                                                        H
+                                                                                               N
+(D) redes sociais e grandes magazines do século XIX
+                                                                                            U
+                                                                                       SC
+(E) felicidade da vida real e compartilhamento de fotos
+
+                                                                                     A
+                                  O                                                R
+                                H
+                              N
+                            U
+                         SC
+                       A
+                     R
+
+
+                                                             9
+ MANHÃ                                                                     PROVA 2 - ANALISTA / ANÁLISE DE SISTEMAS
+                                                                                                  - CIBERSEGURANÇA
+                                                               BNDES
+
+                    LÍNGUA INGLESA                                           its true mission should be to boost people’s vitality
+                                                                             rather than protect them from death. In April 2020,
+    Regeneration: Why businesses are moving beyond                           the firm launched a 10-year plan to evolve the life
+       sustainability and thinking about regrowth                            insurance firm into a life regeneration company. This
+                                                                             strategy calls for prolonging the healthy life expectancy
+1
+                                                                             of its clients and vitalizing local communities across
+            Sustainability is out, regeneration is in. According             Japan where the firm operates. Meiji Yasuda is
+       to a 2019 survey by ReGenFriends, nearly 80%                          investing in new partnerships and technologies
+       of US consumers prefer “regenerative” brands to                       to promote preventive healthcare in Japan. For
+       “sustainable” brands. Gen Y and Z consumers find                      instance, it teamed up with the National Cerebral and
+       the notion of “sustainability” too passive. They want                 Cardiovascular Center in Japan to develop new digital
+       to buy from regenerative businesses that embody                       tools that can help its clients anticipate and prevent
+       and practice the three noble qualities found in all                   cardiovascular problems.
+       living systems: renewal, restoration and growth.                  6         To get buy-in from internal and external
+       Regeneration goes beyond sustainability by creating                   stakeholders, businesses should explain how
+       a deeper and wider socioeconomic impact.                              their triple regeneration strategy – the synergistic
+2           Sustainable brands strive to just do less harm                   revitalization of people, places and the planet –
+       to the planet. Regenerative businesses go beyond                      could yield great economic and social value for all
+       sustainability and fight to do more good to society                   stakeholders. Visionary food companies and apparel
+       and the planet. Specifically, regenerative firms seek                 makers like Danone, General Mills, Eileen Fisher,
+       to boost the health and vitality of people, places and                Illycaffè and Patagonia are investing in regenerative
+       the planet simultaneously in a synergistic manner.                    agriculture. They are doing it not only because it
+       In doing so, there is a growing body of evidence to                   drastically reduces water use and emissions, boosts
+       suggest that regenerative businesses can achieve                      soil fertility and improves animal welfare, but also
+       far better financial performance and impact than their                because it enhances the livelihoods of financially-
+       sustainability-focused peers.                                         challenged farmers.
+3           In the Amazon, we find an example of how                     7         Promising place-based economic development
+       regeneration works in practice. The murumuru is                       initiatives exist in disadvantaged communities
+       a palm tree that grows in the Amazon forest. The                      across the US that use a holistic approach to
+       Amazon’s indigenous peoples chop this palm tree                       regenerate people, places and the biodiversity
+       down and use its wood to produce and sell items                       altogether. By joining these initiatives, businesses
+       such as brooms. As it happens, we can obtain a                        can accelerate their own transition to a regenerative
+       highly moisturizing butter from the seeds of this palm                model. For instance, Reimagine Appalachia (RI) is a
+       tree, which is very efficient at repairing and renewing               multi-stakeholder coalition that aims to revitalize
+       damaged hair. The value of these seeds is seven                       abandoned coal mines and restore the natural
+       times greater than that of this palm tree’s wood. As                  ecosystems in Appalachia. RI is supporting the
+       such, people in the Amazon can generate seven times                   Appalachian Regional Reforestation Initiative, while
+       more economic value by preserving the murumuru                        also creating jobs and economic opportunities in the
+       tree than cutting it. Businesses are taking notice.                   region.
+       Natura, a Brazilian cosmetics firm, is collaborating              8         Given the climate urgency, it is time that
+       with Amazonian Indigenous people to ethically source                  businesses think and act beyond sustainability. They
+       murumuru butter for a variety of hair care products,                  must evolve into regenerative businesses that renew,
+       using their traditional farming techniques. This                      restore and grow people, places and the planet
+       mutually beneficial collaboration means indigenous                    synergistically.
+       communities are regenerating themselves and the
+       planet along three complementary dimensions:                          Available at: https://www.weforum.org/agenda/2024/06/businesses
+                                                                             -are-moving-beyond-sustainability-welcome-to-the-age-of-
+       economic, socio-cultural and environmental.                           regeneration/. Retrieved on: Jun 14, 2024. Adapted.
+4           But it’s not just natural ecosystems that can benefit
+       from prioritizing regeneration. Human ecosystems,
+       too, stand to benefit. Regenerative businesses also
+       strive to boost the health and vitality of individuals
+                                                                                                                 O
+       and communities, especially in aging societies.                                                        H
+                                                                                                            N
+       Take Japan, a country that is aging rapidly. 30% of                                               U
+       its population is already over 65. The average life
+                                                                                                     SC
+       expectancy of its citizens is 84 years. Sadly, longevity                                    A
+       doesn’t promise vitality.                                                                R
+5           Meiji Yasuda is Japan’s oldest largest life
+       insurance firm. During Covid-19, the firm realized that
+
+                                                                    10
+    PROVA 2 - ANALISTA / ANÁLISE DE SISTEMAS                                                                                    MANHÃ
+    - CIBERSEGURANÇA
+                                                           BNDES
+
+31                                                                   35
+The main purpose of the text is to                                   In the fragment of paragraph 7 “For instance, Reimagine
+(A) repudiate current criticism to sustainability carried out        Appalachia (RI) is a multi-stakeholder coalition that
+    by the actions of several well-known companies in                aims to revitalize abandoned coal mines and restore the
+    South America and in Asia.                                       natural ecosystems in Appalachia”, the term “for instance”
+(B) introduce a promising theory to address climate                  establishes cohesion by means of indicating a/an
+    change concerns that hasn’t been put to practice so              (A) result
+    far, in hopes that major companies and brands will               (B) example
+    apply it.                                                        (C) opposition
+(C) inform about a new trend among businesses around the             (D) condition
+    world that have striven to produce a more meaningful             (E) purpose
+    socioeconomic and environmental impact.
+(D) disavow worldwide firms’ defense of unnecessary
+    carbon emissions in order to produce socioeconomic
+    growth, in spite of environmental damage.
+(E) explain that regenerative brands act in diametrical
+    opposition to sustainable ones, since the concept of
+    regeneration presupposes environmental damage.
+
+32
+In the sentence of paragraph 1 “Regeneration goes
+beyond sustainability by creating a deeper and wider
+socioeconomic impact.”, the words “deeper” and “wider”
+are formed by the addition of a suffix.
+The same suffix is found in
+(A) delay
+(B) water
+(C) together
+(D) stronger
+                                                                                                          O
+(E) wired                                                                                              H
+                                                                                                     N
+                                                                                                  U
+                                                                                             SC
+33
+In the fragment of paragraph 2 “regenerative firms seek
+to boost the health and vitality of people, places and the                                 A
+planet simultaneously”, the term “simultaneously” means                                 R
+(A) at the same time
+(B) with different methods
+(C) during asymmetric periods
+(D) in specific opportunities
+(E) on a daily basis
+
+34
+In the section of paragraph 3 “The Amazon’s indigenous
+peoples chop this palm tree down and use its wood to
+produce and sell items such as brooms.”, the pronoun “its”
+refers to
+(A) brooms
+(B) items
+(C) chop
+(D) palm tree
+(E) indigenous peoples
+
+
+
+
+                                                                11
+ MANHÃ                                                                         PROVA 2 - ANALISTA / ANÁLISE DE SISTEMAS
+                                                                                                      - CIBERSEGURANÇA
+                                                         BNDES
+
+      CONHECIMENTOS ESPECÍFICOS                                    38
+                                                                   Durante muitos séculos, a criptografia era utilizada ape-
+                                                                   nas para proteger a confidencialidade das mensagens.
+36                                                                 Entretanto, ao final do século XX uma nova forma de crip-
+As divisões categóricas dos códigos maliciosos, também             tografia foi criada. Esta, em conjunto com outras técnicas,
+conhecidos como malware, servem para homogeneizar                  permite proteger a integridade, a confidencialidade e a au-
+os tipos de tratamento e resposta a essas ameaças.                 tenticidade das informações que são transmitidas. Consi-
+Para implementar um spyware em uma máquina-alvo, o                 dere a transmissão de uma mensagem (M) de R para J.
+tipo de malware mais indicado para ser usado na infecção           Uma solução de segurança que protege a integridade, a
+é um(a)                                                            confidencialidade e a autenticidade das informações, du-
+                                                                   rante essa transmissão, é a solução realizada com os se-
+(A) trojan, pois o usuário do sistema terá interesse em
+                                                                   guintes procedimentos de R:
+    usá-lo e é silencioso.
+(B) vírus, pois são notórios pela capacidade de se replicar        (A) cifrar M com chave simétrica k, gerando a cifra C;
+    autonomamente em diversos computadores de uma                      transmitir k e C para J; e depois transmitir M em claro
+    rede.                                                              para ser conferido por J.
+(C) worm, pois é capaz de se replicar em diversas áreas            (B) cifrar M com a chave secreta (Sr) de R, gerando a cifra
+    da memória (seja principal ou secundária) de um úni-               C1; cifrar C1 com a chave secreta de J (Sj), gerando a
+    co dispositivo-alvo.                                               cifra C2; e transmitir C2 para J.
+(D) spear phishing, pois usa diversos computadores con-            (C) cifrar M com a chave pública de R (Pr), gerando a cifra
+    trolados para infectar um alvo específico.                         C1; cifrar C1 com a chave secreta de R (Sr), gerando a
+(E) botnet, pois engana o usuário e o leva a fornecer as               cifra C2; transmitir C2 e M em claro para ser conferido
+    suas credenciais a um programa conhecido como                      por J.
+    botmaster.                                                     (D) cifrar M com a chave secreta de R (Sr), gerando a cifra
+                                                                       C1; cifrar C1 com a chave pública de J (Pj), gerando a
+37                                                                     cifra C2; transmitir C2 e um hash H(M) para ser confe-
+O tipo de incidente de segurança mais reportado anual-                 rido por J.
+mente ao CERT.br é conhecido como SCAN e engloba                   (E) cifrar M com a chave simétrica k, gerando a cifra C;
+as notificações de varreduras em redes de computadores                 transmitir C e um hash H(M) para ser conferido por J.
+(scans).
+O fato de este ser o tipo de incidente mais reportado não          39
+é incomum, pois a varredura é usualmente a                         Um dos principais desafios dos sistemas informatizados
+                                                                   permanentemente conectados é se manter seguro frente
+(A) segunda etapa de um ataque que interage com os sis-            às novas ameaças que surgem continuamente. Um recur-
+    temas-alvo, utilizando-se de ferramentas para testar           so importante nesse contexto é o National Vulnerabilities
+    diversas senhas.                                               Database (NVD).
+(B) única etapa de um ataque sem interação com os sis-
+                                                                   A NVD é uma base de dados que pode ser usada para
+    temas-alvo, sendo utilizada em praticamente todos os
+                                                                   (A) conhecer os novos ataques zero-day que serão ainda
+    tipos de ataque.
+                                                                       empregados.
+(C) última etapa de um ataque, buscando percorrer os
+                                                                   (B) criar uma tabela de tipos de malware conhecidos.
+    sistemas afetados e garantir que eles não contenham
+                                                                   (C) elencar uma lista das principais atualizações a serem
+    registros do ataque.                                               aplicadas para se proteger de vulnerabilidades desco-
+(D) primeira etapa de um ataque, utilizando-se de técni-               nhecidas.
+    cas de engenharia social.                                      (D) gerar um relatório de estruturas vulneráveis a ataques
+(E) primeira etapa em que ocorre interação com os siste-               físicos.
+    mas-alvo, sendo utilizada em praticamente todos os             (E) listar um conjunto de vulnerabilidades já descobertas
+    tipos de ataque.                                                   para serem consertadas.
+
+
+                                   O                                                                 O
+                                 H                                                                 H
+                               N                                                                 N
+                            U                                                                 U
+                         SC                                                                SC
+                       A                                                                 A
+                     R                                                                 R
+
+
+                                                              12
+ PROVA 2 - ANALISTA / ANÁLISE DE SISTEMAS                                                                           MANHÃ
+ - CIBERSEGURANÇA
+                                                         BNDES
+
+40                                                                 42
+O NIST cybersecurity framework (NCF) é um documento                A ABNT NBR ISO/IEC 29100:2020 estabelece uma es-
+que provê organizações com instruções para melhorar o              trutura de alto nível para a proteção de dados pessoais
+gerenciamento de riscos de segurança cibernética. Uma              (DP) dentro de sistemas de tecnologia da informação e
+das sugestões é a representação da maturidade do geren-
+                                                                   de comunicação (TIC). Essa norma recomenda que a alta
+ciamento e da governança de ameaças cibernéticas atra-
+                                                                   direção da organização, envolvida no tratamento de DP,
+vés de níveis (tiers). Considere que duas organizações,
+W e Y, utilizam-se do NCF como referência e indicam que            estabeleça uma política de privacidade com base em prin-
+estão, respectivamente, nos tiers 3 e 4. As organizações           cípios de privacidade que orientem a sua concepção, o
+W e Y estão em níveis diferentes de maturidade e, por              seu desenvolvimento e a sua implementação. Dentre os
+isso, têm características específicas em alguns aspectos.          princípios de privacidade adotados nessa norma, há um
+Quais são essas características específicas?                       que permite que os responsáveis pelos DP questionem a
+(A) Y implementa o gerenciamento de risco cibernético de           exatidão e a integridade dos DP e que tais DP sejam aper-
+    maneira irregular e por iniciativas pontuais de colabo-        feiçoados, corrigidos ou removidos, conforme apropriado
+    radores.                                                       e possível no contexto específico.
+(B) W gerencia os riscos cibernéticos em um nível organi-          Esse princípio de privacidade é o de
+    zacional, mas ainda sem a percepção de que esse ge-
+    renciamento é parte da cultura organizacional, como            (A) abertura, transparência e notificação
+    ocorre na organização Y.                                       (B) acesso e participação individual
+(C) W está mais protegida contra ataques cibernéticos do           (C) compliance com a privacidade
+    que a organização Y.                                           (D) precisão e qualidade
+(D) W e Y, embora estejam em níveis distintos, cuidam da           (E) responsabilização
+    segurança sem estabelecimento formal das práticas e
+    procedimentos.                                                 43
+(E) Y se encontra no nível mais alto de maturidade, não            A ABNT NBR ISO/IEC 27005:2023 é uma norma com
+    sendo mais necessário se atualizar a novos riscos ci-
+                                                                   orientações para ajudar as organizações na realização de
+    bernéticos.
+                                                                   atividades de gestão de riscos de segurança da informa-
+41                                                                 ção. Essa norma apresenta termos e definições importan-
+A Norma ISO/27001:2022 elenca as boas práticas na                  tes, com o propósito de facilitar a compreensão do docu-
+implantação de um sistema de gestão de segurança da                mento da norma e de evitar ambiguidades que possam
+informação (SGSI) para organizações. Essa norma é cal-             provocar uma interpretação errônea do seu texto.
+cada na estrutura PDCA (Plan, Do, Check, Act) e elenca             De acordo com essa norma, vulnerabilidade é a(o)
+ações a serem feitas a cada uma das etapas.
+                                                                   (A) causa potencial de um incidente de segurança da in-
+Com relação ao ciclo PDCA no contexto da implantação
+de um SGSI, a estrutura adotada é                                      formação que pode resultar em danos a um sistema
+                                                                       ou prejuízos a uma organização.
+(A) padronizada, com cada etapa sendo executada uma
+    vez, e com maior relevância para a etapa de planeja-           (B) fraqueza de um ativo ou controle que pode ser explo-
+    mento.                                                             rada e então pode ocorrer um evento com uma conse-
+(B) única para cada organização, devendo ter apenas eta-               quência negativa.
+    pas consideradas aplicáveis à organização onde está            (C) ocorrência ou mudança de um conjunto específico de
+    sendo implementada.                                                circunstâncias.
+(C) elíptica, com a etapa de atuação baseada nos resulta-          (D) elemento que, individualmente ou combinado, tem o
+    dos avaliados na etapa de execução.                                potencial para dar origem ao risco.
+(D) iterativa, com uma etapa de planejamento ocorrendo             (E) evento de segurança da informação indesejado ou
+    após cada etapa de atuação.
+                                                                       inesperado que tem probabilidade significativa de
+(E) quadrada, com cada etapa sendo executada uma vez,
+    e de igual relevância para o sucesso.                              comprometer as operações do negócio.
+
+
+                              O
+                            H
+                          N
+                        U
+                    SC
+                  A
+                R
+
+
+                                                              13
+ MANHÃ                                                                       PROVA 2 - ANALISTA / ANÁLISE DE SISTEMAS
+                                                                                                    - CIBERSEGURANÇA
+                                                       BNDES
+
+44                                                               47
+Um Sistema de Gestão de Continuidade de Negócios                 O ataque é um ato intencional no qual um adversário
+(SGCN) aumenta o nível de resposta e prontidão da or-            procura evadir serviços de segurança e violar a política
+ganização para continuar operando durante disrupções. A          de segurança de um sistema. Os ataques passivos são
+                                                                 muito difíceis de detectar, pois não envolvem alteração
+ABNT NBR ISO 22313:2020 define os seis elementos da
+                                                                 dos dados trafegados na rede. Por outro lado, os ataques
+gestão de continuidade de negócios.                              ativos envolvem alguma modificação do fluxo de dados ou
+O elemento que fornece o resultado que permite à or-             a criação de um fluxo falso.
+ganização determinar parâmetros apropriados para as              Dentre os exemplos de ataques, há o ataque de disfarce,
+suas estratégias e soluções de continuidade de negó-             cujo objetivo é o de
+cios é o de                                                      (A) coletar informações, com base na escuta do fluxo de
+(A) análise de impacto nos negócios e avaliação de riscos            dados transmitido na linha de comunicação.
+(B) avaliação da documentação e das capacidades de               (B) ganhar conhecimento por inferência, com base nas
+                                                                     características observáveis do fluxo de dados.
+    continuidade de negócios
+                                                                 (C) provocar a sobrecarga da rede como um tipo de obs-
+(C) planejamento e controle operacional                              trução, com a finalidade de causar uma interrupção.
+(D) planos e procedimentos de continuidade de negócios           (D) consumir e esgotar os recursos do sistema da vítima,
+(E) programa de exercícios                                           como ciclos de CPU, memória e espaço em disco.
+                                                                 (E) ganhar acesso a um sistema ou desempenhar uma
+45                                                                   ação maliciosa, por posar ilegitimamente como uma
+A ABNT NBR ISO/IEC 27035-1:2023 destina-se a comple-                 entidade autorizada.
+mentar outras normas e documentos que fornecem orien-
+tação sobre a investigação e preparação para investigar
+                                                                 48
+                                                                 A varredura de porta de comunicação visa fazer uma ava-
+incidentes de segurança da informação. Conforme defini-
+                                                                 liação em massa do alvo e a identificação de serviços bus-
+do nessa norma, o processo de gestão de incidentes de            cando os corredores de entrada mais poderosos. A técni-
+segurança da informação consiste em cinco fases distin-          ca de varredura de porta TCP explora o 3-way handshake
+tas. Há uma fase na qual pode ocorrer a necessidade de           do TCP para determinar se uma porta de comunicação
+invocar medidas do plano de continuidade de negócios ou          da vítima está aberta ou fechada. Dentre os exemplos de
+do plano de recuperação de desastre para os incidentes           uso dessa técnica, há um que protege o endereço IP do
+que excedam determinados limites organizacionais para            atacante, pois faz uso de um zumbi para fazer a varredura
+as equipes de resposta a incidentes.                             de porta TCP da vítima.
+                                                                 Essa técnica de varredura furtiva de porta TCP é conheci-
+Essa fase é a de
+                                                                 da como varredura TCP
+(A) avaliar e decidir                                            (A) FIN
+(B) detectar e comunicar                                         (B) ACK
+(C) lições aprendidas                                            (C) IDLE
+(D) planejar e preparar                                          (D) NULL
+(E) responder                                                    (E) XMAS
+
+46                                                               49
+                                                                 Muitos protocolos de rede possuem vulnerabilidades que,
+De acordo com a ABNT NBR ISO 22301:2020, um
+                                                                 quando exploradas com sucesso por um adversário, cau-
+Sistema de Gestão de Continuidade de Negócios (SGCN)             sam problemas graves na operação da infraestrutura da
+reforça a importância de entender as necessidades da             rede ou de serviços de rede. Dentre os possíveis ataques
+organização e a imprescindibilidade de estabelecimento           aos protocolos de comunicação usados nas redes IP, há
+de uma política e de objetivos para a continuidade dos           um ataque no qual a entidade hostil recebe a mensagem
+negócios.                                                        do dispositivo solicitante e consegue responder a essa
+                                                                 mensagem antes do servidor DHCP legítimo. Dessa for-
+Conforme essa norma, um dos benefícios para a organi-
+                                                                 ma, o dispositivo solicitante confirmará o recebimento dos
+zação, da perspectiva de processos internos, é que um            parâmetros de configuração de rede fornecidos pela en-
+SGCN                                                             tidade hostil.
+(A) cria vantagem competitiva.                                   Essa entidade hostil é conhecida como DHCP
+(B) melhora a capacidade de permanecer eficaz durante            (A) Rogue Server
+    as disrupções.                                               (B) Bypass Server
+(C) protege e melhora a sua reputação e credibilidade.           (C) Snooping Server
+(D) reduz a exposição legal e financeira.                        (D) Inspection Server
+(E) reduz custos diretos e indiretos de disrupções.              (E) Monitoring Server
+
+
+                                                            14
+ PROVA 2 - ANALISTA / ANÁLISE DE SISTEMAS                                                                        MANHÃ
+ - CIBERSEGURANÇA
+                                                          BNDES
+
+50                                                                  53
+Um atacante presente numa rede local quer realizar um               O reconhecimento é uma tática adversária que consiste
+ataque para atuar como man-in-the-middle entre uma es-              em coletar informação do sistema-alvo de forma ativa ou
+tação vítima e o default gateway da rede. Para executar             passiva para auxiliar nas demais fases de um ataque. Uma
+esse ataque, o atacante quer fazer com que a estação                ferramenta simples e poderosa pode auxiliar as atividades
+da vítima associe o endereço MAC usado pelo atacante                de avaliação de um red team ou de um teste de pene-
+ao endereço IP do default gateway da rede. Além disso,              tração, realizando investigação e inteligência com fontes
+quer fazer com que o default gateway da rede associe o              abertas (OSINT – Open Source Intelligence) para ajudar
+endereço MAC usado pelo atacante ao endereço IP da                  na coleta de informações de um domínio, como nomes,
+estação da vítima.                                                  e-mails, IP, subdomínios e URL, usando recursos públicos.
+Para conseguir realizar essas associações, o atacante               Essa ferramenta é a
+deve usar a técnica de                                              (A) ghidra
+(A) IP Spoofing                                                     (B) hashcat
+(B) ARP Spoofing                                                    (C) steghide
+(C) ICMP Spoofing                                                   (D) setoolkit
+(D) TCP Flooding                                                    (E) theHarvester
+(E) TCP Hijacking
+                                                                    54
+51                                                                  A estratégia de defesa em profundidade implica a implan-
+O código malicioso é aquele programa de computador que              tação de camadas de segurança independentes. Essa
+tem o potencial de danificar sua vítima, mas nem sempre             estratégia é amplamente adotada na segurança do pe-
+age dessa forma. Alguns códigos maliciosos optam por                rímetro da rede de comunicação de dados, por meio da
+furtar dados pessoais, enquanto outros usam recursos de             implantação de componentes de segurança. Um desses
+computação da vítima em benefício próprio, sem o conhe-             componentes opera no nível de aplicação como um in-
+cimento ou a autorização da vítima. Dentre esses códigos            termediário na comunicação entre as aplicações das es-
+maliciosos, existe uma certa categoria que visa utilizar có-        tações internas e os servidores externos, para proteger a
+digo Javascript malicioso para furtar dados de cartão de            privacidade e aplicar políticas corporativas de restrição de
+crédito e outras informações preenchidas em páginas de              acesso a sítios externos.
+pagamento de web sites de e-Commerce.                               Esse componente de segurança é o
+Essa categoria de códigos maliciosos é conhecida como               (A) firewall proxy
+(A) worm                                                            (B) firewall com estado
+(B) formjacking                                                     (C) gateway VPN
+(C) downloader                                                      (D) filtro de pacotes
+(D) ransomware                                                      (E) intrusion detection system
+(E) cryptojacking
+                                                                    55
+52                                                                  O OWASP Top 10 apresenta as categorias de riscos de
+A engenharia social é uma técnica de manipulação que                segurança mais críticos de aplicações Web, verificadas
+visa persuadir pessoas a cometerem erros ou burlar po-              durante um certo período de avaliação e serve como um
+líticas de segurança, de forma que o adversário tenha               guia para profissionais de segurança e desenvolvedores
+êxito em ações maliciosas que não seriam viáveis sem a              de sistemas. Num dos cenários de ataque apresentados
+participação da vítima. Dentre os métodos mais comuns               na publicação de 2021, um invasor monitora uma aplica-
+de engenharia social, existe um que tem como objetivo               ção Web que não usa nem força o uso do TLS (Transport
+seguir um membro autorizado da equipe em uma área de                Layer Security), o que possibilita que um invasor moni-
+acesso restrito e se aproveitar da cortesia social para fa-         tore o tráfego de rede (por exemplo, em uma rede sem
+zer com que a pessoa segure a porta para o atacante ou              fio insegura), intercepte solicitações e roube o cookie de
+para convencer a pessoa de que o atacante também está               sessão do usuário.
+autorizado a ficar na área de acesso restrito.                      Esse cenário de ataque é apontado na categoria de risco
+Esse método de engenharia social é conhecido como                   de segurança
+(A) baiting                                                         (A) Injection
+(B) phishing                                                        (B) Cryptographic Failures
+(C) smishing                                                        (C) Broken Access Control
+(D) tailgating                                                      (D) Server Side Request Forgery
+(E) honeytrap                                                       (E) Vulnerable and Outdated Components
+
+
+                                                               15
+ MANHÃ                                                                        PROVA 2 - ANALISTA / ANÁLISE DE SISTEMAS
+                                                                                                     - CIBERSEGURANÇA
+                                                           BNDES
+
+56                                                                   59
+A fim de garantir a segurança da informação, é preciso ado-          As equipes do Security Operation Center (SOC) da orga-
+tar um conjunto de medidas de proteção para tornar siste-            nização, muitas vezes, são inundadas com tarefas repeti-
+mas de informação e sistemas de comunicação resistentes              tivas e demoradas que prejudicam e reduzem a eficiência
+a ataques. Dentre essas medidas de proteção, existe uma              na resposta aos incidentes. Para minimizar esse proble-
+que visa fornecer evidências que podem ser armazenadas
+                                                                     ma, um conjunto de tecnologias de segurança cibernética
+e, posteriormente, apresentadas a terceiros, para resolver
+disputas que surgem se e quando uma comunicação é ne-                permite que as organizações respondam a alguns inci-
+gada por uma das entidades envolvidas.                               dentes automaticamente, possibilitando que os adminis-
+                                                                     tradores lidem com alertas de segurança, sem a neces-
+Essa medida de proteção é conhecida como
+                                                                     sidade de intervenção manual. Para isso, englobam três
+(A) integridade
+                                                                     importantes recursos de software usados pelas equipes
+(B) autenticidade
+(C) irretroatividade                                                 de cibersegurança: gerenciamento de casos e de fluxos
+(D) irretratabilidade                                                de trabalho; automação de tarefas e acesso a meios cen-
+(E) confidencialidade                                                tralizados de consulta; e compartilhamento de informa-
+                                                                     ções sobre ameaças.
+57                                                                   Esse conjunto de tecnologias de segurança cibernética é
+O padrão IEEE 802.1X fornece um controle de acesso à                 conhecido como
+rede de comunicação de dados, através de um mecanis-
+mo de autenticação que envolve três partes: o suplican-              (A) IPS
+te, o autenticador e o servidor de autenticação. Durante o           (B) DLP
+processo de autenticação, a entidade que deseja acessar              (C) WAF
+a rede (suplicante) interage diretamente com a entidade              (D) CASB
+que fornece o acesso à rede (autenticador). O autentica-             (E) SOAR
+dor interage diretamente com a entidade que decide se o
+suplicante pode ou não acessar a rede (servidor de au-               60
+tenticação).                                                         O Transport Layer Security (TLS) é um padrão de comu-
+O protocolo de comunicação utilizado pelo suplicante                 nicação segura que criptografa e autentica a comunica-
+para interagir com o autenticador durante o processo de              ção entre aplicativos e servidores para assegurar prote-
+autenticação é o                                                     ção de dados. As duas versões mais comuns ainda em
+(A) EAP                                                              uso hoje são o TLS 1.2 e o mais recente protocolo TLS
+(B) SAML                                                             1.3. Existem várias diferenças importantes entre essas
+(C) LDAP
+                                                                     versões que melhoram a segurança, o desempenho e a
+(D) OAuth2
+                                                                     privacidade.
+(E) RADIUS
+                                                                     Dentre as principais diferenças, verifica-se que o TLS 1.3
+58                                                                   suporta
+Os Controles CIS (Center for Internet Security) refletem o           (A) apenas a cifragem AEAD com algoritmos fortes, como
+consenso de uma comunidade internacional de indivíduos                   o AES-GCM e o Cha-Cha20-Poly1305.
+e instituições voluntários sobre importantes controles de            (B) apenas o handshake completo com dois round-trips,
+segurança. O Controle CIS de defesas de malware visa                     enquanto versões antigas suportam o handshake com
+impedir ou controlar a instalação, disseminação e execu-                 um round-trip ou zero round-trip, com retomada da
+ção de aplicações, códigos ou scripts maliciosos em ati-                 sessão.
+vos corporativos.                                                    (C) opcionalmente a cifragem simétrica DES e 3DES,
+Uma das medidas de segurança definidas para a implan-                    mas removeu os algoritmos MD5 e SHA-1.
+tação desse controle é                                               (D) opcionalmente o forward secrecy para trocas de cha-
+(A) exigir MFA para aplicações expostas externamente.                    ves, usando Diffie–Hellman e Diffie–Hellman de curva
+(B) estabelecer e manter um inventário de contas de serviço.             elíptica.
+(C) definir e manter o controle de acesso baseado em funções.        (E) opcionalmente trocas de chaves RSA estáticas, nas
+(D) desabilitar a execução e reprodução automática para
+                                                                         quais os servidores usam certificados com chaves
+    mídias removíveis.
+                                                                         RSA para criptografar chaves de sessão e trocá-las
+(E) restringir privilégios de administrador a contas de ad-
+    ministrador dedicadas.                                               com clientes.
+
+
+
+
+                                                                16
+ PROVA 2 - ANALISTA / ANÁLISE DE SISTEMAS                                                                            MANHÃ
+ - CIBERSEGURANÇA
+                                                        BNDES
+
+61                                                                63
+Os Benchmarks CIS (Center for Internet Security) são re-          Conforme descrito no documento CIS Microsoft Windows
+comendações de configurações técnicas para manter ou              Server 2019 Standalone Benchmark v1.0.0, os usuários
+aumentar a segurança de uma tecnologia específica. Por            devem ser educados sobre a seleção e a manutenção
+exemplo, no CIS Red Hat Enterprise Linux 9 Benchmark              adequadas de senhas pessoais, especialmente com re-
+v1.0.0, encontram-se recomendações de configuração                lação ao comprimento. Os tipos de ataques de senha in-
+técnica relevantes para o sistema RHEL 9. Dentre as re-           cluem ataques de dicionário (que tentam usar palavras
+comendações para a configuração de sistemas de arqui-             e frases comuns) e ataques de força bruta (que tentam
+vos, os diretórios que são usados para funções de todo            todas as combinações possíveis de caracteres). Além
+o sistema podem ser protegidos, ainda mais quando são             disso, os invasores, às vezes, tentam obter o banco de
+colocados em partições separadas. Isso fornece proteção           dados de contas para que possam usar ferramentas para
+para exaustão de recursos e permite o uso de opções de
+                                                                  descobrir as contas e as senhas.
+montagem que são aplicáveis ao uso pretendido do dire-
+tório. Em particular, para o sistema de arquivos do /tmp,         Segundo esse benchmark, a recomendação para o ta-
+a recomendação é montá-lo em uma partição separada e              manho das senhas no ambiente corporativo é de quantos
+usar opções de montagem para evitar três ameaças nes-             caracteres?
+se sistema de arquivos:                                           (A) 6
+(1) criação de arquivos especiais de dispositivos de bloco        (B) 8
+     ou de fluxo;                                                 (C) 10
+(2) criação de arquivos com permissão de setuid;                  (D) 12
+(3) execução de arquivos binários.                                (E) 14 ou mais
+Respectivamente, essas opções de montagem são
+                                                                  64
+(A) nodev, nosuid e noexec
+                                                                  A implementação dos controles de segurança da infor-
+(B) nodev, nosetuid e norun
+                                                                  mação é realizada com os mecanismos de segurança.
+(C) nodev, nosetuid e noexec
+(D) nospecdev, nosuid e nofork                                    Pode-se usar um método ou processo para assegurar a
+(E) nospecdev, nosetuid e norun                                   integridade de uma unidade de dados ou de um fluxo de
+                                                                  unidade de dados, produzindo um código de verificação
+                                                                  de integridade representado por um bloco de bits de ta-
+62
+Os Controles CIS (Center for Internet Security) refletem          manho fixo.
+o conhecimento combinado de inúmeros especialistas de             Esse bloco é conhecido como
+várias áreas de segurança e de vários setores, que com-           (A) marca d’água
+partilham percepções sobre ataques e invasores, identi-           (B) certificado digital
+ficam as causas básicas e as traduzem em classes de               (C) carimbo de tempo
+ação defensivas. A versão 8 dos Controles CIS apresenta           (D) valor de enchimento
+Grupos de Implementação (IG, sigla em inglês) de Con-
+                                                                  (E) resumo de mensagem
+troles CIS, e cada IG identifica um subconjunto dos Con-
+troles CIS que a comunidade avaliou amplamente para
+serem aplicáveis a uma empresa com um perfil de risco             65
+e recursos semelhantes para implementação. Dentre es-             Um CSIRT (Computer Security Incident Response Team)
+ses IG, um deles é recomendado para uma empresa que               é capaz não apenas de coletar e avaliar relatórios de in-
+emprega especialistas em segurança especializados nas             cidentes de segurança da informação, mas também de
+diferentes facetas da segurança cibernética (por exemplo,         analisar dados relevantes e executar análises técnicas
+gestão de riscos, teste de invasão, segurança de aplica-          detalhadas do incidente em si e de quaisquer artefatos
+ções) e na qual os ativos e os dados contêm informações           usados. A partir dessa análise, a mitigação e as etapas
+ou funções confidenciais que estão sujeitas à supervisão          para se recuperar do incidente podem ser recomendadas.
+regulatória e de conformidade, o que obriga a empresa a           De acordo com o FIRST CSIRT Services Framework, o
+abordar a disponibilidade dos serviços e a confidenciali-
+                                                                  serviço de mitigação e recuperação está definido para a
+dade e integridade dos dados sensíveis.
+                                                                  área de serviço de
+Esse Grupo de Implementação de Controle CIS é o
+                                                                  (A) Consciência Situacional
+(A) IG1                                                           (B) Transferência de Conhecimento
+(B) IG2                                                           (C) Gestão de Vulnerabilidade
+(C) IG3
+                                                                  (D) Gestão de Eventos de Segurança da Informação
+(D) IG4
+                                                                  (E) Gestão de Incidentes de Segurança da Informação
+(E) IG5
+
+
+                                                             17
+ MANHÃ                                                                      PROVA 2 - ANALISTA / ANÁLISE DE SISTEMAS
+                                                                                                   - CIBERSEGURANÇA
+                                                       BNDES
+
+66
+A taxonomia das táticas, técnicas e subtécnicas adversárias proposta pela MITRE ATT&CK® estabelece uma linguagem
+comum para compartilhar informações sobre ameaças cibernéticas e para colaborar na prevenção de ameaças.
+Um exemplo de técnica da tática de evasão de defesa da matriz para empresas da MITRE ATT&CK® é
+(A) criar conta.
+(B) usar força bruta.
+(C) ocultar artefatos.
+(D) coletar informações do host da vítima.
+(E) criar e modificar processos do sistema.
+
+67
+O Common Weakness Enumeration (CWE) é uma base de conhecimento sobre fraquezas comuns em hardware e software
+que, sob certas circunstâncias, podem contribuir para a introdução de vulnerabilidades. O CWE Top 25 de 2023 demonstra
+as fraquezas de software mais comuns e impactantes atualmente. Dentre essas 25 fraquezas, destaca-se uma na qual o
+servidor web recebe uma URL e recupera o conteúdo dessa URL, mas não garante suficientemente que a solicitação seja
+enviada ao destino esperado, permitindo que o servidor seja usado como um proxy para realizar a varredura de portas de
+hosts em redes internas.
+Essa fraqueza é listada no CWE como
+(A) SSRF
+(B) CSRF
+(C) Out-of-bounds read
+(D) Missing Authorization
+(E) Deserialization of Untrusted Data
+
+68
+O Common Vulnerability Scoring System (CVSS) é um framework aberto para comunicar as características e a gravidade
+das vulnerabilidades de sistemas que propõe uma maneira de capturar as principais características de uma vulnerabilidade
+e de produzir uma pontuação numérica que reflete sua gravidade e pode ser traduzida em uma representação qualitativa.
+Os quatro grupos de métricas definidos no CVSS versão 4.0 são:
+(A) Base, Threat, Temporal e Supplemental
+(B) Base, Threat, Environmental e Temporal
+(C) Base, Threat, Environmental e Supplemental
+(D) Base, Temporal, Environmental e Supplemental
+(E) Threat, Temporal, Environmental e Supplemental
+
+69
+A norma ABNT NBR ISO/IEC 27002:2022 organiza os controles de segurança em diferentes categorias (ou temas), e cada
+controle está associado a cinco atributos com valores de atributo correspondentes. Dentre esses atributos, o de domínios
+de segurança é usado para visualizar controles na perspectiva de quatro domínios de segurança da informação.
+Os valores desse atributo consistem em:
+(A) Confidencialidade, Integridade, Disponibilidade e Resiliência
+(B) Governança, Defesa, Continuidade e Segurança_física
+(C) Governança, Confidencialidade, Integridade e Disponibilidade
+(D) Governança_e_Ecossistema, Proteção, Defesa e Resiliência
+(E) Governança_e_Ecossistema, Proteção, Defesa e Segurança_física
+
+70
+Um Sistema de Gestão da Segurança da Informação (SGSI) deve ser integrado aos processos da organização e à estru-
+tura de administração global para que a segurança da informação seja considerada no projeto dos processos, sistemas de
+informação e controles. A organização deve melhorar continuamente a pertinência, a adequação e a eficácia do SGSI. A
+norma ABNT NBR ISO/IEC 27001:2022 define vários itens que fazem parte da melhoria do SGSI.
+Dentre esses itens, encontra-se a(o)
+(A) auditoria interna
+(B) análise crítica pela direção
+(C) não conformidade e ação corretiva
+(D) monitoramento, a medição, a análise e a avaliação
+(E) tratamento de riscos de segurança da informação
+
+
+                                                          18
+ PROVA 2 - ANALISTA / ANÁLISE DE SISTEMAS                                                                     MANHÃ
+ - CIBERSEGURANÇA
+

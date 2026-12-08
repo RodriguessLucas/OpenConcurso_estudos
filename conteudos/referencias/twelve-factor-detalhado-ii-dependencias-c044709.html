@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+
+  <title>The Twelve-Factor App (traduzido)</title>
+  <meta name="description" content="A methodology for building modern, scalable, maintainable software-as-a-service apps.">
+  <meta name="author" content="Adam Wiggins">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://12factor.net/dependencies">
+  <link rel="alternate" hreflang="x-default" href="https://12factor.net/dependencies">
+<link rel="alternate" hreflang="cs" href="https://12factor.net/cs/dependencies">
+<link rel="alternate" hreflang="de" href="https://12factor.net/de/dependencies">
+<link rel="alternate" hreflang="el" href="https://12factor.net/el/dependencies">
+<link rel="alternate" hreflang="en" href="https://12factor.net/dependencies">
+<link rel="alternate" hreflang="es" href="https://12factor.net/es/dependencies">
+<link rel="alternate" hreflang="fa" href="https://12factor.net/fa/dependencies">
+<link rel="alternate" hreflang="fr" href="https://12factor.net/fr/dependencies">
+<link rel="alternate" hreflang="it" href="https://12factor.net/it/dependencies">
+<link rel="alternate" hreflang="ja" href="https://12factor.net/ja/dependencies">
+<link rel="alternate" hreflang="ko" href="https://12factor.net/ko/dependencies">
+<link rel="alternate" hreflang="pl" href="https://12factor.net/pl/dependencies">
+<link rel="alternate" hreflang="pt_br" href="https://12factor.net/pt_br/dependencies">
+<link rel="alternate" hreflang="ru" href="https://12factor.net/ru/dependencies">
+<link rel="alternate" hreflang="sk" href="https://12factor.net/sk/dependencies">
+<link rel="alternate" hreflang="th" href="https://12factor.net/th/dependencies">
+<link rel="alternate" hreflang="tr" href="https://12factor.net/tr/dependencies">
+<link rel="alternate" hreflang="uk" href="https://12factor.net/uk/dependencies">
+<link rel="alternate" hreflang="vi" href="https://12factor.net/vi/dependencies">
+<link rel="alternate" hreflang="zh_cn" href="https://12factor.net/zh_cn/dependencies">
+  <link rel="shortcut icon" href="/images/favicon.ico">
+
+  <link rel="stylesheet" href="/css/screen.css" media="screen">
+  <link rel="stylesheet" href="/css/mobile.css" media="screen">
+
+  <script type="text/javascript" src="//use.typekit.com/rsq7tro.js"></script>
+  <script type="text/javascript">try{Typekit.load();}catch(e){}</script>
+</head>
+<body>
+  
+  <!-- Google Tag Manager -->
+  <noscript><iframe src="//www.googletagmanager.com/ns.html?id=GTM-TK5QTP"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  '//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-TK5QTP');</script>
+  <!-- End Google Tag Manager -->
+  
+
+  <header>
+  <div class="header-container">
+  
+    <div class="title-wrapper">
+        <h1><a href="/" title="The Twelve-Factor App">The Twelve-Factor App</a></h1>
+    </div>
+    <div class="top-nav">
+      <ul>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/community">Community</a></li>
+        <li><a href="https://github.com/twelve-factor/twelve-factor" class="github-button">
+          <img src="/images/github-mark.svg" alt="GitHub logo" class="github-logo">GitHub
+        </a></li>
+      </ul>
+    </div>
+  
+  </div>
+  </header>
+
+  <section class="abstract" id="factor">
+  <article class="ltr">
+    
+<h2 id="ii_dependncias">II. Dependências</h2>
+
+<h3 id="declare_e_isole_explicitamente_as_dependncias">Declare e isole explicitamente as dependências</h3>
+
+<p>A maioria das linguagens de programação oferecem um sistema de pacotes para a distribuição de bibliotecas de apoio, como o <a href="http://www.cpan.org/">CPAN</a> para Perl ou <a href="http://rubygems.org/">Rubygems</a> para Ruby. Bibliotecas instaladas por meio de um sistema de pacotes podem ser instaladas em todo o sistema (conhecidas como “site packages”) ou com escopo dentro do diretório contendo a aplicação (conhecidas como “vendoring” ou “building”).</p>
+
+<p><strong>Uma aplicação doze-fatores nunca confia na existência implícita de pacotes em todo o sistema.</strong> Ela declara todas as dependências, completa e exatamente, por meio de um manifesto de <em>declaração de dependência</em>. Além disso, ela usa uma ferramenta de <em>isolamento de dependência</em> durante a execução para garantir que não há dependências implícitas “vazamento” a partir do sistema circundante. A completa e explícita especificação de dependências é aplicada de maneira uniforme tanto para produção quanto para desenvolvimento.</p>
+
+<p>Por exemplo, <a href="https://bundler.io/">Bundler</a> para Ruby oferece o formato de manifesto <code>Gemfile</code> para declaração de dependência e <code>bundle exec</code> para isolamento das mesmas. Em Python existem duas ferramentas separadas para estas etapas – <a href="http://www.pip-installer.org/en/latest/">Pip</a> é utilizado para declaração e <a href="http://www.virtualenv.org/en/latest/">Virtualenv</a> para isolamento. Mesmo C tem <a href="http://www.gnu.org/s/autoconf/">Autoconf</a> para declaração de dependência, e vinculação estática pode fornecer o isolamento. Não importa qual o conjunto de ferramentas, declaração de dependência e isolamento devem ser sempre usados juntos – apenas um ou o outro não é suficiente para satisfazer doze-fatores.</p>
+
+<p>Um dos beneficios da declaração de dependência explícita é que simplifica a configuração da aplicação para novos desenvolvedores. O novo desenvolvedor pode verificar a base de código do aplicativo em sua máquina de desenvolvimento, exigindo apenas runtime da linguagem e gerenciador de dependência instalado como pré-requisitos. Eles serão capazes de configurar tudo o que é necessário para rodar o código da aplicação com um determinístico <em>comando de build</em>. Por exemplo, o comando de build para Ruby/Bundler é <code>bundle install</code>, enquanto que para Clojure/<a href="https://github.com/technomancy/leiningen#readme">Leiningen</a> é <code>lein deps</code>.</p>
+
+<p>Aplicações doze-fatores também não contam com a existência implícita de todas as ferramentas do sistema. Exemplos incluem executar algum comando externo como do ImageMagick ou <code>curl</code>. Embora possam existir essas ferramentas em muitos ou mesmo na maioria dos sistemas, não há garantia de que eles vão existir em todos os sistemas em que a aplicação pode rodar no futuro, ou se a versão encontrada em um futuro sistema será compatível com a aplicação. Se a aplicação precisa executar alguma ferramenta do sistema, essa ferramenta deve ser vendorizada na aplicação.</p>
+
+  </article>
+</section>
+
+<section class="concrete">
+  <nav>
+    <div id="locales"><a href="/cs/dependencies">Česky (cs)</a> | <a href="/de/dependencies">Deutsch (de)</a> | <a href="/el/dependencies">Ελληνικά (el)</a> | <a href="/dependencies">English (en)</a> | <a href="/es/dependencies">Español (es)</a> | <a href="/fa/dependencies">فارسی (fa)</a> | <a href="/fr/dependencies">Français (fr)</a> | <a href="/it/dependencies">Italiano (it)</a> | <a href="/ja/dependencies">日本語 (ja)</a> | <a href="/ko/dependencies">한국어 (ko)</a> | <a href="/pl/dependencies">Polski (pl)</a> | <span>Português do Brasil (pt_br)</span> | <a href="/ru/dependencies">Русский (ru)</a> | <a href="/sk/dependencies">Slovensky (sk)</a> | <a href="/th/dependencies">ภาษาไทย (th)</a> | <a href="/tr/dependencies">Türkçe (tr)</a> | <a href="/uk/dependencies">Українська (uk)</a> | <a href="/vi/dependencies">Tiếng Việt (vi)</a> | <a href="/zh_cn/dependencies">简体中文 (zh_cn)</a></div>
+    <div id="prev"><a href="./codebase">&laquo; Previous</a></div>
+    <div id="next"><a href="./config">Next &raquo;</a></div>
+  </nav>
+</section>
+
+
+  <footer>
+    <p id="locales"><a href="/cs/dependencies">Česky (cs)</a> | <a href="/de/dependencies">Deutsch (de)</a> | <a href="/el/dependencies">Ελληνικά (el)</a> | <a href="/dependencies">English (en)</a> | <a href="/es/dependencies">Español (es)</a> | <a href="/fa/dependencies">فارسی (fa)</a> | <a href="/fr/dependencies">Français (fr)</a> | <a href="/it/dependencies">Italiano (it)</a> | <a href="/ja/dependencies">日本語 (ja)</a> | <a href="/ko/dependencies">한국어 (ko)</a> | <a href="/pl/dependencies">Polski (pl)</a> | <span>Português do Brasil (pt_br)</span> | <a href="/ru/dependencies">Русский (ru)</a> | <a href="/sk/dependencies">Slovensky (sk)</a> | <a href="/th/dependencies">ภาษาไทย (th)</a> | <a href="/tr/dependencies">Türkçe (tr)</a> | <a href="/uk/dependencies">Українська (uk)</a> | <a href="/vi/dependencies">Tiếng Việt (vi)</a> | <a href="/zh_cn/dependencies">简体中文 (zh_cn)</a></p>
+    <p>Written by Adam Wiggins • Last updated 2017 • <a href="https://github.com/heroku/12factor">Sourcecode</a> • <a href="/12factor.epub">Download ePub Book</a></p>
+    <p>© Copyright 2026 Salesforce, Inc. All rights reserved. Various trademarks held by their respective owners. Salesforce Tower, 415 Mission Street, 3rd Floor, San Francisco, CA 94105, United States</p>
+    <p class="legal"><a href="https://www.salesforce.com/company/legal/">Legal</a> <a href="https://www.salesforce.com/company/legal/sfdc-website-terms-of-service/">Terms of Service</a> <a href="https://www.salesforce.com/company/privacy/">Privacy Information</a> <a href="https://www.salesforce.com/company/disclosure/">Responsible Disclosure</a> <a href="https://trust.salesforce.com/en/">Trust</a> <a href="https://www.salesforce.com/form/contact/contactme/?d=70130000000EeYa">Contact</a> <span class="cpra"><a rel="nofollow" href="https://www.salesforce.com/form/other/privacy-request/"><img src="/images/privacy.png" aria-label="Privacy Icon" title="Privacy Icon">Your Privacy Choices</a></span> <a class="optanon-toggle-display" rel="nofollow" href="#">Cookie Preferences</a></p>
+  </footer>
+</body>
+</html>

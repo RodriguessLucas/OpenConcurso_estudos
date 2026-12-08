@@ -1,0 +1,160 @@
+               PROVA 17 - ANALISTA - ANÁLISE DE SISTEMAS – SUPORTE
+                                     Padrões de Resposta
+Questão no 1
+
+   O candidato deverá ser capaz de analisar o gráfico e sua legenda, apontando:
+        Os menores investimentos em 2024 da ONU como, por exemplo, sendo: ODS 14 – Vida na
+          Água (0,3%); ODS 7 – Energia Limpa e Acessível (0,7%); ODS 12 – Consumo e Produção
+          Responsáveis (1,8%). (ODS: Objetivos de Desenvolvimento Sustentável)
+        O gráfico revela que as áreas com maiores investimentos são aquelas diretamente
+          relacionadas aos desenvolvimentos socioculturais e econômicos, bem como à garantia de
+          direitos humanos, tais como: ODS 16- Paz, Justiça e Instituições Eficazes (18,9%); ODS 17
+          – Parceiras e Meios de Implementação (11,9%); ODS 2 – Fome zero e agricultura sustentável;
+          ODS 8 – Trabalho descente e desenvolvimento econômico.
+        Conforme o mapa de hierarquias, alguns ODS apesar de receberem menores investimentos,
+          todos destacam-se pela interdependência com algum ODS que possui um percentual de
+          investimento um pouco maior.
+        Além de identificar e contrastar os menores e maiores percentuais, qualquer associação e
+          interdependência entre os aspectos social, econômico, cultural ou ambiental entre os ODS
+          será positivamente avaliada.
+
+   O candidato deverá ser capaz de analisar o gráfico e sua legenda, apontando:
+        No Brasil, o perfil de redução nas emissões de gases de efeito estufa (GEE) per capita
+          apresenta queda entre 2008 e 2012 atrelada ao aumento de fontes renováveis na matriz
+          energética, diminuição das taxas de desmatamento, e medidas para proteger a Amazônia.
+        Os EUA possuem o maior indicador per capita de emissões de GEE no mundo, mas
+          apresentam reduções graduais a partir do mesmo período, apesar de possuírem emissões
+          nos setores de energia e uso solo.
+        Em contraste, para o mesmo período, o indicador per capita de emissões da China mantém
+          taxas de crescimento em função da matriz energética e mantém práticas de determinados
+          setores econômicos, tornando-se o maior emissor do mundo.
+
+   Duas possíveis ações de organizações do setor financeiro no Brasil em termos de Política de
+    Responsabilidade Social, Ambiental e Climática (PRSAC), que, dentre outras, podem relacionar-se
+    a:
+        Gestão Responsável: quantidade de inovações nas operações e quantidade de parcerias
+          visando novas práticas na cadeia de fornecedores.
+        Inclusão e Empreendedorismo: quantidade de produtos e serviços voltados à educação e à
+          inclusão financeira e melhoria da gestão financeira de micro e pequenos empreendedores.
+        Energias Renováveis e Infraestrutura: taxa de crescimento do financiamento para transição
+          energética; quantidade de financiamentos concedidos para investimento em infraestrutura de
+          saneamento básico e projetos de cidades sustentáveis.
+        Incentivo ao mercado de ativos ambientais: percentual de projetos de fomento voltados ao
+          desenvolvimento econômico e à conservação. Montante investido em instrumentos
+          financeiros de lastro verde, como créditos de carbono.
+        Apoio financeiro e não financeiro às culturas sustentáveis: percentual de carteiras de
+          investimentos em culturas sustentáveis (exemplos: cacau, açaí, castanha). Quantidade de
+          fomentos em linhas de financiamento diferenciadas.
+        Mudanças climáticas: percentual da carteira (políticas de crédito e investimentos de longo
+          prazo) que incorpora e avalia impactos das mudanças climáticas.
+        Ações de diversidade, equidade e inclusão voltadas para questões de gênero, raça e PcD.
+
+
+
+                                                                                (Valor 10,0 pontos)
+Questão no 2
+
+a) Baixar o contêiner específico:
+
+docker pull httpd:2.4
+                                                      (Valor: 4,0 pontos)
+
+
+b) Instalar o contêiner sem ligá-lo imediatamente:
+
+docker create --name meu_apache httpd:2.4
+
+Será também aceito o seguinte comando:
+docker container create --name meu_apache httpd:2.4
+                                                      (Valor: 3,0 pontos)
+
+
+c) Ativar o comando
+
+docker start meu_apache
+
+Será também aceito o seguinte comando:
+docker container start meu_apache
+                                                      (Valor: 3,0 pontos)
+Questão no 3
+
+  a) Espera-se que o candidato aborde os aspectos apresentados a seguir.
+     Formato de um Endereço IPv4:
+      Descrição: Um endereço IPv4 é composto por 32 bits, normalmente representado em
+      notação decimal com pontos, dividido em quatro octetos (grupos de 8 bits). Cada octeto é
+      separado por um ponto e pode ter um valor entre 0 e 255.
+      Exemplo: 192.168.1.1
+
+     Formato de um Endereço IPv6:
+      Descrição: Um endereço IPv6 é composto por 128 bits, representado em notação
+      hexadecimal, dividido em oito grupos de 16 bits, separados por dois-pontos. Cada grupo de
+      16 bits é representado por quatro dígitos hexadecimais. Se um grupo de 16 bits for 0000, ele
+      pode ser omitido para simplificação, e múltiplos grupos de 0000 consecutivos podem ser
+      representados por "::" uma vez em um endereço.
+      Exemplo: 2001:0db8:85a3:0000:0000:8a2e:0370:7334 ou 2001:db8:85a3::8a2e:370:7334
+                                                                              (Valor: 6,0 pontos)
+  b) Espera-se que o candidato aborde os aspectos apresentados a seguir.
+      Endereços IPv4-mapeados (IPv4-Mapped Address):
+      Descrição: Um endereço IPv4-mapeado é usado para representar um endereço IPv4 dentro
+      do espaço de endereços IPv6.
+      O endereço IPv4-Mapped consiste em 128 bits, divididos da seguinte forma:
+      Os primeiros 96 bits são sempre "0:0:0:0:0:FFFF".
+      Os últimos 32 bits representam o endereço IPv4 em formato hexadecimal ou mesmo a
+      notação decimal original.
+      Formato:
+      ::ffff:192.168.1.1
+      ou
+      ::ffff:c0a8:0101
+
+   Observe-se que :: significa tudo zero antes.
+   (onde c0a8:0101 é a representação hexadecimal de 192.168.1.1).
+                                                                              (Valor: 4,0 pontos)
+Questão no 4
+
+O Scrum Team é composto por três responsabilidades específicas, cada uma com suas atribuições
+distintas:
+     Product Owner (ou PO ou Dono do produto): Responsável por maximizar o valor do
+        produto, atuando como a voz do cliente. Define a visão do produto, cria e prioriza o Product
+        Backlog (uma lista ordenada de todos os itens necessários para o produto), e aceita ou
+        rejeita os incrementos desenvolvidos durante as Sprints.
+     Scrum Master: Serve como facilitador do Scrum Team, removendo impedimentos,
+        garantindo que o time esteja seguindo o framework Scrum e promovendo a melhoria
+        contínua. Não é um gerente do projeto, mas um coach que ajuda o time a alcançar seu
+        potencial máximo.
+     Desenvolvedores (ou Developers): São responsáveis por criar o incremento do produto a
+        cada Sprint. Realizam o planejamento, o desenvolvimento, os testes e todas as outras
+        atividades necessárias para entregar um produto funcional e de alta qualidade.
+                                                                              (Valor: 10,0 pontos)
+Questão no 5
+
+
+a) Tabelas a utilizar
+      A tabela COMPUTADOR será utilizada pois possui os atributos número de série, nome do
+       fabricante e modelo dos computadores que devem constar da relação dos computadores
+       que devem ser substituídos e para selecionar aqueles que foram adquiridos em 2021 ou
+       antes.
+      A tabela PROBLEMA será utilizada para identificar, para cada computador, se houve
+       algum problema da classe “segurança”.
+      A tabela MANUTENÇÃO: será utilizada para identificar, para cada computador, se sofreu
+       alguma manutenção corretiva do tipo “grave”
+                                                                           (Valor 4,0 pontos)
+
+
+b) Codificação do comando SQL
+
+       SELECT número-de-série, nome-fabricante, modelo
+       FROM COMPUTADOR
+       WHERE ano-de-aquisição <= 2021
+       AND número-de-série IN
+       (
+            SELECT número-de-série
+            FROM PROBLEMA
+            WHERE classe-do-problema = ‘segurança’
+            UNION
+            SELECT número-de-série
+            FROM MANUTENÇÃO-CORRETIVA
+            WHERE tipo = ‘grave’
+       )
+
+                                                                            (Valor 6,0 pontos)
+

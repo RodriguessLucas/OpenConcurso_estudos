@@ -1,0 +1,356 @@
+                                                                                                    CEBRASPE – BCB – Edital: 2024
+•   Nas questões a seguir, marque, para cada uma, a única opção correta, de acordo com o respectivo comando. Para as devidas
+    marcações, use a Folha de Respostas, único documento válido para a correção das suas respostas.
+•   Eventuais espaços livres — identificados ou não pela expressão “Espaço livre” — que constarem deste caderno de provas
+    poderão ser utilizados para rascunho.
+•   As questões desta prova devem ser resolvidas exclusivamente à luz das apostilas do Programa de Capacitação, deixando-se de
+    parte quaisquer divergências entre estas e outras fontes.
+
+                                                -- PROVA OBJETIVA --
+     Questão 1                                                             Questão 3
+Considerando as reformas ocorridas no Sistema Financeiro              Acerca de entidades operadoras, o BCB considera não bancárias
+Nacional (SFN), assinale a opção que apresenta uma                    instituições não autorizadas a captar depósitos à vista, ou seja, as
+competência relacionada ao mercado de valores mobiliários que         que operam somente com ativos não monetários. A partir desse
+permanece sob a responsabilidade do Banco Central do                  conceito, e considerando as operações facultadas a cada espécie
+                                                                      de entidade operadora do SFN, assinale a opção que apresenta
+Brasil (BCB), mesmo após a promulgação da Lei n.º 6.385/1976.
+                                                                      instituição financeira não bancária.
+A propor ao Conselho Monetário Nacional (CMN) eventual
+                                                                      A sociedade de crédito, financiamento e investimento
+  fixação de limites máximos de preço, comissões e                    B banco comercial
+  emolumentos cobrados por intermediários do mercado de               C banco múltiplo sem carteira de investimento
+  capitais                                                            D cooperativa de crédito
+B expedir normas sobre ações, debêntures e bônus de                   E Caixa Econômica Federal
+  subscrição
+                                                                           Questão 4
+C inspecionar companhias abertas, em especial as que não              No que se refere a entidades operadoras, assinale a opção que
+  apresentam lucro em balanço                                         indica instituição que atua no provimento de recursos para o
+D fiscalizar a organização, o funcionamento e as operações de         mercado imobiliário por meio, exclusivamente, de recursos
+  bolsas de valores                                                   próprios, empréstimos (obtidos no país e no exterior), depósitos
+E autorizar o funcionamento de sociedades corretoras de títulos       interfinanceiros e emissão de letras, cédulas e certificados, e que
+  e valores mobiliários                                               não detém autorização para captar depósitos de poupança.
+                                                                      A banco múltiplo com carteira de crédito imobiliário
+     Questão 2
+        Recentemente, o Congresso Nacional editou legislação          B companhia hipotecária
+                                                                      C Caixa Econômica Federal
+que faculta a utilização dos direitos de resgate assegurado aos
+                                                                      D associação de poupança e empréstimo
+participantes de planos de previdência complementar aberta
+                                                                      E sociedade de crédito imobiliário
+como garantia de operações de crédito. A oferta de créditos da
+espécie, contudo, dependia da regulamentação de diversos                   Questão 5
+                                                                      Com relação à composição do SFN, assinale a opção que
+aspectos da lei, com o estabelecimento de obrigações não só para
+                                                                      apresenta intermediárias financeiras cuja atuação está sob a
+as instituições financeiras credoras, mas também para as              supervisão do BCB e cujo agente normativo é o CMN.
+entidades abertas de previdência complementar, notadamente
+sobre aspectos relativos ao bloqueio e à liberação de recursos        A entidades fechadas de previdência complementar
+                                                                      B entidades abertas de previdência complementar
+para os credores, bem como sobre a prestação de informações
+                                                                      C sociedades seguradoras
+acerca dos planos de previdência.
+                                                                      D sociedades de capitalização
+Considerando-se as informações anteriores e as funções dos            E sociedades de arrendamento mercantil
+agentes normativos do SFN, é correto afirmar que a disciplina              Questão 6
+infralegal relativa à utilização dos direitos de resgate assegurado          Depois de realizada ação de fiscalização e constatadas
+aos participantes de planos de previdência complementar aberta        irregularidades, o BCB determinou que uma instituição
+como garantia de operações de crédito coube                           financeira reclassificasse como operações de natureza diversa o
+                                                                      conjunto de operações de crédito anteriormente classificadas
+A ao Conselho Monetário Nacional (CMN) e ao Conselho                  como operações de crédito rural. Ainda, determinou que fossem
+  Nacional de Previdência Complementar (CNPC), no âmbito              recolhidos punitivamente, em razão de descumprimento de
+  de suas respectivas competências.                                   direcionamento obrigatório resultante da reclassificação, os
+B ao Conselho Monetário Nacional (CMN), exclusivamente.               recursos captados por meio de depósitos de poupança rural.
+C ao Conselho Nacional de Seguros Privados (CNSP),                    Nessa situação hipotética, no âmbito administrativo, a última
+  exclusivamente.                                                     instância recursal para revisão da decisão da autarquia é o
+D ao Conselho Monetário Nacional (CMN) e ao Conselho
+                                                                      A Ministério da Agricultura e Pecuária.
+  Nacional de Seguros Privados (CNSP), no âmbito de suas
+                                                                      B Conselho de Recursos do SFN.
+  respectivas competências.                                           C Ministério da Fazenda.
+E ao Conselho Nacional de Previdência Complementar (CNPC),            D BCB.
+  exclusivamente.                                                     E CMN.
+                                                                                                    CEBRASPE – BCB – Edital: 2024
+
+      Questão 7                                                            Questão 9
+       O BCB decretou liquidação extrajudicial de um banco           Com relação ao Sistema Financeiro da Habitação (SFH), julgue os
+múltiplo. Na data de decretação da liquidação, determinado           itens que se seguem.
+cliente, pessoa natural, possuía os seguintes créditos na entidade   I   Até sua extinção, em 1986, o Banco Nacional da
+liquidanda:                                                              Habitação (BNH) era o órgão regulador do SFH.
+I   R$ 50.000,00 em depósitos de poupança;                           II A inflação elevada foi um dos principais motivos para a
+II R$ 75.000,00 em letras de crédito imobiliário;                        deterioração do SFH nos anos 80 e 90 do século passado,
+
+III R$ 25.000,00 em depósitos à vista;                                   levando ao descasamento entre o valor nominal de prestações
+                                                                         cobradas de mutuários e os saldos devedores de operações de
+IV R$ 100.000,00 em letras financeiras, sem cláusula de
+                                                                         financiamento habitacional.
+    subordinação; e
+                                                                     III Com a estabilidade econômica, o controle da inflação e os
+V R$ 250.000,00 em letras imobiliárias garantidas.
+                                                                         novos    instrumentos      jurídicos   instituídos   pela     Lei
+       Não há outras exposições desse cliente em entidades               n.º 9.514/1997, o mercado de crédito imobiliário começou a
+pertencentes ao mesmo conglomerado da entidade liquidanda e              se recuperar nos anos 2000, com o aumento significativo do
+ele nunca se beneficiou de garantia oferecida pelo Fundo                 número de contratações e a redução das taxas de juros e da
+Garantidor de Crédito (FGC).                                             inadimplência.
+
+De acordo com as informações apresentadas nesse caso                 Assinale a opção correta.
+hipotético, o montante dos créditos do cliente na entidade           A Apenas o item I está certo.
+liquidanda amparado pela garantia ordinária proporcionada pelo       B Apenas o item II está certo.
+FGC é de                                                             C Apenas os itens I e III estão certos.
+                                                                     D Apenas os itens II e III estão certos.
+A R$ 500.000,00.
+                                                                     E Todos os itens estão certos.
+B R$ 250.000,00.
+C R$ 150.000,00.                                                           Questão 10
+                                                                     Julgue os próximos itens, referentes a cooperativas de crédito.
+D R$ 100.000,00.
+E R$ 75.000,00.                                                      I   Depósitos de cooperados em cooperativas de crédito têm a
+                                                                         garantia ordinária do FGC.
+      Questão 8
+Acerca do Sistema de Informações de Créditos (SCR), julgue os        II É atribuição do BCB a fiscalização de sociedades
+                                                                         cooperativas de crédito.
+itens subsequentes.
+                                                                     III O cooperativismo de crédito é um arranjo institucional
+I   O SCR tem por finalidade prover informações ao BCB, para             próprio do Brasil, não sendo encontrada estrutura similar em
+    fins de monitoramento do crédito no SFN e para o exercício           outros países.
+    de suas atividades de fiscalização.
+                                                                     Assinale a opção correta.
+II As informações do SCR sobre as operações de crédito
+    contratadas por cliente de instituição financeira perante as     A Apenas o item I está certo.
+    demais instituições da espécie podem ser acessadas pela          B Apenas o item II está certo.
+    instituição financeira na qual ele busca a contratação de nova   C Apenas os itens I e III estão certos.
+    operação de crédito, independentemente de concessão de           D Apenas os itens II e III estão certos.
+    autorização prévia ao cliente.                                   E Todos os itens estão certos.
+
+III O SCR atribui rating de crédito aos clientes de instituições           Questão 11
+    financeiras, servindo como cadastro positivo para a concessão    Em 1959, o Brasil passava por mudanças políticas e econômicas
+    de novas operações.                                              que acabaram influenciando o rompimento de suas relações com
+                                                                     o Fundo Monetário Internacional (FMI). Assinale a opção que
+Assinale a opção correta.                                            apresenta o principal motivo para tal rompimento.
+
+A Apenas o item I está certo.                                        A superávit no balanço de pagamentos
+B Apenas o item II está certo.                                       B mudança de governo
+C Apenas os itens I e III estão certos.                              C falta de recursos do FMI
+D Apenas os itens II e III estão certos.                             D crise política interna
+E Todos os itens estão certos.                                       E exigências de austeridade fiscal
+                                                                                                 CEBRASPE – BCB – Edital: 2024
+
+     Questão 12                                                          Questão 17
+Tendo em vista que, durante as décadas de 70 e 80 do século         Em um ambiente econômico no qual a estabilidade monetária é
+passado, o Brasil passou por mudanças estruturais, assinale a       crucial para o crescimento sustentado, o Comitê de Política
+opção que indica uma das consequências da crise da dívida           Monetária (COPOM) desempenha um papel vital na definição
+externa para o país no período citado.
+                                                                    das diretrizes econômicas do Brasil, sendo sua principal função
+A aumento do investimento estrangeiro direto
+B estabilidade política e econômica                                 A administrar a dívida pública e as reservas internacionais do
+C redução das reservas internacionais                                 Brasil.
+D crescimento acelerado do produto interno bruto                    B emitir moeda para controlar a oferta monetária.
+E superávit na balança comercial                                    C regular o mercado de câmbio para estabilizar a moeda
+     Questão 13                                                       nacional.
+Durante a década de 90 do século passado, o Brasil implementou      D estabelecer a meta para a taxa SELIC, influenciando a
+várias reformas econômicas. Nesse período, a principal função         inflação e o crescimento econômico.
+do Plano Real na estabilização econômica foi                        E supervisionar diretamente todas as instituições financeiras no
+A reduzir a inflação por meio de uma âncora cambial.                  país.
+B introduzir uma nova moeda sem controle inflacionário.
+C estabelecer um regime de câmbio flutuante imediatamente.
+                                                                         Questão 18
+                                                                    Considerando-se as funcionalidades do Pix, é correto afirmar que
+D criar subsídios para exportações agrícolas.
+E aumentar a dívida pública para estimular a economia.              uma característica que contribui significativamente para a sua
+                                                                    adoção em massa como meio de pagamento no Brasil é o fato de
+     Questão 14                                                     que o Pix
+No contexto das políticas monetárias adotadas pelo Banco
+Central Europeu (BCE), a implementação de taxas de juros            A impõe baixos limites diários para transações, a fim de evitar
+negativas tem como objetivo                                           fraudes.
+A fortalecer as reservas internacionais do BCE.                     B funciona apenas em horário comercial, o que garante
+B desencorajar o investimento e aumentar as poupanças.                segurança nas transações.
+C reduzir o custo do crédito para estimular o consumo e o           C exige autenticação por biometria para todas as transações.
+  investimento.                                                     D permite transações somente entre contas de um mesmo banco,
+D proteger a moeda única de flutuações cambiais.
+                                                                      o que reduz riscos.
+E aumentar a receita fiscal dos Estados-membros.
+                                                                    E oferece liquidação em tempo real e opera initerruptamente,
+     Questão 15                                                       aumentando a conveniência.
+A partir da década de 80 do século passado, o Brasil iniciou um
+processo de abertura econômica e integração com mercados                 Questão 19
+internacionais. Assinale a opção que apresenta um dos principais    Durante as décadas de 80 e 90 do século passado, muitos países
+objetivos do Brasil ao ter-se tornado membro do MERCOSUL            buscaram estabilizar suas economias em resposta a crises
+em 1991.                                                            inflacionárias. Considerando essa busca por estabilidade, assinale
+A centralizar todas as decisões econômicas no Brasil                a opção que indica o país que foi pioneiro na implementação do
+B priorizar o comércio apenas com países asiáticos                  sistema de metas para a inflação, como um mecanismo central de
+C aumentar a dependência econômica de países de fora da             política monetária.
+  América Latina
+D criar um mercado comum para eliminar barreiras tarifárias e       A Brasil
+  não tarifárias                                                    B Alemanha
+E estabelecer imediatamente uma moeda comum entre os                C Nova Zelândia
+  países-membros                                                    D Estados Unidos da América
+     Questão 16                                                     E Japão
+Com a crescente globalização nos anos 2000, a supervisão
+bancária tornou-se essencial para a estabilidade financeira no           Questão 20
+Brasil. Nesse cenário, uma das principais razões para o Banco       No início dos anos 2000, o Brasil passou por uma série de
+Central do Brasil adotar práticas mais rigorosas de supervisão      reformas para modernizar seu sistema financeiro. Assinale a
+bancária é                                                          opção que descreve uma inovação introduzida pelo Sistema de
+                                                                    Pagamentos Brasileiro (SPB) que foi crucial para a eficiência e
+A proteger o sistema financeiro de riscos sistêmicos e garantir a
+  solvência das instituições.                                       segurança das transações financeiras.
+B aumentar os lucros das instituições financeiras.
+                                                                    A a operação apenas em dias úteis
+C reduzir a burocracia no setor financeiro.
+D assegurar a transparência e a confiança do público no sistema     B a liquidação de pagamentos no dia seguinte
+  financeiro.                                                       C a permissão de saldos negativos em contas
+E facilitar a entrada de bancos estrangeiros no mercado             D a liquidação de pagamentos no próprio dia
+  brasileiro.                                                       E o uso exclusivo para bancos comerciais
+                                                                                                CEBRASPE – BCB – Edital: 2024
+
+     Questão 21                                                         Questão 26
+Desde a sua criação, o Banco Central do Brasil (BCB) tem           A respeito de engenharia social, assinale a opção correta.
+desempenhado um papel crucial na economia nacional. Em
+                                                                   A A engenharia social somente ocorre em abordagens virtuais,
+um cenário de flutuações econômicas globais e desafios internos,
+                                                                     mesmo com autenticação de dois fatores.
+o objetivo principal que orienta as políticas e ações do BCB é
+                                                                   B A dupla verificação envolve verificar o número da identidade
+A assegurar a estabilidade de preços.                                do solicitante e seu CPF.
+B emitir moeda.                                                    C Engenheiros sociais podem usar simpatia ou afinidade para
+C supervisionar bancos comerciais.                                   criar conexão com a vítima.
+D regular o mercado de câmbio.                                     D A engenharia social requer o uso de tecnologia para a
+E administrar a dívida pública.                                      obtenção de senhas de acesso.
+                                                                   E A principal técnica de engenharia social na atualidade é pedir
+     Questão 22                                                      informações, como senhas, diretamente por telefone.
+Acerca de segurança cibernética, os três pilares simultâneos
+necessários para seu alcance são                                        Questão 27
+                                                                   No que concerne à criptografia assimétrica, é correto afirmar que
+A conformidade, integridade e disponibilidade.
+B autenticidade, disponibilidade e irretratabilidade.              A as chaves costumam ser menores, com cerca de 256 bits.
+C confidencialidade, integridade e autenticidade.                  B a distribuição de chaves por um canal inseguro é fácil
+D disponibilidade, confidencialidade e conformidade.                 e segura.
+E confidencialidade, integridade e disponibilidade.                C utiliza a mesma chave privada para criptografia e
+                                                                     descriptografia.
+     Questão 23                                                    D possui algoritmos mais eficientes e de baixo consumo
+Em relação à segurança cibernética, ameaça é definida
+                                                                     computacional.
+corretamente como
+                                                                   E utiliza um par de chaves, uma pública e outra privada, não
+A evento, ação, pessoa ou entidade capaz de explorar                 trivialmente derivadas uma da outra.
+  vulnerabilidades e causar danos.
+B adoção de seguro contra ataques cibernéticos como medida
+                                                                        Questão 28
+                                                                   Considerando os riscos da inteligência artificial (IA), assinale a
+  de proteção.
+                                                                   opção correta.
+C ponto fraco ou deficiência em um sistema que pode ser
+  explorado.                                                       A A automatização de ataques em massa com IA é ineficaz e
+D medida de probabilidade de uma vulnerabilidade ser                 raramente utilizada em engenharia social.
+  explorada e os danos resultantes.                                B Os algoritmos de machine learning não conseguem se ajustar
+E implementação de ações de segurança para eliminar ou               com base no feedback de golpes anteriores.
+  reduzir vulnerabilidades.                                        C A IA é incapaz de criar textos que imitem a linguagem
+                                                                     humana com precisão.
+     Questão 24                                                    D A análise comportamental pela IA pode ajudar a entender
+A respeito dos eixos estratégicos de segurança do BCB, assinale
+                                                                     padrões de comportamento de vítimas.
+a opção correta.
+                                                                   E Deepfakes são vídeos e clipes de áudio reais, criados por IA,
+A O eixo denominado governança e gestão concentra-se na              que não imitam outras pessoas.
+  guarda de numerário dentro do BCB.
+B O eixo denominado gestão de riscos, inteligência e controle
+                                                                        Questão 29
+                                                                   De acordo com a Agenda BC, o objetivo de promover a
+  interno trata apenas da supervisão de processos de trabalho.
+                                                                   conscientização dos cidadãos para participarem do mercado e
+C O eixo denominado segurança predial e de pessoas refere-se
+                                                                   cultivarem o hábito de poupar está relacionado à dimensão
+  à proteção de numerário.
+D O eixo denominado segurança de numerário inclui a proteção       A sustentabilidade.
+  de instalações do BCB.                                           B educação.
+E O eixo denominado tecnologia e segurança da informação           C inclusão.
+  visa à proteção de ativos e à mitigação de riscos de             D excelência.
+  vazamento de informações.                                        E competitividade.
+     Questão 25                                                         Questão 30
+A Política de Segurança da Informação do Banco Central (PSIBC)     No que diz respeito à estrutura organizacional do BC, atuar no
+                                                                   sentido de prevenir o risco sistêmico e monitorar o plano
+A dispensa a necessidade de proteger dados pessoais e
+                                                                   estratégico institucional são atribuições, respectivamente, do
+  sensíveis.
+B não abrange a proteção de informações em regime de trabalho      A Comitê de Estabilidade Financeira (COMEF) e do Comitê de
+  remoto.                                                            Administração (COAD).
+C define diretrizes, responsabilidades e ações exclusivamente      B Comitê de Governança, Riscos e Controles (GRC) e do
+  para a segurança predial.                                          Comitê de Administração (COAD).
+D determina que é papel de todos os usuários conhecer e            C Comitê de Governança, Riscos e Controles (GRC) e do
+  observar suas disposições.                                         Comitê de Estabilidade Financeira (COMEF).
+E estabelece como opcional a assinatura do termo de                D Comitê de Estabilidade Financeira (COMEF) e do Comitê de
+  responsabilidade para usuários que precisam acessar ativos de      Governança, Riscos e Controles (GRC).
+  informação do BCB.                                               E Comitê de Política Monetária (COPOM) e do Comitê de
+                                                                     Governança, Riscos e Controles (GRC).
+                                                                                                 CEBRASPE – BCB – Edital: 2024
+
+     Questão 31                                                         Questão 37
+No que concerne à gestão estratégica de pessoas no BC, assinale    Uma das vantagens do consumo planejado é
+a opção correta.
+                                                                   A poder gastar mais do que recebe.
+A O Programa de Gestão e Desempenho (PGD) propõe                   B emprestar dinheiro a juros.
+  diretrizes e regras de desempenho, sendo composto pelas          C aumentar o limite de crédito.
+  dimensões resultados e competências.                             D evitar o endividamento.
+B O Plano Diretor de Gestão de Pessoas (PDGP) estabelece           E obter mais conhecimento financeiro.
+  políticas e diretrizes para gestão de pessoas, devendo ser
+  revisado a cada quatro meses, em consonância ao Plano
+                                                                        Questão 38
+                                                                   O perfil de investidor conservador
+  Estratégico Institucional (PEI).
+C O Comitê Estratégico de Gestão de Pessoas (CGP) é um             A procura um equilíbrio entre segurança e rentabilidade.
+  grupo deliberativo com o objetivo de estudar e estabelecer       B privilegia a rentabilidade e faz todo o possível para
+  diretrizes ligadas à gestão de pessoas.                            ganhar mais.
+D A diretriz Liderança Engajadora é pautada pela contínua          C privilegia a segurança e faz todo o possível para diminuir o
+  renovação das lideranças, pelo fortalecimento preponderante        risco de perdas, aceitando uma rentabilidade menor.
+  das competências técnicas e pela valorização das                 D privilegia a rentabilidade e faz todo o possível para diminuir
+  competências críticas.                                             os riscos.
+E A proposta de valor ao servidor visa a atração, retenção e       E privilegia a insegurança, aceitando uma rentabilidade maior.
+  engajamento de profissionais alinhados ao perfil requerido e à
+  cultura e aos propósitos organizacionais.
+                                                                        Questão 39
+                                                                   A contratação de apólices de seguros exige alguns cuidados como
+     Questão 32                                                    A lembrar de renovar o seguro após a data de vencimento.
+A vida financeira do servidor do Banco Central, além do salário,
+                                                                   B realizar o pagamento dos prêmios dos seguros em atraso.
+é composta, entre outros itens, por
+                                                                   C ler o contrato e tirar as dúvidas com o corretor.
+A títulos do Tesouro Direto.                                       D desconsiderar a reputação da seguradora.
+B bolsa de estudo.                                                 E aceitar o funcionamento das franquias sem questionamentos.
+C suprimento de fundos.
+                                                                        Questão 40
+D diárias.
+                                                                   Acerca da FUNPRESP, assinale a opção correta.
+E fundo de pensão (FUNPRESP).
+                                                                   A A FUNPRESP é patrocinada por empresas ou associações e
+     Questão 33                                                      oferece planos de complementação de aposentadoria.
+O orçamento financeiro pessoal ajuda a                             B É de caráter obrigatório e contributivo, instituída pela União.
+A lidar com demandas previsíveis.                                  C A FUNPRESP é entidade de previdência complementar
+B definir prioridades.                                               fechada, de caráter obrigatório, instituída pelo Distrito Federal.
+C eliminar os hábitos de consumo.                                  D É de caráter obrigatório e contributivo, instituída e
+D esconder a realidade financeira.                                   administrada pelo Estado.
+E finalizar os projetos para reduzir gastos.                       E É de caráter obrigatório e contributivo, instituída pela União,
+                                                                     estados, Distrito Federal ou municípios.
+     Questão 34
+O modelo de administração chamado PDCA tem                         Espaço livre
+A quatro etapas.
+B cinco etapas.
+C sete etapas.
+D seis etapas.
+E três etapas.
+     Questão 35
+O cheque especial é um tipo de empréstimo e financiamento
+que tem
+A taxas de juros mais altas com risco maior.
+B taxas de juros elevadas.
+C juros mais altos e não exige garantia.
+D juros mais altos e exige garantia.
+E taxas de juros mais baixas com risco menor.
+     Questão 36
+Na calculadora do cidadão do Banco Central estão disponíveis
+quatro tipos de simulações, uma delas é a simulação de correção
+de valores, com a função de
+A calcular o valor de uma aplicação com depósito regular.
+B atualizar o financiamento com prestações fixas.
+C apresentar a situação de aplicações mensais.
+D calcular o valor futuro de um capital.
+E atualizar uma quantia, usando a remuneração da poupança,
+   entre outras possibilidades.
+

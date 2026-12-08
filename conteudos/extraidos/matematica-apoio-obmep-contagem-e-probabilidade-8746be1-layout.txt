@@ -1,0 +1,3179 @@
+Métodos de Contagem
+  e Probabilidade
+   Paulo Cezar Pinto Carvalho
+                                                                3
+
+
+
+
+                      Sobre o Autor
+Paulo Cezar Pinto Carvalho é formado em Engenharia pelo Insti-
+tuto Militar de Engenharia, Mestre em Estatística pelo IMPA e PhD
+em Pesquisa Operacional pela Universidade Cornell. Atualmente é
+pesquisador do IMPA, na área de Visão Computacional e Compu-
+tação Gráfica. Divide o tempo devotado à pesquisa com atividades
+ligadas à melhoria do ensino em todos os níveis. Desde 1991 é profes-
+sor do Programa de Aperfeiçoamento de Professores, promovido pelo
+IMPA. É autor de diversos livros da Coleção do Professor de Matemá-
+tica, publicada pela SBM. Também tem se dedicado às Olimpíadas de
+Matemática, participando da organização da Olimpíada Brasileira de
+Matemática, desempenhando a função de líder em várias olimpíadas
+internacionais e, mais recentemente, servindo no Comitê Executivo
+da OBMEP.
+Antes de começar
+
+    Este livro é dedicado a um tema que, paradoxalmente, é extre-
+mamente simples, mas é muitas vezes considerado difícil por alunos
+e professores. Talvez isto se deva ao fato de que, diferentemente do
+que ocorre com outros assuntos da matemática secundária, cujo en-
+sino muitas vezes é fortemente baseado na aplicação de fórmulas e
+repetição de problemas-modelo, é preciso pensar para resolver pro-
+blemas, mesmo os mais simples, de contagem. Isto faz com que o
+tema seja especialmente apropriado para este estágio, contribuindo
+para desenvolver a imaginação dos alunos e a sua confiança para re-
+solver problemas.
+    Durante muitos anos, o estudo de problemas de contagem (e mais
+recentemente de probabilidade) fez parte, exclusivamente, do Ensino
+Médio. Entretanto, o tema é perfeitamente acessível aos alunos do
+Ensino Fundamental, o que tem sido reconhecido, por exemplo, pelos
+Parâmetros Curriculares editados pelo MEC.
+    Esta apostila possui 5 capítulos. O primeiro é destinado a ambos
+os grupos. É desejável que os alunos, principalmente os do grupo 1,
+resolvam todos os problemas propostos e que os instrutores encora-
+jem a exposição de soluções diferentes e, principalmente, de soluções
+erradas. Como em outras áreas da Matemática, muitas vezes apren-
+demos mais com os erros do que com os acertos ao resolver problemas
+de contagem. Os Capítulos 2 e 3 contêm essencialmente o mesmo
+material (uma introdução à noção de probabilidade), escritos para
+
+                                  i
+ii
+
+diferentes níveis de maturidade, sendo, em princípio, indicados para
+os grupos 1 e 2, respectivamente. Os Capítulos 4 e 5 foram escritos
+com os alunos do grupo 2 em mente, mas também são acessíveis aos
+do grupo 1, caso haja tempo.
+    Soluções para todos os problemas podem ser encontradas no final.
+Mas é claro que só devem ser consultadas após uma tentativa séria
+de resolução dos problemas.
+    Gostaria de terminar com dois agradecimentos. O primeiro é para
+a Profa. Maria Lúcia Villela, pela revisão extremamente benfeita do
+material, tendo contribuído com diversas sugestões que foram incor-
+poradas ao texto. Mas o agradecimento mais especial vai para o Prof.
+Augusto César Morgado. Se os leitores acharem que estas notas são
+parecidas com os seus escritos e suas aulas, isto não é mera coinci-
+dência. Tive a sorte de ter sido aluno do Prof. Morgado no 3o ano
+do Ensino Médio, quando tive ocasião de aprender sobre contagem
+do modo exposto nesta apostila. Até hoje continuo aprendendo com
+ele, como colega e coautor. Espero que cada um de vocês, alunos, te-
+nha a oportunidade de ter um professor de Matemática tão inspirador
+quanto ele.
+
+
+O autor
+Sumário
+
+1 Métodos de Contagem                         1
+
+2 Probabilidade (grupo 1)                    16
+
+3 Probabilidade (grupo 2)                    21
+
+4 Mais Permutações e Combinações (grupo 2)   30
+
+5 Probabilidade Condicional (grupo 2)        39
+
+6 Exercícios Adicionais                      45
+
+7 Soluções dos Exercícios                    53
+
+
+
+
+                            iii
+Capítulo 1
+
+Métodos de Contagem
+
+    Problemas de contagem são, muitas vezes, considerados difíceis
+entre alunos e professores, apesar de as técnicas matemáticas neces-
+sárias serem bastante elementares: essencialmente, o conhecimento
+das operações aritméticas de soma, subtração, multiplicação e divi-
+são. O objetivo deste material é habituar o aluno a trabalhar com
+problemas de contagem e a ver que, afinal de contas, tais problemas
+podem ser resolvidos com raciocínios simples na grande maioria dos
+casos, sem exigir o uso de fórmulas complicadas. É isto o que procu-
+ramos mostrar nos exemplos a seguir.
+
+Exemplo 1. Uma bandeira com a forma abaixo vai ser pintada
+utilizando duas das cores dadas.
+
+
+
+
+                                 1
+2                                     CAP. 1: MÉTODOS DE CONTAGEM
+
+
+(a) Liste todas as possíveis bandeiras. Quantas são elas?
+Solução: É importante ter um procedimento sistemático para listar
+todas as possíveis bandeiras, sem repeti-las. Para tal, devemos iden-
+tificar as diferentes decisões a serem tomadas e examinar todas as
+possibilidades para cada uma delas. No caso deste problema, uma
+forma natural para planejar o preenchimento da bandeira é:
+• escolher a cor a ser utilizada para a parte externa;
+• a seguir, escolher a cor para o círculo interno.
+A primeira decisão pode ser feita de 3 modos diferentes, já que a cor
+externa pode ser qualquer uma das disponíveis. Uma vez tomada esta
+decisão, a cor escolhida não pode mais ser usada para o círculo interno.
+Por exemplo, se a cor preta for escolhida para a parte externa, a cor
+interna deverá ser cinza ou branca.
+Podemos, então, listar todas as possíveis bandeiras, que são 6, de
+acordo com a figura abaixo.
+
+
+
+    Com a cor externa preta:
+
+
+
+
+    Cor a cor externa cinza:
+
+
+
+
+    Cor a cor externa branca:
+
+
+
+
+Um fato importante, que pode ser explorado na contagem eficiente do
+                                                                    3
+
+número possível de bandeiras, é o seguinte: as cores disponíveis para
+pintar o círculo mudam de acordo com a escolha da parte externa,
+mas a sua quantidade é sempre a mesma, já que, qualquer que seja a
+cor externa escolhida, há sempre duas cores restantes para o círculo.
+Portanto, poderíamos ter empregado o seguinte raciocínio para contar
+o número de possíveis bandeiras, sem listá-las:
+A cor externa pode ser escolhida de três modos diferentes. Qualquer
+que seja essa escolha, a cor do círculo pode ser escolhida de dois mo-
+dos. Logo, o número total de possibilidades é 2 + 2 + 2 = 3 × 2 = 6.
+O procedimento acima ilustra o Princípio Multiplicativo ou Princípio
+Fundamental da Contagem:
+Se uma decisão D1 pode ser tomada de p modos e, qualquer que seja
+essa escolha, a decisão D2 pode ser tomada de q modos, então o nú-
+mero de maneiras de se tomarem consecutivamente as decisões D1 e
+D2 é igual a pq.
+O Princípio Multiplicativo pode ser ilustrado com o auxílio de uma
+árvore de enumeração como a da figura a seguir.
+
+
+                               Cor        Cor do
+                             externa      círculo
+4                                   CAP. 1: MÉTODOS DE CONTAGEM
+
+
+(b) Quantas são as possíveis bandeiras no caso em que 4 cores estão
+disponíveis?
+Solução: As decisões a serem tomadas são exatamente as mesmas do
+caso anterior, tendo mudado apenas o número de possibilidades de
+escolha. Para a cor externa, temos agora 4 possibilidades. Uma vez
+escolhida a cor externa, a cor do círculo pode ser qualquer uma das
+outras 3. Logo, pelo Princípio Multiplicativo, o número de modos
+diferentes para pintar a bandeira é 4 × 3 = 12.
+
+
+Exemplo 2. Quantas são as formas de pintar a bandeira a seguir
+utilizando 3 cores diferentes dentre 4 dadas?
+
+
+
+
+Solução: Agora, temos 3 decisões consecutivas a tomar: a cor externa,
+a do retângulo e a do círculo. A cor externa pode ser qualquer uma
+das 4 cores; uma vez escolhida a cor externa, o retângulo pode ser
+pintado de três modos distintos. Logo, a escolha combinada da cor
+externa e do retângulo pode ser feita de 4 × 3 = 12 modos. Para
+cada um destes 12 modos, o círculo pode ser pintado com uma das
+duas cores que sobraram. Logo, o número total de possibilidades é
+4 × 3 × 2 = 24.
+O raciocínio acima mostra que o Princípio Multiplicativo pode, na
+                                                                    5
+
+realidade, ser aplicado quando temos diversas etapas de decisão: desde
+que o número de possibilidades em cada etapa não dependa das de-
+cisões anteriores, basta multiplicá-los para achar o número total de
+possibilidades.
+
+
+
+Exemplo 3. Para pintar a bandeira abaixo, há 4 cores disponíveis.
+De quantos modos ela pode ser pintada de modo que faixas adjacentes
+tenham cores distintas?
+
+
+
+
+Solução: O primeiro passo é escolher em que ordem vamos pintar
+a bandeira. Podemos, por exemplo, pintar as faixas de cima para
+baixo (veja, no exercício 16, o que ocorre quando escolhemos mal a
+ordem de preenchimento). A cor da primeira faixa pode ser qualquer
+uma das 4 cores. Qualquer que seja a cor escolhida, para a segunda
+faixa temos 3 cores para escolher. Escolhida a cor da segunda faixa,
+a terceira pode ser pintada de qualquer cor, exceto a usada para a
+segunda faixa. Assim, temos novamente 3 possibilidades de escolha.
+6                                    CAP. 1: MÉTODOS DE CONTAGEM
+
+
+O número total de possibilidades é, então:
+
+                4    ×     3    ×     3    = 36
+                ↓          ↓          ↓
+            1a faixa   2a faixa   3a faixa
+
+
+
+Exemplo 4. Quantos são os números de três algarismos distintos?
+
+Solução: Vamos escolher, sucessivamente, os três algarismos, come-
+çando com o da esquerda (isto é importante, como veremos abaixo).
+O primeiro algarismo pode ser escolhido de 9 modos, pois não pode
+ser igual a 0. O segundo algarismo pode ser escolhido de 9 modos, pois
+não pode ser igual ao primeiro algarismo. O terceiro algarismo pode
+ser escolhido de 8 modos, pois não pode ser igual nem ao primeiro
+nem ao segundo algarismo.
+
+A resposta é 9 × 9 × 8 = 648.
+
+Exemplo 5. O código Morse usa duas letras, ponto e traço, e as
+palavras têm de 1 a 4 letras. Quantas são as palavras do código
+Morse?
+
+
+Solução: Há palavras de 1, 2, 3 e 4 letras, em quantidades diferentes.
+Assim, nossa estratégia é a de usar o Princípio Multiplicativo para
+contar separadamente estas palavras e, depois, somar estas quanti-
+dades. Há 2 palavras de uma letra; há 2 × 2 = 4 palavras de duas
+letras, pois há dois modos de escolher a primeira letra e dois modos
+de escolher a segunda letra; analogamente, há 2 × 2 × 2 = 8 palavras
+de três letras e 2 × 2 × 2 × 2 = 16 palavras de 4 letras. O número
+total de palavras é 2 + 4 + 8 + 16 = 30.
+                                                                    7
+
+Você já deve ter percebido nesses exemplos qual é a estratégia para
+resolver problemas de contagem:
+
+
+1. Postura: Devemos sempre nos colocar no papel da pessoa que
+deve fazer a ação solicitada pelo problema e ver que decisões devemos
+tomar. Nas diversas situações dos Exemplos 1 a 3, nós nos colocamos
+no papel da pessoa que deveria colorir a bandeira; no Exemplo 4,
+colocamo-nos no papel da pessoa que deveria escrever o número.
+
+
+2. Divisão: Devemos, sempre que possível, dividir as decisões a
+serem tomadas em decisões mais simples, correspondentes às diversas
+etapas do processo de decisão. Colorir a bandeira foi dividido em
+colorir cada região; formar um número de três algarismos foi dividido
+em escolher cada um dos três algarismos. Formar a palavra no código
+Morse foi dividido em escolher o número de letras e, a seguir, em
+escolher cada letra.
+
+
+A ordem em que as decisões são tomadas pode ser extremamente im-
+portante para a simplicidade do processo de resolução. Vamos voltar
+ao Exemplo 4 (Quantos são os números de três algarismos distintos?)
+para ver como uma estratégia equivocada pode levar a uma solução
+desnecessariamente complicada.
+
+
+Começando a escolha dos algarismos pelo último algarismo, há 10
+modos de escolher o último algarismo. Em seguida, há 9 modos de
+escolher o algarismo central, pois não podemos repetir o algarismo já
+usado. Agora temos um impasse: de quantos modos podemos esco-
+lher o primeiro algarismo? A resposta é “depende”. Se não tivermos
+usado o 0, haverá 7 modos de escolher o primeiro algarismo, pois não
+poderemos usar nem o 0 nem os dois algarismos já usados nas demais
+casas; se já tivermos usado o 0, haverá 8 modos de escolher o primeiro
+algarismo.
+8                                    CAP. 1: MÉTODOS DE CONTAGEM
+
+
+Para evitar, na medida do possível, impasses como o acima, uma outra
+recomendação importante é:
+
+
+3. Não adiar dificuldades. Pequenas dificuldades adiadas costu-
+mam se transformar em imensas dificuldades. Se uma das decisões a
+serem tomadas for mais restrita que as demais, essa é a decisão que
+deve ser tomada em primeiro lugar. No Exemplo 4, a escolha do pri-
+meiro algarismo era uma decisão mais restrita do que as outras, pois o
+primeiro algarismo não pode ser igual a 0. Essa é, portanto, a decisão
+que deve ser tomada em primeiro lugar, e, conforme acabamos de ver,
+postergá-la só serve para causar problemas.
+
+
+Exemplo 6. Quantos são os números pares de três algarismos dis-
+tintos?
+
+Solução: Há 5 modos de escolher o último algarismo. Note que come-
+çamos pelo último algarismo, que é o mais restrito; o último algarismo
+só pode ser 0, 2, 4, 6 ou 8.
+
+Em seguida, vamos ao primeiro algarismo. De quantos modos se
+pode escolher o primeiro algarismo? A resposta é “depende”: se não
+tivermos usado o 0, haverá 8 modos de escolher o primeiro algarismo,
+pois não poderemos usar nem o 0 nem o algarismo já usado na última
+casa; se já tivermos usado o 0, haverá 9 modos de escolher o primeiro
+algarismo, pois apenas o 0 não poderá ser usado na primeira casa.
+
+Assim, apesar de termos procurado atacar inicialmente a escolha mais
+restrita, chegamos a um impasse no uso do Princípio Multiplicativo.
+Esse tipo de impasse é comum na resolução de problemas e há dois
+métodos para vencê-lo.
+
+O primeiro método consiste em voltar atrás e contar separadamente.
+                                                                     9
+
+Contaremos separadamente os números que terminam em 0 e os que
+não terminam em 0. Comecemos pelos que terminam em 0. Há 1
+modo de escolher o último algarismo, 9 modos de escolher o primeiro
+e 8 modos de escolher o algarismo central. Há, portanto, 1×9×8 = 72
+números de três algarismos distintos terminados em 0.
+
+Para os que não terminam em 0, há 4 modos de escolher o último
+algarismo, 8 modos de escolher o primeiro e 8 modos de escolher o
+algarismo central. Há 4×8×8 = 256 números pares de três algarismos
+distintos que não terminam em 0.
+
+A resposta é 72 + 256 = 328.
+
+O segundo método consiste em ignorar uma das restrições do pro-
+blema, o que nos fará contar em demasia. Depois descontaremos o
+que houver sido contado indevidamente.
+
+Primeiramente fazemos de conta que o 0 pode ser usado na primeira
+casa do número. Procedendo assim, há 5 modos de escolher o último
+algarismo (só pode ser 0, 2, 4, 6 ou 8), 9 modos de escolher o primeiro
+algarismo (não podemos repetir o algarismo usado na última casa –
+note que estamos permitindo o uso do 0 na primeira casa) e 8 modos
+de escolher o algarismo central. Há 5 × 9 × 8 = 360 números, aí
+inclusos os que começam por 0.
+
+Agora vamos determinar quantos desses números começam por zero;
+são esses os números que foram contados indevidamente. Há 1 modo
+de escolher o primeiro algarismo (tem que ser 0), 4 modos de escolher
+o último (só pode ser 2, 4, 6 ou 8 – lembre-se de que os algarismos
+são distintos) e 8 modos de escolher o algarismo central (não podemos
+repetir os algarismos já usados). Há 1×4×8 = 32 números começados
+por 0.
+10                                     CAP. 1: MÉTODOS DE CONTAGEM
+
+
+A resposta é 360 − 32 = 328.
+
+Exemplo 7. De quantos modos diferentes 6 pessoas podem ser colo-
+cadas em fila?
+Solução: Este é um problema clássico de contagem, chamado de pro-
+blema das permutações simples, que é facilmente resolvido pelo Princí-
+pio Multiplicativo. De fato, basta escolher sucessivamente as pessoas
+colocadas em cada posição da fila. Para escolher o primeiro da fila, te-
+mos 6 possibilidades; o segundo pode ser qualquer uma das 5 pessoas
+restantes, e assim por diante. Logo, o número total de possibilidades
+é 6 × 5 × 4 × 3 × 2 × 1 = 720. De um modo geral, o número de modos
+de ordenar n objetos é igual a n × (n − 1) × · · · × 1, que é representado
+por n! (lê-se: n fatorial).
+
+Exemplo 8. De quantos modos podem-se escolher três dos jogado-
+res de um time de futebol para representá-lo em uma cerimônia de
+premiação?
+Solução: Este é um outro problema clássico de contagem, chamado
+de problema das combinações simples. À primeira vista, parece ser
+simples resolvê-lo pelo Princípio Multiplicativo: basta escolher um
+representante de cada vez. O primeiro pode ser escolhido de 11 mo-
+dos, o segundo, de 10 e o terceiro, de 9. Logo, o número total de
+possibilidades parece ser 11 × 10 × 9 = 990. Esta solução está incor-
+reta, mas podemos consertá-la para chegar à resposta certa. Suponha
+que tivéssemos escolhido, sucessivamente, os jogadores A, B e C. A
+comissão de representantes assim formada seria exatamente a mesma
+se tivéssemos selecionado, por exemplo, primeiro B, depois A, de-
+pois C. No entanto, as duas escolhas foram contadas por nós como
+se fossem distintas. O que nos permite corrigir o resultado da con-
+tagem é o fato de que todas as possíveis comissões são repetidas o
+mesmo número de vezes, correspondente a todas as suas possíveis or-
+denações. Por exemplo, A, B e C vão surgir, em nosso processo de
+enumeração, 3 × 2 × 1 = 6 vezes, o mesmo ocorrendo com todas as
+                                                                   11
+
+possíveis comissões. Logo, o número correto de comissões é igual a
+990/6 = 165.
+
+De modo geral, o número de modos de escolher p dentre n objetos é
+representado por Cnp (lê-se: combinação de n tomados p a p) e é igual
+  n(n − 1) · · · (n − p + 1)
+a                            .
+       p(p − 1) · · · 1
+
+
+
+Exercícios
+  1) Um grupo de 4 alunos (Alice, Bernardo, Carolina e Daniel) tem
+     que escolher um líder e um vice-líder para um debate.
+
+      (a) Faça uma lista de todas as possíveis escolhas (use a inicial
+          de cada nome, para facilitar). Organize a sua lista do se-
+          guinte modo: primeiro, escreva todas as possibilidades em
+          que Alice é a presidente, depois, aquelas em que Bernardo
+          é presidente, e assim por diante.
+      (b) Conte o número de possíveis escolhas e verifique que o Prin-
+          cípio Multiplicativo fornece a mesma resposta.
+
+  2) Um restaurante possui um cardápio que apresenta escolhas de
+     saladas (salada verde, salada russa ou salpicão), sopas (caldo
+     verde, canja ou de legumes) e pratos principais (bife com fritas,
+     peixe com puré, frango com legumes ou lasanha).
+
+      (a) De quantos modos se pode escolher um prato deste cardá-
+          pio?
+      (b) De quantos modos se pode escolher uma refeição completa,
+          formada por uma salada, uma sopa e um prato principal?
+
+  3) Quantos algarismos são escritos ao se escreverem os números
+     inteiros de 1 a 100?
+12                                    CAP. 1: MÉTODOS DE CONTAGEM
+
+
+ 4 ) João e Isabel lançam, cada um, um dado.
+
+         (a) Quantas são as possíveis combinações de resultado?
+         (b) Quantas são as possíveis somas que eles podem obter?
+
+     5) Cada dígito de uma calculadora é mostrado no visor acendendo
+        filamentos dispostos como mostra a figura a seguir. Quantos
+        símbolos diferentes podem ser representados? (Não inclua o
+        caso em que nenhum filamento é aceso.)
+
+
+
+
+     6) Para pintar a bandeira abaixo estão disponíveis as seis cores
+        dadas, sendo que regiões adjacentes devem ser pintadas de cores
+        diferentes.
+
+
+
+
+         (a) Qual é o número mínimo de cores a serem usadas?
+         (b) De quantos modos a bandeira pode ser pintada?
+
+     7) Dispomos de 5 cores distintas. De quantos modos podemos
+        colorir os quatro quadrantes de um círculo, cada quadrante com
+                                                                  13
+
+    uma só cor, se quadrantes cuja fronteira é uma linha não podem
+    receber a mesma cor?
+
+ 8) Quantos são os gabaritos possíveis de um teste de 10 questões de
+    múltipla escolha, com 5 alternativas por questão? Em quantos
+    destes gabaritos a letra A aparece exatamente uma vez? Em
+    quantos a letra A não aparece?
+
+ 9) Liste todos os subconjuntos de {1, 2, 3}. Quantos são eles? De
+    modo geral, quantos são os subconjuntos de um conjunto que
+    tem n elementos?
+
+10) De quantos modos 3 pessoas podem se sentar em 5 cadeiras em
+    fila?
+
+11) De quantos modos 5 homens e 5 mulheres podem se sentar em
+    5 bancos de 2 lugares, se em cada banco deve haver um homem
+    e uma mulher?
+
+12) De quantos modos podemos colocar 2 reis diferentes em casas
+    não adjacentes de um tabuleiro 8×8? E se os reis fossem iguais?
+
+13) De quantos modos podemos formar uma palavra de 5 letras de
+    um alfabeto de 26 letras, se a letra A deve figurar na palavra
+    mas não pode ser a primeira letra da palavra? E se a palavra
+    devesse ter letras distintas?
+
+14) As placas dos veículos são formadas por três letras (de um alfa-
+    beto de 26) seguidas por 4 algarismos. Quantas placas poderão
+    ser formadas?
+
+15) Um vagão do metrô tem 10 bancos individuais, sendo 5 de frente
+    e 5 de costas. De 10 passageiros, 4 preferem se sentar de frente,
+    3 preferem se sentar de costas, e os demais não têm preferência.
+    De quantos modos eles podem se sentar, respeitadas as prefe-
+    rências?
+14                                  CAP. 1: MÉTODOS DE CONTAGEM
+
+
+ 16) Escrevem-se os inteiros de 1 até 2 222.
+
+      (a) Quantas vezes o algarismo 0 é escrito?
+      (b) Em quantos números aparece o algarismo 0?
+
+ 17) Quantos são os inteiros positivos de 4 algarismos nos quais o
+     algarismo 5 figura?
+
+ 18) Em uma banca há 5 exemplares iguais da Veja, 6 exemplares
+     iguais da Época e 4 exemplares iguais da Isto É. Quantas cole-
+     ções não vazias de revistas dessa banca podem ser formadas?
+
+ 19) Tendo 4 cores disponíveis, de quantos modos se pode pintar uma
+     bandeira com 3 listras, tendo listras adjacentes de cores distin-
+     tas? Um aluno deu a seguinte solução: “Primeiro, eu vou pintar
+     as listras extremas; para cada uma, eu tenho 4 possibilidades
+     de escolha. Depois, eu pinto a listra central; como ela tem que
+     ter cor diferente das duas vizinhas, eu posso escolher sua cor de
+     apenas 2 modos. Logo, o número total de modos de pintar a
+     bandeira é 4 × 4 × 2 = 32”. A solução está certa ou errada? Se
+     estiver errada, onde está o erro?
+
+ 20) Com 5 homens e 5 mulheres, de quantos modos se pode for-
+     mar um casal? Este problema foi resolvido por um aluno do
+     modo a seguir: “A primeira pessoa do casal pode ser escolhida
+     de 10 modos, pois ela pode ser homem ou mulher. Escolhida a
+     primeira pessoa, a segunda pessoa só poderá ser escolhida de 5
+     modos, pois deve ser de sexo diferente do da primeira pessoa.
+     Há, portanto, 10 × 5 = 50 modos de formar um casal.”
+     A solução está certa ou errada? Se estiver errada, onde está o
+     erro?
+
+ 21) Cada peça de um dominó apresenta um par de números de 0 a
+     6, não necessariamente distintos. Quantas são essas peças? E
+     se os números forem de 0 a 8?
+                                                              15
+
+22) Quantos retângulos há formados por casas adjacentes em um
+    tabuleiro de xadrez 8 × 8? Por exemplo, em um tabuleiro 2 × 2
+    há 9 retângulos, como mostra a figura abaixo.
+
+
+
+ 1       2                            7
+                  5       6                            9
+                                      1
+ 3       4                            8
+Capítulo 2
+
+Probabilidade (grupo 1)
+
+    Uma das principais aplicações das técnicas de contagem é a re-
+solução de problemas simples de Probabilidade. O interesse dos ma-
+temáticos no estudo sistemático de probabilidades é relativamente
+recente e tem suas raízes no estudo dos jogos de azar.
+    No estudo desses jogos, normalmente ocorre a seguinte situação:
+todos os possíveis resultados têm a mesma chance de ocorrer. Por
+exemplo, ao lançar um dado “honesto” (quer dizer, construído de
+forma perfeitamente cúbica e homogênea), todas as faces têm a mesma
+chance de sair. Como as faces são 6, esperamos que cada uma delas
+ocorra em aproximadamente 1/6 dos lançamentos. Dizemos, então,
+que cada uma delas tem probabilidade 1/6 de sair.
+    Também atribuímos probabilidades a conjuntos de resultados pos-
+síveis, chamados de eventos. A probabilidade de um evento é simples-
+mente a soma das probabilidades dos resultados que o compõem.
+
+Exemplo 1. Qual é a probabilidade de se obter um resultado maior
+que 4 ao se lançar um dado honesto?
+Solução: Dizer que sai resultado maior do que 4 é equivalente a dizer
+                                                                1
+que sai 5 ou 6. Como cada uma destas faces têm probabilidade de
+                                                                6
+
+                                 16
+                                                                     17
+
+ocorrer, a probabilidade de sair um número maior do que 4 é igual a
+1 1       2   1
+  + = = .
+6 6       6   3
+
+   De um modo geral, quando todos os resultados têm a mesma
+chance de ocorrer, a probabilidade de um evento é a razão entre o
+número de resultados relativos ao evento e o número total de resulta-
+dos. Em outras palavras, é a razão entre o número de casos favoráveis
+à ocorrência do evento e o número total de casos.
+
+Exemplo 2. Ao lançar um dado duas vezes, qual é a probabilidade
+de se obter soma 5?
+
+Solução: Como em cada lançamento há 6 possibilidades, o número
+de casos possíveis é 6 × 6 = 36, todos com a mesma probabilidade de
+ocorrência. Destes, aqueles em que a soma é 5 são (1, 4), (2, 3), (3, 2)
+e (4, 1). Logo, o número de casos favoráveis ao evento é 4, e sua
+probabilidade é 4/36 = 1/9.
+
+Exemplo 3. Em uma urna há 5 bolas vermelhas e 4 pretas, todas de
+mesmo tamanho e feitas do mesmo material. Retiramos duas bolas
+sucessivamente da urna, sem repô-las. Qual é a probabilidade de que
+sejam retiradas duas bolas vermelhas?
+
+Solução: Precisamos, antes de mais nada, identificar quais são os pos-
+síveis resultados. Como tudo o que observamos é a cor de cada bola
+retirada (as bolas de mesma cor são indistinguíveis entre si), podería-
+mos ser tentados a dizer que temos apenas 4 casos: vv, vp, pv, pp. O
+problema é que estes casos não têm a mesma chance de ocorrer (é
+óbvio, por exemplo, que duas bolas vermelhas saem com mais frequên-
+cia que duas bolas pretas, já que há mais bolas vermelhas). A solução
+consiste em considerar individualmente as 9 bolas presentes na urna.
+Ou seja, os resultados possíveis são todos os pares de bolas distintas,
+cuja quantidade é 9×8 = 72. Como todas as bolas são iguais (a menos
+18                                 CAP. 2: PROBABILIDADE (GRUPO 1)
+
+
+da cor), todos estes pares têm a mesma probabilidade de sair. Para
+calcular o número destes pares em que ambas as bolas são vermelhas,
+devemos observar que a primeira bola vermelha pode ser escolhida de
+5 modos, enquanto a segunda pode ser qualquer uma das 4 restantes.
+Logo, o número de casos favoráveis é igual a 5 × 4 = 20. Portanto, a
+probabilidade de que sejam retiradas duas bolas vermelhas é igual a
+20/72 = 5/18.
+
+Exemplo 4. Pedro e João combinaram de lançar uma moeda 4 vezes.
+Pedro apostou que, nesses 4 lançamentos, não apareceriam 2 caras se-
+guidas; João aceitou a aposta. Quem tem maior chance de ganhar a
+aposta?
+Solução: Vamos considerar todas as sequências possíveis de resul-
+tados. Como em cada lançamento sai cara (C) ou coroa (K), há
+2 possibilidades; logo, o número total de possibilidades é igual a
+2 × 2 × 2 × 2 = 16. Todas essas sequências têm a mesma probabili-
+dade de ocorrência, já que o resultado de um lançamento não afeta
+os demais e há a mesma chance de sair cara ou coroa. Vamos agora
+verificar quais dessas sequências levam à vitória de Pedro.
+
+     – Se só saírem coroas (KKKK), é claro que Pedro vence.
+
+     – Se só sair uma cara (CKKK, KCKK, KKCK, KKKC), Pe-
+       dro também vence.
+
+     – Com duas caras, Pedro vence nos casos KCKC, CKCK e
+       CKKC.
+
+     – Quando saem três ou mais caras, Pedro perde.
+
+Logo, o número de sequências favoráveis a Pedro é igual a 8, e sua
+probabilidade de vitória é igual a 8/16 = 1/2. Portanto, Pedro e João
+têm a mesma chance de vitória.
+                                                                 19
+
+Exercícios
+ 1) Dois dados são lançados e observa-se a soma de suas faces.
+
+     (a) Quais são os possíveis resultados para esta soma?
+     (b) Esses resultados são equiprováveis? Caso contrário, que
+         resultado é mais provável? Com que probabilidade? E o
+         menos provável?
+     (c) Qual é a probabilidade de cada resultado possível?
+
+ 2) Uma moeda é lançada 3 vezes. Qual é a probabilidade de que
+    saiam 2 caras?
+
+ 3) Um casal decidiu que vai ter 4 filhos. O que é mais provável:
+    que tenham dois casais ou três filhos de um sexo e um de outro?
+
+ 4) Laura e Telma retiram um bilhete cada de uma urna em que há
+    100 bilhetes numerados de 1 a 100. Qual é a probabilidade de
+    que o número retirado por Laura seja maior do que o de Telma?
+    E se elas, depois de consultarem o número, devolvem o bilhete
+    à urna?
+
+ 5) Duas peças de um dominó comum são sorteadas. Qual é a
+    probabilidade de que tenham um número em comum?
+
+ 6) Ana, Joana e Carolina apostam em um jogo de cara-e-coroa.
+    Ana vence na primeira vez que saírem duas caras seguidas; Jo-
+    ana vence na primeira vez que saírem duas coroas seguidas; Ca-
+    rolina vence quando sair uma cara seguida de uma coroa. Qual
+    é a probabilidade que cada uma tem de vencer?
+
+ 7) O trecho a seguir foi obtido em um site de internet que se pro-
+    põe a aumentar as chances de vitória no jogo da Sena (que
+    consiste em sortear 6 dentre 60 dezenas). “Quando afirmamos,
+20                                    CAP. 2: PROBABILIDADE (GRUPO 1)
+
+
+        por exemplo, que as dezenas atrasadas são importantes, é por-
+        que já observamos, em nossos estudos, que todas as dezenas são
+        sorteadas a cada quarenta testes, portanto, seria útil você acom-
+        panhar e apostar em dezenas atrasadas; você estaria assim au-
+        mentando muito suas chances.” Você concorda que apostar em
+        uma dezena atrasada aumenta as chances de vitória na Sena?
+
+     8) Suponhamos que você tenha duas escolhas para apostar na Sena.
+        Na primeira escolha aposta nas dezenas 1 − 3 − 5 − 7 − 9 − 11,
+        e na segunda escolha nas dezenas 8 − 17 − 31 − 45 − 49 − 55.
+        Qual você acha que tem maiores chances de ser vitoriosa?
+
+     9) (O Problema do Bode) Este problema foi proposto em um pro-
+        grama de rádio nos Estados Unidos e causou um enorme debate
+        na internet.
+        Em um programa de prêmios, o candidato tem diante de si três
+        portas. Atrás de uma dessas portas, há um grande prêmio; atrás
+        das demais há um bode. O candidato escolhe inicialmente uma
+        das portas. O apresentador (que sabe qual é a porta que contém
+        o prêmio) abre uma das portas não indicadas pelo candidato,
+        mostrando necessariamente um bode. A seguir, ele pergunta se
+        o candidato mantém sua escolha ou deseja trocar de porta. O
+        candidato deve trocar ou não? (Uma forma de você guiar sua
+        intuição consiste em simular o problema.)
+Capítulo 3
+
+Probabilidade (grupo 2)
+
+    Uma das principais aplicações das técnicas de contagem é a re-
+solução de problemas simples de Probabilidade. O interesse dos ma-
+temáticos no estudo sistemático de probabilidades é relativamente
+recente e tem suas raízes no estudo dos jogos de azar. Um problema
+clássico, que tem origem em autores do século XV e que despertou o
+interesse de autores como Pascal e Fermat, é o
+
+Problema dos pontos: Dois jogadores apostaram R$ 10,00 cada um
+em um jogo de cara-e-coroa, combinando que o primeiro a conseguir 6
+vitórias ficaria com o dinheiro da aposta. O jogo, no entanto, precisa
+ser interrompido quando um dos jogadores tem 5 vitórias e o outro
+tem 3. Qual é a divisão justa da quantia apostada?
+
+(Para um “clásssico moderno”, veja o exercício 9, que provocou grande
+discussão na internet alguns anos atrás). Parece razoável que a quan-
+tia apostada seja dividida de forma proporcional à chance (ou proba-
+bilidade) de vitória de cada jogador. O cálculo dessas probabilidades
+se baseia, como veremos mais adiante, na hipótese de que a moeda
+seja honesta, ou seja, de que haja iguais chances, em um lançamento,
+de sair cara ou coroa. Esta crença, por sua vez, corresponde à seguinte
+
+                                  21
+22                                    CAP. 3: PROBABILIDADE (GRUPO 2)
+
+
+ideia intuitiva: em uma sequência longa de lançamentos, esperamos
+observar, aproximadamente, o mesmo número de caras e coroas.
+
+De modo mais geral, suponhamos que um determinado experimento
+tenha n resultados possíveis ω1 , ω2 , . . . , ωn ; o conjunto Ω desses pos-
+síveis resultados é chamado de espaço amostral. Suponhamos, ainda,
+que julguemos que, ao repetir o experimento um grande número de
+vezes, esperemos que o resultado ωi ocorra em uma certa fração pi
+das realizações do experimento. Dizemos, então, que a probabilidade
+de se observar ωi é igual a pi . Evidentemente, devemos ter pi ≥ 0
+para cada i e, além disso, p1 + · · · + pn = 1. Uma vez estabelecidos os
+valores para as probabilidades de cada resultado possível, podemos
+definir a probabilidade de qualquer evento A (ou seja, de qualquer
+subconjunto de Ω) como a soma das probabilidades dos resultados
+em A.
+
+Mas como encontrar os valores das probabilidades pi ? No caso geral,
+esses valores são obtidos de forma experimental. Mas há certos ca-
+sos em que é razoável supor que todos os resultados são igualmente
+prováveis e que, portanto, a probabilidade de cada um deles é igual a
+1/n. Por exemplo, ao lançar um dado perfeitamente cúbico não há ne-
+nhuma razão para esperar que uma face apareça com mais frequência
+que qualquer das outras. Logo, a probabilidade associada a cada face
+é igual a 1/6. Modelos probabilísticos que têm esta característica são
+chamados de equiprováveis e estão frequentemente associados a jogos
+de azar. Nos modelos probabilísticos equiprováveis, a probabilidade
+                                                       1    p
+associada a um evento A com p elementos é igual a p · = . Muitas
+                                                       n    n
+vezes se exprime este fato dizendo que a probabilidade de um evento é
+igual à razão entre o número de casos favoráveis ao evento e o número
+de casos possíveis.
+
+Exemplo 1. Qual é a probabilidade de se obter um resultado maior
+que 4 ao se lançar um dado honesto?
+                                                                     23
+
+Solução: O espaço amostral é Ω = {1, 2, 3, 4, 5, 6}, com todos os resul-
+tados tendo probabilidade 1/6. Desejamos calcular a probabilidade
+                                                      1   1
+do evento A = {5, 6}, que é dada por P (A) = 2 × = .
+                                                      6   3
+
+Exemplo 2. Ao lançar um dado duas vezes, qual é a probabilidade
+de se obter soma 5?
+Solução: O espaço amostral é formado por todos os pares de resul-
+tados possíveis. Como em cada lançamento há 6 possibilidades, o
+número de casos possíveis é 6 × 6 = 36, todos com a mesma pro-
+babilidade de ocorrência. Destes, aqueles em que a soma é 5 são
+(1, 4), (2, 3), (3, 2) e (4, 1). Logo, o número de casos favoráveis ao
+evento é 4, e sua probabilidade é 4/36 = 1/9.
+
+Exemplo 3. Em uma urna há 5 bolas vermelhas e 4 pretas, todas de
+mesmo tamanho e feitas do mesmo material. Retiramos duas bolas
+sucessivamente da urna, sem repô-las. Qual é a probabilidade de que
+sejam retiradas duas bolas vermelhas?
+Solução: Precisamos, antes de mais nada, encontrar um espaço amos-
+tral apropriado para descrever os resultados dos experimentos. Como
+tudo o que observamos é a cor de cada bola retirada (as bolas de
+mesma cor são indistinguíveis entre si), poderíamos ser tentados a es-
+colher o espaço amostral {vv, vp, pv, pp}, formado pelos pares de cores
+observadas. Essa escolha não está errada, mas não é conveniente para
+a solução do problema. O que ocorre é que o modelo probabilístico
+baseado nesse espaço amostral não é equiprovável (é óbvio, por exem-
+plo, que duas bolas vermelhas saiam com mais frequência que duas
+bolas pretas, já que há mais bolas vermelhas). Para obter um espaço
+equiprovável, devemos considerar individualmente as 9 bolas presen-
+tes na urna. Ou seja, o espaço amostral é o conjunto de todos os
+pares de bolas distintas, que tem 9 × 8 = 72 elementos. Como todas
+as bolas são iguais (ao menos na cor), todos esses pares têm a mesma
+probabilidade de sair. Para calcular o número desses pares em que
+ambas as bolas são vermelhas, devemos observar que a primeira bola
+24                                 CAP. 3: PROBABILIDADE (GRUPO 2)
+
+
+vermelha pode ser escolhida de 5 modos, enquanto a segunda pode
+ser qualquer uma das 4 restantes. Logo, o número de casos favoráveis
+é igual a 5 × 4 = 20. Portanto, a probabilidade de que sejam retiradas
+duas bolas vermelhas é igual a 20/72 = 5/18.
+
+Exemplo 4. Pedro e João combinaram de lançar uma moeda 4 vezes.
+Pedro apostou que, nesses 4 lançamentos, não apareceriam 2 caras se-
+guidas; João aceitou a aposta. Quem tem maior chance de ganhar a
+aposta?
+Solução: O espaço amostral apropriado é formado por todas as se-
+quências possíveis de resultados. Como em cada lançamento sai cara
+(C) ou coroa (K), há 2 possibilidades; logo, o número total de possi-
+bilidades é igual a 2 × 2 × 2 × 2 = 16. Todas essas sequências têm a
+mesma probabilidade de ocorrência, já que o resultado de um lança-
+mento não afeta os demais e há a mesma chance de sair cara ou coroa.
+Vamos verificar quais dessas sequências levam à vitória de Pedro.
+
+     – Se só saírem coroas (KKKK), é claro que Pedro vence.
+
+     – Se só sair uma cara (CKKK, KCKK, KKCK, KKKC), Pe-
+       dro também vence.
+
+     – Com duas caras, Pedro vence nos casos KCKC, CKCK e
+       CKKC.
+
+     – Quando saem três ou mais caras, Pedro perde.
+
+Logo, o número de sequências favoráveis a Pedro é igual a 8, e sua
+probabilidade de vitória é igual a 8/16 = 1/2. Portanto, Pedro e João
+têm a mesma chance de vitória.
+
+Exemplo 5. Qual é a forma justa de dividir os R$ 20,00 apostados
+no problema dos pontos?
+Solução: O jogador I tem 5 vitórias, faltando apenas uma para
+vencer o jogo. O jogador II tem apenas 3 vitórias, necessitando
+                                                                   25
+
+de mais 3 para vencer. Portanto, para que II vença, ele tem que
+vencer três partidas seguidas. Há 2 × 2 × 2 = 8 possibilidades
+para os resultados dessas partidas, e apenas um destes é favorá-
+vel à vitória de II. Logo, II vence com probabilidade 1/8, en-
+quanto a probabilidade de vitória de I é 7/8. Logo, I deve ficar com
+R$ 17,50 e II com R$ 2,50.
+
+Uma possível objeção quanto à solução acima é o fato de construirmos
+nosso espaço amostral com base nas três partidas restantes, quando
+o jogo pode, na verdade, terminar em uma, duas ou três partidas.
+Fizemos isto para obter um espaço amostral para o qual o modelo é
+equiprovável. Note que usar esse espaço amostral é equivalente a su-
+por que, mesmo que I tenha vencido na primeira ou segunda partida,
+eles continuam a disputar, como “amistosos”, as partidas seguintes.
+É claro que isso não modifica em nada as chances de vitória de cada
+jogador.
+
+Vimos acima que a ideia intuitiva de probabilidade de um evento está
+ligada à frequência observada desse evento quando o experimento é
+realizado um grande número de vezes. Essa relação pode ser esta-
+belecida de modo preciso, através de um teorema conhecido como a
+Lei dos Grandes Números. Embora, por vezes, ela não seja muito
+bem entendida (veja, por exemplo, o exercício 7), a Lei dos Grandes
+Números é um instrumento fundamental para estabelecer uma via de
+mão dupla entre modelos probabilísticos teóricos e os experimentos
+aleatórios.
+
+Consideremos, novamente, o exemplo 5. Uma forma de se ter uma
+ideia da resposta do problema seria utilizar uma simulação da situação
+pretendida. Essa simulação é repetida um grande número de vezes e,
+através da frequência de vitórias de cada jogador, estimaríamos sua
+probabilidade de vitória. A simulação pode ser feita manualmente,
+usando uma moeda (é uma atividade apropriada para sala de aula:
+26                                CAP. 3: PROBABILIDADE (GRUPO 2)
+
+
+cada aluno repete o experimento algumas poucas vezes e, reunindo
+todos os resultados, temos uma quantidade razoável de repetições).
+É possível, também, fazer a simulação com auxílio de um computador,
+através da geração de números aleatórios. A tabela abaixo mostra o
+resultado obtido simulando 100 realizações do jogo.
+
+
+             I ganha na primeira partida      52 vezes
+             I ganha na segunda partida       20 vezes
+             I ganha na terceira partida      13 vezes
+             II ganha (na terceira partida)   15 vezes
+
+Os resultados obtidos mostram, ao mesmo tempo, o poder e a limi-
+tação do método de simulação. Por um lado, permite estimar que II
+tem uma chance de vitória muito menor do que a de I. Na simulação
+que fizemos, II ganhou em apenas 15% das vezes (o que está razo-
+avelmente próximo da probabilidade exata, que é 1/8 = 0,125). Por
+outro lado, o valor obtido na simulação é sempre uma aproximação,
+cujo erro diminui com o número de repetições.
+                                                                 27
+
+Exercícios
+ 1) Dois dados são lançados e observa-se a soma de suas faces.
+
+     (a) Quais são os possíveis resultados para essa soma?
+     (b) Esses resultados são equiprováveis? Caso contrário, que
+         resultado é mais provável? Com que probabilidade? E o
+         menos provável?
+     (c) Qual é a probabilidade de cada resultado possível?
+
+ 2) Uma moeda é lançada 3 vezes. Qual é a probabilidade de que
+    saiam 2 caras?
+
+ 3) Um casal decidiu que vai ter 4 filhos. O que é mais provável:
+    que tenham dois casais ou três filhos de um sexo e um de outro?
+
+ 4) Laura e Telma retiram um bilhete cada de uma urna em que há
+    100 bilhetes numerados de 1 a 100. Qual é a probabilidade de
+    que o número retirado por Laura seja maior do que o de Telma?
+    E se elas, depois de consultarem o número, devolvem o bilhete
+    à urna?
+
+ 5) Duas peças de um dominó comum são sorteadas. Qual é a
+    probabilidade de que tenham um número em comum?
+
+ 6) Ana, Joana e Carolina apostam em um jogo de cara-e-coroa.
+    Ana vence na primeira vez que saírem duas caras seguidas; Jo-
+    ana vence na primeira vez que saírem duas coroas seguidas; Ca-
+    rolina vence quando sair uma cara seguida de uma coroa. Qual
+    é a probabilidade que cada uma tem de vencer?
+
+ 7) O trecho a seguir foi obtido em um site de internet que se pro-
+    põe a aumentar as chances de vitória no jogo da Sena (que
+    consiste em sortear 6 dentre 60 dezenas). “Quando afirmamos,
+28                                    CAP. 3: PROBABILIDADE (GRUPO 2)
+
+
+        por exemplo, que as dezenas atrasadas são importantes, é por-
+        que já observamos, em nossos estudos, que todas as dezenas são
+        sorteadas a cada quarenta testes, portanto, seria útil você acom-
+        panhar e apostar em dezenas atrasadas; você estaria assim au-
+        mentando muito suas chances.” Você concorda que apostar em
+        uma dezena atrasada aumenta as chances de vitória na Sena?
+     8) Suponhamos que você tenha duas escolhas para apostar na Sena.
+        Na primeira escolha aposta nas dezenas 1 − 3 − 5 − 7 − 9 − 11,
+        e na segunda escolha nas dezenas 8 − 17 − 31 − 45 − 49 − 55.
+        Qual você acha que tem maiores chances de ser vitoriosa?
+     9) (O Problema do Bode) Este problema foi proposto em um pro-
+        grama de rádio nos Estados Unidos e causou um enorme debate
+        na internet.
+        Em um programa de prêmios, o candidato tem diante de si três
+        portas. Atrás de uma dessas portas, há um grande prêmio; atrás
+        das demais há um bode. O candidato escolhe inicialmente uma
+        das portas. O apresentador (que sabe qual é a porta que contém
+        o prêmio) abre uma das portas não indicadas pelo candidato,
+        mostrando necessariamente um bode. A seguir, ele pergunta se
+        o candidato mantém sua escolha ou deseja trocar de porta. O
+        candidato deve trocar ou não? (Uma forma de você guiar sua
+        intuição consiste em simular o problema.)
+ 10) Suponha que 16 seleções, entre as quais Brasil e Argentina, vão
+     participar de um torneio. Serão formados quatro grupos de
+     quatro seleções, através de sorteio. Qual é a probabilidade de
+     que Brasil e Argentina fiquem no mesmo grupo?
+ 11) A China tem um sério problema de controle de população. Vá-
+     rias políticas foram propostas (e algumas colocadas em efeito)
+     visando proibir as famílias de terem mais de um filho. Algu-
+     mas dessas políticas, no entanto, tiveram consequências trági-
+     cas. Por exemplo, muitas famílias de camponeses abandonaram
+                                                             29
+
+suas filhas recém-nascidas, para terem uma outra chance de ter
+um filho do sexo masculino. Por essa razão, leis menos restriti-
+vas foram consideradas. Uma das leis propostas foi a de que as
+famílias teriam o direito a um segundo (e último) filho, caso o
+primeiro fosse do sexo feminino. Deseja-se saber que consequên-
+cias isso traria para a composição da população, a longo prazo.
+Haveria uma maior proporção de mulheres? De homens?
+
+ (a) Com auxílio de uma moeda, simule a prole de um conjunto
+     de 10 famílias (jogue a moeda; se obtiver cara, é um me-
+     nino, e a família para por aí; se der coroa, é uma menina;
+     jogue a moeda mais uma vez e veja se o segundo filho é
+     menino ou menina).
+(b) Reúna os resultados obtidos pelos integrantes do grupo e
+    produza estatísticas mostrando o número médio de crian-
+    ças por família, a proporção de meninos e meninas na po-
+    pulação e a proporção de famílias que têm um filho homem.
+    O que esses resultados sugerem?
+ (c) Qual é a probabilidade de que uma família tenha um fi-
+     lho do sexo masculino? Qual o número médio de filhos
+     por família? Dentre todas as crianças nascidas, qual é a
+     proporção de meninos e meninas?
+Capítulo 4
+
+Mais Permutações e
+Combinações (grupo 2)
+
+    Como vimos anteriormente, é possível resolver um grande número
+de problemas interessantes de contagem sem utilizar fórmulas, apenas
+empregando apropriadamente as quatro operações. Há, no entanto,
+certos problemas que ocorrem com frequência e que não são imediatos,
+como o problema das combinações simples, para os quais é interes-
+sante conhecer a fórmula que expressa sua solução, para empregá-la
+em outros problemas. Neste material adicional, veremos alguns pro-
+blemas que utilizam permutações e combinações em sua solução e
+travaremos contato com algumas outras fórmulas combinatórias que
+podem ser úteis.
+
+Exemplo 1. De quantos modos 4 crianças podem formar uma roda?
+
+Solução: À primeira vista, pode parecer que para formar uma roda
+com as 4 crianças basta escolher uma ordem para elas, o que pode
+ser feito de 4! = 24 modos. Entretanto, as rodas ABCD, BCDA,
+CDAB e DABC mostradas na figura abaixo são iguais, já que cada
+uma resulta da anterior por uma “virada” de 1/4 de volta.
+
+                                30
+                                                                     31
+
+        B                 C                 D                 A
+
+
+ A               C   B          D    C             A   D             B
+
+
+        D                 A                 B                 C
+
+
+
+
+    Para calcular o número de maneiras possíveis de formar uma roda,
+podemos raciocinar de dois modos diferentes. Um deles consiste em
+partir do resultado anterior (4! = 24) e perceber que cada roda está
+sendo contada 4 vezes. Logo, o número correto de rodas que podem
+ser formadas é 24
+                4 = 6. Alternativamente, podemos começar por fixar
+a criança A na posição à esquerda (já que em qualquer roda A pode
+ficar nesta posição). Agora, temos 3 lugares para as 3 crianças que
+restaram, para um total de 3! = 6 possibilidades.
+    De modo geral, o número de modos de colocar n objetos em
+círculo, considerando-se iguais disposições que coincidam por rota-
+ção (ou seja, o número de permutações circulares de n objetos) é
+P Cn = (n − 1)!.
+
+Exemplo 2. Considere um grupo formado por 7 homens (entre os
+quais José) e 5 mulheres (entre as quais Maria), do qual se quer extrair
+uma comissão constituída por 4 pessoas. Quantas são as comissões:
+
+(a) Possíveis?
+
+Solução: Devemos escolher 4 das 12 pessoas, o que pode ser feito de
+ 4 modos, que é igual a 12×11×10×9 = 495 comissões.
+C12                       1×2×3×4
+
+(b) Formadas por 2 homens e 2 mulheres?
+
+Solução: Para formar uma comissão, devemos escolher os 2 homens,
+o que pode ser feito de C72 modos, e, a seguir, as 2 mulheres, o que
+32                        CAP. 4: MAIS PERMUTAÇÕES E COMBINAÇÕES
+
+
+pode ser feito de C52 maneiras. O número total de possibilidades de
+escolha, pelo princípio multiplicativo, é C72 × C52 = 21 × 10 = 210
+comissões.
+(c) Em que haja pelo menos 2 mulheres?
+Solução: Há 3 tipos de comissão possíveis: com 2 homens e 2 mu-
+lheres, com 1 homem e 2 mulheres e com 4 mulheres. Para obter o
+número total de comissões, contamos separadamente as comissões de
+cada tipo e somamos os resultados, obtendo
+
+     C72 × C52 + C71 × C53 + C54 = 210 + 70 + 5 = 285    comissões.
+
+Uma tentativa de contagem que leva a um erro muito comum é a se-
+guinte: como a comissão deve ter pelo menos 2 mulheres, inicialmente
+escolhemos 2 mulheres, o que podemos fazer de C52 = 10 modos. A
+seguir, basta escolher 2 pessoas quaisquer entre as 10 que sobraram,
+o que pode ser feito de C102 = 45 modos. Logo, por este raciocínio,
+
+teríamos 10 × 45 = 450, que difere do resultado (correto) encontrado
+acima. Essa solução, portanto, está errada. Você sabe explicar onde
+está o erro no raciocínio?
+(d) Em que José participe, mas Maria não?
+Solução: Como José deve participar da comissão, resta escolher ape-
+nas 3 outras pessoas, entre as 10 restantes (já que José já foi escolhido
+e Maria não pode ser escolhida). Logo, o número de possibilidades é
+         3 = 120.
+igual a C10
+(e) Formadas por 2 homens, entre os quais José, e 2 mulheres, mas
+sem incluir Maria?
+Solução: Temos que escolher 1 homem entre 6 (José já está escolhido)
+e 2 mulheres entre 4 (Maria não pode ser escolhida). O número de
+comissões é 6 × C42 = 6 × 6 = 36.
+
+Exemplo 3. Quantos anagramas podemos formar com a palavra
+                                                                      33
+
+MATEMATICA?
+
+Solução: Um anagrama é uma palavra (não necessariamente fazendo
+sentido) formada com as mesmas letras, mas em uma ordem qualquer.
+Quando as n letras de uma palavra são todas distintas, o número de
+anagramas é igual ao número de permutações de n, que, como vimos,
+é igual a n!. Mas a palavra MATEMATICA tem letras repetidas: há
+3 A, 2 M e 2 T, além de E, I e C, que aparecem uma vez cada.
+    Uma solução (consistente com o princípio de atacar o mais com-
+plicado antes) é, antes de mais nada, decidir o que fazemos com as
+letras repetidas. Para colocar os A, temos que escolher 3 dentre os 10
+                                            3 modos. Para colocar os
+lugares possíveis, o que pode ser feito de C10
+M, restam agora 7 lugares, dos quais devemos escolher 2, o que pode
+ser feito de C72 maneiras. Agora só restam 5 lugares, dos quais deve-
+mos escolher 2 para colocar os T; temos C52 possibilidades. Agora, só
+restam 3 lugares, nos quais devem ser colocadas as 3 letras restantes,
+o que pode ser feito de 3 × 2 × 1 modos. Logo, o número total de
+anagramas é C10  3 C 2 C 2 × 6 = 151 200.
+                    7 5
+    Mas há um outro modo de pensar, partindo do número de
+permutações de 10 letras distintas (igual a 10!). Esta contagem
+não está correta, porque consideramos letras iguais como se fos-
+sem distintas. Ou seja, é como se considerássemos as permutações
+de A1 , A2 , A3 , M1 , M2 , T1 , T2 , E, I e C. Para corrigir a contagem,
+basta contar quantas vezes cada anagrama foi contado. Por exem-
+plo, o anagrama AAAM M T T EIC foi contado várias vezes: um
+como A1 A2 A3 M1 M2 T1 T2 EIC, outro como A2 A1 A3 M1 M2 T1 T2 EIC
+etc. Na verdade, ele foi contado tantas vezes como os modos de orde-
+nar os 3 A, os 2 M e os 2 T, que é igual a 3! × 2! × 2!. O número de
+                        10!
+anagramas é, então, 3!2!2!     = 151 200, como encontrado anteriormente.
+    O segundo raciocínio pode ser facilmente estendido para uma si-
+tuação geral. O número de permutações de n objetos nem todos
+distintos, em que um deles aparece n1 vezes, outro n2 vezes, e assim
+por diante, é Pnn1 ,n2 ,... = n1 !nn!2 !... .
+34                      CAP. 4: MAIS PERMUTAÇÕES E COMBINAÇÕES
+
+
+Exemplo 4. De quantos modos 6 pessoas (João, Maria, Pedro, Ja-
+nete, Paulo e Alice) podem ser divididas em 3 duplas?
+Solução: O problema é mais sutil do que parece a princípio. À pri-
+meira vista, pode parecer que a situação é a mesma do problema
+anterior. Uma maneira de dividir as 6 pessoas em duplas é colocar as
+pessoas em fila e formar uma permutação de AABBCC. Como visto
+                                              6!
+no exemplo anterior, isto pode ser feito de 2!2!2! = 90 modos. Mas
+isto não está correto, pois atribuiu nomes específicos (A, B e C) às
+duplas formadas. Note que colocar João e Maria na dupla A e Pedro
+e Janete na dupla B é equivalente a colocar João e Maria na dupla
+B e Pedro e Janete na dupla A. Portanto, uma mesma distribuição
+em duplas está sendo contada várias vezes. Mais precisamente, cada
+distribuição em duplas está sendo contada tantas vezes quanto o nú-
+mero de modos de ordenar A, B e C, ou seja, 3! = 6 vezes. Logo, o
+número de possíveis distribuições em duplas é 906 = 15.
+
+
+Exemplo 5. Uma professora tem 3 bolas de gude para distribuir
+para 5 meninos (digamos, Alfredo, Bernardo, Carlos, Diogo e Eduar-
+do). De quantos modos ela pode fazer essa distribuição:
+(a) Supondo que ela dê as bolas para 3 alunos distintos?
+Solução: Neste caso, ela deve escolher 3 dentre os 5 meninos para
+receber as bolas, o que pode ser feito de C53 = 10 modos.
+(b) Supondo que os contemplados possam ganhar mais de uma bola?
+(Por exemplo, Carlos pode receber todas as bolas.)
+Solução: Listamos abaixo algumas possíveis escolhas dos contempla-
+dos:
+
+                    Alfredo, Bernardo, Eduardo
+                      Alfredo, Alfredo, Diogo
+                       Alfredo, Diogo, Diogo
+                       Carlos, Carlos, Carlos
+                                                                       35
+
+    Esses grupamentos são chamados de combinações completas (ou
+com repetição) dos 5 meninos tomados 3 a 3. Note que o que distin-
+gue as diferentes distribuições é o número de bolas que cada aluno
+recebe. Portanto, o número de possibilidades é igual ao número
+de listas (x1 , x2 , x3 , x4 , x5 ) de números inteiros não negativos (re-
+presentando o número de objetos dados a Alfredo, Bernardo, Car-
+los, Diogo e Eduardo, respectivamente) que satisfazem a equação
+x1 + x2 + x3 + x4 + x5 = 3.
+    Neste caso simples, podemos resolver o problema separando a con-
+tagem em casos. A primeira possibilidade é a de que haja três premia-
+dos, cada um ganhando uma bola. Como vimos acima, isto pode ser
+feito de C53 = 10 modos. A segunda possibilidade é de que haja dois
+premiados, um ganhando 1 bola e outro 2 bolas. O primeiro menino
+pode ser escolhido de 5 modos, e o segundo, de 4; logo, há 4 × 5 = 20
+maneiras de distribuir as bolas para dois dos meninos. Finalmente, as
+bolas podem ir todas para um só menino, que pode ser escolhido de 5
+modos. Portanto, o número total de possibilidades é 10 + 20 + 5 = 35.
+    No entanto, dividir a contagem em casos, como fizemos acima, não
+vai ser prático caso o número de bolas e meninos seja maior. Para
+contar de modo eficiente o número de distribuições, vamos recorrer
+a um truque, que nos permite transformar este problema em outro
+mais simples. Para formar as diferentes distribuições, colocamos as
+bolas em fila e as separamos em cinco lotes (correspondentes a cada
+um dos meninos), através de traços verticais. É claro que, neste caso,
+alguns desses lotes estarão vazios.
+    Vejamos alguns exemplos:
+   • 0||0|0| corresponde a dar 1 bola para Alfredo, para Carlos e para
+     Diogo, enquanto Bernardo e Eduardo não ganham bolas.
+   • ||00||0 corresponde a dar 2 bolas para Carlos e 1 para Eduardo,
+     enquanto Alfredo, Bernardo e Carlos não ganham bolas.
+   Note que há uma correspondência perfeita entre as possíveis distri-
+buições e as listas formadas por 3 bolas e 4 traços. Mas estas últimas
+36                         CAP. 4: MAIS PERMUTAÇÕES E COMBINAÇÕES
+
+
+nós já sabemos contar! Basta escolher 3 das 7 posições para colocar as
+bolas, o que pode ser feito de C73 = 35 maneiras, como encontramos
+acima.
+    Naturalmente, podemos aplicar esta solução para o problema geral
+de contar o número de maneiras de distribuir p objetos para n pessoas
+(ou seja, de calcular o número de soluções inteiras e não negativas
+de x1 + x2 + . . . + xn = p, ou ainda, de calcular o número CRnp de
+combinações completas de n elementos tomados p a p). Temos p bolas,
+que devem ser separadas por n − 1 tracinhos. Ou seja, precisamos
+escolher p das n + p − 1 posições para as bolas. A resposta, portanto,
+é CRnp = Cn+p−1
+            p
+                   .
+
+Exercícios
+     1) De quantos modos podemos formar uma roda com 5 meninos
+        e 5 meninas de modo que crianças de mesmo sexo não fiquem
+        juntas?
+
+     2) De quantos modos podemos formar uma roda de ciranda com
+        6 crianças, de modo que duas delas, Vera e Isadora, não fiquem
+        juntas?
+
+     3) De quantos modos é possível dividir 15 atletas em três times de
+        5 atletas, denominados Esporte, Tupi e Minas?
+
+     4) De quantos modos é possível dividir 15 atletas em três times de
+        5 atletas?
+
+     5) De quantos modos é possível dividir 20 objetos em 4 grupos de
+        3 e 2 grupos de 4?
+
+     6) Um campeonato é disputado por 12 clubes em rodadas de 6
+        jogos cada. De quantos modos é possível selecionar os jogos da
+        primeira rodada?
+
+     7) Quantos são os anagramas da palavra ESTRELADA?
+                                                                      37
+
+ 8) Quantos são os números naturais de 7 algarismos nos quais o al-
+    garismo 4 figura exatamente 3 vezes e o algarismo 8 exatamente
+    2 vezes?
+
+ 9) Quantos são os subconjuntos de {a1 , a2 , . . . , an }, com p elemen-
+    tos, nos quais:
+
+     (a) a1 figura?
+     (b) a1 não figura?
+     (c) a1 e a2 figuram?
+     (d) pelo menos um dos elementos a1 , a2 figura?
+     (e) exatamente um dos elementos a1 , a2 figura?
+
+10) Considere um conjunto C de 20 pontos do espaço que tem um
+    subconjunto C1 formado por 8 pontos coplanares. Sabe-se que
+    toda vez que 4 pontos de C são coplanares, então, eles são pontos
+    de C1 . Quantos são os planos que contêm pelo menos três pontos
+    de C?
+
+11) Quantos são os anagramas da palavra PARAGUAIO que não
+    possuem consoantes juntas?
+
+12) De quantos modos podemos selecionar p elementos do conjunto
+    {1, 2, . . . , n} sem selecionar dois números consecutivos?
+
+13) Depois de ter dado um curso, um professor resolve se despedir de
+    seus 7 alunos oferecendo, durante 7 dias consecutivos, 7 jantares
+    para 3 alunos cada, de modo que o mesmo par de alunos não
+    compareça a mais de um jantar.
+
+     (a) Prove que cada aluno deve comparecer a exatamente 3 jan-
+         tares.
+     (b) De quantos modos o professor pode fazer os convites para
+         os jantares?
+38                      CAP. 4: MAIS PERMUTAÇÕES E COMBINAÇÕES
+
+
+ 14) Em uma escola, um certo número de professores se distribuem
+     em 8 bancas examinadoras de modo que cada professor participa
+     de exatamente duas bancas e cada duas bancas têm exatamente
+     um professor em comum.
+
+      (a) Quantos são os professores?
+      (b) Quantos professores há em cada banca?
+
+ 15) Quantas são as soluções inteiras e positivas de x + y + z = 7?
+
+ 16) Quantas são as soluções inteiras e não negativas da desigualdade
+     x + y + z ≤ 6?
+
+ 17) Uma indústria fabrica 5 tipos de balas, que são vendidas em
+     caixas de 20 balas, de um só tipo ou sortidas. Quantos tipos
+     diferentes de caixa podem ser fabricados?
+Capítulo 5
+
+Probabilidade Condicional
+(grupo 2)
+
+   Veremos a seguir exemplos de situações em que a probabilidade
+de um evento é modificada pela informação de que um outro evento
+ocorreu, levando-nos a definir probabilidades condicionais.
+
+Exemplo 1. Em uma urna há duas moedas aparentemente iguais.
+Uma delas é uma moeda comum, com uma cara e uma coroa. A
+outra, no entanto, é uma moeda falsa, com duas caras. Suponhamos
+que uma dessas moedas seja sorteada e lançada.
+(a) Qual é a probabilidade de que a moeda lançada seja a comum?
+Solução: A resposta é 1/2, já que ambas as moedas têm a mesma
+chance de serem sorteadas.
+(b) Qual é a probabilidade de que saia uma cara?
+Solução: Há quatro possíveis resultados para o sorteio da moeda e o
+resultado do lançamento, todos com a mesma probabilidade:
+
+   • a moeda sorteada é a comum, e o resultado é cara;
+
+                                39
+40                     CAP. 5: PROBABILIDADE CONDICIONAL (GRUPO 2)
+
+
+     • a moeda sorteada é a comum, e o resultado é coroa;
+     • a moeda sorteada é a falsa, e o resultado é cara;
+     • a moeda sorteada é a falsa, e o resultado também é cara, mas
+       saindo a outra face.
+    Como em 3 dos 4 casos acima o resultado é cara, a probabilidade
+              3
+de sair cara é .
+              4
+(c) Se o resultado do lançamento é cara, qual é a probabilidade de
+que a moeda sorteada tenha sido a comum?
+Solução: No item (a) verificamos que a probabilidade de sair cara é
+1/2. Mas a situação é diferente agora: temos uma informação adi-
+cional, a de que, após o lançamento da moeda, o resultado foi cara.
+Com esta informação, podemos rever o cálculo da probabilidade da
+moeda honesta ter sido sorteada. Dos quatro resultados possíveis para
+o experimento, listados acima, o segundo deve ser excluído. Restam,
+assim, três possibilidades igualmente prováveis. Delas, apenas na pri-
+meira a moeda sorteada é a comum. Logo, com a informação de
+que o lançamento resultou em cara, a probabilidade de que a moeda
+sorteada tenha sido a comum se reduziu a 1/3.
+
+    A probabilidade que calculamos no exemplo anterior é uma pro-
+babilidade condicional. De um modo geral, a probabilidade condicio-
+nal de um evento A, na certeza da ocorrência de um evento B (de
+probabilidade não nula) é denotada por P (A|B) e definida como
+                                     P (A ∩ B)
+                         P (A|B) =             .
+                                       P (B)
+No caso do exemplo anterior, chamemos de A o evento “sortear a
+moeda comum”, e de B o evento “obter resultado cara”. O evento
+A ∩ B é “sortear a moeda comum e tirar cara”. Temos:
+                                                     1/4  1
+   P (A ∩ B) = 1/4, P (B) = 3/4 e, assim, P (A|B) =      = ,
+                                                     3/4  3
+                                                                     41
+
+como encontramos anteriormente.
+
+Exemplo 2. Uma carta é sorteada de um baralho comum, que possui
+13 cartas (A, 2, 3, 4, 5, 6, 7, 8, 9, 10, J, Q, K) de cada naipe (ouros,
+copas, paus e espadas).
+(a) Qual é a probabilidade de que a carta sorteada seja um A?
+Solução: Como o baralho tem 13 × 4 = 52 cartas e 4 delas são ases,
+                                 4   1
+a probabilidade de tirar um A é    = .
+                                52  13
+(b) Sabendo que a carta sorteada é de copas, qual é a probabilidade
+de que ela seja um A?
+Solução: O fato de que a carta sorteada é de copas restringe os casos
+possíveis às 13 cartas de copas, das quais exatamente uma é A. Logo,
+a probabilidade de ser sorteado um A, dado que a carta sorteada é de
+                            1
+copas, permanece igual a      . Mais formalmente, designando por A o
+                           13
+evento “sortear A” e, por B, “sortear copas”, o evento A ∩ B é “sortear
+o A de copas”, e a probabilidade pedida é
+                            P (A ∩ B)    1/52    1
+                P (A|B) =             =       =    .
+                              P (B)     13/52   13
+    O exemplo acima ilustra uma situação importante: aquela na qual
+a probabilidade condicional de A na certeza de B é igual à probabili-
+dade de A (ou seja a ocorrência de B não influi na probabilidade de
+                                             P (A ∩ B)
+ocorrência de A). Esta condição implica em              = P (B), ou
+                                               P (B)
+seja, P (A ∩ B) = P (A)P (B). Dizemos, então, que dois eventos A e
+B tais que P (A ∩ B) = P (A)P (B) são independentes.
+
+Exemplo 3. Um sistema de segurança tem dois dispositivos que
+funcionam de modo independente e que tem probabilidades iguais a
+0,2 e 0,3 de falharem. Qual é a probabilidade de que pelo menos um
+dos dois componentes não falhe?
+42                     CAP. 5: PROBABILIDADE CONDICIONAL (GRUPO 2)
+
+
+Solução: Como os componentes funcionam independentemente, os
+eventos A = “o primeiro dispositivo falha” e B = “o segundo dis-
+positivo falha” são independentes. Logo, o evento A ∩ B = “ambos
+falham” tem probabilidade P (A ∩ B) = P (A)P (B) = 0, 2 · 0,3 = 0,06
+e, assim, a probabilidade de que pelo menos um não falhe é igual a
+1 − 0,06 = 0,94.
+
+Exemplo 4. Uma questão de múltipla escolha tem 5 alternativas.
+Dos alunos de uma turma, 50% sabem resolver a questão, enquanto
+os demais “chutam” a resposta. Um aluno da turma é escolhido ao
+acaso.
+(a) Qual é a probabilidade de que ele tenha acertado a questão?
+Solução: Neste caso, vamos utilizar probabilidades condicionais co-
+nhecidas para calcular a probabilidade de dois eventos ocorrerem si-
+                                                       P (A ∩ B)
+multaneamente. Observe que, da expressão P (A|B) =               de-
+                                                         P (B)
+corre P (A ∩ B) = P (B)P (A|B). Se o aluno sabe resolver a questão,
+ele tem probabilidade 1 de acertá-la, enquanto, se ele não sabe, sua
+probabilidade de acerto é 1/5 = 0,2. Portanto, P (acerta|sabe) = 1,
+enquanto P (acerta|não sabe) = 0,2. Podemos, então, obter as seguin-
+tes probabilidades:
+
+     P (sabe e acerta) = P (sabe) · P (acerta|sabe) = (0,5) · 1 = 0,5
+
+     P (não sabe e acerta) = P (não sabe) · P (acerta|não sabe)
+                           = 0,5 · 0,2 = 0,1.
+     Finalmente,
+       P (acerta) = P (sabe e acerta) + P (não sabe e acerta)
+                  = 0,5 + 0,1 = 0,6.
+
+(b) Dado que o aluno acertou a questão, qual é a probabilidade de
+que ele tenha “chutado”?
+                                                                 43
+
+Solução: O que desejamos calcular é a probabilidade condicional de
+que o aluno não saiba resolver a questão, dado que ele a acertou.
+Temos:
+
+
+                              P (não sabe e acerta)   0,1  1
+      P (não sabe|acerta) =                         =     = .
+                                   P (acerta)         0,6  6
+
+
+
+
+Exercícios
+  1) Joga-se um dado viciado duas vezes. Determine a probabilidade
+     condicional de obter 3 na primeira jogada sabendo que a soma
+     dos resultados foi 7.
+
+  2) Um juiz de futebol meio trapalhão tem no bolso um cartão
+     amarelo, um cartão vermelho e um cartão com uma face amarela
+     e uma face vermelha. Depois de uma jogada violenta, o juiz
+     mostra um cartão, retirado do bolso ao acaso, para um atleta.
+     Se a face que o jogador vê é amarela, qual é a probabilidade da
+     face voltada para o juiz ser vermelha?
+
+  3) Um exame de laboratório tem eficiência de 95% para detec-
+     tar uma doença quando ela de fato existe. Além disso, o teste
+     aponta um resultado falso positivo para 1% das pessoas sadias
+     testadas. Se 0,5% da população tem a doença, qual é a proba-
+     bilidade de que uma pessoa, escolhida ao acaso, tenha a doença,
+     sabendo que o seu exame foi positivo?
+
+  4) Quantas vezes, no mínimo, se deve lançar um dado para que a
+     probabilidade de obter algum 6 seja superior a 0,9?
+
+  5) Em uma cidade, as pessoas falam a verdade com probabilidade
+     1/3. Suponha que A faz uma afirmação e D diz que C diz que
+44                     CAP. 5: PROBABILIDADE CONDICIONAL (GRUPO 2)
+
+
+        B diz que A falou a verdade. Qual é a probabilidade de que A
+        tenha falado a verdade?
+
+     6) 2n jogadores de igual habilidade disputam um torneio. Eles são
+        divididos em grupos de 2, ao acaso, e jogadores de um mesmo
+        grupo jogam entre si. Os perdedores são eliminados, e os ven-
+        cedores são divididos novamente em grupos de 2 e assim por
+        diante, até restar apenas um jogador, que é proclamado cam-
+        peão.
+        (a) Qual é a probabilidade de os jogadores A e B se enfrentarem
+        durante o torneio?
+        (b) Qual é a probabilidade de o jogador A jogar exatamente k
+        partidas?
+
+     7) Duas máquinas A e B produzem 3 000 peças em um dia. A
+        máquina A produz 1 000 peças, das quais 3% são defeituosas. A
+        máquina B produz as restantes 2 000, das quais 1% são defei-
+        tuosas. Da produção total de um dia, uma peça é escolhida ao
+        acaso e, examinando-a, constata-se que ela é defeituosa. Qual é
+        a probabilidade de que ela tenha sido produzida pela máquina
+        A?
+
+     8) Um prisioneiro recebe 50 bolas brancas e 50 bolas pretas. O
+        prisioneiro deve distribuir, do modo que preferir, as bolas em
+        duas urnas, mas de modo que nenhuma das duas urnas fique
+        vazia. As urnas serão embaralhadas e o prisioneiro deverá, de
+        olhos fechados, escolher uma urna e, nesta urna, uma bola. Se
+        a bola for branca, ele será libertado; caso contrário, ele será
+        condenado. De que modo o prisioneiro deve distribuir as bolas
+        nas urnas para que a probabilidade de ele ser libertado seja
+        máxima? Qual é essa probabilidade?
+Capítulo 6
+
+Exercícios Adicionais
+
+Para os alunos dos Grupos 1 e 2
+ 1) Um grupo de 4 alunos (Alice, Bernardo, Carolina e Daniel) tem
+    que escolher um líder e um vice-líder para um debate.
+
+     (a) Faça uma lista de todas as possíveis escolhas (use a inicial
+         de cada nome, para facilitar). Organize a sua lista do se-
+         guinte modo: primeiro, escreva todas as possibilidades em
+         que Alice é a presidente, depois aquelas em que Bernardo
+         é presidente, e assim por diante.
+     (b) Usando agora o princípio multiplicativo, ache quantas são
+         as escolhas possíveis de líder e vice-líder em que os alunos
+         têm sexos diferentes.
+
+ 2) De quantos modos é possível colocar 8 pessoas em fila de modo
+    que duas dessas pessoas, Vera e Paulo, não fiquem juntas e duas
+    outras, Helena e Pedro, permaneçam juntas?
+
+ 3) Permutam-se de todas as formas possíveis os algarismos 1, 2,
+    4, 6, 7 e escrevem-se os números assim formados em ordem
+    crescente. Determine:
+
+                                45
+46                                       CAP. 6: EXERCÍCIOS ADICIONAIS
+
+
+         (a) Que lugar ocupa o número 62 417?
+         (b) Que número que ocupa o 66o lugar?
+         (c) Qual o 166o algarismo escrito?
+
+     4) De um baralho comum de 52 cartas, sacam-se, sucessivamente
+        e sem reposição, duas cartas. De quantos modos isso pode ser
+        feito se a primeira carta deve ser de copas, e a segunda não deve
+        ser um rei?
+
+     5) Uma turma tem aulas às segundas, quartas e sextas, das 13h
+        às 14h e das 14h às 15h. As matérias são Matemática, Física e
+        Química, cada uma com duas aulas semanais em dias diferentes.
+        De quantos modos pode ser feito o horário dessa turma?
+
+     6) De quantos modos podemos colocar uma torre branca e outra
+        preta em um tabuleiro de xadrez, sem que uma ameace a outra?
+        (Ou seja, as duas torres não devem estar na mesma linha ou
+        coluna.)
+
+     7) Um anagrama de uma palavra é uma nova “palavra” obtida reor-
+        denando suas letras (essa nova palavra pode não fazer sentido).
+
+         (a) Quantos são os anagramas da palavra SAVEIRO?
+         (b) Quantos deles começam com S?
+         (c) Quantos deles terminam com vogal?
+         (d) Quantos apresentam o pedaço VEIR?
+
+     8) Em uma festa há 5 homens e 5 mulheres, que vão formar 5
+        casais para uma dança de quadrilha. Quantas são as maneiras
+        de formar esses casais? E se houvesse 5 homens e 8 mulheres?
+
+     9) De quantos modos 5 homens e 5 mulheres podem se sentar em
+        5 bancos de 2 lugares, se em cada banco deve haver um homem
+        e uma mulher?
+                                                                47
+
+10) Para pintar a bandeira abaixo, estão disponíveis as seis cores
+    dadas, sendo que regiões adjacentes devem ser pintadas de cores
+    diferentes.
+
+
+
+
+     (a) Qual é o número mínimo de cores a serem usadas?
+     (b) De quantos modos a bandeira pode ser pintada?
+
+11) Supondo que as mesmas 6 cores estejam disponíveis, de quantos
+    modos pode-se pintar o símbolo abaixo de modo que quadrantes
+    adjacentes não tenham a mesma cor (quadrantes opostos podem
+    ter a mesma cor)?
+
+
+
+
+12) Quantos dados diferentes é possível formar gravando números
+    de 1 a 6 sobre as faces de um cubo?
+
+     (a) Suponha uma face de cada cor.
+     (b) Suponha as faces iguais.
+     (c) Suponha que as faces são iguais e que a soma dos pontos
+         de faces opostas deva ser igual a 7.
+48                                    CAP. 6: EXERCÍCIOS ADICIONAIS
+
+
+ 13) Um estacionamento, inicialmente vazio, tem 10 vagas adjacen-
+     tes. O primeiro carro pode parar em qualquer vaga. A partir
+     do segundo carro, porém, cada carro deve parar em uma vaga
+     vizinha a uma vaga já ocupada. De quantos modos diferentes
+     as vagas podem ser preenchidas? [Sugestão: passe o filme ao
+     contrário; de onde sai o último carro? E o penúltimo?]
+
+ 14) Para sortear uma vaga em uma reunião de condomínio, da qual
+     participaram 12 pessoas, foram colocados 12 pedaços de papel
+     idênticos, todos em branco, exceto um, no qual foi escrita a
+     palavra “vaga”. Cada pessoa retira, na sua vez, um papel da
+     urna. O que é melhor: ser o primeiro ou o último a sortear seu
+     papel?
+
+ 15) Considere uma turma de 20 alunos.
+
+      (a) Quantas são as maneiras de escolher um representante, um
+          secretário e um tesoureiro?
+      (b) Considere agora que desejemos escolher três dos alunos
+          para formar uma comissão. Por que a resposta não é a
+          mesma do item anterior?
+      (c) O que é necessário fazer com a resposta do item a para
+          obter a resposta do item b?
+
+ 16) Um casal decidiu que vai ter 4 filhos. Qual é a probabilidade de
+     que:
+
+      (a) Tenham pelo menos um menino?
+      (b) Tenham filhos de ambos os sexos?
+      (c) Tenham dois filhos de cada sexo?
+
+ 17) Os alunos de um certo curso fazem 4 matérias, entre as quais
+     Cálculo e Álgebra Linear. As provas finais serão realizadas em
+     uma única semana (de segunda a sexta). Admitindo que cada
+                                                                 49
+
+    professor escolha o dia da sua prova ao acaso, qual é a probabi-
+    lidade de que:
+
+     (a) As provas de Álgebra Linear e Probabilidade sejam mar-
+         cadas para o mesmo dia?
+     (b) Não haja mais do que uma prova em cada dia?
+
+18) 24 times são divididos em dois grupos de 12 times cada. Qual é
+    a probabilidade de dois desses times ficarem no mesmo grupo?
+
+19) Em um armário há 6 pares de sapatos. Escolhem-se 2 pés de
+    sapatos. Qual é a probabilidade de se formar um par de sapatos?
+50                                 CAP. 6: EXERCÍCIOS ADICIONAIS
+
+
+Para os alunos do Grupo 2
+ 20) Em uma turma há 12 rapazes e 15 moças. Quantos são os modos
+     de escolher uma comissão de 4 pessoas:
+
+     (a) Sem restrições?
+     (b) Que incluam José (que é um dos alunos)?
+      (c) Que não incluam Márcia (que é uma das alunas)?
+     (d) Com 2 rapazes e 2 moças?
+      (e) Que tenham pelo menos um rapaz e uma moça?
+
+ 21) No jogo da Megassena são sorteados, a cada extração, 6 dos
+     números de 1 a 60.
+
+     (a) Quantos são os resultados possíveis da Megassena?
+     (b) Um apostador aposta nos números 2, 7, 21, 34, 41 e 52.
+         Qual é a sua chance de ganhar? E se ele tivesse apostado
+         nos números 1, 2, 3, 4, 5 e 6?
+      (c) Quantas vezes maiores são as chances de ganhar de quem
+          aposta em 8 números?
+     (d) Suponha que o número 17 não é sorteado há muito tempo.
+         Isso modifica as chances de ele ser sorteado da próxima
+         vez?
+
+ 22) Cinco dados são jogados simultaneamente. Determine a proba-
+     bilidade de se obter:
+
+     (a) um par;
+     (b) dois pares;
+      (c) uma trinca;
+     (d) uma quadra;
+      (e) uma quina;
+                                                                 51
+
+     (f) uma sequência;
+     (g) um full hand, isto é, uma trinca e um par.
+23) Em um grupo de 4 pessoas, qual é a probabilidade de:
+     (a) Haver alguma coincidência de signos zodiacais?
+     (b) Haver exatamente três pessoas com um mesmo signo e uma
+         pessoa com outro signo?
+     (c) As quatro pessoas terem o mesmo signo?
+     (d) Haver duas pessoas com um mesmo signo e duas outras
+         pessoas com outro signo?
+24) Em um torneio há 16 jogadores de habilidades diferentes. Eles
+    são sorteados em grupos de 2, que jogam entre si. Os perdedores
+    são eliminados, e os vencedores jogam entre si, novamente divi-
+    didos em grupos de 2, até restar só um jogador, que é declarado
+    campeão. Suponha que não haja “zebras” (ou seja, o jogador de
+    habilidade superior sempre vence).
+
+     (a) Qual é a probabilidade de o segundo melhor jogador ser
+         vice-campeão do torneio?
+     (b) Qual é a probabilidade de o quarto melhor jogador ser vice-
+         campeão do torneio?
+     (c) Qual é o número máximo de partidas que o décimo melhor
+         jogador consegue disputar?
+     (d) Qual é a probabilidade de ele disputar esse número máximo
+         de partidas?
+
+25) Um dado honesto tem duas de suas faces pintadas de vermelho
+    e as demais, de azul. O dado é lançado três vezes, anotando-se
+    a cor da face obtida.
+
+     (a) Qual é a probabilidade de que a cor obtida no 1o lança-
+         mento seja igual à obtida no 3o ?
+52                                    CAP. 6: EXERCÍCIOS ADICIONAIS
+
+
+      (b) Dado que a mesma cor foi obtida nos 1o e 2o lançamentos,
+          qual é a probabilidade de que no 3o lançamento saia esta
+          mesma cor?
+
+ 26) Sejam Im = {1, 2, ..., m} e In = {1, 2, ..., n}, com m ≥ n. Quan-
+     tas são as funções f : Im → In estritamente crescentes? E não
+     decrescentes?
+
+ 27) Quantos são os números naturais de 7 dígitos nos quais o dígito
+     4 figura exatamente 3 vezes, e o dígito 8, exatamente 2 vezes?
+
+ 28) O conjunto A possui p elementos, e o conjunto B possui n ele-
+     mentos. Determine o número de funções f : A → B sobrejetivas
+     para:
+
+      (a) p = n;
+      (b) p = n + 1;
+      (c) p = n + 2.
+
+ 29) Considere um conjunto C de 20 pontos do espaço que tem um
+     subconjunto C1 formado por 8 pontos coplanares. Sabe-se que
+     toda vez que 4 pontos de C são coplanares, então, eles são pontos
+     de C1 . Quantos são os planos que contêm pelo menos três pontos
+     de C?
+
+ 30) Onze cientistas trabalham num projeto sigiloso. Por questões
+     de segurança, os planos são guardados em um cofre protegido
+     por muitos cadeados, de modo que só é possível abri-los todos
+     se houver pelo menos 5 cientistas presentes.
+
+      (a) Qual é o número mínimo possível de cadeados?
+      (b) Na situação do item a, quantas chaves cada cientista deve
+          ter?
+Capítulo 7
+
+Soluções dos Exercícios
+
+
+Capítulo 1
+
+ 1) (a) As possíveis escolhas de líder e vice-líder são (usando so-
+        mente as iniciais): A-B, A-C, A-D, B-A, B-C, B-D, C-A,
+        C-B, C-D, D-A, D-B, D-C. Portanto, no total há 12 esco-
+        lhas possíveis.
+     (b) Há 4 maneiras de escolher o líder. Para cada uma dessas
+         escolhas, o vide-líder pode ser escolhido de 3 modos (já que
+         a mesma pessoa não pode, ao mesmo tempo, ser líder e
+         vice-líder). Logo, pelo Princípio Multiplicativo, o número
+         de possibilidades é 4 × 3 = 12, que foi o que obtivemos
+         contando diretamente.
+
+
+ 2) (a) Como há 3 opções de saladas, 3 de sopas e 4 de pratos
+        principais, há 3 + 3 + 4 = 20 modos de escolher um prato
+        do cardápio.
+
+                                53
+54                                   CAP. 7: SOLUÇÕES DOS EXERCÍCIOS
+
+
+         (b) O número de possíveis refeições é
+                  3 (saladas) ×3 (sopas) ×4 (pratos principais) = 36.
+
+
+     3) São escritos 9 números de 1 algarismo, 90 números de 2 algaris-
+        mos (de 10 a 99) e 1 número de 3 algarismos. Logo, o total de
+        algarismos escritos é 9 + 2 × 90 + 3 = 192.
+
+
+     4) (a) Cada um dos dois jogadores pode obter qualquer dos nú-
+            meros de 1 a 6. Logo, o número de possíveis combinações
+            de resultados é 6 × 6 = 36.
+         (b) A soma pode ser qualquer número inteiro de 1 + 1 = 2 até
+             6 + 6 = 12. Há, portanto, 11 somas possíveis.
+
+
+     5) São 7 filamentos. Para cada um, há duas possibilidades (aceso
+        ou apagado). Logo, o número total de configurações possíveis é
+
+                     2 × 2 × 2 × 2 × 2 × 2 × 2 = 27 = 128.
+
+        Excluindo aquela em que estão todos apagados, obtemos 127
+        símbolos diferentes.
+
+
+     6) (a) São necessárias pelo menos 3 cores.
+         (b) A faixa vertical pode ser pintada de 6 modos. Pintando
+             a faixa vertical de cima para baixo, temos que a primeira
+             pode ser pintada de 5 modos (não pode usar a cor da faixa
+             vertical), a segunda de 4 (não pode usar a cor da faixa
+             vertical e a da 1a faixa horizontal) e a terceira também de
+             4 (não pode usar a cor da faixa vertical e a da 2a faixa
+             horizontal). Logo, o número total de bandeiras é
+
+                                6 × 5 × 4 × 4 = 480.
+                                                                     55
+
+ 7) Vamos contar separadamente os casos em que os quadrantes 1
+    e 3 têm cores iguais e cores diferentes. Pondo cores iguais nos
+    quadrantes 1 e 3, temos 5 × 4 × 4 = 80 possibilidades, pois há
+    5 modos de escolher a cor única para os quadrantes 1 e 3, há 4
+    modos de escolher a cor do quadrante 2 e há 4 modos de escolher
+    a cor do quadrante 4. Pondo cores diferentes nos quadrantes 1
+    e 3, há 5 × 4 × 3 × 3 = 180 possibilidades, pois há 5 modos de
+    escolher a cor para o quadrante 1, há 4 modos de escolher a cor
+    do quadrante 3, há 3 modos de escolher a cor do quadrante 2
+    e há 3 modos de escolher a cor do quadrante 4. A resposta é
+    80 + 180 = 260.
+
+ 8) Há 510 gabaritos possíveis. Para ter a letra A aparecendo exata-
+    mente uma vez, devemos escolher a questão em que ela aparece
+    (10 possibilidades) e, a seguir, escolher a alternativa das demais
+    (4 para cada, para um total de 49 ). Logo, o número total de
+    possibilidades é 10 × 49 . Se a letra A não aparece, temos so-
+    mente 4 possibilidades de escolha para cada questão, para um
+    total de 410 possibilidades.
+
+ 9) Os subconjuntos de {1, 2, 3} são 8 :
+
+              ∅, {1}, {2}, {3}, {1, 2}, {1, 3}, {2, 3}, {1, 2, 3}.
+
+    De um modo geral, um subconjunto de um conjunto de n ele-
+    mentos é formado decidindo se cada elemento entra ou não no
+    subconjunto. Para cada elemento há 2 possibilidades; o número
+    total de possibilidades é 2n .
+
+10) A primeira pessoa pode escolher sua cadeira de 5 modos; a se-
+    gunda, de 4; a terceira, de 3. A resposta é 5 × 4 × 3 = 60.
+
+11) A primeira mulher pode escolher sua posição de 10 modos. A
+56                                CAP. 7: SOLUÇÕES DOS EXERCÍCIOS
+
+
+     segunda, de 8 modos. As outras, de 6, de 4 e de 2 modos. O
+     primeiro homem, de 5 modos. Os demais, de 4, de 3, de 2 e de
+     1. A resposta é 10 × 8 × 6 × 4 × 2 × 5 × 4 × 3 × 2 × 1 = 460 800.
+
+
+ 12) O tabuleiro de 64 casas possui 4 casas de canto (vértices), 24
+     casas laterais que não são vértices e 36 casas centrais. Cada
+     casa de canto possui 3 casas adjacentes; cada lateral possui 5
+     casas adjacentes e cada central possui 8 casas adjacentes. Vamos
+     contar separadamente os casos que ocorrem conforme o rei negro
+     ocupe uma casa de canto, lateral ou central. Se o rei negro
+     ocupar uma casa de canto, haverá 4 posições para o rei negro e
+     60 posições para o rei branco, pois das 64 casas do tabuleiro uma
+     estará ocupada, e as 3 a ela adjacentes não poderão ser ocupadas
+     pelo rei branco. Haverá, portanto, 4×60 = 240 modos de dispor
+     os reis.
+     Se o rei negro ocupar uma casa lateral que não seja de canto,
+     haverá 24 posições para o rei negro e 58 posições para o rei
+     branco, pois das 64 casas do tabuleiro uma estará ocupada e
+     as 5 a ela adjacentes não poderão ser ocupadas pelo rei branco.
+     Haverá, portanto,
+                             24 × 58 = 1 392
+     modos de dispor os reis.
+     Se o rei negro ocupar uma casa central, haverá 36 posições para
+     o rei negro e 55 posições para o rei branco, pois das 64 casas
+     do tabuleiro uma estará ocupada, e as 8 a ela adjacentes não
+     poderão ser ocupadas pelo rei branco. Haverá, portanto,
+
+                             36 × 55 = 1 980
+
+     modos de dispor os reis. Portanto, a resposta é
+
+                       240 + 1 392 + 1 980 = 3 612.
+                                                                  57
+
+    Se os reis fossem iguais, a resposta seria a metade da resposta
+    anterior, 1 806.
+
+
+13) Note que no caso em que são permitidas repetições, a condição
+    de a letra A figurar na palavra é terrível, pois ela pode figurar
+    uma só vez, ou duas etc... Por isso, é melhor contar todas
+    as palavras do alfabeto e diminuir as que não têm A e as que
+    começam por A. A resposta é 265 − 255 − 264 = 1 658 775.
+    No caso sem repetição, pode-se contar diretamente: há 4 modos
+    de escolher a posição do A, 25 modos de escolher a letra da
+    primeira casa restante, 24 para a segunda casa restante etc. A
+    resposta é 4 × 25 × 24 × 23 × 22 = 1 214 400. Pode-se também
+    repetir o raciocínio do caso com repetição:
+    26×25×24×23×22−25×24×23×22×21−1×25×24×23×22 =
+    1 214 400.
+
+
+14) Há 26 modos de escolher cada letra e 10 modos de escolher cada
+    algarismo. A resposta é 263 × 104 = 175 760 000.
+
+
+15) Os passageiros que preferem se sentar de frente podem fazê-lo
+    de 5×4×3×2 = 120 modos; os que preferem se sentar de costas
+    podem fazê-lo de 5 × 4 × 3 = 60 modos; os demais podem se
+    colocar nos lugares restantes de 3× 2× 1 = 6 modos. A resposta
+    é 120 × 60 × 6 = 43 200.
+
+
+16) (a) O algarismo 0 aparece nas unidades 222 vezes, nos núme-
+        ros 10, 20, 30, . . . , 2 200. Aparece nas dezenas 220 vezes,
+        nos números 10x, 20x, . . . , 220x. Aparece nas centenas 200
+        vezes, nos números 10xy e 20xy. A resposta é
+
+                           222 + 220 + 200 = 642.
+58                                 CAP. 7: SOLUÇÕES DOS EXERCÍCIOS
+
+
+      (b) Contamos os números com algum algarismo igual a 0, des-
+          contando do cálculo anterior o que houver sido contado
+          indevidamente. O 0 aparece nas unidades 222 vezes, nos
+          números 10, 20, 30, . . . , 2 200. Das 220 vezes em que apa-
+          rece nas dezenas devemos descontar o total dos números
+          do conjunto
+
+                         {10x, 20x, . . . , 220x ; x = 0},
+
+          que é 22. Das 200 vezes em que aparece nas cente-
+          nas devemos descontar o total dos números do conjunto
+          {10xy, 20xy ; x = 0 ou y = 0}, que é 2 × (9 + 9 + 1) = 38.
+          A resposta é
+
+           222 + (220 − 22) + (200 − 38) = 222 + 198 + 162 = 582.
+
+          Outra solução: O algarismo 0 aparece nas unidades 222
+          vezes, nos números 10, 20, 30, . . . , 2 200. Faltam os nú-
+          meros dos conjuntos {10x, 20x, . . . , 220x ; x 6= 0} e
+          {10xy, 20xy ; x 6= 0 e y 6= 0}. O primeiro tem 22×9 = 198
+          números, e o segundo, 2× 9× 9 = 162 números. A resposta
+          é 222 + 198 + 162 = 582.
+
+ 17) O mais simples é fazer todos os números menos aqueles em que
+     o 5 não figura. A resposta é 9×10×10×10−8×9×9×9 = 3 168.
+
+ 18) Para formar uma coleção, você deve decidir quantas Veja farão
+     parte da coleção etc. A quantidade de revistas Veja pode ser
+     escolhida de 6 modos (0, 1, 2, 3, 4, 5). A de Época, de 7 modos.
+     A de Isto É, de 5 modos. O número de coleções é 6×7×5 = 210.
+     O número de coleções não vazias é 209.
+
+ 19) A solução está errada. É possível que a mesma cor tenha sido
+     escolhida para as faixas extremas. Neste caso, o número de
+                                                                 59
+
+    possibilidades de escolha para a cor da faixa central é 3, e não
+    2. Logo, para esta ordem de pintura não é possível aplicar
+    diretamente o Princípio Multiplicativo.
+
+20) O casal João e Maria foi considerado diferente do casal Maria e
+    João. Isso é devido ao fato de termos trabalhado com o conceito
+    de primeira pessoa do casal. Por isso a resposta encontrada é o
+    dobro da resposta real.
+
+21) Há dois tipos de peças: as formadas por números iguais (que
+    são 7: de 0 − 0 até 6 − 6) e as formadas por um par de números
+    distintos. Destas, há 7 × 6/2 = 21 peças. O total é 28. Se os
+    números forem até 8, o número de peças é 9 + 9 × 8/2 = 45.
+
+22) Cada retângulo corresponde a escolher 2 linhas e 2 colunas entre
+    as 9 linhas e colunas de separação das casas. As duas linhas
+    podem ser escolhidas de 9 × 8/2 = 36 modos. O número de
+    possibilidades para as colunas é o mesmo. Logo, o número total
+    de retângulos é 36 × 36 = 1 296.
+60                                      CAP. 7: SOLUÇÕES DOS EXERCÍCIOS
+
+
+Capítulo 2
+
+     1) (a) Os resultados possíveis são 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 e 12.
+         (b) As probabilidades são diferentes, porque o número de ca-
+             sos favoráveis varia. O resultado mais provável é o 7, que
+             pode ocorrer de 6 modos diferentes e que tem, portanto,
+             probabilidade 6/36 = 1/6. Os menos prováveis são 2 e 12,
+             que só podem ocorrer de um modo e que têm, cada um,
+             probabilidade 1/36.
+         (c) A tabela abaixo tem todos os resultados possíveis s + t,
+             onde s é resultado do lançamento do primeiro dado e t, do
+             segundo. Colocamos os valores de s na primeira linha e os
+             de t na primeira coluna.
+
+
+                               +    1 2 3 4 5 6
+                               1    2 3 4 5 6 7
+                               2    3 4 5 6 7 8
+                               3    4 5 6 7 8 9
+                               4    5 6 7 8 9 10
+                               5    6 7 8 9 10 11
+                               6    7 8 9 10 11 12
+
+
+              A probabilidade dos resultados 2, 12 e 7 já foi calcu-
+              lada. O resultado 3 tem probabilidade 2/36 = 1/18, assim
+              como o resultado 11. O resultado 4 tem probabilidade
+              3/36 = 1/12, assim como o resultado 10. O resultado 5
+              tem probabilidade 4/36 = 1/9, assim como o resultado
+              9. O resultado 6 tem probabilidade 5/36, assim como o
+              resultado 8.
+
+     2) Vamos considerar todas as sequências possíveis de resultados.
+                                                                  61
+
+   Como em cada lançamento sai cara C ou coroa K, há 2 possibi-
+   lidades; logo, o número de possibilidades é igual a 2 × 2 × 2 = 8.
+   Todas as sequências têm a mesma probabilidade de ocorrência
+   igual a 1/8. Com duas caras temos CCK, CKC e KCC. Logo,
+   a probabilidade de que saiam duas caras é 3/8.
+
+
+3) São 2×2×2×2=16 possíveis sequências para os sexos
+   das crianças, todas equiprováveis. Em 6 delas há 2 ca-
+   sais (HM HM , M HM H, HHM M , M M HH, M HHM ,
+   HM M H). Em 8 delas há 3 filhos de um sexo e um de outro
+   (M HHH, HM HH, HHM H, HHHM, M M M H, M M HM,
+   M HM M, HM M M ). Logo, é mais provável ter três filhos de
+   um sexo e um de outro.
+
+
+4) Em ambos os casos, Laura e Telma têm a mesma probabilidade
+   de tirar um número maior que o da outra. Se não há devolução,
+   não pode haver empate, e a probabilidade de que Laura tenha
+   o maior número é 50%. Se há devolução, há possibilidade de
+   empate, e a probabilidade de que isso ocorra é igual a 100 casos
+   de empate dividido por 100 × 100 casos possíveis, que é igual a
+                      100
+   0, 01, ou seja,           = 0, 01. Logo, neste caso a probabili-
+                   100 × 100
+   dade de que Laura tenha um número maior do que o de Telma
+   é (1 − 0,01)/2 = 0,99/2 = 0,495.
+
+
+5) Um dominó tem 28 peças, como vimos no Capítulo 1. Logo,
+   podemos selecionar duas peças, uma de cada vez, de 28 × 27
+   modos. Se a primeira peça é uma das 7 que são duplas, há 6
+   modos de escolher a segunda de modo a conter o mesmo número
+   (há, no total, 7 peças em que esse número aparece). Se a pri-
+   meira peça é uma das 21 que têm dois números, a segunda pode
+   ser escolhida de 12 modos (6 para cada). Logo, a probabilidade
+62                                  CAP. 7: SOLUÇÕES DOS EXERCÍCIOS
+
+
+        é
+                            6 × 7 + 21 × 12   7
+                                            = .
+                                28 × 27      18
+     6) A árvore de possibilidades abaixo mostra que o jogo pode ter-
+        minar em 2 ou 3 lançamentos.
+
+                                         Ana
+                                    C
+
+
+
+                             C
+                                    K    Carolina
+
+
+                                                    Ana
+                                               C
+                                    C
+                             K
+                                               K    Carolina
+
+
+                                    K
+                                         Joana
+
+
+
+        Ana só vence em dois casos (CC, com probabilidade 1/4 , e
+        KCC, com probabilidade 1/8); logo, tem probabilidade 3/8 de
+        vencer. Carolina vence se sai CK (probabilidade 1/4) ou KCK
+        (probabilidade 1/8); logo, também tem probabilidade 3/8 de
+        vencer. Já Joana só vence se sair KK, que tem probabilidade
+        1/4.
+
+     7) Embora haja pessoas que ganhem a vida com esse tipo de afir-
+        mação, ela é completamente sem sentido. As extrações são in-
+        dependentes, o que faz com que o fato de uma dezena estar atra-
+        sada seja completamente irrelevante para o que vai acontecer no
+        futuro. Na verdade, se estamos em dúvida sobre a equiprobabi-
+        lidade das diversas dezenas, poderíamos concluir exatamente o
+        contrário: se uma dezena sai menos que outras, talvez seja por-
+        que seja menos provável (por exemplo, a bolinha correspondente
+        pode ser maior ou mais leve que as outras).
+                                                                  63
+
+  8) Obviamente, os dois jogos têm a mesma probabilidade de serem
+     vitoriosos (mas você acha que as pessoas, em geral, concorda-
+     riam com isso? Por quê?).
+
+
+  9) O candidato deve trocar a porta. Se ele não o faz, sua chance
+     de vitória está em ter escolhido a porta certa da primeira vez,
+     o que ocorre com probabilidade 1/3. Trocando a porta, ele vai
+     ganhar o prêmio exatamente nos casos em que a porta escolhida
+     é a errada, o que tem probabilidade 2/3.
+
+
+
+
+Capítulo 3
+
+   As soluções dos exercícios 1 a 9 estão no Capítulo 2, pois são os
+mesmos. A seguir, as soluções dos exercícios 10 e 11 desse capítulo.
+
+ 10) Solução rápida: Suponha que o sorteio é feito com cada sele-
+     ção retirando uma bola de uma urna, onde há quatro bolas de
+     mesma cor. Suponha, ainda, que o Brasil seja o primeiro, e a
+     Argentina, a segunda a retirar (isto não afeta a probabilidade
+     pedida; se você não acredita nisso, veja a segunda solução). De-
+     pois que o Brasil retirou sua bolinha, restam 15 bolas na urna,
+     3 das quais têm a mesma cor da retirada pelo Brasil. Logo, a
+     probabilidade de que a Argentina retire uma bola de mesma cor
+     é 3/15 = 1/5.
+
+     Solução mais detalhada: O espaço amostral das bolas retiradas
+     por Brasil e Argentina é formado por todos os pares de bolas
+     distintas, que são 16 × 15 = 240. É claro que todos os pares são
+     equiprováveis. Deles, os favoráveis às duas seleções ficarem no
+     mesmo grupo são aqueles em que as cores são iguais. Estes são
+64                                   CAP. 7: SOLUÇÕES DOS EXERCÍCIOS
+
+
+        4 cores ×4 bolas (Brasil) ×3 bolas (Argentina) = 48. Logo, a
+        probabilidade de que eles estejam no mesmo grupo é
+                                 48/240 = 1/5.
+
+
+ 11) As sequências possíveis de filhos são H (prob. 1/2), M H (prob.
+     1/4) e M M (prob. 1/4). Logo, as famílias têm um filho do sexo
+     masculino com probabilidade 3/4. A probabilidade de que elas
+     tenham pelo menos um filho do sexo feminino é 1/2. As famílias
+     têm um ou dois filhos com probabilidade 1/2 cada. Logo, em
+     média, elas têm 1, 5 filhos. O número de meninos é 0 (com prob.
+     1/4) ou 1 (com prob. 3/4). Logo, em média há 0, 75 meninos por
+     família. Em consequência, há também 0, 75 meninas em média
+     por família. Na verdade, isso era óbvio: a política adotada não
+     modifica o fato de que os nascimentos são divididos igualmente
+     entre meninos e meninas.
+
+
+Capítulo 4
+
+
+     1) Há P C5 = 4! modos de formar uma roda com as meninas. De-
+        pois disso, os 5 meninos devem ser postos nos 5 lugares entre
+        as meninas, o que pode ser feito de 5! modos. A resposta é
+        4! × 5! = 24 × 120 = 2 880.
+
+     2) É mais simples calcular o número total de rodas e excluir aquelas
+        em que Vera e Isadora ficam juntas. O número total de rodas é
+        P C6 = 5! = 120. Para formar as rodas em que Vera e Isadora
+        ficam juntas, a primeira decisão a tomar é a ordem em que
+        Vera e Isadora se colocarão na roda. Há 2 possibilidades: Vera-
+        Isadora e Isadora-Vera. Agora tudo se passa como se Vera e
+                                                                     65
+
+   Isadora fossem uma única criança. Assim, há
+
+   2(P C5 ) = 2×4! = 48 rodas em que Vera e Isadora ficam juntas.
+
+   A resposta é 120 − 48 = 72 rodas.
+
+        5 modos de formar o Esporte; depois disso, C 5 modos de
+3) Há C15                                           10
+   formar o Tupi; finalmente, 1 único modo de formar o Minas.
+                 5 × C 5 × 1 = 756 756.
+   A resposta é C15   10
+
+
+4) O número de possibilidades é igual ao número obtido no pro-
+   blema anterior dividido por 3! = 6, já que permutando os no-
+   mes dos times a subdivisão continua a mesma. A resposta é
+   756 756/6 = 126 126.
+
+
+5) Escolha, sucessivamente, 3 objetos para formar os 4 grupos de
+                                                3 , C3 , C3 e C3
+   3; isso pode ser feito, sucessivamente, de C20    17   14    11
+   modos. A seguir, com os 8 objetos restantes forme os 2 grupos
+   restantes, o que pode ser feito de C84 e C44 modos, respectiva-
+   mente. Fazendo isso, contamos cada divisão 4!·2! vezes, porque,
+   quando formamos os mesmos grupos de 3 e os mesmos grupos
+   4 em outra ordem, contamos como se fosse outra divisão em
+   grupos.
+   A resposta é
+     3 · C 3 · C 3 · C 3 · C 4 .C 4
+    C20                                     20!
+          17    14     11   8    4
+                                    =                 = 67 897 830 000.
+               4! · 2!                (3!) (4!)2 4!2!
+                                          4
+
+
+   Outra solução: Forme uma fila com as 20 pessoas. Isso auto-
+   maticamente as divide em 4 grupos de 3 e 2 grupos de 4: as 3
+   primeiras formam um grupo, as 3 seguintes formam outro etc.
+   Há 20! modos de formar a fila. Entretanto, uma mesma divisão
+66                                     CAP. 7: SOLUÇÕES DOS EXERCÍCIOS
+
+
+        em grupos corresponde a várias filas diferentes, o que faz com
+        que, no resultado 20!, cada divisão tenha sido contada várias
+        vezes. Devemos corrigir nossa contagem dividindo o resultado
+        pelo número de vezes em que cada divisão foi contada. Trocando
+        a ordem dos elementos em cada grupo, o que pode ser feito de
+        3! · 3! · 3! · 3! · 4! · 4! modos, ou a ordem dos grupos, o que pode
+        ser feito de 4! · 2! modos, a divisão em grupos não se altera, mas
+        a fila sim. Cada divisão foi, assim, contada (3!)4 · (4!)2 · 4! · 2!
+                                           20!
+        vezes, e a resposta é                        .
+                                     (3!) (4!)2 4!2!
+                                         4
+
+
+
+     6) Os adversários em cada jogo podem ser escolhidos, sucessiva-
+                    2 , C 2 , C 2 , C 2 , C 2 e C 2 modos. No entanto, assim
+        mente, de C12    10    8     6     4     2
+        contamos cada possível rodada 6! vezes, já que contamos dife-
+        rentes ordens dos jogos como se fossem rodadas diferentes. A
+        resposta é
+                  2 · C2 · C2 · C2 · C2 · C2
+                 C12                           12!
+                       10   8    6    4    2
+                                             = 6     = 10 395.
+                            6!                2 · 6!
+
+        Outra solução: Colocando os 12 times em fila automaticamente
+        formamos os 6 jogos da rodada. No entanto, a mesma rodada
+        é contada várias vezes; os adversários em cada jogo podem ser
+        ordenados de 2 modos, enquanto os jogos podem ser ordenados
+                                                12!
+        de 6! modos. A resposta é, portanto, 6        .
+                                               2 · 6!
+
+     7) Em ESTRELADA as letras A e E aparecem 2 vezes cada, e
+        as letras S, T, R, L e D aparecem 1 vez cada uma, havendo,
+        portanto, 9 letras na palavra.
+        Para formar um anagrama, devemos escolher 2 das 9 posições
+        para colocar as letras A, o que pode ser feito de C92 modos, 2
+        das 7 posições restantes para colocar as letras E, o que pode
+                                                                 67
+
+  ser feito de C72 modos, e arrumar as letras S, T, R, L e D nas 5
+  posições restantes, o que pode ser feito de 5! modos. A resposta
+  é C92 · C72 · 5! = 90 720.
+  Outra solução: O número de anagramas é
+
+                                         9!
+               P92,2,1,1,1,1,1 =                  = 90 720.
+                                   2!2!1!1!1!1!1!
+
+
+8) Vamos esquecer que a primeira casa do número não pode ser
+   igual a zero. Isso fará com que contemos a mais e, depois,
+   descontaremos o que foi contado indevidamente.
+  Há C73 modos de escolher as casas que serão ocupadas pelo al-
+  garismo 4; depois disso, há C42 modos de selecionar as casas
+  que serão ocupadas pelo algarismo 8; finalmente, as duas casas
+  restantes podem ser preenchidas de 8 × 8 modos (não podemos
+  usar nessas casas os algarismos 4 e 8).
+  A “resposta” seria C73 × C42 × 8 × 8 = 35 × 6 × 64 = 13 440.
+  Devemos subtrair os números começados por 0. Se o número
+  começa por 0, há C63 modos de escolher as casas que serão ocu-
+  padas pelo algarismo 4; depois disso, há C32 modos de selecio-
+  nar as casas que serão ocupadas pelo algarismo 8; finalmente, a
+  casa restante pode ser preenchida de 8 modos (não podemos usar
+  nessa casa os algarismos 4 e 8). Há C63 ×C32 ×8 = 20×3×8 = 480
+  números começados por 0.
+  A resposta é 13 440 − 480 = 12 960.
+
+  Outra solução: Vamos contar separadamente:
+  i) números que começam em 4;
+  ii) números que começam em 8;
+  iii) números que não começam nem em 4 nem em 8.
+68                                  CAP. 7: SOLUÇÕES DOS EXERCÍCIOS
+
+
+          i) Há 1 modo de preencher a primeira casa; depois disso, há
+             C62 modos de escolher as outras duas casas do número que
+             também serão preenchidas com o algarismo 4; depois disso,
+             há C42 modos de escolher as duas casas que serão ocupa-
+             das pelo algarismo 8; finalmente, as duas casas restantes
+             podem ser preenchidas de 8 × 8 modos (não podemos usar
+             nessas casas os algarismos 4 e 8).
+             Há 1 × C62 × C42 × 8 × 8 = 1 × 15 × 6 × 64 = 5 760 números
+             do tipo i).
+         ii) Há 1 modo de preencher a primeira casa; depois disso, há
+             6 modos de escolher a outra casa do número que também
+             será preenchida com o algarismo 8; depois disso, há C53
+             modos de escolher as três casas que serão ocupadas pelo
+             algarismo 4; finalmente, as duas casas restantes podem ser
+             preenchidas de 8×8 modos (não podemos usar nessas casas
+             os algarismos 4 e 8).
+             Há 1 × 6 × C53 × 8 × 8 = 6 × 10 × 64 = 3 840 números do
+             tipo ii).
+         iii) Há 7 modos de preencher a primeira casa (não podemos
+              usar nem 4, nem 8, nem 0); depois disso, há C63 modos
+              de escolher as três casas do número que serão preenchidas
+              com o algarismo 4; depois disso, há C32 modos de escolher
+              as duas casas que serão ocupadas pelo algarismo 8; final-
+              mente, a casa restante pode ser preenchida de 8 modos
+              (não podemos usar nessas casas os algarismos 4 e 8).
+              Há 7 × C63 × C32 × 8 = 7 × 20 × 3 × 8 = 3 360 números do
+              tipo iii).
+              A resposta é 5 760 + 3 840 + 3 360 = 12 960.
+
+
+     9) (a) Para formar o subconjunto devemos escolher os p−1 outros
+            elementos do subconjunto dentre os n − 1 outros elementos
+            do conjunto.
+                                                            69
+
+                  p−1
+    A resposta é Cn−1 .
+(b) Para formar o subconjunto devemos escolher os p elemen-
+    tos do subconjunto dentre os n − 1 outros elementos do
+    conjunto.
+                  p
+    A resposta é Cn−1 .
+
+    Outra solução: Há Cnp p-subconjuntos, ou seja, subconjun-
+                                                     p−1
+    tos com p elementos, e o elemento a1 figura em Cn−1  deles.
+                p   p−1
+    Logo, há Cn − Cn−1 subconjuntos nos quais o elemento a1
+    não figura.
+    A resposta é Cnp − Cn−1
+                        p−1
+                            .
+    Observação. As duas soluções apresentadas mostram que
+    Cnp − Cn−1
+           p−1    p
+               = Cn−1 . Essa é a famosa Relação de Stifel.
+
+(c) Para formar o subconjunto devemos escolher os p−2 outros
+    elementos do subconjunto dentre os n − 2 outros elementos
+    do conjunto.
+                  p−2
+    A resposta é Cn−2 .
+(d) O total de p-subconjuntos é Cnp . Para formar um subcon-
+    junto em que nem a1 nem a2 figurem devemos escolher os p
+    elementos do subconjunto dentre os n − 2 outros elementos
+                                  p
+    do conjunto. Há, portanto, Cn−2    subconjuntos nos quais
+    nem a1 nem a2 figuram. Logo, o número de subconjuntos
+    nos quais pelo menos um desses dois elementos figura é
+    Cnp − Cn−2
+           p
+               .
+                          p−1
+    Outra solução: Há Cn−1    p-subconjuntos nos quais o ele-
+                            p−1
+    mento a1 figura e há Cn−1 subconjuntos nos quais o ele-
+                                      p−2
+    mento a2 figura. Há, também, Cn−2     p-subconjuntos nos
+    quais os elementos a1 e a2 figuram ambos. Ao somarmos
+      p−1     p−1       p−1
+    Cn−1  + Cn−1  = 2Cn−1   obtemos o número de subconjun-
+    tos nos quais pelo menos um dos elementos a1 e a2 figura,
+70                               CAP. 7: SOLUÇÕES DOS EXERCÍCIOS
+
+
+        mas contamos duas vezes aqueles em que a1 e a2 figuram
+        ambos.
+                                  p−1    p−2
+        A resposta é, portanto, 2Cn−1 − Cn−2 .
+                                                               p−2
+        Outra solução: Há, como mostrado em (c), Cn−2               p-
+        subconjuntos em que os elementos a1 e a2 figuram ambos.
+              p−1
+        Há Cn−2    p-subconjuntos em que o elemento a1 figura e
+        o elemento a2 não figura, pois, para formar um tal sub-
+        conjunto, basta escolher os outros p − 1 elementos do sub-
+        conjunto dentre os n − 2 elementos do conjunto que são
+        diferentes de a1 e de a2 .
+                                        p−1
+        Há,      analogamente,        Cn−2      p-subconjuntos     em
+        que     o    elemento      a2    figura    e   o    elemento
+        a1 não figura.                Portanto,     o número de
+        p-subconjuntos em que figura pelo menos um desses
+                             p−1       p−2
+        dois elementos é 2Cn−2    + Cn−2   .
+                                                        p−1
+     (e) Como visto na solução anterior, a resposta é 2Cn−2 .
+                                                   p−1    p−2
+        Outra solução: Há, como visto em (d), 2Cn−1    − Cn−2  p-
+        subconjuntos nos quais pelo menos um dos elementos a1 e
+                                           p−2
+        a2 figura. Há, como visto em (c), Cn−2 p-subconjuntos em
+        que os elementos a1 e a2 figuram ambos.
+        A resposta é, portanto,
+                   p−1    p−2    p−2     p−1     p−2
+                 2Cn−1 − Cn−2 − Cn−2 = 2Cn−1 − 2Cn−2 .
+                                                   p−1    p−2
+        Outra solução: Há, como visto em (d), 2Cn−2    + Cn−2  p-
+        subconjuntos nos quais pelo menos um dos elementos a1 e
+                                           p−2
+        a2 figura. Há, como visto em (c), Cn−2 p-subconjuntos em
+        que os elementos a1 e a2 figuram ambos.
+        A resposta é, portanto,
+                       p−1    p−2    p−2     p−1
+                     2Cn−2 + Cn−2 − Cn−2 = 2Cn−2 .
+                                                                 71
+
+10) Chamemos de D o conjunto C − C1 .
+    Há quatro tipos de planos:
+
+      i) determinados por três pontos de D;
+      ii) determinados por dois pontos de D e um de C1 ;
+     iii) determinados por um ponto de D e dois de C1 ;
+     iv) determinados por três pontos de C1 .
+                  3 + (C 2 ) · 8 + 12 · C 2 + 1 = 1 085.
+    A resposta é C12    12               8
+
+    Outra solução: Para determinar um plano, devemos selecionar 3
+                                            3 = 1 140 modos. Nessa
+    dos 20 pontos, o que pode ser feito de C20
+    contagem, o plano que contém os 8 pontos de C1 foi contado
+    C83 = 56 vezes.
+    A resposta é 1 140 − 56 + 1 = 1 085.
+
+11) Primeiro, colocamos as vogais. Como a letra A aparece 3 vezes
+    e as letras U, I e O aparecem 1 vez cada, o número de modos
+                               6!   720
+    de dispô-las é P63,1,1,1 =    =     = 120. A seguir, colocamos
+                               3!    6
+    as consoantes em três dos 7 espaços antes, entre e depois das
+    vogais. O lugar do P pode ser qualquer um desses 7 espaços, o do
+    R, qualquer dos 6 restantes, e o do G, qualquer dos 5 restantes.
+    O número total de possibilidades é 120 · 7 · 6 · 5 = 25 200.
+
+12) Vamos formar uma fila com os números 1, 2, . . . , n e assinalar
+    com E os p números escolhidos e com N os n − p não escolhidos.
+    A condição para que não sejam escolhidos números consecutivos
+    é que entre dois E haja pelo menos um N. Começamos escre-
+    vendo os n − p E. A seguir, devemos escolher, para colocar os
+    E, p dentre os n − p + 1 espaços situados antes, entre e depois
+                                   p
+    dos N. Isso pode ser feito de Cn−p+1 modos.
+72                                 CAP. 7: SOLUÇÕES DOS EXERCÍCIOS
+
+
+ 13) (a) Nenhum aluno pode comparecer a mais de três jantares.
+         Com efeito, se A1 vai a um jantar com A2 e A3 , ele só pode
+         ir a outro jantar com outros dois estudantes, digamos A4
+         e A5 e só pode ir a um terceiro jantar em companhia de
+         outros dois, digamos A6 e A7 e não terá companhia para
+         ir a um quarto jantar. Como há 21 convites e são 7 estu-
+         dantes, cada estudante terá que comparecer a exatamente
+         3 jantares.
+      (b) Se A1 comparece a três jantares, podemos escolher os seus
+          companheiros dividindo os outros 6 estudantes em 3 grupos
+                                        C 2 × C42 × 1
+          de 2, o que pode ser feito de 6             = 15 modos.
+                                              3!
+          Então, os 3 jantares são, digamos, A1 A2 A3 , A1 A4 A5 e
+          A1 A6 A7 .
+          A2 deverá comparecer a mais dois jantares, nenhum deles
+          em companhia de A3 , e A3 também deverá comparecer a
+          mais dois jantares. Portanto, os 4 jantares que faltam são:
+          A2 __, A2 __, A3 __, A3 __.
+          Como A4 deve comparecer a mais dois jantares (A4 não
+          pode comparecer a ambos em companhia de A2 nem a
+          ambos em companhia de A3 ), esses quatro jantares são:
+          A2 A4 _, A2 __, A3 A4 _, A3 __.
+          A5 tem que comparecer ainda a dois jantares, nenhum deles
+          em companhia de A4 .
+          A2 A4 _, A2 A5 _, A3 A4 _, A3 A5 _.
+          Agora há duas possibilidades:
+
+                    A2 A4 A6 , A2 A5 A7 , A3 A4 A7 , A3 A5 A6 e
+                    A2 A4 A7 , A2 A5 A6 , A3 A4 A6 , A3 A5 A7 .
+
+          Há, portanto, 15 × 2 = 30 maneiras de escolher os grupos
+          de convidados.
+          Para distribuir os 7 grupos nos 7 dias, há 7! alternativas.
+                                                                     73
+
+          A resposta é 7! × 30 = 151 200.
+
+14) (a) Cada professor fica caracterizado pelas duas bancas a que
+        pertence. O número de professores é igual ao número de
+        modos de escolher duas das oito bancas.
+        A resposta é C82 = 28.
+     (b) O número de professores pertencentes a uma banca é igual
+         ao número de modos de escolher a outra banca a que ele
+         pertence.
+         A resposta é 7.
+
+15) Chamando x de 1 + a, y de 1 + b e z de 1 + c, o problema se
+    transforma em encontrar todas as soluções inteiras e não nega-
+    tivas de (a + 1) + (b + 1) + (c + 1) = 7, ou seja, de a + b + c = 4.
+    A resposta é CR34 = C64 = 15.
+
+16) Cada solução inteira e não negativa de x+y +z ≤ 6 corresponde
+    a uma solução inteira e não negativa da equação x+y+z+f = 6.
+    Logo, há CR46 = C96 = 84 soluções.
+
+
+17) Para formar uma caixa, devemos selecionar 20 dentre os 5 tipos,
+    valendo repetição na escolha. Ou seja, devemos formar soluções
+    inteiras e não negativas de x1 + x2 + x3 + x4 + x5 = 20, onde xi
+    é o número de bombons do tipo i. A resposta é
+
+                          CR520 = C24
+                                   20
+                                      = 10 626.
+
+
+
+Capítulo 5
+74                                        CAP. 7: SOLUÇÕES DOS EXERCÍCIOS
+
+
+     1) Sejam X e Y os resultados do primeiro e segundo lançamentos,
+        respectivamente.
+                                                  P (X = 3, X + Y = 7)
+                P (X = 3 | X + Y = 7) =
+                                                      P (X + Y = 7)
+
+                                                  1/6 · 1/6  1
+                                             =              = .
+                                                    6/36     6
+        Outra solução: Se a soma é 7, há 6 casos possíveis igualmente
+        prováveis: X = 1, Y = 6; X = 2, Y = 5; X = 3, Y = 4; X = 4,
+        Y = 3; X = 5, Y = 2; X = 6, Y = 1. Dos seis casos, somente
+                                              1
+        X = 3, Y = 4 é favorável. A resposta é .
+                                              6
+
+     2) P (vê vermelha | mostra amarela) =
+
+            P (vê vermelha e mostra amarela)   1/6   1
+        =                                    =     =
+                   P (mostra amarela)          1/2   3
+
+                                  P (doente e positivo)
+     3) P (doente | positivo) =                         =
+                                       P (positivo)
+
+                             P (doente) · P (positivo | doente)
+        =                                                                         =
+            P (doente) · P (positivo | doente) + P (sadio) · P (positivo | sadio)
+
+                    0,005 · 0,95          95 ∼
+        =                               =     = 0,3231
+            0,005 · 0,95 + 0,995 · 0,01   294
+
+     4) 
+        A probabilidade  de não obter nenhum seis em n lançamentos é
+          5 n                                           5 n
+                                                         
+              , e a de obter pelo menos um seis é 1 −        .
+          6                                             6
+                          n                      n
+                           5                       5
+        Devemos ter 1 −          > 0, 9, ou seja,      < 0, 1. Daí,
+                           6                       6
+                                                                   75
+                      n
+                        5
+                  ln         <   ln 0,1
+                        6
+                           5
+                    n · ln   <   ln 0,1
+                           6
+                                  ln 0,1 ∼
+                           n >        = 12,6.
+                                      5
+                                 ln
+                                      6
+
+   A resposta é 13.
+
+
+5) Considere os eventos:
+   A = {A falou a verdade};
+   B = {B disse que A falou a verdade};
+   C = {C disse que B disse que A falou a verdade};
+   D = {D disse que C disse que B disse que A falou a verdade}.
+   Vamos aliviar a notação escrevendo XY para representar X ∩Y .
+                                   P (AD)
+   Queremos calcular P (A | D) =          .
+                                    P (D)
+
+    P (AD) = P (ABCD) + P (ABCD) + P (ABCD) + P (ABCD)
+                 1 1 1 1 1 2 2 1 1 1 2 2 1 2 1 2
+             =     · · · + · · · + · · · + · · ·
+                 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+                 13
+             =      .
+                 81
+
+    P (AD) = P (ABCD) + P (ABCD) + P (ABCD) + P (ABCD)
+                 2 2 1 1 2 1 2 1 2 2 2 2 2 1 1 2
+             =     · · · + · · · + · · · + · · ·
+                 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+                 28
+             =      .
+                 81
+76                                           CAP. 7: SOLUÇÕES DOS EXERCÍCIOS
+
+                                              13 28  41
+        P (D) = P (AD) + P (AD) =               +   = .
+                                              81 81  81
+                                         P (AD)   13/81   13
+        A resposta é P (A | D) =                =       =    .
+                                          P (D)   41/81   41
+
+     6) (a) A probabilidade de eles se enfrentarem na primeira
+                         1
+            rodada é n         porque, posto A na tabela, há 2n − 1
+                      2 −1
+            posições possíveis para B, e em 1 delas ele enfrenta B. A
+            probabilidade de eles se enfrentarem na segunda rodada é
+                      2
+               2      1          1    1
+                   ·       = n       · , porque, posto A na tabela, há
+            2n − 1    2       2 −1 2
+            2n −1 posições possíveis para B, e em 2 delas ele pode vir a
+            enfrentar B na segunda rodada, desde que, naturalmente,
+            A e B vençam seus jogos da primeira rodada, o que ocorre
+                                1 1
+            com probabilidade · . A probabilidade de eles se enfren-
+                                2 2              2
+                                          22     1          1     1
+            tarem na terceira rodada é n      ·       = n       · 2 etc.
+                                        2 −1 4          2 −1 2
+             A resposta é
+                                                                                        n
+               1                                                                 1−( 21 )
+             2n −1   + 2n1−1 · 21 + 2n1−1 · 212 +· · ·+ 2n1−1 · 2n−1
+                                                                  1
+                                                                     = 2n1−1 ·    1− 12
+                                                                                            =
+               1
+             2n−1 .
+         (b) Se k < n, o jogador disputa exatamente k partidas se,
+             e somente se, perde a k-ésima partida e ganha as k − 1
+             partidas anteriores. A probabilidade de isso acontecer é
+              k−1
+               1       1     1
+                      · = k.
+               2       2    2
+             O jogador disputa n partidas – ou seja, chega à final –
+             se, e somente se, ganha as n − 1 partidas anteriores. A
+                                                n−1
+                                                1         1
+             probabilidade de isso acontecer é        = n−1 .
+                                                2       2
+                                                                               77
+
+                         1               1
+          A resposta é    k
+                            , se k < n; n−1 , se k = n.
+                         2             2
+
+7)
+                               P (A e defeituosa)
+      P (A | defeituosa) =       P (defeituosa)
+                                           P (A)·P (defeituosa|A)
+                          =    P (A)·P (defeituosa|A)+P (B)·P (defeituosa|B)
+                                     (1/3)·0,03        3
+                          =    (1/3)·0,03+(2/3)·0,01 = 5 .
+
+
+
+8) Uma urna recebe uma bola branca e a outra urna recebe as
+   demais 99 bolas. Com efeito, se a 1a urna recebe k bolas das
+   quais a são brancas, a probabilidade de libertação é
+
+                      50 − a    1 50k + a(100 − 2k)
+                            
+                1 a
+     f (a, k) =     +          = ·                  .
+                2 k 100 − k     2    k(100 − k)
+                                             1
+     Observe que para k = 50 a expressão vale , independentemente
+                                             2
+     do valor de a.
+     Observe também que basta estudar agora o caso k < 50 (isto é,
+     podemos considerar a primeira urna como sendo a que recebeu
+     menos bolas). Nesse caso, é claro que, fixado o valor de k,
+     quanto maior for a, maior será f (a, k). Logo, para f (a, k) ser
+     máximo, devemos ter a = k, e a probabilidade será
+
+              1 150 − 2k    75 − k       25
+     g(k) =    ·         =         =1−         ,
+              2 100 − k    100 − k     100 − k
+
+     que é máxima para k mínimo.
+     Devemos, pois, ter k = 1, o que dá uma probabilidade de liber-
+              74 ∼
+     tação de    = 0, 75.
+              99
+78                                   CAP. 7: SOLUÇÕES DOS EXERCÍCIOS
+
+
+Exercícios Adicionais
+     1) (a) AB, AC, AD, BA, BC, BD, CA, CB, CD, DA, DB, DC.
+         (b) O líder pode ser escolhido de 4 modos; uma vez escolhido o
+             líder, o vice-líder pode ser escolhido de 3 modos. O número
+             total de possibilidades é 4 × 3 = 12.
+
+     2) As filas em que Helena e Pedro estão juntos são 2! × 7! = 10 080.
+        As filas em que Helena e Pedro estão juntos e Vera e Paulo
+        também estão juntos são em número de 2! × 2! × 6! = 2 880. A
+        resposta é 10 080 − 2 880 = 7 200.
+
+     3) (a) Para descobrir o lugar do 62 417 você tem que contar
+            quantos são os números que o antecedem. Antecedem-
+            -no todos os números começados em 1 (4! = 24 números),
+            em 2 (4! = 24 números), em 4 (4! = 24 números), em
+            61(3! = 6 números) e em 621 (2! = 2 números), num total
+            de 24 + 24 + 24 + 6 + 2 = 80 números. Ele ocupa o 81o
+            lugar.
+         (b) Ao escrever os números começados por 1, escrevemos
+             4! = 24 números; incluindo agora os começados por 2, te-
+             remos mais 4! = 24 números, acumulando um total de 48
+             números; incluindo agora os começados por 41, 42 e 46, te-
+             remos mais 3!+3!+3! = 18 números, acumulando um total
+             de 66 números. O 66o número é o último dos começados
+             por 46, ou seja, 46 721.
+         (c) Como em cada número há 5 algarismos e 166 = 5×33+1, o
+             166o algarismo escrito é o 1o algarismo do 34o número. Ao
+             escrever os números começados por 1, escrevemos 4! = 24
+             números; incluindo agora os começados por 2, teremos mais
+             4! = 24 números, acumulando um total de 48 números.
+             Logo, todos os números do 25o ao 48o , inclusive, começam
+             por 2. A resposta é 2.
+                                                                 79
+
+4) Contaremos separadamente os casos em que a carta de copas é
+   um rei e em que a carta de copas não é um rei. A resposta é
+   1 × 48 + 12 × 47 = 612.
+
+5) Há 3 modos de escolher os dias de Matemática. Escolhidos os
+   dias, digamos segundas e quartas, há 2 modos de escolher o ho-
+   rário da aula de Matemática da segunda e 2 modos de escolher
+   o horário da aula de Matemática da quarta. Há 2 modos de
+   escolher os dias da Física (não podem ser os mesmos da Mate-
+   mática, senão a Química ficaria com as aulas no mesmo dia).
+   Escolhidos os dias da Física, em um deles há 2 modos de escolher
+   o horário da aula e, no outro, apenas 1. Finalmente, há apenas
+   1 modo de pôr as aulas de Química no horário. A resposta é
+   3 × 2 × 2 × 2 × 2 × 1 × 1 = 48.
+
+6) A torre branca pode ser colocada em qualquer uma das 64 casas.
+   Há um total de 15 casas que estão na mesma linha ou coluna
+   em que ela foi colocada. A torre preta pode estar em qualquer
+   uma das 64 − 15 = 49 casas restantes. Logo, o número de
+   possibilidades é 64 × 49 = 3 136.
+
+7) (a) 7! = 7 × 6 × 5 × 4 × 3 × 2 × 1 = 5 040.
+    (b) 6! = 720.
+    (c) A vogal final pode ser A, E, I ou O (4 possibilidades). Para
+        as primeiras 6 letras há 6! possibilidades. Logo, o número
+        de anagramas terminados com vogal é 4 × 6! = 2 880.
+    (d) Tudo se passa como se VEIR fosse uma única letra (diga-
+        mos α). Assim, o problema se reduz a encontrar o número
+        de anagramas de SAαO, que é igual a 4! = 24.
+
+8) O par do primeiro homem pode ser escolhido de 5 modos, do
+   segundo, de 4 e assim por diante, para um total de
+
+               5 × 4 × 3 × 2 × 1 = 120 possibilidades.
+80                                   CAP. 7: SOLUÇÕES DOS EXERCÍCIOS
+
+
+        No segundo caso, a resposta é 8×7×6×5×4 = 6 720. (Se consi-
+        derar que os casais devem ser dispostos na quadrilha, o número
+        de possibilidades, em ambos os casos, deve ser multiplicado por
+        5! ou por 5!25, conforme a interpretação.)
+
+     9) A primeira mulher pode escolher sua posição de 10 modos. A
+        segunda, de 8 modos. As outras, de 6, de 4 e de 2 modos. O
+        primeiro homem, de 5 modos. Os demais, de 4, de 3, de 2, de
+        1. A resposta é 10 × 8 × 6 × 4 × 2 × 5 × 4 × 3 × 2 × 1 = 460 800.
+
+ 10) (a) No mínimo devem ser usadas 3 cores (duas, no mínimo,
+         para a parte central e pelo menos mais uma para as late-
+         rais).
+         (b) A faixa do topo pode ser pintada de 6 modos, a do meio,
+             de 5, a de baixo, outra vez de 5 modos. Mas o número
+             de possibilidades para as faixas laterais depende de termos
+             usado 2 ou 3 cores para as faixas horizontais. Não é pos-
+             sível, assim, usar diretamente o princípio multiplicativo.
+             Vamos dividir a contagem em dois casos:
+               i) 3 cores são utilizadas para a parte central: neste
+                  caso, a faixa de cima pode ser pintada de 6 modos, a do
+                  meio, de 5, e a de baixo, de 4 modos. Para a faixa da
+                  esquerda temos 3 possibilidades, o mesmo ocorrendo
+                  com a da direita. São, portanto, 6×5×4×3×3 = 1 080
+                  modos.
+              ii) 2 cores são utilizadas para a parte central: neste
+                  caso, as faixas de cima e de baixo têm a mesma cor, que
+                  pode ser escolhida de 6 modos. A faixa central pode
+                  ser escolhida de 5 modos, e a cor de cada faixa lateral,
+                  de 4 modos. Logo, o número de possibilidades neste
+                  caso é 6× 5× 4× 4 = 480 modos. Logo, o número total
+                  de modos de pintar a bandeira é 1 080 + 480 = 1 560.
+
+ 11) O primeiro quadrante pode ser pintado de 6 modos, o segundo,
+                                                                  81
+
+    de 5, e o terceiro, novamente de 5 modos. Mas o número de
+    modos de pintar o quarto quadrante vai depender de termos
+    usado ou não a mesma cor para o primeiro e terceiro quadrantes.
+    Portanto, outra vez temos que dividir em casos:
+
+      i) cores distintas são usadas para o primeiro e terceiro
+         quadrantes: neste caso, a cor do primeiro quadrante pode
+         ser escolhida de 6 modos, a do segundo, de 5, a do terceiro,
+         de 4 (tem que ser diferente das duas anteriores), e a do
+         quarto, também de 4. Logo, o número de possibilidades é
+         6 × 5 × 4 × 4 = 480.
+     ii) a mesma cor é usada para o primeiro e terceiro
+         quadrantes: neste caso, essa cor comum pode ser escolhi-
+         da de 6 modos, e as cores do segundo e quarto quadrantes
+         podem ser escolhidas de 5 modos cada. Logo, o número de
+         possibilidades é 6 × 5 × 5 = 150. Portanto, o número total
+         de possibilidades é 480 + 150 = 730.
+
+12) (a) Devemos colocar 6 números em 6 lugares. A resposta é
+        6! = 720.
+     (b) Agora, quando mudamos o cubo de posição, obtemos o
+         mesmo dado. Por exemplo, um dado que tem o 1 e o 6 em
+         faces opostas. Antes, colocar o 1 em cima, na face preta,
+         e o 6 em baixo, na face branca, era diferente de colocar o
+         6 em cima e o 1 embaixo. Agora não, é o mesmo dado de
+         cabeça para baixo. A resposta é a anterior dividida pelo
+         número de posições de colocar um cubo. Como há 6 modos
+         de escolher a face que fica em baixo e 4 modos de escolher
+         nessa face a aresta que fica de frente, são 6 × 4 = 24 as
+         posições de colocar um cubo. A resposta é 720/24 = 30.
+
+13) A última vaga a ser ocupada é necessariamente uma das duas
+    extremas (há possibilidades, portanto). A penúltima é uma das
+    vagas extremas, ou a vaga adjacente à outra (2 possibilidades,
+82                                CAP. 7: SOLUÇÕES DOS EXERCÍCIOS
+
+
+     de novo). De modo geral, para cada carro, exceto o primeiro, há
+     2 possibilidades. O número total de modos de ocupar as vagas
+     é, portanto, 29 = 512.
+
+ 14) O espaço amostral, neste caso, é o conjunto de todas as possíveis
+     ordenações dos papéis. O número de vezes em que o papel
+     premiado aparece em cada posição é o mesmo. Logo, as chances
+     de premiação são iguais, qualquer que seja a ordem em que os
+     papéis são sorteados.
+
+ 15) (a) 20 × 19 × 18 = 6 840.
+      (b) A resposta não é a mesma porque cada comissão de 3 mem-
+          bros corresponde a 6 modos diferentes para escolher repre-
+          sentante, secretário e tesoureiro.
+      (c) Dividir o resultado em (a) por 6. Portanto, o número de
+          comissões é 6 840/6 = 1 140.
+
+ 16) Há 2 × 2 × 2 × 2 = 16 possibilidades para os sexos dos filhos.
+
+      (a) Dos 16 casos possíveis, em apenas 1 são todas meninas.
+          Logo, em 15 casos há pelo menos um menino, e a probabi-
+          lidade correspondente é 15/16.
+      (b) Há 1 caso em que os filhos são todos do sexo masculino e
+          1 caso em que são todos do sexo feminino. Logo, há 14
+          casos em que há filhos de ambos os sexos. A probabilidade
+          correspondente é 14/16 = 7/8.
+      (c) Os possíveis casos são 6: HHMM, HMHM, HMMH,
+          MHHM, MHMH, MMHH (que correspondem a). Logo,
+          a probabilidade de que os filhos formem 2 casais é
+          6/16 = 3/8.
+
+ 17) (a) Os professores de Cálculo e Álgebra Linear podem escolher
+         seus dias de provas de 5×5 = 25 modos. Em 5 desses casos,
+         as provas caem no mesmo dia. Logo, a probabilidade de
+                                                                83
+
+         que as provas sejam marcadas para o mesmo dia é igual
+         a 5/25 = 1/5. Outro raciocínio: uma vez que o professor
+         de Cálculo tenha marcado sua prova, a chance de que o de
+         Álgebra Linear escolha o mesmo dia é 1/5.
+     (b) O número total de escolhas para os dias de prova é
+         5 × 5 × 5 × 5 = 625. O número de modos de marcar as pro-
+         vas sem que caiam duas no mesmo dia é 5 × 4 × 3 × 2 = 120
+         (o primeiro professor pode escolher qualquer dos 5 dias, o
+         segundo, um dos 4 restantes e assim por diante). Logo, a
+         probabilidade de que as provas caiam em dias distintos é
+         120/625 = 24/125.
+
+18) Suponha o time A posicionado em seu grupo. B terá 23 posições
+    possíveis, em 11 das quais fica no grupo de A. A resposta é
+    11/23.
+
+19) O número de modos de selecionar 2 pés de sapatos é C126 . Para
+
+    selecionar 1 par de sapatos devemos selecionar um dos 6 pares.
+    A probabilidade de que se forme um par é igual a 6/66 = 1/11.
+         4 = 17 750.
+20) (a) C27
+     (b) Como José já está escolhido, devemos escolher 3 pessoas
+                                                  3 = 2 600.
+         dentre as 26 que sobraram. A resposta é C26
+     (c) Como Márcia não pode ser escolhida, devemos escolher 4
+                                          4 = 14 950.
+         dentre 26 pessoas. A resposta é C26
+          2 .C 2 = 6 930.
+     (d) C12  15
+          1 .C 3 + C 2 .C 2 + C 3 .C 1 = 15 690.
+     (e) C12  15    12 15      12 15
+         6 = 50 063 860.
+21) (a) C60
+     (b) Em ambos os casos, a probabilidade de ganhar é
+         1/50 063 860.
+     (c) Quem aposta em 8 números, aposta em C86 = 56 resulta-
+         dos. Logo, as chances de ganhar são 56 vezes maiores.
+84                                CAP. 7: SOLUÇÕES DOS EXERCÍCIOS
+
+
+      (d) Não.
+
+ 22) O número de resultados possíveis é 65 .
+
+      (a) Para formar um par, deve-se primeiramente selecionar o
+          tipo do par (6 modos), depois, os dados em que o par se
+          formará (C52 = 10 modos) e, finalmente, os resultados dos
+          outros três dados (5 × 4 × 3 = 60 modos). A resposta é
+          6 × 10 × 60     25
+                 5
+                        =    .
+               6          54
+      (b) Para formar dois pares, deve-se primeiramente selecionar
+          os tipos dos pares (C62 = 15 modos), depois os dados em
+          que os pares se formarão (C52 .C32 = 30 modos) e, final-
+          mente, o resultado do outro dado (4 modos). A resposta é
+          15 × 30 × 4      25
+                 5
+                        =      .
+               6          108
+      (c) Para formar uma trinca, deve-se primeiramente selecionar
+          o tipo da trinca (6 modos), depois, os dados em que a trinca
+          se formará (C53 = 10 modos) e, finalmente, os resultados
+          dos outros dois dados (5 × 4 = 20 modos). A resposta é
+          6 × 10 × 20      25
+                 5
+                        =      .
+               6          162
+      (d) Para formar uma quadra, deve-se primeiramente selecionar
+          o tipo da quadra (6 modos), depois, os dados em que a
+          quadra se formará ( = 5 modos) e, finalmente, os resultados
+          do outro dado (C54 = 5 modos). A resposta é
+
+                              6×5×5     25
+                                    =       .
+                                65    1 296
+                                           6       1
+      (e) Há apenas 6 quinas. A resposta é    =        .
+                                           65    1 296
+      (f) Há dois tipos de sequências (12345 e 23456). Para for-
+          mar uma delas, basta escolher o resultado de cada dado
+                                                    2 × 120    5
+          (5×4×3×2×1 = 120 modos). A resposta é             =     .
+                                                       65     162
+                                                                 85
+
+     (g) Para formar um full hand, deve-se primeiramente selecio-
+         nar o tipo da trinca (6 modos), depois, os dados em que
+         a trinca se formará (C53 = 10 modos) e, finalmente, o tipo
+                                         6 × 10 × 5     25
+         do par (5 modos). A resposta é              =     .
+                                             65        648
+23) O número de casos possíveis para os signos é
+
+                       12 × 12 × 12 × 12 = 124 .
+
+     (a) O número de casos em que os signos são diferentes é
+         12 × 11 × 10 × 9. Logo, a probabilidade de haver alguma
+                                                12.11.10.9   41
+         coincidência de signos zodiacais é 1 −            = .
+                                                   124       96
+     (b) As três pessoas podem ser selecionadas de C43 = 4 modos;
+         o signo delas, de 12 modos; o signo da pessoa restante, de
+                                  4 × 12 × 11     11
+         11 modos. A resposta é                =     .
+                                      124        432
+     (c) Há 12 casos em que as quatro pessoas têm o mesmo signo.
+                        12      1
+         A resposta é 4 =           .
+                       12     1 728
+     (d) Para que haja duas pessoas com um mesmo signo e duas
+         outras pessoas com outro signo, os signos podem ser seleci-
+         onados de C122 = 66 modos; depois, os pares de cada signo
+
+         podem ser selecionados de C42 = 6 modos. A resposta é
+         66 × 6     11
+             4
+                 =      .
+           12      576
+24) (a) O segundo melhor jogador será vice-campeão se, e somente
+        se, não enfrentar o melhor jogador antes da final. Posto o
+        segundo melhor jogador na tabela, há 15 posições possíveis
+        para o melhor, e em 8 delas ele enfrenta o segundo melhor
+        jogador apenas na final. A resposta é 8/15.
+     (b) O quarto melhor jogador será vice-campeão se, e somente
+         se, não enfrentar nenhum dos três melhores jogadores antes
+         da final. Posto o quarto melhor jogador na tabela, há 15
+86                                CAP. 7: SOLUÇÕES DOS EXERCÍCIOS
+
+
+          posições possíveis para os melhores que ele, em 8 das quais
+          eles só enfrentarão o quarto melhor jogador na final. A
+                      C3      8
+          resposta é 38 =       .
+                     C15     65
+      (c) O número máximo é 3. Suponhamos os 16 jogadores nu-
+          merados de 1 a 16 e os jogos sendo: primeira fase: 1 2, 3
+          4, ..., 15, 16; segunda fase: vencedor do jogo 1 × vence-
+          dor do 2, ... vencedor do jogo 7 × vencedor do 8. Há 6
+          jogadores piores que ele. Se ele ocupa a posição 1, devem
+          ser ocupadas por piores que ele as posições 2 (para que
+          ele passe para a segunda fase), 3 e 4 (para que ele passe
+          para a terceira fase); para que ele passe para a quarta fase,
+          as posições 5, 6, 7 e 8 também devem ser ocupadas por
+          jogadores piores que ele, o que é impossível.
+      (d) A probabilidade de ele disputar 3 partidas é a probabili-
+          dade de as posições 2, 3 e 4 serem ocupadas por jogadores
+                                        C3     4
+          piores que ele, que é igual a 36 = .
+                                        C15   91
+
+ 25) (a) Cada lançamento possui 6 resultados possíveis. Assim,
+         há 6 × 6 = 36 resultados possíveis para os resultados do
+         1o e 3o dados (o 2o não importa aqui). Desses, há 2×2 = 4
+         casos em que em ambos os casos sai uma face azul e
+         4 × 4 = 16 casos em que as faces são ambas vermelhas.
+         Logo, a probabilidade de que as faces tenham a mesma cor
+                                   4 + 16    5
+         no 1o e 3o lançamentos é         = .
+                                     36      9
+     (b) O número total de resultados em que o 1o e 2o dados for-
+         necem o mesmo resultado é igual a
+
+                          2 × 2 × 6 + 4 × 4 × 6 = 120
+
+          (a primeira parcela corresponde à situação em que as
+          duas primeiras faces são vermelhas, e a segunda, à situa-
+                                                                    87
+
+         ção em que as duas primeiras faces são azuis). O nú-
+         mero de resultados em que as 3 faces têm a mesma cor
+         é 2 × 2 × 2 + 4 × 4 × 4 = 72. Logo, a probabilidade pedida
+            72     3
+         é      = (note que esta probabilidade é maior do que a
+           120     5
+         do item anterior).
+26) A função fica determinada quando se escolhem os m elemen-
+    tos de In que formarão a imagem, o que pode ser feito de Cnm
+    maneiras, no primeiro caso, e de CRnm = Cn+m−1
+                                             m     maneiras, no
+    segundo caso.
+27) Ignoremos o problema do 0 na primeira casa. Há C73 = 35 modos
+    de escolher os lugares dos algarismos 4, C42 = 6 de escolher os
+    lugares dos 8, e 8×8 = 64 modos de preencher as casas restantes,
+    num total de 35 × 6 × 64 = 13 440 números. Devemos descontar
+    os números começados em 0. Há C63 = 20 modos de escolher os
+    lugares dos algarismos 4, C32 = 3 de escolher os lugares dos 8, e 8
+    modos de preencher a casa restante, num total de 20×3×8 = 480
+    números começados em 0. A resposta é 13 440 − 480 = 12 960.
+28) (a) Essas funções são bijetoras. A resposta é n!.
+     (b) Um elemento de B tem sua imagem inversa formada por
+         dois elementos, e os demais têm imagens inversas unitárias.
+         Esse elemento de B pode ser selecionado de n modos, e sua
+         imagem inversa, de Cn+12  modos. Depois disso, há (n − 1)!
+         modos de determinar as imagens dos demais elementos de
+         A, pois a correspondência entre esses elementos restantes
+         em A e B é biunívoca. A resposta é
+
+                            2                 (n + 1)!n
+                         n.Cn+1 .(n − 1)! =             .
+                                                  2
+     (c) Neste caso, temos as alternativas:
+           i) Três elementos de A têm a mesma imagem em B, e a
+              correspondência entre os demais n−1 elementos de A e
+88                               CAP. 7: SOLUÇÕES DOS EXERCÍCIOS
+
+                                                                 3
+               os demais n − 1 elementos de B é biunívoca. Há Cn+2
+               modos de escolher os três elementos de A, n modos
+               de escolher a imagem deles em B e (n − 1)! modos
+               de construir uma correspondência biunívoca entre os
+               elementos restantes. Há Cn+23 .n.(n − 1)! = n(n + 2)!
+                                                               6
+               funções desse tipo.
+           ii) Há dois pares de elementos de A com imagens idên-
+               ticas em B, e a correspondência entre os demais
+               n − 2 elementos de A e os demais n − 2 elementos
+               de B é biunívoca. Há Cn2 modos de escolher os dois
+               elementos de B, Cn+2 2 .C 2 modos de escolher suas
+                                          n
+               imagens inversas em A e (n − 2)! modos estabele-
+               cer a correspondência entre os elementos restantes.
+                        2 .C 2 .(n − 2)! = n(3n + 1)(n + 2)! funções
+               Há Cn2 .Cn+2   n
+                                                  24
+               desse tipo.
+          A resposta é
+             n(n + 2)! n(3n + 1)(n + 2)!   n(3n + 1)(n + 2)!
+                      +                  =                   .
+                 6            24                  24
+
+ 29) Chamemos de D o conjunto C − C1 . Há quatro tipos de planos,
+     determinados por:
+
+       i) três pontos de D;
+      ii) dois pontos de D e um de C1 ;
+      iii) um ponto de D e dois de C1 ;
+      iv) três pontos de C1 .
+                   3 + 8.C 2 + 12.C 2 + 1 = 1 085.
+     A resposta é C12     12       8
+
+ 30) Chegam 4 cientistas A, B, C, D. Com as chaves que possuem,
+     abrem alguns cadeados, mas não todos. Existe pelo menos um
+     cadeado que eles não conseguem abrir. Na situação do número
+                                                           89
+
+mínimo de cadeados, existe exatamente um cadeado que eles
+não conseguem abrir. Batize tal cadeado de ABCD. Portanto,
+ABCD é o cadeado cuja chave não está em poder de A, nem
+de B, nem de C e nem de D. Qualquer outro cientista tem a
+chave desse cadeado, pois esse cientista e A, B, C e D formam
+um grupo de 5 cientistas e, portanto, nesse grupo alguém pos-
+sui a chave. Como o alguém não é nem A, nem B, nem C e
+nem D, deve ser o outro. Batize, analogamente, os demais ca-
+deados. Verifique agora que a correspondência entre cadeados e
+seus nomes é biunívoca, isto é, cadeados diferentes têm nomes
+diferentes (isso porque estamos na situação do número mínimo
+de cadeados) e cadeados de nomes diferentes são diferentes (se
+X está no nome de um cadeado e não está no nome do outro, X
+tem a chave deste e não tem a chave daquele).
+
+(a) O número mínimo de cadeados é igual ao número de nomes
+                  4 = 330.
+    de cadeados, C11
+(b) Cada cientista X possui as chaves dos cadeados que não
+    possuem X no nome. A resposta é C104 = 210.
+

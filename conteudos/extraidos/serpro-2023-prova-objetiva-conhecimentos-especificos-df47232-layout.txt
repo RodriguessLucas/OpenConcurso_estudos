@@ -1,0 +1,277 @@
+    84600101344553                                                                            CEBRASPE – SERPRO – Edital: 2023
+
+                                  -- CONHECIMENTOS ESPECÍFICOS --
+Com base na NBR ISO/IEC 27000, julgue os próximos itens, a           Considerando que existem diferentes tipos de banco de dados,
+respeito das definições para confiabilidade e integridade.           como os bancos de dados relacionais e os não relacionais (ou
+51 A integridade é uma propriedade que visa aplicar                  NoSQL), julgue os itens a seguir.
+    conhecimentos e habilidades para garantir a assinatura           66 Considere-se que, em um banco de dados, constem duas
+    digital.                                                            tabelas — clientes e pedidos — e que na primeira tabela
+52 A confidencialidade é uma propriedade segundo a qual as              haja informações dos clientes, como ID, nome e endereço, e
+    informações não podem ser disponibilizadas a indivíduos,            na segunda tabela, informações dos pedidos realizados pelos
+    entidades ou processos que não estejam previamente                  clientes, como ID do pedido, data e valor total. Nessa
+    autorizados.                                                        situação hipotética, para retornar ao nome e ao endereço de
+                                                                        clientes que já realizaram pedidos, é correto usar o comando
+Acerca de conceitos relacionados a controle de acesso, julgue os        SELECT em conjunto com a cláusula LEFT JOIN.
+itens a seguir.
+                                                                     67 No banco de dados orientado a documento, é possível fazer
+53 Em situações de gerenciamento de acesso de usuários a                referência a outro documento dentro da mesma coleção por
+     sistemas críticos, o uso de ferramentas de segundo fator de        meio de um campo específico, o qual contém o endereço do
+     autenticação e gerenciamento de acesso privilegiado é              documento referenciado.
+     restrito aos administradores do sistema.                        68 A modelagem de dados lógica, cujo objetivo é especificar
+54 O uso de processos e ferramentas para criar, atribuir,               entidades, atributos, relacionamentos e restrições, considera
+     gerenciar e revogar credenciais de acesso para usuários é          aspectos técnicos de implementação, como desempenho e
+     considerado uma boa prática de segurança da informação.            integridade dos dados.
+Julgue os itens que se seguem, relativos à política de segurança     Julgue o seguinte item, a respeito da gestão de banco de dados.
+da informação, segundo a NBR ISO/IEC 27001:2013.
+                                                                     69 O particionamento, que é uma técnica utilizada para dividir o
+55 A política de segurança da informação somente deve ser                banco de dados em partes menores denominadas partições,
+     comunicada dentro da organização quando for apropriado.             garante a disponibilidade do banco de dados, especialmente
+56 A política de segurança da informação deve estar disponível           em sistemas com grande volume de dados.
+     como referência aberta para consulta fora da organização.
+                                                                     No que se refere a servidores web e de aplicações, julgue os itens
+Acerca do uso do Open ID Connect e das técnicas de                   subsecutivos.
+autenticação a ele relacionadas, julgue os itens subsequentes.       70 O console de administração do Wildfly é uma interface
+57 O Open ID Connect não suporta a autorização delegada;                 baseada na web que permite gerenciar o servidor Wildfly e
+    nesse caso, deve existir o gateway de autenticação                   os aplicativos implantados; para que o usuário acesse o
+    configurado.                                                         console de administração ao digitar a respectiva URL, é
+58 ID Token é um artefato que carrega informações pessoais               necessário configurar o arquivo standalone.xml com as
+    sobre os usuários finais, os quais se autenticam em um fluxo         credenciais de administração.
+    Open ID Connect.                                                 71 Para o correto funcionamento do servidor web Nginx no
+                                                                         Debian/Ubuntu, é necessário realizar a liberação do HTTP e
+Quanto ao OWASP Top 10, julgue os itens seguintes.                       do HTTPS no firewall por meio da habilitação do perfil
+59 Quando os desenvolvedores de software não testam a                    Nginx Full.
+   compatibilidade de bibliotecas atualizadas ou corrigidas, isso
+   caracteriza um problema de segurança que o OWASP                         Um usuário solicitou a um programador a criação de um
+   nomeia como componentes vulneráveis e desatualizados.             programa Python que permita calcular a área e o perímetro de um
+60 O controle de acesso quebrado é uma violação do princípio
+                                                                     círculo. O programa deve pedir ao usuário para inserir o raio do
+   de privilégio mínimo: normalmente, o acesso deve ser              círculo e, em seguida, exibir, na tela, a área e o perímetro do
+                                                                     círculo.
+   concedido apenas para recursos, funções ou usuários
+   específicos; em caso de violação, isso significa que o acesso     A partir dessa situação hipotética, julgue o item subsecutivo,
+   está disponível para qualquer um.                                 considerando que a fórmula para calcular a área de um círculo
+                                                                     seja π vezes o raio ao quadrado; que a fórmula para calcular o
+Julgue os próximos itens, relativos às metodologias Scrum e XP e     perímetro seja 2 vezes π vezes o raio; e, finalmente, que o valor
+à biblioteca ITIL v4.                                                de π seja 3,14159.
+61 Enquanto a metodologia Scrum traz uma abordagem mais              72 O código a seguir está sintaticamente correto e atende à
+     voltada para a gestão, com maior foco nas reuniões, no               necessidade do usuário.
+     planejamento e na melhoria contínua, a metodologia XP tem
+     maior enfoque nas práticas técnicas.                                PI = 3.14159
+62 Na metodologia Scrum, as pessoas envolvidas no processo               raio = float(input(“Digite o raio do círculo:
+     de desenvolvimento são dividas em três papéis principais: o         “))
+                                                                         area = PI * raio ** 2
+     scrum master, o product owner e o product backlog.                  perimetro = 2 * PI * raio
+63 Na metodologia XP, todo código deve possuir testes de                 print(“A área do círculo é:”, area)
+     unidade, os quais devem ser executados com sucesso antes            print(“O perímetro do círculo é:”, perimetro)
+     que uma entrega seja feita.
+64 Conforme um dos princípios orientadores do ITIL v4, ao se
+                                                                     O React é compatível com outras bibliotecas e frameworks, como
+     fazer o design de um novo serviço ou processo, o                o Redux e o AngularJS, e pode ser integrado a essas tecnologias.
+     recomendado é sempre analisar o que já está implementado.       Em relação aos procedimentos necessários para realizar uma
+                                                                     integração do React com o AngularJS, julgue o item subsequente.
+65 O ITIL v4 não recomenda a utilização do método ágil Lean
+     para viabilizar a transformação digital dos clientes, uma vez   73 Para permitir a integração entre os frameworks React e
+     que essa versão do ITIL não foca na otimização dos                   AngularJS, um passo a ser executado é criar um componente
+     processos que envolvem tarefas repetitivas.                          React e renderizá-lo dentro desse elemento, usando-se o
+                                                                          método ReactDOM.render().
+     84600101344553                                                                           CEBRASPE – SERPRO – Edital: 2023
+SPA (single-page app), ou aplicativo de página única, é uma          Julgue os itens seguintes, relativos às ferramentas de gestão de
+abordagem para criar interfaces web em que todas as interações       configuração.
+acontecem dentro de uma única página web. Acerca do SPA,             81 No Git, o usuário, para compartilhar um commit com
+julgue o item a seguir.
+                                                                        membros de sua equipe de desenvolvimento, deve executar
+74 Umas das desvantagens de usar o SPA é que o conteúdo não             os três passos descritos a seguir: adicionar arquivos da cópia
+    é atualizado dinamicamente, sendo necessário carregar uma           de trabalho à área de staging, usando o comando git add;
+    nova página a cada interação do usuário, o que pode
+                                                                        enviar para seu repositório local, usando o comando git
+    ocasionar interrupções na navegação.
+                                                                        push; e enviar para um repositório remoto compartilhado,
+Quanto à adoção do SUS (System Usability Scale) no teste de             usando o comando git checkout.
+usabilidade, julgue o item seguinte.                                 82 No Git, havendo a necessidade de criar uma nova branch de
+75 O questionário SUS, que idealmente deve ser aplicado ao              nome systemmobile quando, por exemplo, se deseja
+    final do teste qualitativo, consiste de dez perguntas, e cada       adicionar código a um projeto, mas não se tem certeza se o
+    uma delas o usuário pode responder com base em uma escala           código funciona corretamente, é possível criar a referida
+    de 1 a 5, em que 1 significa discordo completamente e 5,
+                                                                        branch por meio do comando git                      add    -b
+    concordo completamente.
+                                                                        systemmobile.
+Julgue os próximos itens, relativos a tecnologias backend.
+                                                                     A respeito de WebSockets, julgue o item subsecutivo.
+76 Para facilitar a criação de imagens otimizadas do Docker, o
+    Spring Boot suporta a adição de um arquivo de índice de          83   O uso de WebSockets com HTTP/2 aproveita novos
+    camada ao jar e também suporta camadas para arquivos                  recursos, tal como multiplexação, que reduz o tempo e os
+    war, projetadas para separar o código com base na                     recursos necessários ao fazer várias solicitações ao servidor;
+    probabilidade de alteração entre as compilações do                    por usar CONNECT em vez de GET, pode ser preciso atualizar
+    aplicativo, uma vez que é mais provável que o código do               suas rotas e seus controladores.
+    aplicativo mude entre as compilações; logo, o código é
+    isolado em uma camada separada.                                  Julgue os itens subsequentes, referentes a ferramentas de
+77 Em relação à gestão de bloqueio em um banco de dados              integração assíncrona e contêineres.
+    relacional, o Hibernate 6.2 utiliza a estratégia otimista, uma   84 O Kubernetes permite agrupar hosts executados em
+    vez que essa estratégia assume que várias transações podem          contêineres Linux (LXC) em clusters Kubernetes, os quais
+    ser concluídas sem afetar outras, logo, nessa versão,               podem conter um kubelet, que é um grupo de um ou mais
+    prescinde-se da estratégia pessimista.                              contêineres implantados em um nó, suportando aplicações
+Com relação à tecnologia de desenvolvimento móvel, julgue os            que realizam, por exemplo, a transmissão de dados em
+itens subsecutivos.                                                     tempo real pelo Apache Kafka.
+78 Considerando-se que o código a seguir tenha sido                  85 O Apache Kafka 3.4 é uma plataforma voltada para
+     desenvolvido por meio de Flutter, que é uma estrutura de           processar dados de eventos de streaming ou dados que não
+     código aberto do Google para criar aplicativos                     têm início ou fim distintos. Ele possui recursos de publicar
+     multiplataforma, é correto afirmar que, nesse exemplo, há          (escrever) e assinar (ler) fluxos de eventos e de processar
+     dois widgets: o Center e o Text, os quais descrevem como           fluxos de eventos à medida que ocorrem; portanto, nessa
+     a visualização dos widgets deve parecer diante de sua              plataforma, prescinde-se do armazenamento de fluxos de
+     configuração e seu estado atuais.                                  eventos de forma durável.
+
+     import 'package:flutter/material.dart';                         A engenharia de requisitos é uma etapa crítica no
+                                                                     desenvolvimento de software, pois ajuda a garantir que o produto
+     void main() {                                                   final atenda às necessidades do cliente e aos objetivos do projeto.
+      runApp(
+                                                                     Acerca da engenharia de requisitos, julgue os itens subsequentes.
+      const Center(
+      child: Text(                                                   86 Os itens de backlog épicos não devem ser adicionados ao
+      'Hello, world!',                                                  backlog do produto, por serem muito amplos e de difícil
+      textDirection: TextDirection.ltr,                                 gestão pelo dono do produto e pelo time de
+      ),
+      ),                                                                desenvolvimento.
+      );                                                             87 O produto mínimo viável (MVP) é uma ferramenta
+     }                                                                  fundamental no processo de validação de uma ideia de
+79 No SQLite 3, é possível criar uma tabela com três colunas,           negócio, por meio da coleta de problemas, oportunidades e
+   X, Y e Z, tal que essas colunas não possuam qualquer tipo de         feedbacks.
+   dado específico atribuído, ou seja, é possível armazenar o        88 A análise de ponto de função tem como base as
+   que se quiser em qualquer uma dessas colunas, pois o SQLite
+                                                                        funcionalidades que um sistema deve realizar, enquanto a
+   é flexível e indulgente em relação aos tipos de dados.
+                                                                        story points é baseada em uma estimativa relativa, que
+80 O SQLite 3 possui características distintas de bancos de
+                                                                        compara a complexidade e o esforço de uma tarefa com
+   dados relacionais como PostgreSQL, Oracle e SqlServer;
+                                                                        outras já realizadas.
+   entre elas, está a característica de que, com o SQLite, o
+   processo que deseja acessar o banco de dados lê e escreve         89 A dívida técnica pode ser vista como um empréstimo que o
+   diretamente dos arquivos do banco de dados em disco, sem a           time de desenvolvimento faz para si mesmo com o objetivo
+   necessidade de haver processo de servidor intermediário, ou          de acelerar o processo de desenvolvimento, porém, por ser
+   seja, não há processo de servidor separado que gerencie o            considerada uma estratégia ruim, deve ser evitada, devido a
+   banco de dados SQLite.                                               suas possíveis consequências negativas.
+     84600101344553                                                                             CEBRASPE – SERPRO – Edital: 2023
+Julgue os itens que se seguem, tendo em vista que a qualidade de       Quanto a tecnologias de integração, julgue os itens seguintes.
+software pode ser avaliada por meio de testes, revisões, inspeções     101 A linguagem de programação CORBA permite a execução
+e outras técnicas.                                                         conjunta de diversos serviços, independentemente de onde os
+90   A técnica de revisão e programação por pares é útil para              servidores estejam localizados.
+     melhorar a qualidade do código e aumentar a compreensão           102 O serviço que atende uma API RESTful pode ser construído
+     do projeto, mas requer habilidades de comunicação e                   em uma linguagem de programação e depois alterado para
+     colaboração entre os membros da equipe.                               outra sem necessidade de alterar a comunicação entre cliente
+                                                                           e servidor.
+91   Os mocks são métodos utilizados para realizar testes
+                                                                       103 As solicitações e respostas empacotadas em mensagens
+     unitários quando é impossível testar o objeto real, seja
+                                                                           SOAP (Simple Object Access Protocol) são escritas em
+     porque ele não está disponível, seja porque não é possível
+                                                                           HTML e contêm as informações para a execução de um
+     executá-lo durante o teste.                                           web service.
+Acerca da gestão de configuração, julgue o item a seguir.              A respeito de clean code, julgue os itens que se seguem.
+92   A prática de database migration é fundamental em DevOps           104 O princípio de segregação de interface do SOLID determina
+     para garantir a consistência dos dados bem como sua                   a responsividade, em que uma mesma interface atende a
+     disponibilidade e segurança.                                          vários aparelhos, sem necessidade de modificações
+                                                                           individuais.
+A infraestrutura é fundamental para garantir o funcionamento
+                                                                       105 Uma das premissas para que um código seja considerado
+adequado de toda a tecnologia de uma empresa ou organização.               “limpo” é que suas funções sejam pequenas e cada uma
+A esse respeito, julgue o seguinte item.                                   execute apenas uma funcionalidade.
+93   O Terraform permite a criação, alteração e destruição de
+                                                                       Julgue os próximos itens, relativos aos 12 fatores (12 factories).
+     infraestrutura de nuvem em vários provedores e utiliza a
+     ShellScript para descrever a configuração de sistemas.            106 De acordo com o que preconizam os 12 factories, na
+                                                                           situação da figura a seguir, Release deve sempre ter um ID
+Quanto à resiliência de aplicações, referente à capacidade de um           de Release exclusivo e, como deve haver separação estrita
+aplicativo de fornecer seus serviços normalmente mesmo diante              entre os estágios de Build, Release e execução, torna-se
+de situações adversas, julgue o item a seguir.                             impossível fazer alterações no código em tempo de
+94   Arquiteturas de site ativo × ativo são utilizadas para garantir       execução, pois não há como propagar essas alterações de
+     a continuidade dos negócios e fornecer aos usuários uma               volta ao estágio de Build.
+     experiência ininterrupta.
+
+Acerca das abordagens low-code e no-code, julgue o item
+subsequente.
+95   Low-code e no-code são abordagens que utilizam
+     plataformas visuais e intuitivas para facilitar o
+     desenvolvimento de aplicativos de forma segura, sem
+     oferecer riscos.
+
+A respeito de padrões de projeto, julgue os próximos itens.            107 Considere-se que, na figura a seguir, Deploys sejam
+                                                                           ambientes onde os códigos são disponibilizados, tais como
+96   O padrão Decorator permite acrescentar funcionalidades a
+                                                                           ambiente de produção e de desenvolvimento, e que
+     um objeto em tempo de execução, flexibilizando a extensão
+                                                                           Codebase se refere a um repositório único em um sistema
+     de classes.                                                           de controle de revisão descentralizado tal como o Git. Nesse
+97   No catálogo GoF, a classe Factory Method tem, em seu                  caso, segundo o que preconizam os 12 factories, vários
+     escopo, os padrões Builder, Prototype, Composite e                    aplicativos devem compartilhar o mesmo código de modo
+     Iterator.                                                             que se tenha uma padronização e não haja comprometimento
+                                                                           com as dependências no repositório.
+98   O objetivo do padrão Observer do catálogo GoF é garantir
+     que todos os dependentes de um objeto sejam notificados
+     quando houver mudança no estado do referido objeto.
+
+Com relação a design de software, julgue os itens a seguir.
+99   Em DDD (Domain-Driven Design), ubiquitous language
+     representa o jargão utilizado no domínio projeto, que deve
+     ser entendido completamente pela área de negócio e pela
+     equipe de desenvolvimento.
+100 Os padrões SAGA e CQRS têm como objetivo manter a
+     consistência transacional      de    uma     arquitetura    de
+     microsserviços.
+    84600101344553                                                                           CEBRASPE – SERPRO – Edital: 2023
+                                                                     Acerca de armazenamento e processamento de dados, julgue os
+                                                                     itens a seguir.
+                                                                     116 A heterogeneidade é um dos requisitos de um sistema de
+                                                                          arquivos distribuídos e determina que as interfaces de
+                                                                          serviço devem ser definidas de modo que os softwares
+                                                                          clientes e servidores possam ser implementados para
+                                                                          diferentes sistemas operacionais.
+                                                                     117 O MapReduce possibilita o processamento de um grande
+                                                                          volume de dados por distribuir o processamento entre
+                                                                          diferentes computadores.
+                                                                     118 Big data é um conceito definido exclusivamente pelo volume
+                                                                          de dados utilizados em análises.
+                                                                     119 Em um processamento paralelo, o uso de P processadores
+                                                                          aumenta a velocidade de processamento de uma aplicação
+                                                                          em um fator de P.
+                                                                     120 Uma das características do data lake é armazenar um grande
+                                                                          volume de dados brutos e heterogêneos, oriundos de diversas
+                                                                          fontes distintas.
+                                                                     Espaço livre
+
+
+Tendo como referência inicial a figura precedente, julgue os itens
+a seguir, relativos a orientação a serviço.
+108 Na abordagem IaaS, dos itens listados na figura, o usuário é
+    responsável      por   Applications,      Data,    Runtime,
+    Middleware e O/S, ao passo que um fornecedor é
+    responsável por gerenciar a Storage e a Virtualization,
+    por exemplo.
+109 Assim como na PaaS, na abordagem IaaS há necessidade de
+    o usuário manter e atualizar os produtos de software,
+    incluindo o sistema operacional, uma vez que os provedores
+    de serviços garantem e proveem os itens que se encontram
+    abaixo de Middleware na figura.
+110 Na abordagem PaaS, de todos os itens listados na figura, o
+    usuário    tem     responsabilidade   somente     quanto    a
+    Applications e Data.
+
+Aprendizado de máquina é um subcampo da inteligência artificial
+que consiste no treinamento de modelos computacionais para que
+possam reconhecer padrões e, a partir de um conjunto de dados
+de entrada, prever o valor de uma variável de saída. Em relação
+ao aprendizado de máquina, julgue os itens a seguir.
+111 A matriz de confusão permite avaliar o desempenho de um
+    modelo de classificação a partir da frequência de erros e
+    acertos.
+112 A   regressão logística utiliza variáveis independentes
+    categóricas para prever uma variável lógica ou booliana.
+113 A medida de confiança de uma regra de associação é
+    calculada pela frequência com que tal regra aparece em
+    transações individuais na base de dados transacional.
+114 Em aprendizado de máquina, as características de entrada e
+    saída são definidas, respectivamente, como atributos
+    previsores e atributos alvo ou meta.
+115 As técnicas de agrupamento têm por objetivo fazer a
+    previsão de um atributo alvo a partir do agrupamento de
+    dados que compartilhem padrões semelhantes.
+

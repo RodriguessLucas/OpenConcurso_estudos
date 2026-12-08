@@ -1,0 +1,1551 @@
+                          BANCO DO NORDESTE DO BRASIL S.A. (BNB)
+ CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A FORMAÇÃO DE CADASTRO DE RESERVA NO
+   CARGO DE ESPECIALISTA TÉCNICO – ANALISTA DE SISTEMAS DO BANCO DO NORDESTE DO BRASIL
+                        EDITAL Nº 1 – BNB, DE 22 DE SETEMBRO DE 2022
+
+             O Presidente do Banco do Nordeste do Brasil S.A., tendo em vista o disposto na Lei Federal nº
+1.649, de 19 de julho de 1952, e suas alterações, torna pública a realização de concurso público para o
+provimento de vagas e a formação de cadastro de reserva no cargo de Especialista Técnico – Analista de
+Sistemas do Banco do Nordeste do Brasil S.A., mediante as condições estabelecidas neste edital.
+1 DAS DISPOSIÇÕES PRELIMINARES
+1.1 O concurso público será regido por este edital e executado pelo Centro Brasileiro de Pesquisa em
+Avaliação e Seleção e de Promoção de Eventos (Cebraspe).
+1.2 A seleção para o cargo de que trata este edital compreenderá exame de habilidades e conhecimentos,
+mediante aplicação de provas objetivas, de caráter eliminatório e classificatório, de responsabilidade do
+Cebraspe.
+1.3 As provas objetivas, para todos os candidatos, bem como a avaliação biopsicossocial dos candidatos que
+solicitarem concorrer às vagas reservadas às pessoas com deficiência e o procedimento de
+heteroidentificação complementar à autodeclaração dos candidatos negros, serão realizadas nas cidades de
+Fortaleza/CE, Recife/PE e Salvador/BA.
+1.3.1 Havendo indisponibilidade de locais suficientes ou adequados nas localidades de realização das provas,
+estas poderão ser realizadas em outras localidades.
+1.4 Os candidatos contratados estarão subordinados à Consolidação das Leis do Trabalho (CLT).
+1.5 Os candidatos contratados contarão com os benefícios legais, corporativos e outros estabelecidos em
+acordos coletivos, dentre os quais se destacam:
+a) auxílio-refeição;
+b) auxílio cesta alimentação;
+c) 13ª cesta alimentação;
+d) auxílio-creche;
+e) seguro de vida em grupo;
+f) direitos previstos na CLT;
+g) possibilidade de participação em plano de previdência complementar, de forma contributiva;
+h) oportunidade de ascensão e desenvolvimento profissional.
+2 DO CARGO DE ESPECIALISTA TÉCNICO – ANALISTA DE SISTEMAS
+REQUISITO:
+a) diploma, devidamente registrado, de conclusão de curso de graduação em bacharelado e(ou) tecnólogo
+de nível superior em Análise de Sistemas, Análise de Sistemas – Informática, Análise de Sistemas (Sistemas
+de Informação), Análise e Desenvolvimento de Sistemas, Análises de Sistemas, Ciência & Tecnologia, Ciência
+da Computação, Ciência da Computação e Informática, Ciência da Informação, Ciências da Computação,
+Ciências da Informação e da Documentação, Computação, Computação – ênfase em Sistemas de Informação,
+Computação Aplicada às Engenharias, Computação Científica, Computação Sistemas de Informação,
+Desenvolvimento de Sistemas, Engenharia da Computação, Engenharia da Informação, Engenharia de
+Computação, Engenharia de Software, Gestão da Tecnologia da Informação, Informática, Informática –
+Análise de Sistemas, Informática – Sistema de Informação, Informática de Gestão, Processamento de Dados,
+Redes de Computadores, Segurança da Informação, Sistema de Informação Gerencial, Sistema de
+Informações, Sistemas de Informação, Sistemas de Informações, Sistemas para Internet, Tecnologia da
+
+                                                                                                          1
+Informação, Tecnologia em Projeto de Sistemas de Informações ou Tecnologia em Telemática, fornecido por
+instituição de ensino superior reconhecida pelo Ministério da Educação (MEC); OU
+b) diploma de conclusão de graduação de nível superior em qualquer área de formação, acrescido de
+diploma/certificado de pós-graduação na área de Informática e(ou) na área de Segurança da Informação,
+com carga mínima de 360 horas/aula, fornecido por instituição de ensino superior reconhecida pelo MEC.
+DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: desenvolver e implementar programas de investimento, projetos,
+processos, sistemas, produtos e serviços para o BNB, cuja solução implica níveis elevados de complexidade,
+articulação conceitual e multidisciplinar e tecnicidade; contribuir para a sustentabilidade, expansão e lucro
+do BNB, como uma organização de desenvolvimento regional moderna; identificar e investigar situações
+relativas à Tecnologia da Informação (TI), propondo soluções conhecidas aplicáveis ou prospectando novas
+soluções no mercado externo; atuar como interface de sua área de trabalho junto às Unidades de Negócios
+e(ou) de Suporte, atendendo às demandas e necessidades específicas dessas Unidades.
+REMUNERAÇÃO: durante o contrato de experiência, o vencimento do cargo será no valor de R$ 4.702,32,
+acrescido de 1/3 de gratificação mensal, no valor de R$ 1.567,44, totalizando a remuneração inicial atual de
+R$ 6.269,76. Após o término do contrato de experiência, com resultado satisfatório, o ocupante do cargo fará
+jus, além da remuneração inicial, a uma remuneração adicional do exercício de função em comissão, na forma
+da regulamentação interna.
+JORNADA DE TRABALHO: 30 horas semanais.
+2.1 DOS PERFIS
+2.2.1 CARGO 1: ESPECIALISTA TÉCNICO – ANALISTA DE SISTEMAS – PERFIL 1: DESENVOLVIMENTO DE
+SISTEMAS
+2.2.2 CARGO 2: ESPECIALISTA TÉCNICO – ANALISTA DE SISTEMAS – PERFIL 2: INFRAESTRUTURA E
+SEGURANÇA DA INFORMAÇÃO
+3 DOS REQUISITOS BÁSICOS PARA CONTRATAÇÃO
+3.1 Ser aprovado no concurso público.
+3.2 Ter a nacionalidade brasileira ou portuguesa e, no caso de nacionalidade portuguesa, estar amparado
+pelo Estatuto de Igualdade entre Brasileiros e Portugueses, com reconhecimento do gozo dos direitos
+políticos, nos termos do § 1º do art. 12 da Constituição Federal.
+3.3 Estar em gozo dos direitos políticos.
+3.4 Estar quite com as obrigações militares, em caso de candidato do sexo masculino.
+3.5 Estar quite com as obrigações eleitorais.
+3.6 Possuir os requisitos exigidos para o exercício do cargo/perfil, conforme o item 2 deste edital.
+3.7 Ter idade mínima de 18 anos completos na data da posse.
+3.8 Ter aptidão física e mental para o exercício das atribuições do cargo/perfil.
+3.9 O candidato deverá declarar, na solicitação de inscrição, que tem ciência e aceita que, caso aprovado,
+deverá entregar os documentos comprobatórios dos requisitos exigidos para o cargo/perfil por ocasião da
+contratação.
+3.10 Cumprir as determinações deste edital.
+4 DAS VAGAS E DA LOTAÇÃO
+       Cargo/Perfil                        Vagas                               Cadastro de reserva
+
+
+
+
+                                                                                                           2
+                                       Vagas                               Vagas
+                                                   Vagas                               Vagas
+                                     reservadas                          reservadas
+                         Vagas para              reservadas Vagas para               reservadas
+                                        para                                para
+                           ampla                    para       ampla                    para
+                                     candidatos                          candidatos
+                        concorrência             candidatos concorrência             candidatos
+                                        com                                 com
+                                                   negros                              negros
+                                     deficiência                         deficiência
+ Cargo 1: Especialista
+ Técnico – Analista de
+ Sistemas – Perfil 1:          3              *            1             90             6           24
+ Desenvolvimento de
+ Sistemas
+ Cargo 2: Especialista
+ Técnico – Analista de
+ Sistemas – Perfil 2:
+                               2              *            *             60             4           16
+ Infraestrutura e
+ Segurança da
+ informação
+* Não há vagas para provimento imediato, em razão do quantitativo ofertado, sendo mantido o cadastro de
+reserva.
+4.1 Os candidatos contratados serão lotados na sede do BNB, na cidade de Fortaleza/CE.
+5 DAS RESERVAS DE VAGAS
+5.1 VAGAS DESTINADAS AOS CANDIDATOS COM DEFICIÊNCIA
+5.1.1 Das vagas destinadas ao cargo/perfil e das que vierem a ser criadas durante o prazo de validade do
+concurso, no mínimo 5% serão providas na forma da Lei Federal nº 13.146, de 6 de julho de 2015, do Decreto
+Federal nº 3.298, de 20 de dezembro de 1999, e do Decreto Federal nº 9.508, de 24 de setembro de 2018.
+5.1.1.1 Caso a aplicação do percentual de que trata o subitem 5.1.1 deste edital resulte em número
+fracionado, este deverá ser elevado até o primeiro número inteiro subsequente, desde que não ultrapasse
+20% das vagas oferecidas.
+5.1.1.2 O percentual mínimo de reserva será observado na hipótese de aproveitamento de vagas
+remanescentes e na formação de cadastro de reserva.
+5.1.1.3 As vagas reservadas às pessoas com deficiência poderão ser ocupadas por candidatos sem deficiência
+na hipótese de não haver inscrição ou aprovação de candidatos com deficiência no concurso.
+5.1.1.4 Serão consideradas pessoas com deficiência aquelas que se enquadrarem no art. 2º da Lei
+nº 13.146/2015; nas categorias discriminadas no art. 4º do Decreto nº 3.298/1999, com as alterações
+introduzidas pelo Decreto nº 5.296/2004; no § 1º do art. 1º da Lei nº 12.764, de 27 de dezembro de 2012
+(Transtorno do Espectro Autista); e na Lei nº 14.126, de 21 de março de 2021, observados os dispositivos da
+Convenção sobre os Direitos da Pessoa com Deficiência e seu Protocolo Facultativo, ratificados pelo Decreto
+Federal nº 6.949/2009.
+5.1.2 Para concorrer a uma das vagas reservadas, o candidato deverá:
+a) no ato da solicitação de inscrição, informar que deseja concorrer às vagas reservadas às pessoas com
+deficiência;
+b) enviar, via upload, a imagem legível de laudo médico, cuja data de emissão seja, no máximo, nos 12 meses
+anteriores à data de publicação deste edital. O laudo deve atestar a espécie e o grau ou o nível de sua
+deficiência, com expressa referência ao código correspondente da Classificação Internacional de Doenças
+(CID-10), bem como a provável causa da deficiência. Deve, ainda, conter a assinatura e o carimbo do médico
+
+                                                                                                         3
+com o número de sua inscrição no Conselho Regional de Medicina (CRM), na forma do subitem 5.1.2.1 deste
+edital e conforme modelo disponível no Anexo II deste edital.
+5.1.2.1 O candidato com deficiência deverá enviar, no período de inscrição estabelecido no cronograma
+constante do Anexo I deste edital, via upload, por meio de link específico no endereço eletrônico
+http://www.cebraspe.org.br/concursos/banco_do_nordeste_22, imagem legível do laudo médico a que se
+refere o subitem 5.1.2 deste edital. Após esse período, a solicitação será indeferida, salvo nos casos de força
+maior e nos que forem de interesse da Administração.
+5.1.2.2 O envio da imagem legível do laudo médico é de responsabilidade exclusiva do candidato. O Cebraspe
+não se responsabiliza por qualquer tipo de problema que impeça a chegada desse documento a seu destino,
+seja de ordem técnica dos computadores, seja decorrente de falhas de comunicação, bem como por outros
+fatores que impossibilitem o envio.
+5.1.2.2.1 Somente serão aceitas imagens que estejam nas extensões “.png”, “.jpeg” e “.jpg”. O tamanho de
+cada imagem submetida deverá ser de, no máximo, 1 MB.
+5.1.2.3 O candidato deverá manter aos seus cuidados o original ou a cópia autenticada em cartório do
+documento constante do subitem 5.1.2 deste edital. Caso seja solicitado pelo Cebraspe, o candidato deverá
+enviar o referido documento por meio de carta registrada, para a confirmação da veracidade das
+informações.
+5.1.2.4 A imagem do laudo médico terá validade somente para este concurso público e não será devolvida,
+assim como não serão fornecidas cópias desse documento.
+5.1.3 O candidato com deficiência poderá requerer, na forma do subitem 6.4.9 deste edital, atendimento
+especial, no ato da inscrição, para o dia de realização das provas e das demais fases, devendo indicar as
+condições de que necessita para a realização destas, conforme o previsto no inciso III do art. 3º e no art. 4º
+do Decreto nº 9.508/2018.
+5.1.3.1 O candidato que se enquadrar na hipótese prevista no subitem 5.1.3 deste edital poderá solicitar
+atendimento especial unicamente para a condição estabelecida no seu laudo médico enviado conforme
+dispõe o subitem 5.1.2 deste edital.
+5.1.3.1.1 Ressalvadas as disposições previstas neste edital, os candidatos com deficiência participarão do
+concurso em igualdade de condições com os demais candidatos, no que tange ao conteúdo de provas, à
+avaliação e aos critérios de aprovação, ao horário e ao local de aplicação das provas, à nota mínima exigida
+para os demais candidatos e a todas as demais normas de regência do concurso.
+5.1.4 O candidato que for considerado pessoa com deficiência, após a avaliação biopsicossocial, terá seu
+nome e a respectiva pontuação publicados em lista única de classificação geral.
+5.1.5 A nomeação dos candidatos aprovados deverá obedecer à ordem de classificação, observados os
+critérios de alternância e de proporcionalidade entre a classificação da ampla concorrência e da reserva de
+vagas para as pessoas com deficiência, observado o percentual de reserva fixado no subitem 5.1.1 deste
+edital.
+5.1.6 A desclassificação, a desistência ou qualquer outro impedimento de candidato ocupante de vaga
+reservada implicará a sua substituição pelo próximo candidato com deficiência classificado, desde que haja
+candidato classificado nessa condição.
+5.1.7 A relação provisória dos candidatos com a inscrição deferida para concorrer na condição de pessoa com
+deficiência             será            divulgada              no             endereço               eletrônico
+http://www.cebraspe.org.br/concursos/banco_do_nordeste_22, na data provável estabelecida no
+cronograma constante do Anexo I deste edital.
+
+
+
+                                                                                                             4
+5.1.7.1 O candidato que desejar interpor recurso contra a relação provisória dos candidatos com a inscrição
+deferida para concorrer na condição de pessoa com deficiência deverá observar os procedimentos
+disciplinados na respectiva relação provisória.
+5.1.7.2 No período de interposição de recurso, não haverá a possibilidade de envio da documentação
+pendente anexa ao recurso ou complementação desta.
+5.1.8 A inobservância do disposto no subitem 5.1.2 deste edital acarretará a perda do direito ao pleito das
+vagas reservadas aos candidatos com deficiência.
+5.1.8.1 O candidato que não informar que deseja concorrer às vagas reservadas às pessoas com deficiência
+no aplicativo de inscrição não terá direito de concorrer às essas vagas. Apenas o envio do laudo médico não
+é suficiente para o deferimento da solicitação do candidato.
+5.1.9 DA AVALIAÇÃO BIOPSICOSSOCIAL
+5.1.9.1 Observados os empates na última colocação, serão convocados para a avaliação biopsicossocial:
+a) para o Cargo 1: Especialista Técnico – Analista de Sistemas – Perfil 1: Desenvolvimento de Sistemas: os
+14 candidatos mais bem classificados nas provas objetivas; e
+b) para o Cargo 2: Especialista Técnico – Analista de Sistemas – Perfil 2: Infraestrutura e Segurança da
+informação: os 10 candidatos mais bem classificados nas provas objetivas.
+5.1.9.2 O candidato com a inscrição deferida para concorrer na condição de pessoa com deficiência, se não
+eliminado no concurso, será convocado para se submeter à avaliação biopsicossocial promovida por equipe
+multiprofissional e interdisciplinar de responsabilidade do Cebraspe, formada por três profissionais
+capacitados atuantes nas áreas das deficiências que o candidato possuir, dentre os quais um deverá ser
+médico, e três profissionais da carreira a que o candidato concorrerá, que analisará a qualificação do
+candidato como pessoa com deficiência, nos termos do § 1º do art. 2º da Lei nº 13.146/2015, e suas
+alterações; dos arts. 3º e 4º do Decreto nº 3.298/1999; do § 1º do art. 1º da Lei nº 12.764/2012; e da Lei
+nº 14.126/2021, bem como do Decreto nº 9.508/2018, e suas alterações.
+5.1.9.3 A equipe multiprofissional e interdisciplinar emitirá parecer que observará:
+a) as informações prestadas pelo candidato no ato de inscrição no concurso público;
+b) a natureza das atribuições e das tarefas essenciais ao cargo/perfil, do emprego ou da função a
+desempenhar;
+c) a viabilidade das condições de acessibilidade e as adequações do ambiente de trabalho na execução das
+tarefas;
+d) a possibilidade de uso, pelo candidato, de equipamentos ou de outros meios que utilize de forma habitual;
+e) o resultado da avaliação com base no disposto no § 1º do art. 2º da Lei Federal nº 13.146/2015, sem
+prejuízo da adoção de critérios adicionais.
+5.1.9.4 Os candidatos deverão comparecer à avaliação biopsicossocial com uma hora de antecedência do
+horário fixado para seu início, munidos de documento de identidade original e de parecer de equipe
+multiprofissional e interdisciplinar (original ou cópia autenticada em cartório), cuja data de emissão seja, no
+máximo, nos últimos 12 meses anteriores à data de realização da avaliação, que ateste a espécie e o grau ou
+o nível de deficiência, com expressa referência ao código correspondente da CID-10, bem como a provável
+causa da deficiência, de acordo com o modelo constante do Anexo II deste edital, e, se for o caso, de exames
+complementares específicos que comprovem a deficiência.
+5.1.9.4.1 Por ocasião da avaliação biopsicossocial, o candidato cuja deficiência se enquadra no § 1º do art. 1º
+da Lei nº 12.764/2012 (Transtorno do Espectro Autista) deverá apresentar, ainda, relatório especializado,
+cuja data de emissão seja, no máximo, nos 12 meses anteriores à data da avaliação biopsicossocial. O relatório
+deverá conter a assinatura de médico psiquiatra, neurologista ou neuropediatra (com Registro em Quadro
+de Especialistas do Conselho Regional de Medicina) ou por psicólogo especializado na área de
+
+                                                                                                             5
+Neuropsicologia (com comprovação de registro no Conselho Federal de Psicologia), explicitando as seguintes
+características, associando-as a dados temporais (com início e duração de alterações e(ou) prejuízos):
+a) capacidade de comunicação e interação social;
+b) reciprocidade social;
+c) qualidade das relações interpessoais; e
+d) presença ou ausência de estereotipias verbais, estereotipias motoras, comportamentos repetitivos ou
+interesses específicos, restritos e fixos.
+5.1.9.5 O parecer de equipe multiprofissional e interdisciplinar (original ou cópia autenticada em cartório)
+será retido pelo Cebraspe por ocasião da realização da avaliação biopsicossocial e não será devolvido em
+hipótese alguma.
+5.1.9.6 Quando se tratar de deficiência auditiva, o candidato deverá apresentar, além de parecer de equipe
+multiprofissional e interdisciplinar, exame audiométrico – audiometria (original ou cópia autenticada em
+cartório) realizado no máximo 12 meses antes da data da avaliação biopsicossocial.
+5.1.9.7 Quando se tratar de deficiência visual, o parecer de equipe multiprofissional e interdisciplinar deverá
+conter informações expressas sobre a acuidade visual aferida com e sem correção e sobre a somatória da
+medida do campo visual em ambos os olhos.
+5.1.9.8 Perderá o direito de concorrer às vagas reservadas às pessoas com deficiência o candidato que, por
+ocasião da avaliação biopsicossocial:
+a) não apresentar parecer de equipe multiprofissional e interdisciplinar (original ou cópia autenticada em
+cartório);
+b) apresentar parecer de equipe multiprofissional e interdisciplinar em período superior a 12 meses
+anteriores à data de realização da avaliação biopsicossocial;
+c) deixar de cumprir as exigências de que tratam os subitens 5.1.9.4.1, 5.1.9.6 ou 5.1.9.7 deste edital,
+conforme o caso;
+d) não for considerado pessoa com deficiência na avaliação biopsicossocial;
+e) não comparecer à avaliação biopsicossocial;
+f) evadir-se do local de realização da avaliação biopsicossocial sem passar por todos os procedimentos da
+avaliação;
+g) não apresentar o documento de identidade original, na forma definida no subitem 13.10 deste edital.
+5.1.9.8.1 O candidato que não for considerado com deficiência na avaliação biopsicossocial, caso tenha nota
+suficiente no concurso, figurará na lista de classificação geral.
+5.1.9.9 As vagas definidas no subitem 5.1.1 deste edital que não forem providas por falta de candidatos com
+deficiência aprovados serão preenchidas pelos demais candidatos, observada a ordem geral de classificação.
+5.2 DAS VAGAS DESTINADAS AOS CANDIDATOS NEGROS
+5.2.1 Das vagas destinadas ao cargo/perfil e das que vierem a ser criadas durante o prazo de validade do
+concurso, 20% serão providas na forma da Lei nº 12.990, de 9 de junho de 2014, e da Portaria Normativa
+nº 4, de 6 de abril de 2018, alterada pela Portaria SGP/SEDGG/ME nº 14.635, de 14 de dezembro de 2021.
+5.2.1.1 Caso a aplicação do percentual de que trata o subitem 5.2.1 deste edital resulte em número
+fracionado, este será elevado até o primeiro número inteiro subsequente, em caso de fração igual ou maior
+que 0,5, ou diminuído para o número inteiro imediatamente inferior, em caso de fração menor que 0,5, nos
+termos do § 2º do art. 1º da Lei nº 12.990/2014.
+5.2.1.2 Somente haverá reserva imediata de vagas para os candidatos que se autodeclararem negros quando
+o número de vagas for igual ou superior a três.
+
+
+
+                                                                                                             6
+5.2.1.3 Para concorrer às vagas reservadas, o candidato deverá, no ato da inscrição, optar por concorrer às
+vagas reservadas aos negros e autodeclarar-se negro, conforme quesito cor ou raça utilizado pela Fundação
+Instituto Brasileiro de Geografia e Estatística (IBGE).
+5.2.1.4 A autodeclaração do candidato goza da presunção relativa de veracidade e terá validade somente
+para este concurso público.
+5.2.1.4.1 A autodeclaração do candidato será confirmada mediante procedimento de heteroidentificação.
+5.2.1.5 As informações prestadas no momento de inscrição são de inteira responsabilidade do candidato, na
+forma do art. 2º da Portaria Normativa nº 4/2018.
+5.2.2 DO PROCEDIMENTO DE HETEROIDENTIFICAÇÃO COMPLEMENTAR À AUTODECLARAÇÃO DOS
+CANDIDATOS NEGROS
+5.2.2.1 Respeitados os empates na última colocação, serão convocados para o procedimento de
+heteroidentificação:
+a) para o Cargo 1: Especialista Técnico – Analista de Sistemas – Perfil 1: Desenvolvimento de Sistemas: os
+45 candidatos mais bem classificados nas provas objetivas;
+b) para o Cargo 2: Especialista Técnico – Analista de Sistemas – Perfil 2: Infraestrutura e Segurança da
+informação: os 30 candidatos mais bem classificados nas provas objetivas.
+5.2.2.1.1 Os candidatos que se autodeclararam negros serão submetidos, imediatamente antes da
+homologação do resultado final no concurso, ao procedimento de heteroidentificação complementar à
+autodeclaração dos candidatos negros.
+5.2.2.2 Os candidatos habilitados dentro do quantitativo previsto no subitem 5.2.2.1 deste edital serão
+convocados para participarem do procedimento de heteroidentificação em edital específico para essa fase.
+5.2.2.3 Considera-se procedimento de heteroidentificação a identificação por terceiros da condição
+autodeclarada.
+5.2.2.4 Para o procedimento de heteroidentificação, o candidato que se autodeclarou negro deverá se
+apresentar à comissão de heteroidentificação.
+5.2.2.4.1 A comissão de heteroidentificação será composta por cinco integrantes e seus suplentes, que não
+terão seus nomes divulgados, e deverá ter seus integrantes distribuídos por gênero, cor e, preferencialmente,
+naturalidade.
+5.2.2.4.2 Os currículos dos integrantes da comissão de heteroidentificação serão disponibilizados no
+endereço eletrônico http://www.cebraspe.org.br/concursos/banco_do_nordeste_22, no dia de divulgação
+do edital de convocação para essa fase.
+5.2.2.5 O procedimento de heteroidentificação será filmado pelo Cebraspe para fins de registro de avaliação
+para uso da comissão de heteroidentificação.
+5.2.2.5.1 O candidato que se recusar a realizar a filmagem do procedimento de heteroidentificação será
+eliminado do concurso público, dispensada a convocação suplementar de candidatos não habilitados.
+5.2.2.6 A comissão de heteroidentificação utilizará exclusivamente o critério fenotípico para aferição da
+condição declarada pelo candidato.
+5.2.2.6.1 Serão consideradas as características fenotípicas do candidato ao tempo de realização do
+procedimento de heteroidentificação.
+5.2.2.6.2 Não serão considerados, para fins do disposto no subitem 5.2.2.6.1 deste edital, quaisquer registros
+ou documentos pretéritos eventualmente apresentados, inclusive imagem e certidões referentes a
+confirmação em procedimentos de heteroidentificação realizados em concursos públicos federais, estaduais,
+distritais e municipais.
+5.2.2.7 A comissão de heteroidentificação deliberará pela maioria de seus membros, sob forma de parecer
+motivado.
+
+                                                                                                            7
+5.2.2.7.1 As deliberações da comissão de heteroidentificação terão validade apenas para este concurso.
+5.2.2.7.2 É vedado à comissão de heteroidentificação deliberar na presença dos candidatos.
+5.2.2.7.3 O teor do parecer motivado será de acesso restrito, nos termos do art. 31 da Lei nº 12.527, de 18
+de novembro de 2011.
+5.2.2.8 Será eliminado do concurso o candidato que se recusar a ser filmado ou prestar declaração falsa.
+5.2.2.8.1 O candidato cuja autodeclaração não for confirmada em procedimento de heteroidentificação
+concorrerá somente às vagas destinadas à ampla concorrência, caso tenha nota suficiente para tanto.
+5.2.2.8.2 Caso, por unanimidade, a comissão de heteroidentificação verifique a possibilidade de que o
+candidato tenha prestado declaração falsa, os documentos e informações referentes ao referido candidato
+serão encaminhados às autoridades policiais competentes para apuração, juntamente com o parecer emitido
+pela comissão, que deverá conter a motivação desse encaminhamento, nos termos do art. 50 da Lei nº 9.784,
+de 29 de janeiro de 1999.
+5.2.2.8.2.1 Na hipótese de constatação de declaração falsa pela autoridade policial, o candidato será
+eliminado do concurso e, se houver sido nomeado, ficará sujeito à anulação da sua admissão ao serviço ou
+emprego público, após procedimento administrativo em que lhe sejam assegurados o contraditório e a ampla
+defesa, sem prejuízo de outras sanções cabíveis, na forma do parágrafo único do art. 2º da Lei
+nº 12.990/2012.
+5.2.2.8.3 As hipóteses de que tratam os subitens 5.2.2.8.2 e 5.2.2.8.2.1 deste edital não ensejam o dever de
+convocar suplementarmente candidatos não convocados para o procedimento de heteroidentificação.
+5.2.3 Os candidatos negros concorrerão concomitantemente às vagas reservadas e às vagas destinadas à
+ampla concorrência, de acordo com a sua classificação no concurso.
+5.2.4 Os candidatos negros concorrerão concomitantemente às vagas reservadas a pessoas com deficiência,
+se atenderem a essa condição, e às vagas destinadas à ampla concorrência, de acordo com a sua classificação
+no concurso.
+5.2.4.1 Os candidatos negros aprovados para as vagas a eles destinadas e às reservadas às pessoas com
+deficiência, convocados concomitantemente para o provimento do cargo/perfil, deverão manifestar opção
+por uma delas.
+5.2.4.2 Na hipótese de que trata o subitem 5.2.4.1 deste edital, caso os candidatos não se manifestem
+previamente, serão nomeados dentro das vagas destinadas aos negros.
+5.2.4.3 Na hipótese de o candidato aprovado tanto na condição de negro quanto na de deficiente ser
+convocado primeiramente para o provimento de vaga destinada a candidato negro, ou optar por esta na
+hipótese do subitem 5.2.4.1 deste edital, fará jus aos mesmos direitos e benefícios assegurados ao servidor
+com deficiência.
+5.2.4.4 Em caso de desistência de candidato negro aprovado em vaga reservada, a vaga será preenchida pelo
+candidato negro posteriormente classificado.
+5.2.5 Os candidatos negros aprovados dentro do número de vagas oferecido à ampla concorrência não
+preencherão as vagas reservadas a candidatos negros, sendo, dessa forma, automaticamente excluídos da
+lista de candidatos negros aprovados.
+5.2.5.1 Em cada uma das fases do concurso, não serão computados, para efeito de preenchimento do
+percentual de vagas reservadas a candidatos negros, nos termos da Lei nº 12.990/2014, os candidatos
+autodeclarados negros classificados dentro do número de vagas oferecido a ampla concorrência, sendo que
+esses candidatos constarão tanto da lista dos classificados dentro do número de vagas da ampla concorrência
+como também da lista dos classificados para as vagas reservadas aos candidatos negros, em todas as fases
+do concurso.
+
+
+                                                                                                          8
+5.2.6 Em caso de desistência de candidato negro aprovado em vaga reservada, a vaga será preenchida pelo
+candidato negro posteriormente classificado.
+5.2.7 Na hipótese de não haver candidatos negros aprovados em número suficiente para que sejam ocupadas
+as vagas reservadas, as vagas remanescentes serão revertidas para ampla concorrência e serão preenchidas
+pelos demais candidatos aprovados, observada a ordem de classificação geral.
+5.2.8 A nomeação dos candidatos aprovados respeitará os critérios de alternância e de proporcionalidade,
+que consideram a relação entre o número total de vagas e o número de vagas reservadas a candidatos com
+deficiência e a candidatos negros.
+5.2.9 O edital de resultado provisório no procedimento de heteroidentificação será publicado no endereço
+eletrônico http://www.cebraspe.org.br/concursos/banco_do_nordeste_22 e terá a previsão de comissão
+recursal, que será composta de três integrantes distintos dos membros da comissão de heteroidentificação,
+nos termos do respectivo edital.
+5.2.9.1 Os currículos dos integrantes da comissão recursal serão disponibilizados no endereço eletrônico
+http://www.cebraspe.org.br/concursos/banco_do_nordeste_22, durante o prazo de interposição de recurso
+contra o resultado provisório no procedimento de heteroidentificação.
+5.2.9.2 Em face de decisão que não confirmar a autodeclaração terá interesse recursal o candidato por ela
+prejudicado.
+5.2.9.3 Em suas decisões, a comissão recursal deverá considerar a filmagem do procedimento para fins de
+heteroidentificação, o parecer emitido pela comissão e o conteúdo do recurso elaborado pelo candidato.
+5.2.9.4 Das decisões da comissão recursal não caberá recurso.
+5.2.10 Demais informações a respeito do procedimento de heteroidentificação constarão de edital específico
+de convocação para essa fase.
+6 DAS INSCRIÇÕES NO CONCURSO PÚBLICO
+6.1 TAXA: R$ 100,00.
+6.2 Será admitida a solicitação inscrição somente via internet, no endereço eletrônico
+http://www.cebraspe.org.br/concursos/banco_do_nordeste_22, solicitada no período estabelecido no
+cronograma constante do Anexo I deste edital.
+6.2.1 O Cebraspe não se responsabilizará por solicitação de inscrição não recebida por motivos de ordem
+técnica dos computadores, de falhas de comunicação, de congestionamento das linhas de comunicação, por
+erro ou atraso dos bancos ou entidades conveniadas no que se refere ao processamento do pagamento da
+taxa de inscrição, bem como por outros fatores que impossibilitem a transferência de dados.
+6.2.1.1 O candidato deverá seguir rigorosamente as instruções contidas no sistema de inscrição.
+6.2.2 O candidato deverá efetuar o pagamento da taxa de inscrição por meio de boleto bancário.
+6.2.3 O candidato deverá imprimir o boleto bancário, que será disponibilizado na página de
+acompanhamento                 do           concurso,            no          endereço            eletrônico
+http://www.cebraspe.org.br/concursos/banco_do_nordeste_22, após efetuado o registro pelo banco.
+6.2.3.1 O candidato poderá reimprimir o boleto bancário pela página de acompanhamento do concurso.
+6.2.4 O boleto bancário pode ser pago em qualquer banco, bem como nas casas lotéricas e nos Correios,
+obedecidos os critérios estabelecidos nesses correspondentes bancários.
+6.2.5 O pagamento da taxa de inscrição deverá ser efetuado até a data provável estabelecida no cronograma
+constante do Anexo I deste edital.
+6.2.6 As solicitações de inscrições efetuadas somente serão efetivadas após a comprovação de pagamento
+ou o deferimento da solicitação de isenção da taxa de inscrição.
+6.3 O comprovante de inscrição do candidato estará disponível no endereço eletrônico
+http://www.cebraspe.org.br/concursos/banco_do_nordeste_22, por meio da página de acompanhamento,
+
+                                                                                                         9
+após a aceitação da inscrição, sendo de responsabilidade exclusiva do candidato a obtenção desse
+documento. O comprovante de inscrição ficará disponível somente até a data de realização das provas
+objetivas.
+6.4 DAS DISPOSIÇÕES GERAIS SOBRE A INSCRIÇÃO NO CONCURSO PÚBLICO
+6.4.1 Antes de efetuar solicitar a inscrição, o candidato deverá conhecer o edital e certificar-se de que
+preenche todos os requisitos exigidos para o cargo/perfil ao qual deseja concorrer. No sistema de inscrição,
+o candidato deverá optar por um cargo/perfil ao qual deseja concorrer e por uma cidade de realização das
+provas.
+6.4.1.1 Somente será permitida uma solicitação de inscrição por Cadastro de Pessoa Física (CPF).
+6.4.1.2 Durante o período de solicitação de inscrição, o candidato poderá realizar alteração de opção de perfil,
+de sistema de concorrência, de cidade de prova e de atendimento especial.
+6.4.1.2.1 O candidato que alterar a sua solicitação de inscrição, nos termos do subitem 6.4.1.2 deste edital,
+terá considerada válida somente a última alteração realizada.
+6.4.1.2.2 Encerrado o período de solicitação de inscrição, a inscrição realizada no sistema que tenha sido
+efetivamente paga ou isenta será automaticamente efetivada e não poderá ser alterada em hipótese alguma.
+6.4.1.3 O comprovante de inscrição estará disponível após o encerramento do período de inscrição e a
+compensação bancária ou o deferimento da solicitação de isenção de taxa de inscrição.
+6.4.1.4 No momento da solicitação de inscrição, o candidato deverá assinalar a concordância com os
+termos que constam neste edital, bem como declarar que aceita que os seus dados pessoais, sensíveis ou
+não, sejam tratados e processados de forma a possibilitar a efetiva execução do concurso público, com a
+aplicação dos critérios de avaliação e seleção, autorizando expressamente a divulgação de seus nomes,
+números de inscrição e notas, em observância aos princípios da publicidade e da transparência que regem
+a Administração Pública e nos termos da Lei nº 13.709, de 14 de agosto de 2018.
+6.4.2 É vedada a solicitação de inscrição condicional, a extemporânea, bem como a solicitada via postal, via
+requerimento administrativo ou via correio eletrônico.
+6.4.3 É vedada a transferência do valor pago a título de taxa para terceiros, para outros concursos ou para
+outro perfil.
+6.4.4 Para solicitar a inscrição, o candidato deverá informar o número do seu CPF e enviar, via upload,
+fotografia individual, tirada nos últimos seis meses anteriores à data de publicação deste edital, em que
+necessariamente apareça a sua cabeça descoberta e os seus ombros.
+6.4.4.1 O candidato deverá seguir rigorosamente as instruções contidas no sistema de inscrição referentes
+ao procedimento de envio da fotografia.
+6.4.4.1.1 O candidato cuja fotografia, por não obedecer às especificações constantes do subitem 6.4.4 deste
+edital, impeça ou dificulte a sua identificação durante a realização das provas, poderá, a critério do Cebraspe,
+ser submetido à identificação especial no dia de realização das provas.
+6.4.4.1.1.1 O candidato que for submetido à identificação especial poderá ser fotografado no dia de
+realização das provas.
+6.4.4.1.2 O envio da fotografia é de responsabilidade exclusiva do candidato. O Cebraspe não se
+responsabiliza por qualquer tipo de problema que impeça a chegada do arquivo a seu destino, seja de ordem
+técnica dos computadores, seja decorrente de falhas de comunicação e outros fatores que impossibilitem o
+envio.
+6.4.4.1.3 Os candidatos deverão verificar, em link específico a ser divulgado na internet, no endereço
+eletrônico http://www.cebraspe.org.br/concursos/banco_do_nordeste_22, no período estabelecido no
+cronograma constante do Anexo I deste edital, se a foto encaminhada obedeceu rigorosamente às
+instruções contidas no sistema de inscrição e, portanto, foi acatada. Caso não tenha sido reconhecida, o
+
+                                                                                                             10
+candidato poderá realizar, no período acima mencionado, novo envio de uma foto que atenda às
+determinações do sistema.
+6.4.5 As informações prestadas na solicitação de inscrição serão de inteira responsabilidade do candidato,
+dispondo o Cebraspe do direito de excluir do concurso público aquele que não preencher a solicitação de
+forma completa, correta e verdadeira.
+6.4.6 O valor referente ao pagamento da taxa de inscrição não será devolvido em hipótese alguma, salvo em
+caso de cancelamento do certame por conveniência da Administração Pública.
+6.4.6.1 A solicitação de eventual devolução do valor referente ao pagamento da taxa de inscrição deverá ser
+feita ao BNB, por meio do Serviço de Informação ao Cidadão (SIC): 0800-728-3030 ou do e-mail
+sic@bnb.gov.br.
+6.4.7 O comprovante de inscrição ou o comprovante de pagamento da taxa de inscrição deverá ser mantido
+em poder do candidato e apresentado nos locais de realização das provas objetivas.
+6.4.8 DOS PROCEDIMENTOS PARA A SOLICITAÇÃO DE ISENÇÃO DE TAXA DE INSCRIÇÃO
+6.4.8.1 Haverá isenção total do valor da taxa de inscrição somente para os candidatos amparados pelo
+Decreto Federal nº 6.593, de 2 de outubro de 2008, e pelo Decreto Federal nº 11.016, de 29 de março de
+2022, ou pela Lei Federal nº 13.656, de 30 de abril de 2018.
+6.4.8.1.1 É de responsabilidade exclusiva do candidato, sob pena de não concessão, a correta indicação, no
+sistema de inscrição, da possibilidade de isenção que pretenda pleitear, bem como a correta apresentação
+da respectiva documentação.
+6.4.8.2 Para solicitar a isenção de taxa de inscrição, os candidatos amparados na forma do subitem 6.4.8.1
+deste edital deverão, no período estabelecido no cronograma constante do Anexo I deste edital, proceder
+conforme subitem 6.4.8.2.1 ou enviar, via upload, por meio de link específico no endereço eletrônico
+http://www.cebraspe.org.br/concursos/banco_do_nordeste_22, a imagem legível da documentação de que
+trata o subitem 6.4.8.2.2 deste edital, conforme o caso em que se enquadra.
+6.4.8.2.1 1ª POSSIBILIDADE (CadÚnico, conforme o Decreto Federal nº 6.593/2008 e o Decreto Federal
+nº 11.016/2022):
+a) preenchimento do requerimento disponível no aplicativo de inscrição com a indicação do Número de
+Identificação Social (NIS), atribuído pelo CadÚnico;
+b) preenchimento eletrônico de declaração de que é membro de família de baixa renda (declaração de
+hipossuficiência), nos termos do Decreto nº 11.016/2022.
+6.4.8.2.2 2ª POSSIBILIDADE (doador de medula óssea em entidades reconhecidas pelo Ministério da Saúde,
+conforme a Lei nº 13.656/2018): atestado ou laudo emitido por médico de entidade reconhecida pelo
+Ministério da Saúde, inscrito no Conselho Regional de Medicina, que comprove que o candidato efetuou a
+doação de medula óssea, bem como a data da doação.
+6.4.8.3 A realização do procedimento constante do subitem 6.4.8.2.1 deste edital ou o envio da
+documentação constante do subitem 6.4.8.2.2 deste edital é de responsabilidade exclusiva do candidato. O
+Cebraspe não se responsabiliza por qualquer tipo de problema que impeça a chegada dessa documentação
+a seu destino, seja de ordem técnica dos computadores, seja decorrente de falhas de comunicação, bem
+como por outros fatores que impossibilitem o envio. Esses documentos, que valerão somente para este
+concurso, não serão devolvidos nem deles serão fornecidas cópias.
+6.4.8.3.1 Somente serão aceitas imagens que estejam nas extensões “.png”, “.jpeg” e “.jpg”. O tamanho de
+cada imagem submetida deverá ser de, no máximo, 1 MB.
+6.4.8.3.2 Não será deferida a solicitação de isenção do candidato que não enviar a imagem legível da
+documentação constante do subitem 6.4.8.2.2 deste edital.
+
+
+                                                                                                        11
+6.4.8.4 O candidato deverá manter aos seus cuidados a documentação constante do subitem 6.4.8.2.2 deste
+edital. Caso seja solicitada pelo Cebraspe, o candidato deverá enviar a referida documentação por meio de
+carta registrada para confirmação da veracidade das informações.
+6.4.8.5 A solicitação realizada após o período constante do subitem 6.4.8.2 deste edital será indeferida.
+6.4.8.6 Durante o período de que trata o subitem 6.4.8.2 deste edital, o candidato poderá desistir de solicitar
+a isenção do pagamento da taxa de inscrição e optar pela impressão do boleto bancário, por meio da página
+de                  acompanhamento,                     no                  endereço                  eletrônico
+http://www.cebraspe.org.br/concursos/banco_do_nordeste_22.
+6.4.8.7 A veracidade das informações prestadas no requerimento de isenção será de inteira responsabilidade
+do candidato, podendo este responder, a qualquer momento, no caso de serem prestadas informações
+inverídicas ou de serem utilizados documentos falsos, por crime contra a fé pública, o que acarreta sua
+eliminação do concurso. Aplica-se, ainda, o disposto no parágrafo único do art. 10 do Decreto Federal
+nº 83.936, de 6 de setembro de 1979.
+6.4.8.8 Não será concedida isenção de pagamento de taxa de inscrição ao candidato que:
+a) omitir informações e(ou) torná-las inverídicas;
+b) fraudar e(ou) falsificar documentação;
+c) não observar a forma, o prazo e os horários estabelecidos no subitem 6.4.8.2 deste edital.
+6.4.8.9 Não será aceita solicitação de isenção de taxa de inscrição via postal, via requerimento administrativo,
+via correio eletrônico, ou, ainda, fora do prazo.
+6.4.8.10 Cada solicitação de isenção será analisada e julgada pelo Cebraspe.
+6.4.8.10.1 O Cebraspe consultará o órgão gestor do CadÚnico para confirmar a veracidade das informações
+prestadas pelo candidato.
+6.4.8.11 O candidato deverá verificar se a sua solicitação de isenção de taxa foi deferida no período
+estabelecido no cronograma constante do Anexo I deste edital, no endereço eletrônico
+http://www.cebraspe.org.br/concursos/banco_do_nordeste_22.
+6.4.8.11.1 O candidato com a solicitação de isenção do pagamento da taxa de inscrição indeferida poderá,
+no período estabelecido no cronograma constante do Anexo I deste edital, no endereço eletrônico
+http://www.cebraspe.org.br/concursos/banco_do_nordeste_22, verificar os motivos do indeferimento de
+sua solicitação e interpor recurso contra o indeferimento por meio do Sistema Eletrônico de Interposição de
+Recurso. Após esse período, não serão aceitos pedidos de revisão.
+6.4.8.11.2 O Cebraspe não arcará com prejuízos advindos de problemas de ordem técnica dos computadores,
+de falhas de comunicação, de congestionamento das linhas de comunicação e de outros fatores, de
+responsabilidade do candidato, que impossibilitem a interposição de recurso.
+6.4.8.11.3 O candidato deverá ser claro, consistente e objetivo em seu pleito. Recurso inconsistente ou
+intempestivo será preliminarmente indeferido.
+6.4.8.11.4 Recurso cujo teor desrespeite a banca será preliminarmente indeferido.
+6.4.8.11.5 Não será aceito recurso via postal, via requerimento administrativo, via correio eletrônico, fora do
+prazo ou em desacordo com este edital.
+6.4.8.11.6 No período de interposição de recurso, não haverá possibilidade de envio de documentação
+pendente ou complementação desta.
+6.4.8.11.7 O candidato deverá verificar se a sua solicitação de isenção de taxa foi deferida, após a análise dos
+recursos, a partir da data provável estabelecida no cronograma constante do Anexo I deste edital, no
+endereço eletrônico http://www.cebraspe.org.br/concursos/banco_do_nordeste_22.
+
+
+
+                                                                                                             12
+6.4.8.12 O candidato cuja solicitação de isenção for indeferida deverá efetuar o pagamento da taxa de
+inscrição até a data provável estabelecida no cronograma constante do Anexo I deste edital, sob pena de
+ser automaticamente excluído do concurso público.
+6.4.9 DOS PROCEDIMENTOS PARA A SOLICITAÇÃO DE ATENDIMENTO ESPECIAL
+6.4.9.1 O candidato que necessitar de atendimento especial e(ou) adaptação das provas objetivas deverá,
+conforme o prazo descrito no subitem 6.4.9.7 deste edital:
+a) assinalar, no sistema eletrônico de inscrição, a(s) opção(ões) correspondente(s) aos recursos especiais
+necessários; e
+b) enviar, via upload, a imagem legível do laudo médico, cuja data de emissão seja, no máximo, nos 12 meses
+antes da data de publicação deste edital. O laudo deve atestar a espécie e o grau ou nível de sua deficiência,
+doença ou limitação física, com expressa referência ao código correspondente da CID-10, que justifique o
+atendimento especial solicitado, bem como conter a assinatura e o carimbo do médico com o número de sua
+inscrição no CRM; ou
+c) enviar, via upload, a imagem legível de parecer de equipe multiprofissional e interdisciplinar, cuja data de
+emissão seja, no máximo, nos 12 meses antes da data de publicação deste edital, contendo as assinaturas e
+os carimbos dos profissionais especializados com os números de suas inscrições nos respectivos conselhos
+fiscalizadores das profissões, conforme as suas especialidades.
+6.4.9.1.1 Caso os recursos especiais de que o candidato necessite para a realização das provas não estejam
+entre aqueles elencados no sistema eletrônico de inscrição, o candidato deverá assinalar o campo OUTROS
+dessa lista de opções e, em seguida, proceder de acordo com o subitem 6.4.9.6 deste edital.
+6.4.9.1.2 Os recursos especiais solicitados pelo candidato para a realização das provas deverão ser justificados
+pelo laudo/parecer por ele apresentado, ou seja:
+a) recursos especiais solicitados que não sejam respaldados pelo laudo/parecer serão indeferidos;
+b) eventuais recursos que sejam citados no laudo/parecer do candidato, mas que não sejam por ele
+solicitados no sistema eletrônico de inscrição, não serão considerados na análise da solicitação de
+atendimento especial do candidato.
+6.4.9.2 O candidato com deficiência que necessitar de tempo adicional para a realização das provas
+objetivas deverá, conforme o prazo descrito no subitem 6.4.9.7 deste edital:
+a) assinalar, no sistema eletrônico de inscrição, a opção correspondente à solicitação de tempo adicional para
+realização das provas; e
+b) enviar, via upload, a imagem legível de parecer com justificativa, cuja data de emissão seja, no máximo,
+nos 12 meses antes da data de publicação deste edital por equipe multiprofissional e interdisciplinar formada
+por três profissionais, entre eles um médico, contendo as assinaturas e os carimbos dos profissionais
+especializados com o número de suas inscrições nos respectivos conselhos fiscalizadores das profissões,
+conforme as suas especialidades ou imagem legível de laudo médico, emitido no máximo 12 meses antes da
+data de publicação deste edital. O laudo deve conter a assinatura do médico com carimbo e número de sua
+inscrição no Conselho CRM, que ateste a espécie e o grau ou o nível da deficiência, com expressa referência
+ao código correspondente da CID, bem como a provável causa da deficiência, e parecer que justifique a
+necessidade de tempo adicional.
+6.4.9.2.1 O parecer deve conter a assinatura e o carimbo do médico com o número de sua inscrição no CRM,
+bem como as assinaturas e os carimbos dos demais profissionais especializados com o número de suas
+inscrições nos respectivos conselhos fiscalizadores da profissão, conforme a sua especialidade.
+6.4.9.2.1.1 O candidato com atendimento especial de tempo adicional deferido para a realização de suas
+provas, que não seja considerado deficiente na avaliação biopsicossocial, será eliminado do concurso, por
+descumprir o subitem 13.2 deste edital.
+
+                                                                                                             13
+6.4.9.3 A candidata que for amparada pela Lei nº 13.872, de 17 de setembro de 2019, e necessitar
+amamentar criança de até seis meses de idade durante a realização das provas deverá, conforme o prazo
+descrito no subitem 6.4.9.7 deste edital:
+a) assinalar, no sistema eletrônico de inscrição, a opção correspondente à necessidade de amamentar
+durante a realização das provas;
+b) enviar, via upload, a imagem legível da certidão de nascimento da criança que comprove que criança terá
+até seis meses de idade no dia de realização das provas. Caso a criança ainda não tenha nascido, a imagem
+da certidão de nascimento poderá ser substituída por imagem legível do documento emitido pelo médico
+obstetra, com o respectivo CRM, que ateste a data provável do nascimento.
+6.4.9.3.1 A candidata deverá apresentar, no dia de realização das provas, original ou cópia simples da certidão
+de nascimento da criança para comprovar que a criança tem até seis meses de idade no dia de realização das
+provas.
+6.4.9.3.2 A candidata deverá levar, no dia de realização das provas, um acompanhante adulto que ficará em
+sala reservada e será o responsável pela guarda da criança. A candidata que não levar acompanhante adulto
+não poderá permanecer com a criança no local de realização das provas.
+6.4.9.3.2.1 O Cebraspe não disponibilizará acompanhante para a guarda de criança.
+6.4.9.3.2.2 A candidata terá, caso cumpra o disposto nos subitens 6.4.9.3 e 6.4.9.3.1 deste edital, o direito de
+proceder à amamentação a cada intervalo de duas horas, por até 30 minutos. O tempo despendido pela
+amamentação será compensado durante a realização da prova em igual período, nos termos do parágrafo 2º
+do art. 4º da Lei nº 13.872/2019.
+6.4.9.3.2.2.1 Caso a candidata utilize mais de uma hora para amamentar, será concedida, no máximo, uma
+hora de compensação.
+6.4.9.4 O candidato transexual ou travesti que desejar ser tratado pelo nome social, nos termos do Decreto
+Federal nº 8.727, de 28 de abril de 2016, durante a realização das provas deverá, conforme o prazo descrito
+no subitem 6.4.9.7 deste edital, assinalar, no sistema eletrônico de inscrição, a opção correspondente à
+utilização de nome social durante realização das provas, informando o nome e o sobrenome pelos quais
+deseja ser tratado.
+6.4.9.4.1 As publicações referentes aos candidatos transexual ou travesti serão realizadas de acordo com o
+nome e o gênero constantes no registro civil.
+6.4.9.5 O candidato que for amparado pela Lei Federal nº 10.826/2003, e suas alterações, e necessitar
+realizar as provas armado deverá, conforme o prazo descrito no subitem 6.4.9.7 deste edital:
+a) assinalar, no sistema eletrônico de inscrição, a opção correspondente à necessidade de portar arma
+durante realização das provas;
+b) enviar, via upload, a imagem legível do Certificado de Registro de Arma de Fogo e da Autorização de Porte,
+conforme definidos na referida lei.
+6.4.9.5.1 O candidato amparado pela Lei Federal nº 10.826/2003, e suas alterações, que não solicitar o
+atendimento especial conforme descrito no subitem 6.4.9.5 deste edital não poderá portar armas no
+ambiente de provas, e, caso descumpra o estabelecido neste edital, estará automaticamente eliminado e não
+terá classificação alguma no concurso.
+6.4.9.5.2 Os candidatos que não forem amparados pela Lei Federal nº 10.826/2003, e suas alterações, não
+poderão portar armas no ambiente de provas.
+6.4.9.6 O candidato que, por motivo de doença ou por limitação física, necessitar utilizar, durante a
+realização das provas, objetos, dispositivos ou próteses cujo uso não esteja expressamente
+previsto/permitido neste edital nem relacionado nas opções de recursos especiais necessários elencadas no
+sistema eletrônico de inscrição, deverá, conforme o prazo descrito no subitem 6.4.9.7 deste edital:
+
+                                                                                                             14
+a) assinalar, no sistema eletrônico de inscrição, a opção correspondente ao campo OUTROS e, em seguida,
+descrever, no espaço destinado para esse fim, no sistema eletrônico de inscrição, os recursos especiais
+necessários para a realização da prova;
+b) enviar, via upload, a imagem legível do respectivo laudo médico ou parecer que justifique o atendimento
+solicitado.
+6.4.9.7 A documentação citada nos subitens 6.4.9.1 a 6.4.9.6 deste edital deverá ser enviada de forma legível
+no período de inscrição estabelecido no cronograma constante do Anexo I deste edital, via upload, por meio
+de link específico no endereço eletrônico http://www.cebraspe.org.br/concursos/banco_do_nordeste_22.
+Após esse período, a solicitação será indeferida, salvo nos casos de força maior, ou a critério do Cebraspe.
+6.4.9.7.1 O fornecimento da documentação é de responsabilidade exclusiva do candidato.
+6.4.9.7.2 O Cebraspe não se responsabiliza por qualquer tipo de problema que impeça a chegada dessa
+documentação a seu destino, seja de ordem técnica dos computadores, seja decorrente de
+indisponibilidade/falhas de comunicação, bem como outros fatores que impossibilitem o envio. Esses
+documentos, que valerão somente para este concurso, não serão devolvidos nem deles serão fornecidas
+cópias.
+6.4.9.7.3 O candidato deverá manter aos seus cuidados a documentação a que se refere os subitens 6.4.9.1
+a 6.4.9.6 deste edital. Caso seja solicitado pelo Cebraspe, o candidato deverá enviar a referida documentação
+por meio de carta registrada, para a confirmação da veracidade das informações.
+6.4.9.8 O candidato que não solicitar atendimento especial no sistema eletrônico de inscrição e não
+especificar quais os recursos serão necessários para tal atendimento não terá atendimento especial, ainda
+que faça o envio, via upload, da documentação prevista nos subitens 6.4.9.1 a 6.4.9.6 deste edital. Apenas o
+envio do laudo médico ou documentação não é suficiente para a obtenção do atendimento especial.
+6.4.9.9 No caso de solicitação de atendimento especial que envolva a utilização de recursos tecnológicos, se
+ocorrer eventual falha desses recursos no dia de aplicação das provas, poderá ser disponibilizado
+atendimento alternativo, observadas as condições de viabilidade.
+6.4.9.10 A solicitação de atendimento especial, em qualquer caso, será atendida segundo os critérios de
+viabilidade e de razoabilidade.
+6.4.9.11 O candidato deverá verificar se a sua solicitação de atendimento especial foi deferida no período
+estabelecido no cronograma constante do Anexo I deste edital, no endereço eletrônico
+http://www.cebraspe.org.br/concursos/banco_do_nordeste_22.
+6.4.9.11.1 O candidato com a solicitação de atendimento especial indeferida poderá, no período
+estabelecido no cronograma constante do Anexo I deste edital, no endereço eletrônico
+http://www.cebraspe.org.br/concursos/banco_do_nordeste_22, verificar os motivos do indeferimento e
+interpor recurso contra o indeferimento por meio do Sistema Eletrônico de Interposição de Recurso. Após
+esse período, não serão aceitos pedidos de revisão.
+6.4.9.11.2 O Cebraspe não arcará com prejuízos advindos de problemas de ordem técnica dos computadores,
+de falhas de comunicação, de congestionamento das linhas de comunicação e de outros fatores, de
+responsabilidade do candidato, que impossibilitem a interposição de recurso.
+6.4.9.11.3 O candidato deverá ser claro, consistente e objetivo em seu pleito. Recurso inconsistente ou
+intempestivo será preliminarmente indeferido.
+6.4.9.11.4 Recurso cujo teor desrespeite a banca será preliminarmente indeferido.
+6.4.9.11.5 Não será aceito recurso via postal, via requerimento administrativo, via correio eletrônico, fora do
+prazo ou em desacordo este edital.
+6.4.9.11.6 No período de interposição de recurso, não haverá possibilidade de envio de documentação
+pendente ou complementação desta.
+
+                                                                                                            15
+6.4.9.11.7 O candidato deverá verificar se a sua solicitação de atendimento especial foi deferida, após a
+análise dos recursos, a partir da data provável estabelecida no cronograma constante do Anexo I deste
+edital, no endereço eletrônico http://www.cebraspe.org.br/concursos/banco_do_nordeste_22.
+7 DO EXAME DE HABILIDADES E CONHECIMENTOS
+7.1 Será aplicado exame de habilidades e conhecimentos, mediante aplicação de provas objetivas, de caráter
+eliminatório e classificatório, conforme o quadro a seguir.
+        PROVA/TIPO               ÁREA DE CONHECIMENTO          NÚMERO DE ITENS              CARÁTER
+ (P1) Objetiva                Conhecimentos gerais                     50                Eliminatório e
+ (P2) Objetiva                Conhecimentos específicos                70                classificatório
+7.2 As provas objetivas terão a duração de 3 horas e 30 minutos e serão aplicadas na data provável
+estabelecida no cronograma constante do Anexo I deste edital, no turno da tarde.
+7.3 Na data provável estabelecida no cronograma constante do Anexo I deste edital, será publicado no
+Diário     Oficial     da     União      e   divulgado     na    internet,    no    endereço       eletrônico
+http://www.cebraspe.org.br/concursos/banco_do_nordeste_22, edital que informará a disponibilização da
+consulta aos locais e aos horários de realização das provas.
+7.3.1      O     candidato       deverá,    obrigatoriamente,      acessar    o     endereço       eletrônico
+http://www.cebraspe.org.br/concursos/banco_do_nordeste_22, para verificar seu local de provas, por meio
+de busca individual, devendo, para tanto, informar os dados solicitados.
+7.3.2 O candidato somente poderá realizar as provas no local designado pelo Cebraspe.
+7.3.3 Serão de responsabilidade exclusiva do candidato a identificação correta de seu local de realização das
+provas e o comparecimento no horário determinado.
+7.3.4 O Cebraspe poderá enviar, como complemento às informações citadas no subitem 7.3 deste edital,
+comunicação pessoal dirigida ao candidato, por e-mail, sendo de sua exclusiva responsabilidade a
+manutenção/atualização de seu correio eletrônico, o que não o desobriga do dever de observar o disposto
+no subitem 7.3 deste edital.
+7.4 As provas objetivas, de caráter eliminatório e classificatório, valerão 120,00 pontos e abrangerão os
+objetos de avaliação constantes do item 14 deste edital.
+7.5 Cada prova objetiva será constituída de itens para julgamento, agrupados por comandos que deverão ser
+respeitados. O julgamento de cada item será CERTO ou ERRADO, de acordo com o(s) comando(s) a que se
+refere o item. Haverá, na folha de respostas, para cada item, dois campos de marcação: o campo designado
+com o código C, que deverá ser preenchido pelo candidato caso julgue o item CERTO, e o campo designado
+com o código E, que deverá ser preenchido pelo candidato caso julgue o item ERRADO.
+7.6 Para que possa obter pontuação no item, o candidato deverá marcar um, e somente um, dos dois
+campos da folha de respostas.
+7.7 O candidato deverá transcrever as respostas das provas objetivas para a folha de respostas, que será o
+único documento válido para a correção das provas. O preenchimento da folha de respostas será de inteira
+responsabilidade do candidato, que deverá proceder em conformidade com as instruções específicas
+contidas neste edital e na folha de respostas. Em hipótese alguma haverá substituição da folha de respostas
+por motivo de erro do candidato.
+7.8 Serão de inteira responsabilidade do candidato os prejuízos advindos do preenchimento indevido da folha
+de respostas. Serão consideradas marcações indevidas as que estiverem em desacordo com este edital ou
+com a folha de respostas, tais como marcação rasurada ou emendada ou campo de marcação não preenchido
+integralmente.
+
+
+
+                                                                                                          16
+7.9 O candidato não poderá amassar, molhar, dobrar, rasgar, manchar ou, de modo algum, danificar a sua
+folha de respostas, sob pena de arcar com os prejuízos advindos da impossibilidade de realização do seu
+processamento eletrônico.
+7.10 O candidato é responsável pela conferência de seus dados pessoais, em especial de seu nome, do seu
+número de inscrição e do número de seu documento de identidade.
+7.11 Não será permitido que as marcações na folha de respostas sejam feitas por outras pessoas, salvo em
+caso de candidato a quem tenha sido deferido atendimento especial para auxílio no preenchimento/auxílio
+na leitura. Nesse caso, o candidato será acompanhado pelo aplicador especializado do Cebraspe devidamente
+treinado e as respostas fornecidas serão gravadas em áudio.
+7.12 Serão anuladas as provas objetivas do candidato que não devolver a sua folha de respostas.
+7.13 O Cebraspe disponibilizará o link de consulta da imagem da folha de respostas dos candidatos que
+realizaram as provas objetivas, exceto a dos candidatos cujas provas tiverem sido anuladas na forma do
+subitem 7.12 deste edital e dos que tiverem sido eliminados na forma dos subitens 13.22 e 13.24 deste edital,
+no endereço eletrônico http://www.cebraspe.org.br/concursos/banco_do_nordeste_22, em até cinco dias
+úteis a partir da data de divulgação do resultado final nas provas objetivas. A consulta à referida imagem
+ficará disponível por até 60 dias corridos da data de publicação do resultado final no concurso público.
+7.13.1 Após o prazo determinado no subitem 7.13 deste edital, não serão aceitos pedidos de disponibilização
+da imagem da folha de respostas.
+7.14 DOS CRITÉRIOS DE AVALIAÇÃO DAS PROVAS OBJETIVAS
+7.14.1 As provas objetivas de todos os candidatos serão corrigidas por meio de processamento eletrônico
+das folhas de respostas.
+7.14.2 A nota em cada item das provas objetivas, feita com base nas marcações da folha de respostas, será
+igual a: 1,00 ponto, caso a resposta do candidato esteja em concordância com o gabarito oficial definitivo das
+provas; 1,00 ponto negativo, caso a resposta do candidato esteja em discordância com o gabarito oficial
+definitivo das provas; 0,00, caso não haja marcação ou haja marcação dupla (C e E).
+7.14.3 A nota em cada prova objetiva será igual à soma das notas obtidas em todos os itens que a compõem.
+7.14.4 Será reprovado nas provas objetivas e eliminado do concurso público o candidato que se enquadrar
+em pelo menos um dos itens a seguir:
+a) obtiver nota inferior a 10,00 pontos na prova objetiva de conhecimentos gerais P1;
+b) obtiver nota inferior a 21,00 pontos na prova objetiva de conhecimentos específicos P2;
+c) obtiver nota inferior a 36,00 pontos no conjunto das provas objetivas.
+7.14.4.1 O candidato eliminado na forma do subitem 7.14.4 deste edital não terá classificação alguma no
+concurso público.
+7.14.5 Os candidatos não eliminados na forma do subitem 7.14.4 deste edital serão ordenados por
+cargo/perfil, acordo com os valores decrescentes da nota final nas provas objetivas, que será a soma das
+notas obtidas nas provas objetivas P1 e P2.
+7.15 DOS GABARITOS OFICIAIS PRELIMINARES DAS PROVAS OBJETIVAS
+7.15.1 Os gabaritos oficiais preliminares das provas objetivas serão divulgados na internet, no endereço
+eletrônico http://www.cebraspe.org.br/concursos/banco_do_nordeste_22, a partir das 19 horas da data
+provável estabelecida no cronograma constante do Anexo I deste edital.
+7.15.2 O candidato que desejar interpor recursos contra os gabaritos oficiais preliminares das provas
+objetivas disporá do período provável estabelecido no cronograma constante do Anexo I deste edital para
+fazê-lo, ininterruptamente.
+
+
+
+                                                                                                           17
+7.15.3 Para recorrer contra os gabaritos oficiais preliminares das provas objetivas, o candidato deverá utilizar
+o Sistema Eletrônico de Interposição de Recurso, disponível no endereço eletrônico
+http://www.cebraspe.org.br/concursos/banco_do_nordeste_22, e seguir as instruções ali contidas.
+7.15.3.1 O candidato poderá, ainda, no período de que trata o subitem 7.15.2 deste edital, apresentar razões
+para a manutenção do gabarito, por meio do Sistema Eletrônico de Interposição de Recurso, disponível no
+endereço eletrônico http://www.cebraspe.org.br/concursos/banco_do_nordeste_22, e seguir as instruções
+ali contidas.
+7.15.4 Todos os recursos serão analisados, e as justificativas das alterações/anulações de gabarito serão
+divulgadas no endereço eletrônico http://www.cebraspe.org.br/concursos/banco_do_nordeste_22. Não
+serão encaminhadas respostas individuais aos candidatos.
+7.15.5 O candidato deverá ser claro, consistente e objetivo em seu pleito. Recurso inconsistente ou
+intempestivo será preliminarmente indeferido.
+7.15.6 O recurso não poderá conter, em outro local que não o apropriado, qualquer palavra ou marca que
+identifique seu autor, sob pena de ser preliminarmente indeferido.
+7.15.7 O deferimento de recurso contra item de prova objetiva gera duas situações distintas: a anulação do
+item ou a alteração de seu gabarito. A anulação de item se dá quando o seu julgamento resta impossibilitado,
+o que ocorre nas seguintes situações, entre outras: o assunto abordado no item foge ao escopo dos objetos
+de avaliação estabelecidos em edital; há possibilidade de dupla interpretação; há erro de digitação que
+prejudica o julgamento do item; há contradição entre duas referências bibliográficas válidas. Já a alteração
+de gabarito pode decorrer de erro material na divulgação ou de apresentação de argumentação consistente
+que leve a banca a reconsiderar a resposta originalmente proposta para o item.
+7.15.7.1 Se do exame de recursos resultar a anulação de item integrante de prova, a pontuação
+correspondente a esse item será atribuída a todos os candidatos, independentemente de terem recorrido.
+7.15.7.2 Se houver alteração, por força de impugnações, de gabarito oficial preliminar de item integrante de
+prova, essa alteração valerá para todos os candidatos, independentemente de terem recorrido.
+7.15.8 Não será aceito recurso via postal, via requerimento administrativo, via correio eletrônico ou, ainda,
+fora do prazo.
+7.15.9 Em nenhuma hipótese serão aceitos pedidos de revisão de recursos ou recurso contra o gabarito oficial
+definitivo.
+7.15.10 Recursos cujo teor desrespeite a banca serão preliminarmente indeferidos.
+7.15.11 O edital de resultado final nas provas objetivas e de convocação para a avaliação biopsicossocial, para
+o candidatos que solicitaram concorrer às vagas reservadas aos deficientes, e para o procedimento de
+heteroidentificação, para o candidatos que se autodeclaram negros, será publicado no Diário Oficial do
+Estado        da     União,      e      divulgado       na      internet,     no      endereço      eletrônico
+http://www.cebraspe.org.br/concursos/banco_do_nordeste_22, na data provável estabelecida no
+cronograma constante do Anexo I deste edital.
+8 DA NOTA FINAL E DA CLASSIFICAÇÃO FINAL NO CONCURSO
+8.1 A nota final no concurso será igual à nota final obtida nas provas objetivas (NFPO).
+8.2 Aplicados os critérios de desempate constantes do item 9 deste edital, os candidatos serão listados por
+cargo/perfil, de acordo com os valores decrescentes das notas finais no concurso.
+8.3 O candidato que for considerado pessoa com deficiência, após a avaliação biopsicossocial, terá seu nome
+e a respectiva pontuação publicados em lista única de classificação cargo/perfil.
+8.4 O candidato que for considerado negro, após o procedimento de heteroidentificação, terá seu nome e a
+respectiva pontuação publicados em lista à parte e figurarão também na lista de classificação cargo/perfil.
+
+
+                                                                                                             18
+8.5 O edital de resultado final no concurso público contemplará a relação dos candidatos aprovados,
+ordenados por cargo/perfil, dentro dos quantitativos previstos no quadro constante do item 4 deste edital,
+incluindo o cadastro de reserva.
+8.6 Todos os resultados citados neste edital serão expressos até a segunda casa decimal, arredondando-se
+para o número imediatamente superior se o algarismo da terceira casa decimal for igual ou superior a cinco.
+9 DOS CRITÉRIOS DE DESEMPATE
+9.1 Em caso de empate na nota final no concurso, terá preferência o candidato que, na seguinte ordem:
+a) tiver idade igual ou superior a 60 anos, até o último dia de inscrição neste concurso, conforme o art. 27,
+parágrafo único, da Lei nº 10.741, de 1º de outubro de 2003 (Estatuto do Idoso);
+b) obtiver a maior nota na prova objetiva de conhecimentos específicos P2;
+c) obtiver o maior número de acertos na prova objetiva de conhecimentos específicos P2;
+d) obtiver a maior nota na prova objetiva de conhecimentos gerais P1;
+e) obtiver o maior número de acertos na prova objetiva de conhecimentos gerais P1.
+f) tiver maior idade;
+g) tiver exercido a função de jurado (conforme o art. 440 do Código de Processo Penal).
+9.2 Os candidatos que seguirem empatados até a aplicação da alínea “f” do subitem 9.1 deste edital serão
+convocados, antes do resultado final no concurso, para a apresentação da imagem legível da certidão de
+nascimento para verificação do horário do nascimento para fins de desempate.
+9.2.1 Para os candidatos convocados para apresentação da certidão de nascimento que não apresentarem a
+imagem legível da certidão de nascimento, será considerada como hora de nascimento 23 horas 59 minutos
+e 59 segundos.
+9.3 Os candidatos a que se refere a alínea “g” do subitem 9.1 deste edital serão convocados, antes do
+resultado final do concurso, para a entrega da documentação que comprovará o exercício da função de
+jurado.
+9.3.1 Para fins de comprovação da função citada no subitem 9.3 deste edital, serão aceitas certidões,
+declarações, atestados ou outros documentos públicos (original ou cópia autenticada em cartório) emitidos
+pelos Tribunais de Justiça Estaduais e Regionais Federais do País, relativos ao exercício da função de jurado,
+nos termos do art. 440 do CPP, alterado pela Lei nº 11.689/2008.
+10 DOS PROCEDIMENTOS PRÉ-ADMISSIONAIS
+10.1 O processo de qualificação para a contratação no cargo envolve procedimentos pré-admissionais de
+competência e responsabilidade do BNB, restritos ao candidato convocado para a admissão, e abrange o
+seguinte:
+10.1.1 Realização de exames médicos admissionais, conforme item 11 deste edital.
+10.1.2 Apresentação do original e das cópias não autenticadas dos seguintes documentos:
+a) diploma, devidamente registrado, de conclusão de curso de graduação de nível superior, conforme
+subitem 2.1 deste edital;
+b) Carteira de Trabalho e Previdência Social atual e anteriores, se for o caso (contendo as páginas referentes
+à qualificação civil, contribuição sindical e contratos de trabalho);
+c) comprovante de inscrição no PIS/PASEP, se possuir;
+d) Cadastro de Pessoa Física (CPF);
+e) cédula de identidade;
+f) título de eleitor;
+g) comprovante de votação ou justificativa relativos à última eleição, ou certidão de quitação eleitoral emitida
+pela Justiça Eleitoral;
+h) certificado de reservista ou certificado de alistamento militar, para candidatos do sexo masculino de até
+
+                                                                                                             19
+45 anos;
+i) certidão de nascimento, se solteiro, ou certidão de casamento, se casado;
+j) certidão de nascimento dos filhos e(ou) menores sob guarda, se tiver;
+k) comprovante de endereço (conta de água, luz ou telefone, ou extrato de pagamento de cartão de crédito).
+10.2 O candidato convocado para a admissão deverá apresentar os seguintes documentos, conforme
+modelos a serem disponibilizados pelo BNB:
+a) requerimento de opção de remuneração (no caso de aposentados), conforme Decreto nº 2.027, de 11
+deoutubro de 1996, e Instrução Normativa nº 11, de 17 de outubro de 1996, do Ministério da Administração
+Federal e Reforma do Estado;
+b) autorização para acesso à declaração de bens e rendas ou, inexistindo, declaração negativa;
+c) declaração de dependentes para o Imposto de Renda;
+d) declaração, sob as penas da lei, de que não há contra si sentença criminal condenatória transitada em
+julgado, com pena pendente de cumprimento;
+e) declaração negativa de sanção por inidoneidade;
+f) declaração negativa de vínculo empregatício com órgão da Administração Pública Direta ou Indireta se
+foro caso;
+g) registro de admissão;
+h) termo de opção pelo FGTS;
+i) outros que se fizerem necessários.
+10.3 O candidato convocado para a admissão deverá:
+a) comprovar o desligamento do emprego anterior, exigido no ato da contratação, somente no caso de
+candidato que tenha vínculo empregatício com órgão da Administração Pública Direta ou Indireta, atendido
+o disposto no art. 37, XVI e XVII, da Constituição Federal de 1988;
+b) entregar uma fotografia tamanho 3×4cm (de frente e colorida);
+c) entregar declarações firmadas pelo(a) candidato(a):
+1 – de não ter sofrido, no exercício profissional ou de qualquer cargo ou função pública ou privada, penalidade
+disciplinar por prática de atos desabonadores de sua conduta ou condenação por crime ou contravenção;
+2 – de que não existe contra sua pessoa processo crime, cível ou outro de qualquer espécie em que tenha
+sido comprovada a prática de atos ou fatos mencionados neste edital como impeditivos de sua posse no
+Banco do Nordeste S.A.;
+3 – de que não tem conduta incompatível com a atividade bancária, assim considerada a comprovada prática,
+nos dois anos anteriores à data prevista para a posse, dos definidos na Lei nº 9.613, de 3 de março de 1998,
+como crime de lavagem de dinheiro ou ocultação de bens, direitos e valores; e outros atos legalmente
+definidos como crimes contra o Sistema Financeiro Nacional ou a Ordem Econômica Nacional;
+4 – autorização irrestrita e irrevogável para que o Banco possa solicitar a terceiros e para que esses possam
+prestar esclarecimentos sobre todos os fatos relacionados às informações prestadas, especialmente quanto
+às certidões e declarações anteriores.
+d) preencher outros documentos internos, porventura necessários, na qualificação para a contratação,
+conforme modelos disponibilizados pelo BNB.
+10.4 O ingresso do candidato nos quadros do BNB ficará condicionado à obtenção de resultado positivo no
+processo de qualificação de que trata o subitem 12.10 deste edital.
+11 DOS EXAMES MÉDICOS ADMISSIONAIS
+11.1 A etapa de exames médicos admissionais dos procedimentos pré-admissionais, mencionados no
+subitem 10.1.1 deste edital, consiste em exames médicos de avaliação clínica e de exames complementares,
+para averiguar a aptidão física e mental do candidato para o exercício das atribuições do cargo a ser provido.
+
+                                                                                                            20
+11.2 Esses exames têm caráter eliminatório e são restritos aos candidatos convocados para a admissão.
+11.3 O resultado dos exames médicos admissionais será expresso com a indicação de “apto” ou “inapto”
+para o exercício das atribuições do cargo.
+11.4 Os exames médicos admissionais serão realizados conforme agenda e calendário determinados pelo
+BNB.
+11.5 O não comparecimento do candidato nas datas agendadas para a realização dos exames médicos
+admissionais ou a não conclusão dos exames dentro do prazo previsto, sem prévia justificativa, por
+correspondência para o endereço constante da correspondência de convocação, caracterizará desistência
+deste concurso público.
+11.6 Não será admitido recurso quanto ao resultado dos exames médicos admissionais e complementares
+e aos procedimentos pré-admissionais.
+12 DA CONTRATAÇÃO
+12.1 A convocação dos candidatos aprovados no concurso ocorrerá de acordo com as necessidades de
+provimento de vagas e as disposições normativas internas do BNB, na estreita conformidade com a ordem
+de classificação por cargo/perfil.
+12.2 Todas as convocações e todos os avisos emitidos após o resultado final no concurso e que se referirem
+aos procedimentos pré-admissionais serão transmitidos por telefone ou enviados via mensagem eletrônica,
+conforme necessidade e conveniência do BNB, ao endereço eletrônico informado no requerimento de
+inscrição.
+12.3 Convocado o candidato, será contado o prazo de cinco dias úteis após o recebimento da comunicação
+do BNB para que ele se apresente. A partir da data da apresentação, o candidato terá mais 10 dias úteis
+para concluir a qualificação para a contratação. Concluída a qualificação, o BNB poderá convocar o
+candidato para a contratação em um prazo de até 45 dias.
+12.4 Caso haja necessidade de encaminhar comunicados aos candidatos, serão considerados os dados
+cadastrais informados no aplicativo de inscrição.
+12.5 Serão de inteira responsabilidade do candidato os prejuízos decorrentes da não atualização dos
+respectivos dados cadastrais.
+12.6 As mesmas regras de convocação definidas neste edital serão aplicadas aos candidatos considerados
+pessoas com deficiência na avaliação biopsicossocial e aos candidatos que tiverem se declarado aptos a
+concorrer às vagas reservadas na forma da Lei nº 12.990/2014.
+12.7 A admissão do candidato será feita por meio de contratação, que ficará condicionada à aprovação do
+candidato em todas as etapas, avaliações e procedimentos pré-admissionais deste concurso público e ao
+fato de não ele possuir vínculo empregatício com órgão da Administração Pública Direta ou Indireta, na
+forma da lei.
+12.8 Os procedimentos operacionais referentes à admissão dos candidatos classificados estão definidos em
+normas internas do BNB, inclusive no que diz respeito ao aproveitamento dos atuais empregados do BNB
+que vierem a ser aprovados e classificados neste concurso.
+12.9 Atendidas as condições estabelecidas neste edital, o candidato assinará Contrato Individual de
+Trabalho com o BNB por um período de 90 dias, a ser considerado Contrato de Experiência, que se regerá
+pelos preceitos da Consolidação das Leis do Trabalho (CLT) e pelas normas internas do BNB, sem gerar,
+portanto, estabilidade ou direitos correlatos.
+12.10 Nesse período de experiência, os admitidos:
+a) farão jus à remuneração e às vantagens descritas no item 2 deste edital;
+b) serão submetidos à avaliação quanto à capacidade profissional e à adaptação ao trabalho e quanto a
+aspectos disciplinares ―o resultado de tal avaliação será decisivo para a manutenção do seu Contrato por
+
+                                                                                                         21
+prazo indeterminado, nos termos definidos pela Consolidação das Leis do Trabalho (CLT);
+c) não poderão licenciar-se do BNB para quaisquer fins, salvo por questões de saúde;
+12.11 Após esse período de experiência, caso o candidato não atenda às expectativas do BNB quanto aos
+aspectos mencionados na alínea “b” do subitem 12.10 deste edital, seu contrato de trabalho será rescindido
+e ele receberá todas as parcelas remuneratórias devidas na forma da lei.
+12.12 A decisão do BNB pela permanência ou não do contrato de trabalho após o período de experiência
+terá caráter irrecorrível.
+12.13 Após o período de experiência, o contrato passará a vigorar por prazo indeterminado e o empregado
+integrará o Plano de Carreira e Remuneração (PCR) do BNB.
+12.14 Durante o período de vigência do contrato de trabalho, as atividades do cargo poderão ser
+desenvolvidas pelo empregado em localidade diferente da unidade de lotação.
+12.15 O BNB indeferirá, sumariamente, eventuais pedidos de transferência, obrigando-se o candidato
+admitido a permanecer na localidade da lotação que lhe ficar definida, pelo período mínimo de dois anos,
+contados a partir da data de admissão.
+12.16 Constitui exceção ao prazo mínimo de dois anos, a transferência para atender às necessidades de
+serviços do BNB.
+12.17 No ato da qualificação para a contratação, o candidato deverá firmar termo de compromisso,
+obrigando-se a permanecer na localidade da lotação que lhe ficar definida pelo prazo de que trata o subitem
+12.15 deste edital.
+12.18 O empregado, por interesse do BNB, poderá:
+a) ser transferido, a qualquer tempo, para outra localidade do território nacional em que o BNB mantém
+Unidade Operacional ou Administrativa; ou
+b) viajar a serviço, na forma das normas internas do BNB.
+12.19 O candidato com vínculo empregatício ou participante de Conselho de Administração de organização
+bancária ou empresa concorrente do BNB não poderá ser admitido como empregado do BNB, a menos que
+se desligue do emprego ou do Conselho de Administração.
+13 DAS DISPOSIÇÕES FINAIS
+13.1 A inscrição do candidato implicará a aceitação das normas para o concurso público contidas nos
+comunicados, neste edital e em outros a serem publicados.
+13.2 Todos os candidatos concorrerão em igualdade de condições, excetuados os casos específicos previstos
+na legislação vigente para o atendimento especializado para a realização das provas.
+13.3 É de inteira responsabilidade do candidato acompanhar a publicação de todos os atos, editais e
+comunicados referentes a este concurso público publicados no Diário Oficial da União e(ou) divulgados na
+internet, no endereço eletrônico http://www.cebraspe.org.br/concursos/banco_do_nordeste_22.
+13.3.1 Caso ocorram problemas de ordem técnica e(ou) operacional nos links referentes ao concurso,
+causados pelo Cebraspe, que comprometam as funcionalidades sistêmicas ou gerem a indisponibilidade de
+serviços, os prazos de acesso a esses links serão automaticamente prorrogados, no mínimo, pelo tempo que
+durar a indisponibilidade ou que ficar comprometida a funcionalidade. A prorrogação poderá ser feita sem
+alteração das condições deste edital.
+13.3.2 As informações a respeito de notas e classificações poderão ser acessadas por meio dos editais de
+resultados. Não serão fornecidas informações que já constem dos editais ou fora dos prazos previstos nesses
+editais.
+13.4 O candidato poderá obter informações referentes ao concurso público na Central de Atendimento ao
+Candidato do Cebraspe, localizada na Universidade de Brasília (UnB) – Campus Universitário Darcy Ribeiro,
+Sede do Cebraspe – Asa Norte, Brasília/DF, por meio do telefone (61) 3448-0100, ou via internet, no endereço
+
+                                                                                                         22
+eletrônico http://www.cebraspe.org.br/concursos/banco_do_nordeste_22, ressalvado o disposto no
+subitem 13.6 deste edital, e por meio do endereço eletrônico sac@cebraspe.org.br.
+13.5 O candidato que desejar relatar ao Cebraspe fatos ocorridos durante a realização do concurso deverá
+fazê-lo junto à Central de Atendimento ao Candidato do Cebraspe, postando correspondência para a Caixa
+Postal 4488, CEP 70842-970, Brasília/DF, ou enviando e-mail para o endereço eletrônico
+sac@cebraspe.org.br.
+13.6 Não serão dadas por telefone informações a respeito de datas, locais e horários de realização das provas.
+O candidato deverá observar rigorosamente os editais e os comunicados a serem divulgados na forma do
+subitem 13.3 deste edital.
+13.6.1 Não serão fornecidos a terceiros informações e documentos pessoais de candidatos, em atenção ao
+disposto no art. 31 da Lei nº 12.527, de 18 de novembro de 2011.
+13.7 O candidato poderá, a qualquer tempo, protocolar requerimento relativo ao concurso, por meio de
+correspondência ou e-mail instruído com cópia do documento de identidade e do CPF. O requerimento
+poderá ser feito pessoalmente mediante preenchimento de formulário próprio, à disposição do candidato na
+Central de Atendimento ao Candidato do Cebraspe, no horário das 8 horas e 30 minutos às 18 horas e 30
+minutos, ininterruptamente, exceto sábados, domingos e feriados, observado o subitem 13.5 deste edital.
+13.8 O candidato que desejar corrigir o nome fornecido durante o processo de inscrição deverá entregar
+requerimento de solicitação de alteração de dados cadastrais das 8 horas e 30 minutos às 18 horas e 30
+minutos (exceto sábados, domingos e feriados), pessoalmente ou por terceiro, na Central de Atendimento
+ao Candidato do Cebraspe, localizada na Universidade de Brasília (UnB) – Campus Universitário Darcy Ribeiro,
+Sede do Cebraspe – Asa Norte, Brasília/DF, ou enviá-lo, via SEDEX ou carta registrada com aviso de
+recebimento, para a Central de Atendimento ao Candidato do Cebraspe – BNB/2022 (Solicitação de alteração
+de dados cadastrais) – Caixa Postal 4488, CEP 70842-970, Brasília/DF, ou via e-mail, para o endereço
+eletrônico sac@cebraspe.org.br, acompanhado de cópia dos documentos que contenham os dados corretos
+e cópia da sentença homologatória de retificação do registro civil.
+13.8.1 O candidato que solicitar a alteração de nome, nos termos do subitem 13.8 deste edital, terá o seu
+nome atualizado na base de dados do Cebraspe para os eventos com inscrições abertas e para os futuros
+eventos.
+13.9 O candidato deverá comparecer ao local designado para a realização das provas com antecedência
+mínima de uma hora do horário fixado para seu início, munido somente de caneta esferográfica de tinta
+preta fabricada em material transparente, do comprovante de inscrição ou do comprovante de pagamento
+da taxa de inscrição e do documento de identidade original. Não será permitido o uso de lápis,
+lapiseira/grafite, marca-texto e(ou) borracha durante a realização das provas.
+13.9.1 O candidato que desejar obter comprovante de comparecimento às provas deste certame deverá
+solicitá-lo no momento de realização das provas.
+13.10 Serão considerados documentos de identidade: carteiras expedidas pelos Comandos Militares, pelas
+Secretarias de Segurança Pública, pelos Institutos de Identificação e pelos Corpos de Bombeiros Militares;
+carteiras expedidas pelos órgãos fiscalizadores de exercício profissional (ordens, conselhos etc.); passaporte
+brasileiro; certificado de reservista; carteiras funcionais expedidas por órgão público que, por lei federal,
+valham como identidade; carteiras de trabalho; carteiras de identidade do trabalhador; carteiras nacionais
+de habilitação (somente o modelo com foto), documentos digitais (e-Título, CNH digital, e RG digital)
+apresentados nos respectivos aplicativos oficiais.
+13.10.1 Não serão aceitos como documentos de identidade: certidões de nascimento; CPF; títulos eleitorais;
+carteiras de estudante; carteiras funcionais sem valor de identidade; documentos vencidos, documentos
+ilegíveis, não identificáveis e(ou) danificados, cópia do documento de identidade, ainda que autenticada ou
+
+                                                                                                           23
+protocolo do documento de identidade; ou documentos digitais não citados no subitem 13.10 deste edital
+e(ou) apresentados fora de seus aplicativos oficiais.
+13.10.2 Os candidatos que não apresentarem documento de identidade conforme previsto no subitem 13.10
+deste edital não poderão realizar as provas e serão eliminados do concurso.
+13.11 O candidato que, por ocasião da realização das provas, não apresentar o documento de identidade
+original, na forma definida no subitem 13.10 deste edital, não poderá realizá-las e será automaticamente
+eliminado do concurso público.
+13.12 Caso o candidato esteja impossibilitado de apresentar, no dia de realização das provas, documento de
+identidade original, por motivo de perda, roubo ou furto, deverá entregar à equipe de aplicação documento
+(original ou cópia simples) que ateste o registro da ocorrência em órgão policial expedido, no máximo, 90
+dias antes da data de realização das provas, ocasião em que será submetido à identificação especial, que
+compreende coleta de dados e de assinaturas em formulário próprio. O documento de registro da ocorrência
+será retido pela equipe de aplicação.
+13.12.1 A identificação especial será exigida, também, ao candidato cujo documento de identificação
+apresente dúvidas relativas à fisionomia ou à assinatura do portador.
+13.12.2 Para a segurança dos candidatos e a garantia da lisura do certame, o Cebraspe poderá proceder à
+coleta de dado biométrico de todos os candidatos no dia de realização das provas.
+13.13 Não serão aplicadas provas em local, data ou horário diferentes dos predeterminados em edital ou em
+comunicado.
+13.14 Não será admitido ingresso de candidato no local de realização das provas após o horário fixado para
+seu início.
+13.15 O candidato deverá permanecer obrigatoriamente no local de realização das provas por, no mínimo,
+uma hora após o início das provas.
+13.15.1 A inobservância do subitem 13.15 deste edital acarretará a não correção das provas e,
+consequentemente, a eliminação do candidato do concurso público.
+13.16 O Cebraspe manterá um marcador de tempo em cada sala de provas para fins de acompanhamento
+pelos candidatos.
+13.17 O candidato que se retirar do ambiente de provas não poderá retornar em hipótese alguma.
+13.18 O candidato somente poderá retirar-se da sala de provas levando o caderno de provas no decurso dos
+últimos 15 minutos anteriores ao horário determinado para o término das provas.
+13.19 Não haverá, por qualquer motivo, prorrogação do tempo previsto para a aplicação das provas em razão
+do afastamento de candidato da sala de provas, salvo o disposto no subitem 6.4.9.3.2.2.1 deste edital.
+13.20 Não haverá segunda chamada para a realização das provas. O não comparecimento ao local de
+realização das provas nos dias e horários determinados implicará a eliminação automática do candidato do
+concurso.
+13.21 Não serão permitidas, durante a realização das provas, a comunicação entre os candidatos e a utilização
+de máquinas calculadoras ou similares, livros, anotações, réguas de cálculo, impressos ou qualquer outro
+material de consulta, inclusive códigos e(ou) legislação.
+13.22 Será eliminado do concurso o candidato que, durante a realização das provas, for surpreendido
+portando:
+a) aparelhos eletrônicos, tais como wearable tech, máquinas calculadoras, agendas eletrônicas e(ou)
+similares, telefones celulares, smartphones, tablets, ipods®, gravadores, pen drive, mp3 player e(ou) similar,
+relógio de qualquer espécie, alarmes, chaves com alarme ou com qualquer outro componente eletrônico,
+fones de ouvido e(ou) qualquer transmissor, gravador e(ou) receptor de dados, imagens, vídeos e mensagens
+etc.;
+
+                                                                                                           24
+b) óculos escuros, protetor auricular, lápis, lapiseira/grafite, marca-texto e(ou) borracha;
+c) quaisquer acessórios de chapelaria, tais como chapéu, boné, gorro etc.;
+d) qualquer recipiente ou embalagem, que não seja fabricado com material transparente, tais como garrafa
+de água, suco, refrigerante e embalagem de alimentos (biscoitos, barras de cereais, chocolate, balas etc.).
+13.22.1 No ambiente de provas, ou seja, nas dependências físicas em que serão realizadas as provas, não será
+permitido o uso pelo candidato de quaisquer objetos relacionados no subitem 13.22 deste edital.
+13.22.1.1 Não será permitida a entrada de candidatos no ambiente de provas portando armas, à exceção dos
+casos previstos na Lei Federal nº 13.826/2003, e suas alterações. O candidato que estiver armado e for
+amparado pela citada lei deverá solicitar atendimento especial no ato da inscrição, conforme subitem 6.4.9.5
+deste edital.
+13.22.2 Sob pena de ser eliminado do concurso, antes de entrar na sala de provas, o candidato deverá
+guardar, em embalagem porta-objetos fornecida pela equipe de aplicação, obrigatoriamente desligados,
+telefone celular e qualquer outro equipamento eletrônico relacionado no subitem 13.22 deste edital.
+13.22.2.1 Durante toda a permanência do candidato na sala de provas, o seu telefone celular, assim como
+qualquer equipamento eletrônico, deve permanecer obrigatoriamente desligado e acondicionado na
+embalagem porta-objetos lacrada, com todos os aplicativos, funções e sistemas desativados e desligados,
+incluindo alarmes. O candidato será eliminado do concurso caso o seu telefone celular ou qualquer
+equipamento eletrônico entre em funcionamento, mesmo sem a sua interferência direta, durante a
+realização das provas.
+13.22.2.2 A embalagem porta-objetos devidamente lacrada e identificada pelo candidato deverá ser mantida
+embaixo da carteira até o término das suas provas. A embalagem porta-objetos somente poderá ser
+deslacrada fora do ambiente de provas.
+13.22.3 O Cebraspe recomenda que o candidato não leve nenhum dos objetos citados no subitem 13.22 deste
+edital no dia de realização das provas.
+13.22.4 O Cebraspe não ficará responsável pela guarda de quaisquer dos objetos supracitados.
+13.22.5 O Cebraspe não se responsabilizará por perdas ou extravios de objetos ou de equipamentos
+eletrônicos ocorridos durante a realização das provas nem por danos a eles causados.
+13.23 No dia de realização das provas, o Cebraspe poderá submeter os candidatos ao sistema de detecção
+de metal nas salas, corredores e banheiros, a fim de impedir a prática de fraude e de verificar se o candidato
+está portando material não permitido.
+13.24 Será automaticamente eliminado do concurso público, em decorrência da anulação de suas provas, o
+candidato que durante a realização das provas:
+a) for surpreendido dando ou recebendo auxílio para a execução das provas;
+b) utilizar-se de livros, máquinas de calcular ou equipamento similar, dicionário, notas ou impressos que não
+forem expressamente permitidos ou que se comunicar com outro candidato;
+c) for surpreendido portando aparelhos eletrônicos ou outros objetos, tais como os listados no subitem 13.22
+deste edital;
+d) faltar com o devido respeito para com qualquer membro da equipe de aplicação das provas, com as
+autoridades presentes ou com os demais candidatos;
+e) fizer anotação de informações relativas às suas respostas no comprovante de inscrição ou em qualquer
+outro meio que não os permitidos;
+f) não entregar o material das provas ao término do tempo destinado para a sua realização;
+g) afastar-se da sala, a qualquer tempo, sem o acompanhamento de fiscal;
+h) ausentar-se da sala, a qualquer tempo, portando a folha de respostas;
+i) descumprir as instruções contidas em editais, no caderno de provas ou na folha de respostas;
+
+                                                                                                           25
+j) perturbar, de qualquer modo, a ordem dos trabalhos, comportando-se indevidamente;
+k) utilizar ou tentar utilizar meios fraudulentos ou ilegais para obter a própria aprovação ou a aprovação de
+terceiros em qualquer etapa do concurso público;
+l) não permitir a coleta de sua assinatura;
+m) for surpreendido portando caneta fabricada em material não transparente;
+n) for surpreendido portando anotações em papéis que não os permitidos;
+o) for surpreendido portando qualquer tipo de arma sem o devido deferimento de atendimento especial,
+conforme previsto no subitem 6.4.9.5 deste edital;
+p) recusar-se a ser submetido ao detector de metal;
+q) deixar de transcrever ou recusar-se a transcrever, para posterior exame grafológico, a frase contida no
+material de prova que lhe for entregue;
+r) registrar, em local não apropriado de qualquer documento avaliativo, qualquer palavra ou marca que o
+identifique;
+s) não permitir a coleta de dado biométrico;
+t) descumprir as medidas de proteção em razão da pandemia do novo coronavírus a serem oportunamente
+divulgadas.
+13.25 Nos casos de eventual falta de prova/material personalizado de aplicação de provas, o Cebraspe tem a
+prerrogativa para entregar ao candidato prova/material substitutivo.
+13.26 No dia de realização das provas, não serão fornecidas, por qualquer membro da equipe de aplicação
+das provas ou pelas autoridades presentes, informações referentes ao conteúdo das provas ou aos critérios
+de avaliação e de classificação.
+13.27 Se, a qualquer tempo, for constatado, por meio eletrônico, estatístico, visual, grafológico ou por
+investigação policial, que o candidato se utilizou de processo ilícito, suas provas serão anuladas e ele será
+automaticamente eliminado do concurso público.
+13.28 O descumprimento de quaisquer das instruções supracitadas constituirá tentativa de fraude e implicará
+a eliminação do candidato do concurso.
+13.29 Serão divulgadas oportunamente as informações a respeito das medidas de proteção que serão
+adotadas no dia de realização das provas, em razão da pandemia do novo coronavírus.
+13.30 O prazo de validade do concurso esgotar-se-á após dois anos, contados a partir da data de publicação
+da homologação do resultado final, podendo ser prorrogado, uma única vez, por igual período.
+13.31 O candidato deverá manter atualizados seus dados pessoais e seu endereço perante o Cebraspe
+enquanto estiver participando do concurso público, por meio de requerimento a ser enviado à Central de
+Atendimento ao Candidato do Cebraspe, na forma dos subitens 13.7 ou 13.8 deste edital, conforme o caso,
+e perante o BNB, após a homologação do resultado final, desde que aprovado. São de exclusiva
+responsabilidade do candidato os prejuízos advindos da não atualização de seus dados pessoais e de seu
+endereço.
+13.32 As despesas relativas à participação em todas as fases do concurso e à apresentação para os exames
+da avaliação biopsicossocial dos candidatos que se declararem com deficiência e para os exames pré-
+admissionais correrão às expensas do próprio candidato.
+13.33 As alterações de legislação com entrada em vigor até a data de publicação deste edital serão objeto de
+avaliação, ainda que não contempladas nos objetos de avaliação constantes do item 14 deste edital.
+13.34 A legislação com entrada em vigor após a data de publicação deste edital, bem como as alterações em
+dispositivos legais e normativos a ele posteriores não serão objeto de avaliação, salvo se listadas nos objetos
+de avaliação constantes do item 14 deste edital.
+
+
+                                                                                                            26
+13.34.1 As jurisprudências dos tribunais superiores poderão ser consideradas para fins de elaboração de itens
+desde que publicadas até 30 dias antes da data de realização das provas.
+13.35 Quaisquer alterações nas regras fixadas neste edital só poderão ser feitas por meio de outro edital.
+13.36 Os casos omissos serão resolvidos pelo Cebraspe e pelo BNB.
+14 DOS OBJETOS DE AVALIAÇÃO (HABILIDADES E CONHECIMENTOS)
+14.1 HABILIDADES
+14.1.1 Os itens das provas poderão avaliar habilidades que vão além do mero conhecimento memorizado,
+abrangendo compreensão, aplicação, análise, síntese e avaliação, com o intuito de valorizar a capacidade de
+raciocínio.
+14.1.2 Cada item das provas poderá contemplar mais de um objeto de avaliação.
+14.2 CONHECIMENTOS
+14.2.1 Nas provas, serão avaliados, além de habilidades, conhecimentos conforme descritos a seguir.
+14.2.1.1 CONHECIMENTOS GERAIS
+LÍNGUA PORTUGUESA: 1 Compreensão e interpretação de textos de gêneros variados. 2 Reconhecimento de
+tipos e gêneros textuais. 3 Domínio da ortografia oficial. 4 Domínio dos mecanismos de coesão textual. 4.1
+Emprego de elementos de referenciação, substituição e repetição, de conectores e de outros elementos de
+sequenciação textual. 4.2 Emprego de tempos e modos verbais. 5 Domínio da estrutura morfossintática do
+período. 5.1 Emprego das classes de palavras. 5.2 Relações de coordenação entre orações e entre termos da
+oração. 5.3 Relações de subordinação entre orações e entre termos da oração. 5.4 Emprego dos sinais de
+pontuação. 5.5 Concordância verbal e nominal. 5.6 Regência verbal e nominal. 5.7 Emprego do sinal indicativo
+de crase. 5.8 Colocação dos pronomes átonos. 6 Reescrita de frases e parágrafos do texto. 6.1 Significação das
+palavras. 6.2 Substituição de palavras ou de trechos de texto. 6.3 Reorganização da estrutura de orações e de
+períodos do texto. 6.4 Reescrita de textos de diferentes gêneros e níveis de formalidade.
+RACIOCÍNIO LÓGICO E QUANTITATIVO: 1 Estruturas lógicas. 2 Lógica de argumentação: analogias, inferências,
+deduções e conclusões. 3 Lógica sentencial (ou proposicional). 3.1 Proposições simples e compostas. 3.2
+Tabelas-verdade. 3.3 Equivalências. 3.4 Diagramas lógicos. 4 Lógica de primeira ordem. 5 Princípios de
+contagem e probabilidade. 6 Conjuntos: regras básicas — pertinência; inclusão; operações de união e
+intersecção; complemento e diferença de conjuntos; Leis de Morgan —; problemas. 7 Raciocínio lógico
+envolvendo problemas aritméticos, geométricos e matriciais.
+14.2.2 CONHECIMENTOS ESPECÍFICOS
+PERFIL 1: DESENVOLVIMENTO DE SISTEMAS
+LÓGICA DE PROGRAMAÇÃO: 1 Construção de algoritmos. 2 Tipos de dados simples e estruturados. 2.1
+Variáveis e constantes. 2.2 Comandos de atribuição, entrada e saída. 3 Avaliação de expressões. 4 Funções
+pré-definidas. 5 Conceito de bloco de comandos. 6 Estruturas de controle, seleção, repetição e desvio. 7
+Operadores e expressões. 8 Passagem de parâmetros; recursividade; conceitos básicos de programação
+estruturada e orientada a objetos; métodos de ordenação, pesquisa e hashing.
+ARQUITETURA DE SOFTWARE: Arquitetura de software; Arquitetura de Aplicações; Padrão arquitetural
+Model-View-Controller (MVC); Sistemas de N camadas; Microsserviço; Arquitetura orientada a eventos;
+Refatoração e Modernização de aplicações; APIs; Arquitetura Cloud Native; Padrões de design de software;
+Técnicas de componentização de software; Barramento de Serviços Corporativos (ESB); Interoperabilidade
+entre aplicações; API Gateway; Conceitos básicos sobre servidores de aplicações; Conteinerização de
+Aplicação; Frameworks de persistência de dados; Mapeamento objeto-relacional; Serviços de mensageria;
+Padrões: SOAP, REST, XML, XSLT, UDDI, WSDL, JSON, RMI, XML-HTTPRequest; Conceitos e ferramentas de
+DevOps; Técnicas de Integração e Implantação Contínua de Código (CI/CD); Gerência de configuração de
+
+
+                                                                                                           27
+software (GIT); Integração contínua; Arquitetura de Sistemas WEB e WEB Standards (W3C); Arquitetura de
+soluções Mobile; Gestão de Ativos.
+ENGENHARIA DE SOFTWARE: Conceitos e técnicas do projeto de software; Processo interativo e incremental;
+Práticas ágeis de desenvolvimento de software; Desenvolvimento orientado por comportamento (BDD);
+Desenvolvimento guiado por testes (TDD); Desenvolvimento guiado por testes de aceitação (ATDD);
+Elicitação e Gerenciamento de Requisitos; Requisitos e Experiência do Usuário; Histórias do usuário; Critérios
+de Aceitação; Prototipação; Projeto centrado no usuário de software; Storytelling; Práticas ágeis; Minimum
+Viable Product (MVP); Gerenciamento de produtos com métodos ágeis: Scrum e Kanban; Testes de software
+(unitário, integração, funcional, aceitação, desempenho, carga, vulnerabilidade); Ferramentas para
+automatização de testes; análise por pontos de função (IFPUG e NESMA).
+LINGUAGENS E TECNOLOGIAS DE PROGRAMAÇÃO: Características estruturais das linguagens de
+programação; Orientação a objetos; Threads; Escalonamento; Primitivas de sincronização e deadlocks;
+Tratamento de exceções; Java; Spring boot,; .Net Core; Linguagens de desenvolvimento de interfaces ricas
+(HTML 5, CSS 3); JavaScript; Python; Protocolo HTTP / HTTPs; Desenvolvimento para plataforma mobile
+Android, IOS; Ionic; Técnicas de refatoração de software; Tratamento do débito técnico; conceitos noções de
+criptografia simétrica e assimétrica; assinatura e certificação digital; Robot Process Automation (RPA);
+Low/No Code; Inteligência Artificial (IA); Machine Learning.
+BANCOS DE DADOS: Arquitetura de dados; Modelagem de dados (conceitual, lógica e física); Criação e
+alteração dos modelos lógico e físico de dados; Abordagem relacional; Normalização das estruturas de dados;
+Integridade referencial; Metadados; Modelagem dimensional; Avaliação de modelos de dados; Técnicas de
+engenharia reversa para criação e atualização de modelos de dados; Linguagem de consulta estruturada
+(SQL); Linguagem de definição de dados (DDL); Linguagem de manipulação de dados (DML); Sistema
+Gerenciador de Banco de Dados (SGBD); Propriedades de banco de dados: atomicidade, consistência,
+isolamento e durabilidade; Independência de dados; Transações de bancos de dados; Melhoria de
+performance de banco de dados; Bancos de dados NoSQL; Integração dos dados (ETL, Transferência de
+Arquivos e Integração via Base de Dados); Qualidade de dados e gestão de dados mestres e de referência;
+Data Lakes e Soluções para Big Data; Construção de relatórios e dashboards interativos em ferramentas de
+BI; self BI; governança de dados; Governança de dados utilizando metodologia do DAMA-DMBoK (Data
+Management Body of Knowledge); Noções de administração de SGBD: IBM DB2 e MS SQL Server e
+PostgreSQL.
+COMPUTAÇÃO EM NUVEM: Conceitos de computação em nuvem: conceitos básicos; tipologia (IaaS, PaaS,
+SaaS); modelo: privada, pública, híbrida; benefícios, alta disponibilidade, escalabilidade, elasticidade,
+agilidade, recuperação de desastres; Componentes centrais da arquitetura em nuvem: distribuição
+geográfica, regiões, zonas de disponibilidade, subscrições, grupos de gestão, recursos; Características gerais
+de identidade, privacidade, conformidade e segurança na nuvem; Infrastructure as Code (IaC); Automação.
+
+PERFIL 2: INFRAESTRUTURA E SEGURANÇA DA INFORMAÇÃO
+ARQUITETURA DE COMPUTADORES: Organização e funcionamento dos componentes principais:
+processadores, sistemas de memória, sistemas de armazenamento, periféricos de entrada e saída. Execução
+de instruções, paralelismo e multiprocessamento.
+SEGURANÇA DA INFORMAÇÃO: Conceitos de segurança da informação: confidencialidade, integridade e
+disponibilidade; autenticação, autorização e auditoria de logs; classificação da informação; segurança física e
+segurança lógica. Conceitos básicos de criptografia; sistemas criptográficos simétricos e assimétricos; hash;
+infraestrutura de chaves públicas – ICP – Brasil, assinatura e certificação digital; protocolos criptográficos.
+Controles de acesso e respectivos tipos (senha, cartões de acesso, sistemas biométricos etc.).
+
+                                                                                                            28
+Vulnerabilidades de aplicações Web: Injeção; Quebra de autenticação e gerenciamento de sessão; XSS.
+Segurança na comunicação pela Internet: VPN e uso de SSL/TLS. Vulnerabilidades em dispositivos móveis:
+vazamento de dados; uso de redes wifi; end-to-end encryption; spyware; malware etc. Ativos de perímetro e
+segurança: tipos de firewall (firewall Proxy, NGFW IDS/IPS, gateway VPN etc.); IDS/IPS; antivírus,
+honeypot/honeynet. Tipos de códigos maliciosos: vírus; backdoors; keyloggers; worms; ransomware e outros.
+Normas de segurança e privacidade: ISO/IEC 27001, 27002 e 27701. Conceitos de privacidade e proteção de
+dados; dados pessoais e sensíveis; titulares de dados; controladores e operadores; LGPD. Biometria e
+conceitos de FAR e FRR. Engenharia social. Desenvolvimento seguro de aplicações: SDLC e CLASP. Segurança
+de redes sem fio: EAP; WEP; WPA; WPA2. Ataques a redes de computadores, como DDoS, DoS, DNS Spoofing,
+Eavesdropping, phishing, brute force, port scanning etc. Segurança em sistemas Operacionais Windows, Linux,
+iOS e Android. Configuração, administração e logs de serviços: proxy, correio eletrônico, HTTP.
+SISTEMAS OPERACIONAIS: Conceitos e configurações básicas de MS Windows Server 2012 e superiores (DNS,
+DHCP, Exchange. Serviços de Diretório Active Directory, GPO, Failover Clustering. Protocolos Kerberos e NTLM,
+File Server, Replicação e Desduplicação) e Linux (Sistema de arquivos EXT4, BTRFS e XFS, Conceitos de LVM,
+Gerenciamento de processos). Gerenciamento de memória, processos, entrada e saída. Conceito de processo
+e threads. Gerenciamento de Memória: Memória Real e Memória Virtual, Paginação, Segmentação,
+segmentação com paginação e “Swap”. Tipos de processamento: Batch, Transacional. Administração de
+usuários, grupos, permissões, controles de acesso. Conceitos de serviços de diretórios (Lightweight Directory
+Access Protocol – LDAP). Virtualização de servidores. Ferramentas de alta disponibilidade. Containers e
+orquestração. Contingência e continuidade de serviços. Computação em nuvem. Tipos de nuvem: privada,
+híbrida e pública. Infraestrutura – IaaS, Plataforma – PaaS, Container – CaaS, Software – SaaS.
+REDES DE COMPUTADORES: Modelo de referência OSI. Arquitetura TCP/IP. Topologias de redes de
+computadores. Cabeamento estruturado de rede. Normas ABNT NBR 14565, 16665 e EIA/TIA-568.
+Tecnologias de redes locais e de longa distância (LAN, MAN e WAN). Ativos de rede: gateways, hubs,
+repetidores, bridges, switches e roteadores. Características dos principais protocolos de rede TCP/IP: TCP, IP,
+UDP, ICMP, HTTP, HTTPS, SMTP, IMAP, DNS, DHCP, SSH, LDAP e RDP. Endereçamento IP: IPv4. IPv6. CIDR.
+Mecanismo de NAT e PAT. Comutação na camada de enlace de dados. Spanning Tree Protocol (IEEE 802.1d).
+IEEE-802.2 LLC. Tecnologias MPLS e SD-WAN. VLAN (IEEE 802.1Q). Protocolo de subcamada MAC e LLC. Padrão
+IEEE 802.3. Fast Ethernet, Gigabit Ethernet. Conjunto de padrões IEEE 802.11. Gerações de Wi-Fi. Padrões e
+protocolos da família 802.1x. EAP, WEP, WPA e WPA2. Protocolos de roteamento: OSPF, BGP, RIP, VRRP e HSRP.
+Tecnologia VoIP. SIP. Qualidade de Serviço (QoS). Serviços integrados e diferenciados. Gerenciamento de
+redes: conceitos, fundamentos, protocolos e implantação. SNMP, MIBs, NMSs e agentes.
+ARMAZENAMENTO DE DADOS: Sistemas de Armazenamento em Disco do Tipo Híbrido e All Flash. Níveis de
+RAID. Sistemas de Armazenamento (DAS – Directed Attached Storage, NAS – Network Attached Storage, SAN
+– Storage Area Network), software defined storage. Sistemas de Armazenamento de Objetos (Object Store
+System). Armazenamento de conteúdo fixo (CAS): conceitos básicos. 1 Conceitos de ILM (Information Lifecycle
+Management). Noções de política de backup. Conceitos de cópias de segurança totais, incrementais e
+diferenciais. Snapshots e backup de imagens de sistemas operacionais. Conceitos de DAS, SAN (iSCSI, FCP) e
+NAS (CIFS, NFS). Desempenho: IOPS, throughput, IO sequencial e randômico, cache, prefetch. SAN: zonning,
+multipathing, VSAN, Fabric. Thin provisioning e desduplicação.
+BANCO DE DADOS: Conceitos e fundamentos. Sistema Gerenciador de Banco de Dados: fundamentos,
+instalação, administração e configuração; esquema, campos, registros, índices, relacionamentos, triggers,
+stored procedures. Projeto e modelagem de banco de dados relacional. Modelo Entidade Relacionamento.
+Notação IDEF1X. Construção de projeto lógico. Modelo relacional. Sistemas relacionais e outros sistemas.
+Banco de dados distribuídos. Normalização de dados: primeira, segunda e terceira formas normais. Álgebra
+
+                                                                                                            29
+relacional. Administração de SGBD DB2, PostgreSQL e SQL Server. Conceitos e propriedades das transações
+(ACID). Linguagem SQL: consultas e subconsultas; triggers, views, functions e stored procedures, packages;
+tratamento de erros; cursores; arrays. Controle de concorrência e otimização de consultas. Conceitos de
+Business Intelligence, Data Warehouse, Data Mart, Data Mining, Data Lake, ETL e OLAP. Metodologia CRISP-
+DM. Características de bancos de dados massivos (Big Data). Processamento distribuído. Banco de dados
+NoSQL orientado a colunas, a grafos e a documentos. Sistemas de indexação: ElasticSearch.
+LINGUAGENS DE PROGRAMAÇÃO: Infraestrutura como código e orquestração. Shell Bash, Shell script,
+PowerShell e de Python.
+GESTÃO DE TI: PMBOK 7: conceitos de gerenciamento de projetos, ciclo de vida de projeto, conceitos básicos
+e estrutura. ITIL v4: Conceitos Básicos. Conceitos-chave do gerenciamento de serviços. Dimensões do
+gerenciamento de serviço. Sistema de Valor do Serviço (SVS). Práticas de Gerenciamento. Principais
+processos: Gerenciamento da Configuração, Gerenciamento de Evento, Gerenciamento de Incidente,
+Gerenciamento de Problema, Gerenciamento de Mudança, Gerenciamento de Liberação.
+DEVOPS: Ferramentas de infraestrutura ágil, automatização e gerenciamento de configuração (Puppet,
+Jenkins, GIT). Conceitos de DEVOPS. Entrega Contínua (Continuous Delivery). Infraestrutura como código.
+Conceitos de Microsserviços, APIs e Serverless. Ferramentas: Jenkins, RedHat Ansible, Kubernetes, RedHat
+OpenShift, Terraform Continuous Monitoring e Log Analytics. Monitoramento e diagnóstico de ambientes
+computacionais. Conceitos de clusterização, alta disponibilidade e escalabilidade.
+GERENCIADORES DE FILAS E BARRAMENTO DE SERVIÇOS CORPORATIVO: Conceitos básicos sobre
+gerenciamento de filas, SOA (Service-Oriented Architecture) e Barramento de Serviços. Ferramenta de
+Gerenciamento de Filas. Ferramentas de Barramento de Serviços e mensageria. Administrar componentes e
+aplicações de fluxo de mensagens. Troubleshooting.
+CONTAINERS DE APLICAÇÃO: Conceitos básicos. Instalação e Configuração. Deploy de aplicações JAVA e .NET.
+Troubleshooting.
+
+
+                                        JOSÉ GOMES DA COSTA
+                             Presidente do Banco do Nordeste do Brasil S.A.
+
+
+
+
+                                                                                                       30
+                                               ANEXO I
+                                         CRONOGRAMA PREVISTO
+
+                     Atividade                                            Datas previstas
+                                                                        30/9 a 19/10/2022
+Período de inscrições e de solicitação de inscrição
+                                                         Das 10 horas do primeiro dia às 18 horas do último
+com isenção de taxa de inscrição
+                                                                 dia (horário oficial de Brasília/DF)
+Disponibilização do link para verificação de
+                                                                         20 e 21/10/2022
+deferimento da foto encaminhada na inscrição e
+                                                         Das 10 horas do primeiro dia às 18 horas do último
+prazo para novo envio de foto que atenda às
+                                                                 dia (horário oficial de Brasília/DF)
+determinações do sistema
+                                                                         26 a 28/10/2022
+Consulta à situação provisória da solicitação de
+                                                         Das 10 horas do primeiro dia às 18 horas do último
+isenção de taxa de inscrição
+                                                                 dia (horário oficial de Brasília/DF)
+Prazo para a interposição de recursos contra o                           27 e 28/10/2022
+indeferimento da solicitação de isenção de taxa de       Das 10 horas do primeiro dia às 18 horas do último
+inscrição                                                        dia (horário oficial de Brasília/DF)
+Consulta à situação final da solicitação de isenção de
+                                                                            3/11/2022
+taxa de inscrição
+Data final para o pagamento da taxa de inscrição                            7/11/2022
+Divulgação da relação provisória dos candidatos
+com a inscrição deferida para concorrer na condição                         11/11/2022
+de pessoa com deficiência
+                                                                         11 a 16/11/2022
+Consulta à situação provisória da solicitação de
+                                                         Das 10 horas do primeiro dia às 18 horas do último
+atendimento especial
+                                                                 dia (horário oficial de Brasília/DF)
+Prazo para a interposição de recursos contra o
+                                                                         14 a 16/11/2022
+indeferimento da inscrição para concorrer como
+                                                         Das 10 horas do primeiro dia às 18 horas do último
+pessoa com deficiência e contra o indeferimento da
+                                                                 dia (horário oficial de Brasília/DF)
+solicitação de atendimento especial
+Divulgação da relação final dos candidatos com
+inscrição deferida para concorrer na condição de                            22/11/2022
+pessoa com deficiência
+Consulta à situação final da solicitação de
+                                                                            22/11/2022
+atendimento especial
+Divulgação do edital que informará a
+                                                                            24/11/2022
+disponibilização da consulta aos locais de provas
+Aplicação das provas objetivas                                               4/12/2022
+                                                                           6 a 8/12/2022
+Consulta individual aos gabaritos             oficiais
+                                                         Das 10 horas do primeiro dia às 18 horas do último
+preliminares das provas objetivas
+                                                                 dia (horário oficial de Brasília/DF)
+Prazo para a interposição de recursos quanto às                            7 e 8/12/2022
+questões formuladas e(ou) aos gabaritos oficiais         Das 10 horas do primeiro dia às 18 horas do último
+preliminares divulgados                                          dia (horário oficial de Brasília/DF)
+
+                                                                                                          31
+ Divulgação dos gabaritos preliminares da prova
+                                                                          9/12/2022
+ objetiva
+ Divulgação dos gabaritos oficiais definitivos e do
+ edital de resultado final na prova objetiva e de
+                                                                         30/12/2022
+ convocação para a avaliação biopsicossocial e para
+ o procedimento de heteroidentificação
+* As datas e os períodos estabelecidos no cronograma são passíveis de alteração, conforme necessidade e
+conveniência do BNB e do Cebraspe. Caso haja alteração, esta será previamente comunicada por meio de
+edital.
+** As demais datas serão informadas por meio dos editais subsequentes a serem publicados no Diário Oficial
+da       União       e(ou)      divulgados      na       internet,     no       endereço      eletrônico
+http://www.cebraspe.org.br/concursos/banco_do_nordeste_22.
+
+
+
+
+                                                                                                       32
+                                          ANEXO II
+ MODELO DE LAUDO PARA SOLICITAÇÃO PARA CONCORRER ÀS VAGAS DESTINADAS AOS CANDIDATOS
+              COM DEFICIÊNCIA E PARA SOLICITAÇÃO DE ATENDIMENTO ESPECIAL
+                       (candidatos que se declararam com deficiência)
+
+       Atesto,   para    fins     de   participação  em     concurso     público,   que      o(a)
+Senhor(a)____________________________________________________________________________,
+portador(a) do documento de identidade nº ______________________, é considerado(a) pessoa com
+deficiência à luz da legislação brasileira por apresentar a(s) seguinte(s) condição(ões)
+________________________________________________________________________________________
+_______________________________________________________________________________________,
+CID-10 ________________, que resulta(m) no comprometimento das seguintes funções/funcionalidades
+________________________________________________________________________________________
+_______________________________________________________________________________________.
+       Informo,            ainda,            a         provável             causa             do
+comprometimento________________________________________________________________________
+________________________________________________________________________________________
+_______________________________________________________________________________________.
+
+
+                                                             Cidade/UF, ____ de _________ de 20__.
+
+
+                               Assinatura e carimbo do(a) Médico(a)
+
+
+
+
+                                                                                               33
+                                        ANEXO III
+    MODELO DE PARECER DE EQUIPE MULTIPROFISSIONAL E INTERDISCIPLINAR PARA A AVALIAÇÃO
+               BIOPSICOSSOCIAL E PARA SOLICITAÇÃO DE ATENDIMENTO ESPECIAL
+
+        Atestamos,     para    fins     de   participação    em      concurso      público,     que     o
+Senhor(a)______________________________________________________________,                portador(a)    do
+documento de identidade nº _______________________________, é considerado(a) pessoa com deficiência
+à     luz    da    legislação    brasileira  por     apresentar    a(s)     seguinte(s)     condição(ões)
+________________________________________________________________________________________
+________________________________________________________________________________________
+CID-10 _________.
+        Por oportuno, declaramos que o candidato apresenta os seguintes impedimentos nas funções e nas
+estruturas                                           do                                             corpo
+________________________________________________________________________________________
+________________________________________________________________________________________
+____________________________________; que devem ser considerados os fatores socioambientais
+________________________________________________________________________________________
+________________________________________________________________________________________
+____________________________________; que apresenta as seguintes limitações no desempenho de
+atividades_______________________________________________________________________________
+________________________________________________________________________________________
+_____________________________________          e     as   seguintes     restrições    de     participação
+________________________________________________________________________________________
+_______________________________________________________________________________________.
+
+
+ Assinatura e carimbo com Assinatura e carimbo com       Assinatura e carimbo com
+ CRM do médico            registro da profissão do       registro da profissão do
+                          membro        de   equipe      membro        de   equipe
+                          multiprofissional       e      multiprofissional       e
+                          interdisciplinar               interdisciplinar
+
+
+                                                             Cidade/UF, ____ de _____________ de 20__
+
+
+
+
+                                                                                                      34
+

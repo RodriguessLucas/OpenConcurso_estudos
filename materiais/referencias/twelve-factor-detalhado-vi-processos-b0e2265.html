@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+
+  <title>The Twelve-Factor App (traduzido)</title>
+  <meta name="description" content="A methodology for building modern, scalable, maintainable software-as-a-service apps.">
+  <meta name="author" content="Adam Wiggins">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="canonical" href="https://12factor.net/processes">
+  <link rel="alternate" hreflang="x-default" href="https://12factor.net/processes">
+<link rel="alternate" hreflang="cs" href="https://12factor.net/cs/processes">
+<link rel="alternate" hreflang="de" href="https://12factor.net/de/processes">
+<link rel="alternate" hreflang="el" href="https://12factor.net/el/processes">
+<link rel="alternate" hreflang="en" href="https://12factor.net/processes">
+<link rel="alternate" hreflang="es" href="https://12factor.net/es/processes">
+<link rel="alternate" hreflang="fa" href="https://12factor.net/fa/processes">
+<link rel="alternate" hreflang="fr" href="https://12factor.net/fr/processes">
+<link rel="alternate" hreflang="it" href="https://12factor.net/it/processes">
+<link rel="alternate" hreflang="ja" href="https://12factor.net/ja/processes">
+<link rel="alternate" hreflang="ko" href="https://12factor.net/ko/processes">
+<link rel="alternate" hreflang="pl" href="https://12factor.net/pl/processes">
+<link rel="alternate" hreflang="pt_br" href="https://12factor.net/pt_br/processes">
+<link rel="alternate" hreflang="ru" href="https://12factor.net/ru/processes">
+<link rel="alternate" hreflang="sk" href="https://12factor.net/sk/processes">
+<link rel="alternate" hreflang="th" href="https://12factor.net/th/processes">
+<link rel="alternate" hreflang="tr" href="https://12factor.net/tr/processes">
+<link rel="alternate" hreflang="uk" href="https://12factor.net/uk/processes">
+<link rel="alternate" hreflang="vi" href="https://12factor.net/vi/processes">
+<link rel="alternate" hreflang="zh_cn" href="https://12factor.net/zh_cn/processes">
+  <link rel="shortcut icon" href="/images/favicon.ico">
+
+  <link rel="stylesheet" href="/css/screen.css" media="screen">
+  <link rel="stylesheet" href="/css/mobile.css" media="screen">
+
+  <script type="text/javascript" src="//use.typekit.com/rsq7tro.js"></script>
+  <script type="text/javascript">try{Typekit.load();}catch(e){}</script>
+</head>
+<body>
+  
+  <!-- Google Tag Manager -->
+  <noscript><iframe src="//www.googletagmanager.com/ns.html?id=GTM-TK5QTP"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  '//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-TK5QTP');</script>
+  <!-- End Google Tag Manager -->
+  
+
+  <header>
+  <div class="header-container">
+  
+    <div class="title-wrapper">
+        <h1><a href="/" title="The Twelve-Factor App">The Twelve-Factor App</a></h1>
+    </div>
+    <div class="top-nav">
+      <ul>
+        <li><a href="/blog">Blog</a></li>
+        <li><a href="/community">Community</a></li>
+        <li><a href="https://github.com/twelve-factor/twelve-factor" class="github-button">
+          <img src="/images/github-mark.svg" alt="GitHub logo" class="github-logo">GitHub
+        </a></li>
+      </ul>
+    </div>
+  
+  </div>
+  </header>
+
+  <section class="abstract" id="factor">
+  <article class="ltr">
+    
+<h2 id="vi_processos">VI. Processos</h2>
+
+<h3 id="execute_a_aplicao_como_um_ou_mais_processos_que_no_armazenam_estado">Execute a aplicação como um ou mais processos que não armazenam estado</h3>
+
+<p>A aplicação é executada em um ambiente de execução como um ou mais <em>processos</em>.</p>
+
+<p>No caso mais simples, o código é um script autônomo, o ambiente de execução é o laptop local de um desenvolvedor com o runtime da linguagem instalado, e o processo é iniciado pela linha de comando (por exemplo, <code>python my_script</code>). Na outra extremidade do espectro, o deploy em produção de uma aplicação sofisticada pode utilizar vários <a href="./concurrency">tipos de processos, instanciado em zero ou mais processos em andamento</a>.</p>
+
+<p><strong>Processos doze-fatores são stateless(não armazenam estado) e <a href="http://en.wikipedia.org/wiki/Shared_nothing_architecture">share-nothing</a>.</strong> Quaisquer dados que precise persistir deve ser armazenado em um serviço de apoio stateful(que armazena o seu estado), tipicamente uma base de dados.</p>
+
+<p>O espaço de memória ou sistema de arquivos do processo pode ser usado como um breve, cache de transação única. Por exemplo, o download de um arquivo grande, operando sobre ele, e armazenando os resultados da operação no banco de dados. A aplicação doze-fatores nunca assume que qualquer coisa cacheada na memória ou no disco estará disponível em uma futura solicitação ou job – com muitos processos de cada tipo rodando, as chances são altas de que uma futura solicitação será servida por um processo diferente. Mesmo quando rodando em apenas um processo, um restart (desencadeado pelo deploy de um código, mudança de configuração, ou o ambiente de execução realocando o processo para uma localização física diferente) geralmente vai acabar com todo o estado local (por exemplo, memória e sistema de arquivos).</p>
+
+<p>Empacotadores de assets (como <a href="http://documentcloud.github.io/jammit/">Jammit</a> ou <a href="http://django-compressor.readthedocs.org/">django-compressor</a>) usa o sistema de arquivos como um cache para assets compilados. Uma aplicação doze-fatores prefere fazer isto compilando durante a <a href="./build-release-run">fase de build</a>, tal como o <a href="http://guides.rubyonrails.org/asset_pipeline.html">Rails asset pipeline</a>, do que em tempo de execução.</p>
+
+<p>Alguns sistemas web dependem de <a href="http://en.wikipedia.org/wiki/Load_balancing_%28computing%29#Persistence">“sessões persistentes”</a> – ou seja, fazem cache dos dados da sessão do usuário na memória do processo da aplicação, esperando futuras requisições do mesmo visitante para serem encaminhadas para o mesmo processo. Sessões persistentes são uma violação do doze-fatores e nunca devem ser utilizadas ou invocadas. Dados do estado da sessão são bons candidatos para um datastore que oferece tempo de expiração, tal como <a href="http://memcached.org/">Memcached</a> ou <a href="http://redis.io/">Redis</a>.</p>
+
+  </article>
+</section>
+
+<section class="concrete">
+  <nav>
+    <div id="locales"><a href="/cs/processes">Česky (cs)</a> | <a href="/de/processes">Deutsch (de)</a> | <a href="/el/processes">Ελληνικά (el)</a> | <a href="/processes">English (en)</a> | <a href="/es/processes">Español (es)</a> | <a href="/fa/processes">فارسی (fa)</a> | <a href="/fr/processes">Français (fr)</a> | <a href="/it/processes">Italiano (it)</a> | <a href="/ja/processes">日本語 (ja)</a> | <a href="/ko/processes">한국어 (ko)</a> | <a href="/pl/processes">Polski (pl)</a> | <span>Português do Brasil (pt_br)</span> | <a href="/ru/processes">Русский (ru)</a> | <a href="/sk/processes">Slovensky (sk)</a> | <a href="/th/processes">ภาษาไทย (th)</a> | <a href="/tr/processes">Türkçe (tr)</a> | <a href="/uk/processes">Українська (uk)</a> | <a href="/vi/processes">Tiếng Việt (vi)</a> | <a href="/zh_cn/processes">简体中文 (zh_cn)</a></div>
+    <div id="prev"><a href="./build-release-run">&laquo; Previous</a></div>
+    <div id="next"><a href="./port-binding">Next &raquo;</a></div>
+  </nav>
+</section>
+
+
+  <footer>
+    <p id="locales"><a href="/cs/processes">Česky (cs)</a> | <a href="/de/processes">Deutsch (de)</a> | <a href="/el/processes">Ελληνικά (el)</a> | <a href="/processes">English (en)</a> | <a href="/es/processes">Español (es)</a> | <a href="/fa/processes">فارسی (fa)</a> | <a href="/fr/processes">Français (fr)</a> | <a href="/it/processes">Italiano (it)</a> | <a href="/ja/processes">日本語 (ja)</a> | <a href="/ko/processes">한국어 (ko)</a> | <a href="/pl/processes">Polski (pl)</a> | <span>Português do Brasil (pt_br)</span> | <a href="/ru/processes">Русский (ru)</a> | <a href="/sk/processes">Slovensky (sk)</a> | <a href="/th/processes">ภาษาไทย (th)</a> | <a href="/tr/processes">Türkçe (tr)</a> | <a href="/uk/processes">Українська (uk)</a> | <a href="/vi/processes">Tiếng Việt (vi)</a> | <a href="/zh_cn/processes">简体中文 (zh_cn)</a></p>
+    <p>Written by Adam Wiggins • Last updated 2017 • <a href="https://github.com/heroku/12factor">Sourcecode</a> • <a href="/12factor.epub">Download ePub Book</a></p>
+    <p>© Copyright 2026 Salesforce, Inc. All rights reserved. Various trademarks held by their respective owners. Salesforce Tower, 415 Mission Street, 3rd Floor, San Francisco, CA 94105, United States</p>
+    <p class="legal"><a href="https://www.salesforce.com/company/legal/">Legal</a> <a href="https://www.salesforce.com/company/legal/sfdc-website-terms-of-service/">Terms of Service</a> <a href="https://www.salesforce.com/company/privacy/">Privacy Information</a> <a href="https://www.salesforce.com/company/disclosure/">Responsible Disclosure</a> <a href="https://trust.salesforce.com/en/">Trust</a> <a href="https://www.salesforce.com/form/contact/contactme/?d=70130000000EeYa">Contact</a> <span class="cpra"><a rel="nofollow" href="https://www.salesforce.com/form/other/privacy-request/"><img src="/images/privacy.png" aria-label="Privacy Icon" title="Privacy Icon">Your Privacy Choices</a></span> <a class="optanon-toggle-display" rel="nofollow" href="#">Cookie Preferences</a></p>
+  </footer>
+</body>
+</html>

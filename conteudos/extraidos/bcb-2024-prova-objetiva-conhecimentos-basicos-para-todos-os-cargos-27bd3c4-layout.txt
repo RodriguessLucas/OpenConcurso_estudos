@@ -1,0 +1,252 @@
+                                                                                                                                     CEBRASPE – BCB – Edital: 2024
+•   Cada um dos itens das provas objetivas está vinculado ao comando que imediatamente o antecede. De acordo com o comando a
+    que cada um deles esteja vinculado, marque, na Folha de Respostas, para cada item: o campo designado com o código C, caso
+    julgue o item CERTO; ou o campo designado com o código E, caso julgue o item ERRADO. A ausência de marcação ou a
+    marcação de ambos os campos não serão apenadas, ou seja, não receberão pontuação negativa. Para as devidas marcações, use a
+    Folha de Respostas, único documento válido para a correção das suas provas objetivas.
+•   Em seu caderno de provas, caso haja item(ns) que avalie(m) conhecimentos de informática e(ou) tecnologia da informação, a
+    menos que seja explicitamente informado o contrário, considere que todos os programas mencionados estão em
+    configuração-padrão e que não há restrições de proteção, de funcionamento e de uso em relação aos programas, arquivos,
+    diretórios, recursos e equipamentos mencionados.
+•   Eventuais espaços livres — identificados ou não pela expressão “Espaço livre” — que constarem deste caderno de provas poderão
+    ser utilizados para rascunho.
+
+                                                                  -- PROVAS OBJETIVAS –
+                                                       -- CONHECIMENTOS BÁSICOS --
+                                                                                                        Acerca dos sentidos veiculados no texto CB1A1-I, julgue os itens
+                       LÍNGUA PORTUGUESA                                                                a seguir.
+Texto CB1A1-I                                                                                           1    Conclui-se da leitura do último parágrafo que, segundo as
+                                                                                                             leis trabalhistas, empregado e contratado são categorias
+        A emergência de uma grande variedade de plataformas                                                  distintas de trabalhadores.
+digitais, desde o final da década de 1990, provocou uma mudança
+                                                                                                        2    Conclui-se da leitura do texto que o modelo de plataformas
+econômica radical e uma reorganização de mercados e arranjos                                                 digitais de trabalho, por sua variada flexibilidade, oferece
+de trabalho. A economia de plataforma não está apenas mudando                                                aos trabalhadores mais vantagens que desvantagens.
+a forma como o trabalho é realizado e remunerado. Os mercados
+                                                                                                        3    No quarto período do primeiro parágrafo, o trecho isolado
+de trabalho também estão se transformando drasticamente,                                                     entre travessões expressa a causa da desregulamentação das
+levando a uma situação em que o “emprego padrão” é cada vez                                                  relações de trabalho.
+mais suplementado ou substituído por trabalho temporário “fora                                          4    No segundo parágrafo, incentiva-se o uso das plataformas
+do padrão”, mediado por plataformas. Em um contexto de                                                       digitais na articulação entre ofertantes e demandantes de
+crescente instabilidade macroeconômica, de desregulamentação                                                 trabalho, a partir da valorização de sua eficácia e das
+das relações de trabalho — em função do impacto disruptivo de                                                facilidades dele decorrentes.
+tecnologias digitais na intermediação dessas relações —,                                                5    No terceiro período do primeiro parágrafo, o emprego do
+verifica-se a emergência de novas formas de emprego “fora do                                                 vocábulo “ou” entre os vocábulos “suplementado” e
+padrão”, que reforçam diversos tipos de “flexibilidade” —                                                    “substituído” indica que são sinônimos no texto.
+temporal, espacial, gerencial e funcional, entre outras. Grande
+parte dessas novas formas de emprego está vinculada à mediação                                          Julgue os próximos itens, relativos a aspectos linguísticos do
+de plataformas digitais, que conectam ofertantes e demandantes                                          texto CB1A1-I.
+de trabalho.                                                                                            6    No primeiro período do terceiro parágrafo, a oração
+        As plataformas digitais facilitam a articulação entre                                                introduzida pelo vocábulo “pois” consiste em uma
+ofertantes e demandantes de trabalho que, de outra forma,                                                    explicação para o que se afirma na oração imediatamente
+poderiam ter dificuldades para interagir entre si, tornando a                                                antecedente.
+realização de transações mais eficiente do que seria possível em                                        7    A correção gramatical do quarto período do primeiro
+relacionamentos bilaterais entre as partes, fornecendo                                                       parágrafo seria preservada caso se suprimisse a vírgula
+infraestrutura e regras para sua realização. No âmbito dessas                                                empregada logo após o travessão que segue o vocábulo
+plataformas, a correspondência (matching) entre ofertantes e                                                 “relações”, pois o emprego dos travessões no período
+                                                                                                             dispensa a necessidade da vírgula.
+demandantes de trabalho pode ser feita de forma eficaz, por
+exemplo, por meio de algoritmos que diminuem a quantidade de                                            8    O termo “drasticamente” (terceiro período do primeiro
+                                                                                                             parágrafo) exerce, na oração em que se insere, a mesma
+tempo utilizado para encontrar trabalhadores adequados para
+                                                                                                             função sintática que o termo “mais” (primeiro período do
+tarefas específicas, além de oferecer a base para o controle e
+                                                                                                             segundo parágrafo).
+gerenciamento dessas tarefas.
+                                                                                                        9    No último período do primeiro parágrafo, a oração “que
+        No entanto, a força de trabalho torna-se mais vulnerável,
+                                                                                                             conectam ofertantes e demandantes de trabalho” restringe o
+pois as leis trabalhistas ainda se baseiam em um antigo sistema                                              sentido do segmento “plataformas digitais”.
+“binário”, segundo o qual quem é empregado recebe direitos —
+                                                                                                        10 Estaria mantida a correção gramatical do texto caso fosse
+por exemplo, aviso de demissão ou férias pagas —, mas para
+                                                                                                             empregado o acento indicativo de crase no vocábulo “a” em
+quem é contratado o acesso a esses direitos tende a ser                                                      “a distribuição desigual de oportunidades” (último período
+restringido. Assim, se o modelo de plataformas de trabalho com a                                             do texto), visto que seu emprego é facultativo nesse caso.
+interveniência de uma gestão algorítmica oferece vantagens no
+                                                                                                        11 No primeiro período do segundo parágrafo, a forma verbal
+que se refere à flexibilidade sobre formas convencionais de                                                  “poderiam” está flexionada na terceira pessoa do plural
+organização e gestão do trabalho, esse mesmo modelo suscita                                                  porque concorda com os termos “ofertantes” e
+questões relevantes como a distribuição desigual de                                                          “demandantes”.
+oportunidades, benefícios e riscos entre os agentes envolvidos,                                         12 No primeiro período do terceiro parágrafo, o segmento “o
+bem como os possíveis custos sociais advindos de uma eventual                                                qual” retoma, por coesão, “um antigo sistema ‘binário’”.
+precarização das relações de trabalho.                                                                  13 Estaria mantida a correção gramatical do quarto período do
+           Herbert P. S. de Oliveira e Jorge N. de P. Britto. Gerenciamento e disciplina algorítmica:        primeiro parágrafo caso a partícula “se”, em “verifica-se”,
+                           uma análise focalizada em plataformas de emprego de elevada qualificação.
+                          Economia e Sociedade, Campinas, v. 32, n.º 3 (79), 2023 (com adaptações).          fosse deslocada para a posição proclítica — se verifica.
+                                                                                                                             CEBRASPE – BCB – Edital: 2024
+Texto CB1A2-I                                                                                  Julgue os itens seguintes, referentes aos sentidos e a aspectos
+                                                                                               linguísticos do texto CB1A2-I.
+        A Conferência Geral da Organização das Nações Unidas
+para a Educação, a Ciência e a Cultura (UNESCO), em sua                                        18 A correção gramatical do texto e a coerência de suas ideias
+41.ª sessão, reconhece os impactos profundos e dinâmicos,                                         seriam mantidas caso o segundo período do terceiro
+positivos e negativos da inteligência artificial (IA) nas                                         parágrafo fosse reescrito da seguinte forma: A Conferência
+sociedades, no meio ambiente, nos ecossistemas e nas vidas                                        reconhece as variadas circunstâncias de diferentes países;
+humanas, inclusive na mente humana, em parte devido às novas                                      ademais, respeita o desejo que algumas pessoas têm de
+formas como seu uso influencia o pensamento, a interação e a                                      não participar de todos os desenvolvimentos tecnológicos.
+tomada de decisões e afeta a educação, as ciências humanas,                                    19 A substituição da expressão “deixados para trás” (primeiro
+sociais e naturais, a cultura, a comunicação e a informação.                                      período do terceiro parágrafo) pelo vocábulo negligenciados
+        A Conferência considera que as tecnologias de IA podem                                    não prejudicaria a correção gramatical nem a coerência das
+ser de grande utilidade para a humanidade e podem beneficiar                                      ideias do texto.
+todos os países, mas também suscitam questões éticas
+                                                                                               20   A correção do texto seria mantida caso, no segundo período
+fundamentais, por exemplo, em relação às distorções que podem
+incorporar e exacerbar, o que resultaria potencialmente em                                          do segundo parágrafo, o sinal de ponto e vírgula, em todas as
+discriminação, desigualdade, exclusão digital, exclusão em geral                                    suas ocorrências, fosse substituído por vírgula.
+e ameaça à diversidade cultural, social e biológica, além de                                   21   No primeiro período do segundo parágrafo, a expressão
+divisões sociais ou econômicas. Suscitam, ainda, questões                                           “mas também” caracteriza-se como elemento de conexão
+relativas à necessidade de transparência e compreensibilidade do                                    entre orações no qual a conjunção “mas” expressa sentido
+funcionamento dos algoritmos e dos dados com que eles foram                                         aditivo.
+alimentados, além de seu potencial impacto sobre, entre outros                                 22   No trecho “em relação às distorções que podem incorporar e
+aspectos, a dignidade humana; os direitos humanos e as                                              exacerbar” (primeiro período do segundo parágrafo), a forma
+liberdades fundamentais; a igualdade de gênero; a democracia; os                                    verbal “podem” está flexionada na terceira pessoa do plural
+processos sociais, econômicos, políticos e culturais; as práticas                                   porque concorda com o termo “distorções”, que é o referente
+científicas e de engenharia; o bem-estar dos animais; o meio                                        do sujeito das orações presentes no segmento “que podem
+ambiente e os ecossistemas.
+                                                                                                    incorporar e exacerbar”.
+        A Conferência reconhece, ainda, que as tecnologias de IA
+podem aprofundar as divisões e as desigualdades existentes no                                  23   A correção gramatical e o sentido do texto seriam mantidos
+mundo, dentro dos países e entre eles, e que a justiça, a confiança                                 caso a forma verbal “resultaria”, no trecho “o que resultaria
+e a equidade devem ser defendidas para que nenhum país e                                            potencialmente em discriminação” (primeiro período
+nenhum indivíduo sejam deixados para trás, seja em razão do                                         do segundo parágrafo), fosse substituída por acarretaria.
+acesso justo às tecnologias de IA e de seus benefícios, seja em                                24   Estariam preservados o sentido original e a correção
+razão de medidas de proteção contra suas implicações negativas.                                     gramatical do primeiro período do terceiro parágrafo caso se
+Reconhecem-se as diferentes circunstâncias de diferentes países e                                   deslocasse o termo “ainda”, com as vírgulas que o isolam,
+respeita-se o desejo de algumas pessoas de não participar de                                        para imediatamente depois da forma verbal “podem”.
+todos os desenvolvimentos tecnológicos.                                                        25   No texto, são apresentados argumentos que justificam a
+        Com base nas considerações acima, entre outras, a                                           aprovação da Recomendação sobre a Ética da Inteligência
+UNESCO aprova a presente Recomendação sobre a Ética da                                              Artificial na 41.ª sessão da Conferência Geral da UNESCO.
+Inteligência Artificial.
+             UNESCO. Recomendação sobre a Ética da Inteligência Artificial (com adaptações).             NOÇÕES DE LÓGICA E ESTATÍSTICA
+
+A respeito das ideias veiculadas no texto CB1A2-I, julgue os
+itens que se seguem.                                                                                                     ࢞        ࡼ(ࢄ = ࢞)
+
+14 Conclui-se da leitura do texto que a Conferência Geral da                                                            −2          5ܿ
+   UNESCO mostra-se favorável à defesa da justiça, da                                                                   −1          ܿ
+   confiança e da equidade como forma de evitar o                                                                        0          2ܿ
+   aprofundamento das divisões e das desigualdades existentes                                                           +1          3ܿ
+   no mundo.                                                                                                            +2          4ܿ
+
+15 Infere-se do texto que a Conferência Geral da UNESCO                                        Considerando que ܺ representa uma variável aleatória com
+   considera inevitáveis os impactos profundos, dinâmicos,                                     suporte ‫{ ∈ ݔ‬−2, −1, 0, +1, +2}, cuja função de distribuição de
+   positivos e negativos das tecnologias de IA.                                                probabilidade é dada no quadro acima, na qual ܿ é uma constante
+16 Depreende-se da leitura do segundo período do segundo                                       real positiva, julgue os próximos itens.
+   parágrafo que, entre os aspectos impactados pelas                                           26   A moda de ܺ é igual a zero.
+   tecnologias de IA, destacam-se como principais “a dignidade
+                                                                                               27   ܲሺܺ = 1ሻ = 0,2.
+   humana; os direitos humanos e as liberdades fundamentais
+   (...) e os ecossistemas”.                                                                   28   ܺ segue uma distribuição contínua, pois ܿ é uma constante
+                                                                                                    real positiva.
+17 Cada parágrafo do texto é estruturado com base na ideia de
+   que o uso das tecnologias de IA tem consequências                                           29   A média de ܺ é igual a zero.
+   contraditórias.                                                                             30   A mediana de ܺ é igual ou superior a 1.
+                                                                                                    CEBRASPE – BCB – Edital: 2024
+Supondo que  e  sejam duas variáveis contínuas e                            Um índice de preços é utilizado para mensurar uma típica
+mutuamente independentes, tais que   0 0,3 e                      cesta de produtos. No país A, consegue-se comprar 4 unidades de
+  0     0,7, julgue os próximos itens.                              alimentos, 3 unidades de bens industriais e 5 unidades de serviços
+31   Considerando-se que as médias de  e  sejam iguais a 1 e         a cada ano. Os preços desses bens, nos anos de 2021, 2022 e
+     que o coeficiente de variação de  seja igual ao dobro do         2023, são informados na tabela a seguir.
+     coeficiente de variação de , é correto concluir que a                                            preços ($)
+     variância de  deve ser igual ao dobro da variância de .                ano
+                                                                                       alimentos    bens industriais     serviços
+32   O primeiro quartil da variável  é inferior a zero.
+33   A probabilidade de ocorrência simultânea dos eventos                    2021          1                3               10
+       0 e   0 é igual a 0,21.                                           2022          2                6               20
+34   Em relação aos eventos   0 e   0, é correto afirmar                 2023          3                6               25
+     que a probabilidade condicional V  0|W  0 deve ser
+     superior a 0,3.                                                   Com base nas informações precedentes, julgue os seguintes itens.
+35   Se o desvio padrão de  for igual a 3 e se o desvio padrão        44 Se alguns preços sobem mais do que outros, a cesta típica de
+     de  for igual a 4, então o desvio padrão da diferença               produtos poderá mudar as quantidades consumidas,
+        será igual a 5.                                                aumentando a participação daqueles produtos que tiveram
+                                                                          menor inflação, já que estes aparentam estar mais baratos
+                DIREITO ADMINISTRATIVO                                    relativamente, o que seria o caso dos bens industriais.
+                                                                          Portanto, a taxa de inflação, de 2022 para 2023, poderia
+Considerando os princípios básicos da administração pública, das
+                                                                          exagerar as mudanças no custo de vida, já que, na nova cesta
+autarquias e do regime disciplinar aplicável aos servidores
+                                                                          de produtos, bens industriais teriam maior peso.
+públicos civis federais (Lei n.º 8.112/1990), julgue os itens que se
+seguem.                                                                45 No país A, a taxa de inflação entre 2022 e 2023 foi de 25%.
+36 Os bens das autarquias são, invariavelmente, de natureza            46 O índice percentual de preços de 2021, usando-se 2022 como
+    pública, bem como impenhoráveis e inalienáveis.                       base, seria igual a 50.
+37 A fim de evitar que servidor público submetido a processo                  Durante o período do milagre econômico brasileiro, de
+    administrativo disciplinar (PAD) interfira no curso do             1968 a 1973, teóricos estruturalistas afirmavam que a oferta
+    referido processo, a lei autoriza o seu afastamento do             agrícola, nos países com baixo nível de renda, não respondia aos
+    exercício do cargo até a conclusão do PAD.
+                                                                       estímulos de preço e, consequentemente, um aumento da
+38 Em razão do princípio da indisponibilidade do interesse             demanda resultava em uma inflação crônica. Nesse período, a
+    público, os direitos geridos por administradores públicos são,     economia crescia a taxas muito elevadas, o que puxava o
+    em regra, inalienáveis e indisponíveis.
+                                                                       crescimento da demanda por alimentos.
+Com base no disposto no Código de Ética Profissional do                       Em obra publicada em 1971, Pastore provou que a oferta
+servidor público civil do Poder Executivo federal e na Lei Geral       agrícola não era inelástica e, em geral, reagia aos preços, assim
+de Proteção de Dados Pessoais (LGPD), julgue os itens a seguir.        como o agricultor se comportava de modo racional.
+39 Nos termos da LGPD, dados pessoais sensíveis, como os                      Em 2022, Vieira Filho, em sua proposta de discussão da
+    relativos à saúde e à vida sexual do titular, podem ser            modernização da agricultura no Brasil, mostrou a importância da
+    tratados para fins sanitários.                                     construção do sistema nacional de inovação, no contexto da
+40 O ato de servidor público federal permitir que usuários             criação, em 1973, da Empresa Brasileira de Pesquisa
+    aguardem atendimento por tempo excessivo é caracterizado           Agropecuária (EMBRAPA), para aumentar a oferta de alimentos
+    pelo referido código de ética não só como infração ética, mas      no país.
+    também como ação causadora de dano moral.                          Considerando as informações precedentes e os fundamentos
+        FUNDAMENTOS DE MACROECONOMIA E                                 microeconômicos, julgue os itens que se seguem.
+                MICROECONOMIA                                          47 O gráfico a seguir apresenta a visão estruturalista da oferta e
+                                                                           da demanda por alimentos no Brasil, uma vez que um
+        Em determinada economia, o produto interno bruto (PIB)
+                                                                           crescimento da demanda (de D1 para D2) resultaria em um
+a preço de mercado foi mensurado no valor de $ 250, as rendas
+                                                                           aumento dos preços (de p1 para p2).
+dos residentes e das firmas domésticas auferidas no exterior
+foram de $ 35, as rendas obtidas no país pelos não residentes e
+firmas estrangeiras foram de $ 60, a depreciação foi estimada em
+$ 30, os impostos indiretos totalizaram $ 80, enquanto as
+transferências indiretas (ou subsídios) foram de $ 20.
+Considerando a situação hipotética precedente e aspectos gerais a
+ela relacionados, julgue os itens a seguir.
+41 A renda nacional mensurada para o país seria de $ 135.
+42 O produto nacional bruto a preço de mercado seria, para a
+     economia em questão, de $ 190.
+43 O PIB é uma medida de bem-estar, ou seja, o bem-estar de
+     uma nação aumenta quanto maior for o PIB.
+                                                                                   CEBRASPE – BCB – Edital: 2024
+48   O gráfico que se segue representa a oferta e a demanda de      Espaço livre
+
+     alimentos no Brasil ao longo dos últimos 50 anos,
+
+     observando-se, de um lado, um aumento da demanda (de D1
+
+     para D2), em razão do alto crescimento populacional, de
+
+     90 milhões de habitantes para 203 milhões de habitantes,
+
+     entre 1970 e 2022; de outro lado, o investimento em
+
+     pesquisa, em decorrência da criação da EMBRAPA e da
+
+     construção do ambiente institucional inovador, deslocou a
+
+     curva de oferta para a direita (de S1 para S2) mais do que o
+
+     crescimento da demanda, o que resultou em uma queda dos
+
+     preços de alimentos no tempo.
+
+
+
+
+Com base na curva ou fronteira de possibilidades de produção em
+
+uma economia de dois produtos (alimento e vestuário),
+
+representada no gráfico precedente, julgue os próximos itens.
+
+49   O que explica o deslocamento do ponto b para o ponto e é o
+
+     custo de oportunidade de se produzir mais vestuário em
+
+     detrimento de alimentos.
+
+50   O deslocamento do ponto c para o ponto b é explicado pelo
+
+     avanço tecnológico.
+

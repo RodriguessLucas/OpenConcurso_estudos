@@ -1,0 +1,287 @@
+                                                                                                 CEBRASPE – BCB – Edital: 2024
+
+                                  -- CONHECIMENTOS ESPECÍFICOS --
+                    CIÊNCIA DE DADOS                                Julgue os itens subsecutivos, relativos a versionamento e
+                                                                    automação do ciclo de produção de modelos de aprendizado de
+A respeito de aprendizagem de máquina, deep learning e
+                                                                    máquina em operações de aprendizado de máquina (MLOps).
+processamento de linguagem natural, julgue os itens seguintes.
+51 BoW (bag of words) é uma técnica de processamento de             62   A automação do ciclo de produção de modelos de
+   linguagem natural que transforma um texto em um vetor,                aprendizado de máquina percorre diversas etapas, desde a
+   considerando a frequência e a ordem ou o contexto das                 ingestão de dados até a implantação, e inclui atividades
+   palavras presentes.                                                   como pré-processamento, treinamento de modelos e
+52 A validação cruzada é uma técnica utilizada para prover a             validação.
+   generalização de um modelo treinado, aprimorando seu             63   Em MLOps, o controle de versão abrange o monitoramento
+   desempenho e identificando problemas potenciais, como                 das mudanças nos ativos de aprendizado de máquina,
+   overfitting e underfitting.
+                                                                         visando assegurar a reprodutibilidade e a auditabilidade dos
+53 O deep learning é um subconjunto do machine learning que
+                                                                         treinamentos desses modelos.
+   elimina parte do pré-processamento de dados, pois, por meio
+   de técnicas como descente de gradiente e retropropagação, o      Em relação à privacidade em governança e ética de inteligência
+   algoritmo se ajusta para melhorar a precisão do modelo.          artificial, julgue o item seguinte.
+54 Na validação cruzada K-fold em que k = 5, os dados são           64   De acordo com os princípios de governança e ética relativos
+   divididos em 5 partes, sendo um subconjunto de tamanho
+                                                                         à inteligência artificial, a opacidade sobre os algoritmos é
+   k − 1 para teste e o restante para validação, o que resulta em
+                                                                         encorajada como prática padrão para garantir a eficácia dos
+   uma métrica de avaliação média para o modelo.
+                                                                         sistemas.
+No que se refere ao Hadoop, ferramenta-chave no processamento
+de Big Data, julgue o próximo item.                                               SEGURANÇA DA INFORMAÇÃO
+55   No Hadoop, o Secondary NameNode executa checkpoints            A respeito do SAML 2.0, julgue os itens a seguir.
+     periódicos do namespace e auxilia na gestão do tamanho do
+                                                                    65   O SAML é considerado o principal padrão de autenticação,
+     arquivo que registra as alterações do HDFS, garantindo que
+                                                                         sendo o OAuth2 a sua correspondente implementação.
+     permaneça dentro de limites específicos no NameNode.
+                                                                    66   O sujeito, o provedor de identidade e o provedor de serviços
+Relativamente à qualidade dos dados no âmbito da ciência de              são as partes envolvidas em um processo do tipo
+dados, julgue o item que se segue.                                       autenticação, considerando-se o SAML e o início de sessão
+56   A consistência dos dados é crucial para sua qualidade, pois         única (SSO).
+     garante que não haja discrepâncias entre conjuntos de dados
+     diferentes ou dentro do mesmo conjunto.                        Em relação aos principais tipos de ataques a aplicações web e a
+                                                                    sua prevenção, julgue os seguintes itens.
+A respeito dos tipos de aprendizado de máquina, julgue os itens a
+seguir.                                                             67   Fuzzing é um tipo de teste de prevenção de ataques que
+                                                                         consiste na inserção de poucos dados não aleatórios em uma
+57 O agrupamento é um método de aprendizado não
+                                                                         aplicação web com a expectativa de se obter um código de
+   supervisionado que busca a similaridade entre os dados e,
+   uma vez identificada tal similaridade, organiza os itens em           erro 500.
+   clusters específicos.                                            68   XSS (Cross-site scripting) é um tipo de ataque por meio do
+58 O aprendizado por transferência transdutiva ocorre quando             qual o atacante explora erros nos códigos de entrada de
+   os domínios de origem e alvo são os mesmos, mas as tarefas            dados, e a prevenção de ataques XSS requer sanitização das
+   que o modelo deve concluir são diferentes.                            entradas de dados, de maneira a impedir a injeção de códigos
+                                                                         maliciosos.
+Em relação aos grandes modelos de linguagem (LLM) e à
+inteligência artificial generativa, julgue os itens subsequentes.   A respeito de múltiplos fatores de autenticação (MFA), julgue os
+59 O parâmetro temperature em LLM regula a amplitude da             próximos itens.
+   diversidade e criatividade nas previsões produzidas pelo         69   MFA adaptativa é uma variação de MFA em que se pode
+   modelo.
+                                                                         considerar o número de tentativas de login ou até a
+60 Uma thread representa uma entidade que pode ser
+                                                                         localização geográfica do usuário.
+   configurada para responder às mensagens de um usuário a
+   partir de vários parâmetros, como modelo, instruções e           70   MFA é um processo que requer uma etapa de variação
+   ferramentas.                                                          criptográfica da senha do usuário por diferenciação de chave
+                                                                         pública.
+Com relação aos tipos de redes neurais, julgue o item seguinte.
+61   As redes neurais LSTM (long short-term memory) são um          Acerca do NIST CSF 2.0, julgue o item a seguir.
+     tipo de rede neural convulacional projetada para lidar com     71   O núcleo da estrutura do NIST CSF 2.0 está organizado em
+     problemas de memória de longo prazo em sequências de                torno de três funções principais: identificar, proteger
+     dados.                                                              e detectar.
+                                                                                                       CEBRASPE – BCB – Edital: 2024
+               ENGENHARIA DE SOFTWARE                                84   Na situação em apreço, se a equipe de TIC estiver usando o
+                                                                          modelo serverless, não haverá necessidade de o BCB
+No que diz respeito à arquitetura de sistemas web, julgue os itens
+a seguir.                                                                 gerenciar servidores, uma vez que, nesse caso, cabe ao
+72 No WebSocket, utiliza-se um fluxo de bytes no lugar de um              provedor de nuvem gerenciar a infraestrutura da nuvem e
+   fluxo de mensagens para fornecer comunicações completas                escalar   as   aplicações,     dimensionando   e     gerenciando
+   em uma conexão TCP.                                                    automaticamente a infraestrutura necessária para executar o
+73 Com o balanceamento de carga no modo espera ativa, uma                 código.
+   instância do controlador de entrega de aplicações é colocada
+   online quando houver falha no nó principal.                       85   No cenário em questão, sendo utilizado o modelo serverless,
+74 No HTTP/2, são utilizadas conexões persistentes para o                 os desenvolvedores têm acesso, no BaaS (backend as a
+   atendimento a diversas solicitações em sequência, ao passo             service), a serviços e aplicações de terceiros, tais como
+   que, no HTTP/1, as conexões atendem a várias solicitações              serviços de autenticação, banco de dados e criptografia, que
+   simultâneas.
+                                                                          podem ser acionados por meio de APIs.
+75 No gRPC, o protocolo de transporte utilizado é o HTTP/2.
+                                                                     86   No modelo FaaS (function as a service), os recursos de
+Acerca dos princípios e das práticas de DevOps e DevSecOps,
+                                                                          computação necessários para executar a lógica do aplicativo
+integração e entrega contínuas, julgue os seguintes itens.
+                                                                          em resposta às solicitações são executados de forma
+76 A realização de testes no DevSecOps apoia-se no uso de
+   ferramentas de teste dinâmico de segurança de aplicativos              orientada a eventos em contêineres stateless, totalmente
+   (DAST) com base nas recomendações do OWASP.                            gerenciados pelo provedor de serviços de nuvem.
+77 Integração, entrega e implementação contínuas e com
+   segurança em todo o ciclo de vida do desenvolvimento de           No que se refere a programação assíncrona, UX design e
+   software são os princípios básicos do DevOps.                     UI design, julgue os itens a seguir.
+
+No que se refere a técnicas de desenvolvimento seguro, julgue os     87   Considerando-se que o trecho de código a seguir tenha sido
+itens que se seguem.                                                      desenvolvido em Python e que seja executado em um
+78 A redução de velocidade de resposta do servidor é uma                  ambiente multithreading, é correto afirmar que este é um
+   forma de prevenção de ataques como o que causa o erro                  exemplo de programação assíncrona, uma vez que as três
+   HTTP 429.
+                                                                          funções não dependem umas das outras para serem
+79 XSS (Cross-site scripting) e entidades externas de XML são
+                                                                          executadas,    ainda   que     não   possam    ser    executadas
+   exemplos de controles e boas práticas para o
+   desenvolvimento seguro.                                                simultaneamente.
+
+Julgue os itens subsequentes, acerca de testes de software.
+                                                                          def a():
+80 No BDD, os nomes dos métodos de testes não são códigos,
+                                                                                print(“Banco”)
+   mas frases com significado real, a exemplo das histórias de
+   usuários.
+                                                                          def b():
+81 O TDD (test driven development) é um tipo de teste unitário
+                                                                                print(“Central”)
+   em que a especificação de teste é escrita logo após o código
+   para validar o comportamento desejado.
+                                                                          def c():
+       A área de tecnologia da informação e comunicação (TIC)                   print(“do Brasil”)
+do Banco Central do Brasil (BCB) necessita disponibilizar
+determinado aplicativo para transações digitais que o BCB vem
+                                                                          a()
+desenvolvendo, utilizando contêineres no Kubernetes junto ao
+seu provedor de nuvem. Existe o requisito de que essa aplicação           b()
+seja gerida no modo serverless.                                           c()
+
+Tendo como referência a situação hipotética apresentada, julgue
+os próximos itens, relativos a microsserviços e serverless.          88   Considere que a área de TIC do BCB precise desenvolver
+82 Na orquestração de serviços em cluster kubernetes, um pod              uma solução voltada a um aplicativo que o BCB vem
+    sempre será executado em um nó, ainda que seja em uma
+                                                                          desenvolvendo e que, nesse projeto, haja as seguintes
+    máquina física.
+                                                                          demandas: a) projetar a interatividade, a aparência e a
+83 No caso hipotético em tela, a área de TIC deve dimensionar
+    a quantidade de pods de acordo com a demanda esperada,                sensação da tela do aplicativo; b) desenvolver a interação do
+    uma vez que os pods nesse modo são o ponto focal para                 usuário com o serviço, assegurando que ela ocorra da forma
+    avaliação de performance. Isso se deve ao fato de que, ao se          mais estável possível. Nessa situação hipotética, as
+    utilizar o Kubernetes no modo serverless, cada pod gerencia
+                                                                          demandas “a” e “b” são afetas, respectivamente, às práticas
+    os kubelets e os contêineres que estiverem contidos nos nós
+    do cluster.                                                           de UI design e UX design.
+                                                                                               CEBRASPE – BCB – Edital: 2024
+        A equipe de TIC do BCB necessita desenvolver uma API       95   Considere o seguinte código desenvolvido em Python.
+a ser utilizada em uma solução que o BCB vem desenvolvendo e
+que será disponibilizada pelo órgão. Como requisitos, tal API           print(len(“Banco”))
+                                                                        print(len([“Banco”, “Central”, “do Brasil”]))
+deve apresentar: solicitações gerenciadas por HTTP;                     print(len({“Presidente”: “Roberto Campos Neto”,
+possibilidade de os clientes solicitarem recursos em qualquer           “Email”: “presidencia@bcb.gov.br”}))
+ordem; e isolamento de cada solicitação em relação às outras
+solicitações.                                                           Ao ser executado, esse código apresentará o seguinte
+Considerando a situação hipotética anterior, julgue os itens que        resultado.
+se seguem, relativos a RESTful e GraphQL.
+                                                                        5
+89 Na situação em apreço, caso seja necessário que a API                3
+   consulte dados em uma base de dados relacional compatível            2
+   com a linguagem SQL, poder-se-á utilizar a GraphQL para
+                                                                                    INFRAESTRUTURA EM TI
+   obter dados nos servidores em questão, uma vez que a
+   GraphQL executa comandos SQL em arquiteturas RESTful            A respeito de infraestrutura como código, Docker e Kubernetes,
+   diretamente no(s) sistema(s) de gerenciamento de banco de       julgue os itens a seguir.
+   dados (SGBD) atrelado(s) à solução.                             96 Ao se executar o arquivo YAML descrito a seguir, será
+90 Caso seja utilizada a arquitetura RESTful, a citada API,            criado um deployment com uma imagem do NGINX.
+   além de atender aos requisitos descritos, será stateless, ou
+   seja, o servidor completará cada solicitação do cliente              apiVersion: v1
+   independentemente de todas as solicitações anteriores, e             kind: Service
+                                                                        metadata:
+   todas as solicitações serão separadas e desconectadas                  name: my-nginx-svc
+   entre si.                                                              labels:
+                                                                            app: nginx
+Julgue os itens subsequentes, relativos a padrões GoF.                  spec:
+91 Os padrões abstract factory e facade são, respectivamente,             type: LoadBalancer
+    de criação e estrutural, uma vez que o abstract factory               ports:
+                                                                          - port: 80
+    fornece uma interface para criação de famílias de objetos
+                                                                          selector:
+    relacionados, ao passo que o facade separa a construção de              app: nginx
+    um objeto complexo da sua representação.
+92 O padrão composite atribui responsabilidades adicionais a       97 No modelo de infraestrutura como código, é possível a
+    um objeto dinamicamente e o memento, sem violar o                 implantação de uma infraestrutura com definição de
+    encapsulamento, captura e externaliza um estado interno de        sub-redes, balanceadores de carga e máquinas virtuais com a
+    um objeto, de modo que este possa, posteriormente, ser            utilização de código, sem a necessidade de configurações
+    restaurado para aquele estado.                                    manuais.
+                                                                   98 O kube-scheduler é o escalonador do Kubernetes e sua
+Julgue o item seguinte, acerca de DLT (distributed ledger
+                                                                      função consiste em controlar o aumento e a diminuição da
+technology).
+                                                                      quantidade de pods de acordo com as configurações
+93   Uma DLT é uma tecnologia de criptografia de chave                de consumo.
+     assimétrica em que as chaves pública e privada ficam          99 O Kubernetes pode operar sem usar o Docker e suporta a
+     separadas, sendo utilizada para proteger livros-razão em         execução com CRI-O e Containerd.
+     blockchain, em que os dados são armazenados em blocos
+     interligados em uma cadeia.                                   Acerca de monitoramento e observabilidade de sistemas de TI,
+                                                                   julgue os itens subsequentes.
+Julgue os itens a seguir, relativos a Python e Java.
+                                                                   100 O Grafana é capaz de fazer queries em diferentes tipos de
+94 Considere o seguinte código desenvolvido em Java.                   data source, transformar os dados obtidos e gerar a
+                                                                       visualização em forma de dashboard.
+     public class Main {                                           101 A métrica do tipo gauge, suportada pelo Prometheus,
+       public static void main(String[] args) {
+                                                                       representa um contador único, que pode ser usado, por
+         int resultado = fun(3);
+         System.out.println(resultado);
+                                                                       exemplo, para representar a quantidade de chamadas para um
+       }                                                               endpoint HTTP.
+       public static int fun(int y) {                              102 Uma ferramenta de APM é capaz de capturar traces de uma
+         if (y > 1) {                                                  aplicação e registrar a taxa de erros de requisições com
+           return y + fun(y - 1);                                      retorno HTTP 500.
+         } else {
+           return 0;                                               Em relação a protocolos de aplicação, julgue os itens seguintes.
+         }                                                         103 O protocolo HTTP funciona na camada de aplicação do
+       }                                                               protocolo TCP/IP, sendo capaz de fornecer acesso a páginas
+     }                                                                 web e de também enviar e receber emails, estabelecendo
+                                                                       comunicação com servidores de email.
+     Ao ser executado, esse código apresentará o seguinte
+                                                                   104 O LDAP é comumente utilizado em serviços de diretório
+     resultado.                                                        como o Microsoft Active Directory, sendo capaz de
+                                                                       autenticar usuários em aplicativos.
+     6
+                                                                                                CEBRASPE – BCB – Edital: 2024
+Julgue os próximos itens, relativos a tolerância a falhas e        No que concerne a governança de dados e ITIL v4, julgue os
+continuidade de operação, implantação e administração de           itens a seguir.
+serviços de nuvem e administração e gerenciamento de ambiente      119 Entender as necessidades estratégicas de dados da empresa e
+de virtualização.                                                       desenvolver e manter uma estratégia de dados são exemplos
+105 Com a virtualização de máquinas em nuvens IaaS, pode-se             de objetivos na atividade planejamento da gestão de dados
+    fazer a migração de máquinas virtuais enquanto elas ainda           de governança de dados.
+    são operacionais, utilizando-se técnicas como a migração de    120 No ITIL v4, a prática gerenciamento de risco visa garantir
+    memória com pré-cópia, conhecida como migração viva                 que a organização entenda e lide com os riscos de forma
+    (live migration).                                                   eficaz, como, por exemplo, no gerenciamento do nível de
+106 A categoria de serviço em nuvem IaaS oferta uma plataforma          serviço, em que se deve identificar e gerenciar os riscos que
+    robusta, flexível, que permite a execução e o                       possam afetar os níveis de serviço, bem como relatar esses
+    desenvolvimento de serviços de aplicação (middleware),              riscos aos clientes e a outras partes interessadas.
+    gestão de processos de negócio e serviço de banco de dados.    Espaço livre
+107 Em TI, a alta disponibilidade de um serviço caracteriza-se
+    por ele estar continuamente disponível para o cliente,
+    havendo pouco downtime e recuperação rápida.
+108 A capacidade de alternar para um servidor, sistema ou rede
+    redundante ou em standby, mediante a falha ou o
+    desligamento de um ativo existente, é chamada de failback.
+Julgue os itens subsequentes, relacionados à administração e
+à operação do Microsoft Windows Server e do Linux e a
+conceitos de LAN, WAN e SDN.
+109 As principais desvantagens na implementação de uma
+    rede SDN são alto custo de manutenção, baixa flexibilidade
+    e escalabilidade, e alto grau de dificuldade de
+    gerenciamento.
+110 O Windows Admin Center é um conjunto de ferramentas
+    com interface baseada em um navegador web, usadas, entre
+    outras finalidades, para a configuração de recursos de
+    administração quando da implementação de clusters
+    hiperconvergentes.
+111 Uma rede LAN é formada por computadores interligados por
+    cabos ou ondas de rádio, em que todos pertencem a um
+    mesmo local físico, e uma rede WAN é formada pela
+    interligação de pequenas ou grandes redes LAN.
+112 No Linux, ao se executar o comando dpkg, todas as
+    dependências do pacote solicitado são instaladas, sem a
+    necessidade de confirmação do administrador.
+                    BANCOS DE DADOS
+Julgue os próximos itens, relativos a bancos de dados.
+113 Um dos objetivos do sharding de arquivos em bancos de
+    dados NoSQL é melhorar o balanceamento de carga entre os
+    nós da aplicação.
+114 Quando utilizado o comando SELECT, podem-se incluir
+    várias subqueries internas na mesma instrução.
+115 Considera-se que uma tabela está na terceira forma
+    normal (3FN)      quando      não    existem    dependências
+    multivaloradas, ou seja, campos que se repetem em relação à
+    chave primária.
+116 Em um data warehouse, a ocorrência de deadlocks causados
+    por grande fluxo de dados é um fator crítico para o
+    desempenho.
+                       GESTÃO EM TI
+Julgue os próximos itens, relativos a Kanban e Scrum.
+117 Na sprint planning, o product owner é o responsável, para
+    cada item do product backlog, por planejar e definir a forma
+    como será executado o trabalho necessário para criar um
+    incremento que atenda à definição de pronto no Scrum.
+118 O Kanban é uma ferramenta que prevê o progresso de uma
+    sprint no Scrum.
+

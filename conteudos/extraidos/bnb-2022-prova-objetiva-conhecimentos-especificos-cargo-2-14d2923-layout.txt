@@ -1,0 +1,238 @@
+                                                                                                      CEBRASPE – BNB – Edital: 2022
+
+                                  -- CONHECIMENTOS ESPECÍFICOS --
+Julgue os itens a seguir, acerca da organização e do                 Acerca dos códigos maliciosos, dos ataques cibernéticos e da
+funcionamento de componentes de uma arquitetura de                   norma ABNT ISO/IEC 27701, julgue os próximos itens.
+computadores.
+                                                                     62   Um aplicativo para smartphones voltado à edição de
+51   Em uma memória cache com mapeamento direto, a
+                                                                          figurinhas (stickers) usadas em aplicativos de mensagens
+     possibilidade de falha de acesso por conflito é eliminada,
+     pois cada linha da memória principal tem um lugar único na           instantâneas que, aproveitando-se do acesso autorizado às
+     memória cache.                                                       imagens armazenadas no smartphone, coleta e envia
+52   O uso de RAID nível 6 é adequado para aplicações que                 indevidamente pela rede imagens diversas de documentos
+     requeiram altas taxas de requisições de entrada e saída.             contidas no aparelho inclui-se na categoria de spyware.
+53   Em computadores com dispositivos de entrada e saída, as         63   Por natureza, enquanto um ataque Eavesdropping exitoso
+     instruções de entrada e saída são armazenadas em memória             afeta principalmente a confidencialidade de dados ou
+     principal e executadas na CPU, sendo o resultado do
+                                                                          comunicações, um ataque DDoS bem-sucedido afeta a
+     processamento enviado ao canal de entrada e saída.
+                                                                          disponibilidade de sistemas ou serviços.
+54   Os registradores são memórias rápidas e caras de uso
+     exclusivo das unidades lógicas e aritméticas e, portanto, são   64   De acordo com a ABNT NBR ISO/IEC 27701, no que se
+     inacessíveis aos programadores.                                      refere ao retorno, transferência ou descarte de dados
+55   A unidade lógica e aritmética pode recorrer ao uso de um bit         pessoais, convém que a organização forneça a garantia
+     especial para indicar que o resultado de uma operação                necessária para que dados pessoais tratados sob um contrato
+     excede a capacidade de armazenamento de um registrador.              sejam apagados do ponto onde eles estão armazenados,
+Julgue os itens seguintes, relativos a execução de instruções,            incluindo para os propósitos de cópias de segurança, tão logo
+paralelismo e multiprocessamento em computadores.                         eles não sejam mais necessários para os propósitos
+56   A organização de computadores de núcleos separados é mais            identificados do cliente.
+     tolerante a falhas do que a organização mestre/escravo.
+                                                                     Com relação a sistemas operacionais, julgue os itens seguintes.
+57   Quanto maior o número de estágios de um pipeline, maior
+     será sua taxa de execução.                                      65   A técnica de swap efetua o intercâmbio de informações da
+58   Um erro que eventualmente ocorra em um periférico de                 memória RAM para um disco, e vice-versa, de acordo com a
+     entrada e saída faz com que o controlador de entrada e saída         execução dos processos.
+     gere uma interrupção de software.                               66   LDAP é um processo desenvolvido pela Microsoft que
+Em relação a classificação da informação, hash e controle de              implementa o protocolo AD (Active Directory), para acessar
+acesso, julgue os itens a seguir.                                         informações sobre pessoas, grupos ou objetos em um
+59   Para o estabelecimento das regras de uma política de                 servidor.
+     controle de acesso de uma empresa familiar, com baixa           67   O monitor de referência para controle de acesso contém as
+     rotatividade de funcionários, em que as pessoas
+                                                                          regras que definem quando e como os objetos podem ser
+     desempenham vários papéis funcionais, a recomendação da
+                                                                          acessados pelos usuários.
+     ABNT NBR ISO/IEC 27002 é que se adote a premissa “tudo
+     é permitido, a menos que expressamente proibido”.               A respeito de virtualização de servidores e computação em
+60   De acordo com a ABNT NBR ISO/IEC 27002, a                       nuvem, julgue os itens que se seguem.
+     classificação da informação indica o valor dos ativos em
+     função da sua sensibilidade e criticidade; e convém que os      68   A infraestrutura física de uma nuvem privada deve sempre
+     resultados da classificação sejam atualizados bianualmente           fazer parte da rede interna da própria organização.
+     ou a cada novo ciclo de gestão estabelecido da organização.     69   PaaS    é   o    tipo    de    infraestrutura   indicada   para
+61   Considere-se que a versão inicial de um documento digital            desenvolvimento de aplicações que rodam em nuvem, pois
+     que tramitava numa organização tenha como hash MD5                   oferecem recursos indicados para essa situação.
+     calculado o valor 3466cf1f875183edb9dba67893f74667.
+     Considere-se, ainda, que o documento tenha sido revisado        Acerca da contingência e continuidade de serviços, julgue o item
+     por outros dois funcionários e tenha tido seu conteúdo          seguinte.
+     modificado somente em aspectos sutis de pontuação e
+                                                                     70   Dentro da Política de Continuidade de Negócios, o Plano de
+     que, ao fim dessas revisões, o hash MD5 tenha sido
+     novamente calculado. Nesse caso, o valor final                       Contingência Operacional (PCO) apresenta um conjunto de
+     do hash MD5 obtido terá sido o mesmo, ou seja,                       procedimentos alternativos para casos de inoperância
+     3466cf1f875183edb9dba67893f74667.                                    previamente definidos.
+                                                                                                   CEBRASPE – BNB – Edital: 2022
+Em relação a redes de computadores, julgue os itens a seguir.        Em relação a projeto, modelagem e administração de banco de
+71   A camada de transporte do protocolo TCP/IP consegue             dados, julgue os itens subsequentes.
+     operar com o protocolo ICMP para estabelecer a                  87 Quando acionado, um trigger pode ser executado em
+                                                                         substituição ao comando que o disparou.
+     comunicação entre o host de origem e o host de destino.
+                                                                     88 A linguagem de controle de dados (DCL) é um dos
+72   O uso do protocolo IMAP permite que sejam visualizados os           componentes da SQL e permite gerenciar as autorizações aos
+     emails de um usuário, de diferentes dispositivos — por              dados constantes do banco de dados.
+     exemplo, telefone, computador, tablet —, sem que seja           89 A tabela de compras, representada a seguir, está na 3.ª forma
+     necessário fazer o download das mensagens para cada um              normal.
+     dos dispositivos.
+73   A função da camada de Internet do protocolo TCP/IP é
+     suportar os protocolos de mais alto nível para as aplicações,
+     como, por exemplo, protocolos SMTP, HTTP e HTTPS.
+74   O protocolo SSH realiza conexões entre dispositivos             90   Os esquemas de um banco de dados dividem fisicamente as
+     mediante criptografia no tráfego de dados.                           tabelas, evitando o acesso cruzado entre objetos de diferentes
+                                                                          esquemas.
+75   Por meio do endereçamento IPv4, é possível atribuir,
+     exclusivamente, uma comunicação entre dois dispositivos,        Em relação aos conceitos de Python, julgue os seguintes itens.
+     utilizando-se uma máscara de rede com 30 bits.                  91 Assuma o código Python a seguir.
+76   O protocolo TCP suporta o envio de dados sem o
+     estabelecimento de uma conexão, de modo que, quando os               a=3
+                                                                          b=“ BNB “
+     dados enviados não são entregues, o pacote finaliza o                print (a*b)
+     referido envio por timeout.
+                                                                          A execução do código Python precedente gerará o seguinte
+Considerando que um ambiente tenha três discos em um                      erro.
+equipamento de storage, julgue os itens que se seguem.
+77 RAID 0, capaz de suportar falhas de qualquer disco, pode ser           TypeError: unsupported operand type(s) for *:
+                                                                          'int' and 'str'
+   utilizado como solução de espelhamento com redundância.
+                                                                     92   Considere o código Python a seguir.
+78 A storage consegue suportar o uso de RAID 6, que agregará
+   redundância dos dados e viabilizará o aumento de                       meuNome = “Pedro”
+   desempenho do acesso a dados.                                          meuInsta = “@pedro”
+                                                                          gosto = “programar em Python”
+79 A storage suportará o uso de RAID 5, porém a capacidade
+   de armazenamento será menor, para que haja tolerância a                print (“Meu nome é {}, meu instagram é {} e
+   falhas de até um disco.                                                eu amo {}”.format (meuNome, meuInsta, gosto))
+                                                                          print (“Meu nome é {meuNome}, meu instagram é
+Julgue os itens seguintes, a respeito de desempenho de                    {meuInsta} e eu amo {gosto}”)
+armazenamento por meio da utilização da métrica de IOPS.
+                                                                          A execução do referido código Python apresentará o seguinte
+80 Quando maior o número de discos rígidos em uma storage,                resultado.
+   maior será a quantidade de IOPS.
+                                                                          Meu nome é Pedro, meu instagram é @pedro e eu
+81 Storages do tipo DAS e SAN têm latência menor em
+                                                                          amo programar em Python
+   comparação aos do tipo NAS e, consequentemente,                        Meu nome é Pedro, meu instagram é @pedro e eu
+   apresentam melhor desempenho.                                          amo programar em python
+82 O uso de recursos de cache em uma storage não influencia a        Julgue os itens a seguir a respeito dos conceitos de shell bash
+   métrica de IOPS.                                                  shell script.
+A respeito de banco de dados, julgue os itens seguintes.             93 O arquivo exec.sh contém o código a seguir.
+
+83 Elasticsearch é um processo de pesquisa que trabalha com               #!/bin/sh
+   grandes volumes de dados, processando requisições JSON                 echo $ !
+   bem como devolvendo dados JSON.
+                                                                          A execução do referido arquivo terá o seguinte resultado.
+84 O cursor armazena, em memória, uma única linha do
+   comando de SELECT de uma consulta que tenha sido                       banco do nordeste
+   efetuada em tabelas do banco de dados.                                 . /exec.sh banco do nordeste
+                                                                     94   O arquivo arq.sh contém o código a seguir.
+A respeito de business intelligence, julgue os próximos itens.
+85 Em data mining, a técnica de associação é baseada na                   #!/bin/bash
+   probabilidade condicional, a qual avalia determinados                  echo $ #
+   valores que aparecem juntos nos mesmo eventos.
+                                                                          A execução do referido código terá o seguinte resultado.
+86 Data lake é um sistema que permite o armazenamento em
+   uma base de dados os quais tenham sido refinados em                    3
+   processos anteriores.                                                  ./arq.sh 1 teste %
+                                                                                                 CEBRASPE – BNB – Edital: 2022
+A respeito de conceitos de Power Shell, julgue o item               Considerando a figura a seguir, julgue os próximos itens, acerca
+subsecutivo.                                                        dos conceitos de DevOps.
+
+95   Considere-se o código Power Shell a seguir.
+
+     $x = 30
+     $y = 10
+
+     if($x -eq 30){
+      if($y -eq 10) {
+      write-host(“X = 30 and Y = 10”)
+      }
+     }                                                              103 Situação hipotética: Alguns funcionários de determinada
+                                                                        organização foram encarregados de selecionar uma
+                                                                        ferramenta para auxiliar os gestores na execução das
+     A execução do código Power Shell precedente terá o                 atividades relacionadas à fase build dos projetos da empresa.
+     seguinte resultado.                                                Após se reunirem para debater o assunto, os funcionários
+                                                                        optaram pela ferramenta puppet.
+                                                                        Assertiva: Nessa situação, os funcionários da empresa
+     X = 30 and Y = 10
+                                                                        escolheram a ferramenta mais adequada, uma vez que o
+                                                                        puppet é utilizado para realizar, de forma padronizada, a
+No que se refere aos conceitos de infraestrutura como código
+                                                                        automação e construção de código, verificando-se as
+(IaC), julgue o próximo item.                                           dependências necessárias durante o processo de compilação
+96   Infraestrutura como código (IaC) é o processo de                   das aplicações.
+                                                                    104 Com base nas etapas do DevOps, é correto afirmar que a
+     gerenciamento e provisionamento de data centers de
+                                                                        ferramenta Jenkins está mais relacionada à etapa monitor que
+     computador, por meio de arquivos de definição legíveis por         à etapa deploy.
+     máquina, ao invés de configuração de hardware físico ou        105 A ferramenta RedHat Ansible está mais relacionada à etapa
+     ferramentas de configuração interativas.                           deploy do que à etapa plan.
+                                                                    106 Um serverless é definido como um modelo operacional cujos
+Julgue os próximos itens, relativos a PMBOK 7.                          princípios incluem a ausência de infraestrutura para
+                                                                        gerenciar e o dimensionamento automático por unidade de
+97   Os portfólios, programas e projetos — como componentes             consumo.
+     da entrega de valor de um projeto — influenciam uns aos        107 Os microsserviços são módulos implantados e monitorados
+     outros, bem como influenciam as operações, as quais, por           de forma independente, os quais são combinados, em uma
+                                                                        coleção desacoplada, por aplicativos baseados nesses
+     sua vez, influenciam outras operações, mas não portfólios ou
+                                                                        microsserviços.
+     programas.                                                     108 A entrega contínua (CD) no DevOps é o processo de
+98   A entrega, a mediação e a incerteza são consideradas               automatização que inclui a configuração e implantação de
+                                                                        um aplicativo em um pipeline de produção, mas não abrange
+     domínios de desempenho de projetos voltados para a entrega
+                                                                        a compilação e o teste.
+     eficaz dos resultados do projeto.
+                                                                    Com relação a gerenciamento de filas, SOA, mensageria e
+99   O processo de tailoring é conduzido pelos princípios           barramento de serviços, julgue os itens a seguir.
+     orientadores do gerenciamento de projetos, os quais incluem    109 Um gerenciador de filas pode ser proprietário de várias filas,
+     conhecer o contexto e as metas do projeto para equilibrar          e uma fila é automaticamente criada quando uma mensagem
+     demandas concorrentes, tais como entregar o quanto antes, e        é atribuída a um identificador exclusivo no contexto de um
+                                                                        gerenciador de filas.
+     minimizar os custos do projeto.
+                                                                    110 O forte acoplamento de serviços e a especificidade de
+                                                                        plataformas e tecnologias de infraestrutura compatíveis são
+Julgue os próximos itens, relativos a ITIL v4.
+                                                                        características fundamentais de SOA.
+100 A prática de gerenciamento de problema visa reduzir a           111 Entre as possibilidades funcionais de um barramento de
+     probabilidade e o impacto de incidentes por meio da                serviços estão transformações de modelos de dados,
+                                                                        manuseio de conectividade e mensagens, execução de
+     identificação de suas causas reais, como o gerenciamento de        roteamento, conversão de protocolos de comunicação e
+     soluções de contorno e de erros conhecidos.                        gerenciamento de requisições variadas relacionadas aos
+101 Os princípios orientadores e os processos configuram uma
+                                                                        serviços.
+                                                                    112 Implementações de SOA por meio de um barramento de
+     dimensão associada a fluxos de trabalho e procedimentos
+                                                                        serviços implicam a criação de um ponto único de falha, uma
+     necessários para se atingir os objetivos acordados.                vez que clientes e serviços da organização não poderão se
+102 Liberação refere-se à prática de gerenciamento que visa             comunicar se o barramento de serviços se tornar inoperante.
+                                                                    113 Ponto a ponto, publicação/assinatura e transferência de
+     garantir que todos os projetos de uma organização sejam
+                                                                        arquivos são modos de operação de ferramentas de
+     entregues a contento.                                              mensagens e gerenciamento de filas.
+                                                                                            CEBRASPE – BNB – Edital: 2022
+114 Em uma fila de mensagens posicionada entre dois serviços que precisam se comunicar, o componente que faz a solicitação para
+    adicionar uma mensagem à fila é conhecido como requerente, enquanto o componente que coleta as mensagens da fila e faz o
+    processamento principal é conhecido como produtor de mensagens.
+Julgue os seguintes itens, relativos a containers de aplicação.
+115 Cada container contém seu próprio kernel do sistema operacional (SO), de modo que não há compartilhamento com o kernel do
+    SO hospedeiro, o que gera mais segurança e independência.
+116 Quando se executa um container de aplicação .NET, o sistema operacional (SO) contido no container é executado como SO
+    convidado, ou seja, sob o SO host, com acesso ao hardware subjacente.
+117 Os containers oferecem um mecanismo de empacotamento lógico em que os aplicativos podem ser abstraídos pelo ambiente em
+    que são efetivamente executados, mesmo se esse ambiente for uma nuvem pública.
+118 Caso seja necessário informar ao Docker que um container deve escutar na porta de rede 80 do TCP, o comando correto no
+    DockerFile é o seguinte.
+
+    EXPOSE 80/tcp
+119 Para construir uma imagem e fazer o deploy de Dockerfile corretamente escrito de uma aplicação JAVA chamado
+    example-java-df, o comando correto é o seguinte.
+
+    docker commit -f example-java-df
+120 Considere o seguinte Dockerfile para uma aplicação .NET.
+
+    FROM mcr.microsoft.com/dotnet/aspnet:6.0
+    WORKDIR /App
+    COPY --from=build-env /App/out .
+    ENTRYPOINT [“dotnet”, “DotNet.Docker.dll”]
+
+    Nesse caso, o comando ENTRYPOINT solicita ao Docker que configure o container para que ele seja executado como um
+    executável; desse modo, quando o container é iniciado, esse comando ENTRYPOINT é executado.
+Espaço livre
+

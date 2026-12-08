@@ -1,0 +1,1217 @@
+ConcursoPúblicoNacionalUnificado PROVA
+LEIA ATENTAMENTE AS INSTRUÇÕES ABAIXO.
+01 - ATENÇÃO: o candidato deve escrever seu nome, pondo uma letra em cada quadrícula, no espaço abaixo (não abreviar o primeiro e o
+último nomes).
+02 - O candidato recebeu do fiscal o seguinte material:
+a) este Caderno de Questões, com o enunciado das 50 questões objetivas, em ordem, sem repetição ou falha, assim distribuídas:
+Eixo 1 Eixo 2 Eixo 3 Eixo 4 Eixo 5
+Questões Questões Questões Questões Questões
+01 a 10 - Total: 10 11 a 20 - Total: 10 21 a 30 - Total: 10 31 a 40 - Total: 10 41 a 50 - Total: 10
+b) Cartão-Resposta destinado às respostas das questões objetivas formuladas nas provas.
+03 - OcandidatodeveverificarseoseunomeenúmerodeinscriçãoconferemcomosqueaparecemnoCartão-Resposta.Casonãoesteja
+nessas condições, o fato deve ser IMEDIATAMENTE notificado ao fiscal.
+04 - Após a conferência, o candidato deverá:
+a) assinar, no espaço próprio do Cartão-Resposta, com caneta esferográfica de tinta preta, fabricada em material transparente.
+b) transcrever, no espaço apropriado do seu Cartão-Resposta, com sua caligrafia usual, considerando as letras maiúsculas
+e minúsculas, a seguinte frase:
+c) preencher, no espaço apropriado do seu Cartão-Resposta, o campo de marcação referente ao seguinte gabarito:
+05 - OcandidatodevetermuitocuidadocomoCartão-Resposta,paranãoodobrar,amassaroumanchar.OCartão-RespostaSOMENTE
+poderá ser substituído se, no ato da entrega ao candidato, já estiver danificado.
+06 - Logo após a autorização para o início das provas, o candidato deve conferir se este Caderno de Questões está em ordem e com todas
+as páginas. Caso não esteja nessas condições, o fato deve ser IMEDIATAMENTE notificado ao fiscal.
+07 - Para cada uma das questões objetivas, são apresentadas 5 alternativas classificadas com as letras (A), (B), (C), (D) e (E);
+só uma responde adequadamente ao quesito proposto. O candidato só deve assinalar UMA letra no Cartão-Resposta,
+preenchendo todo o espaço compreendido pelos círculos, com caneta esferográfica de tinta preta, fabricada em material
+transparente, de forma contínua e densa. A leitura óptica do Cartão-Resposta é sensível a marcas escuras; portanto, os
+campos de marcação devem ser preenchidos completamente, sem deixar claros. A marcação em mais de uma alternativa
+anula a questão, mesmo que uma das respostas esteja correta.
+Exemplo: A B C D E
+08 - As questões objetivas são identificadas pelo número que se situa acima do seu enunciado.
+09 - Será eliminado deste Concurso Público o candidato que
+a) for surpreendido, durante as provas, em qualquer tipo de comunicação com outro candidato;
+b) portar ou usar, durante a realização das provas, aparelhos sonoros, fonográficos, de comunicação ou de registro, eletrônicos ou
+não, tais como: agendas eletrônicas e(ou) similares, gravadores, pen drive, mp3 player e(ou) similar, fones de ouvido, chaves com
+alarme ou com qualquer outro componente eletrônico, relógios de qualquer natureza, telefones celulares, microcomputadores
+portáteis e(ou) similares;
+c) se ausentar da sala em que se realizam as provas levando consigo o Caderno de Questões e(ou) o Cartão-Resposta;
+d) se recusar a entregar o Caderno de Questões e(ou) o Cartão-Resposta, quando terminar o tempo estabelecido;
+e) não assinar a lista de presença e(ou) o Cartão-Resposta.
+f) deixar de transcrever corretamente, nos espaços próprios do Cartão-Resposta, o número do gabarito e a frase constantes na capa
+de seu Caderno de Questões.
+Obs. O candidato só poderá ausentar-se do recinto das provas após duas horas contadas a partir do efetivo início das mesmas.
+Por motivos de segurança, o candidato NÃO poderá levar o Caderno de Questões, a qualquer momento.
+10 - O candidato deve reservar os 30 (trinta) minutos finais para marcar seu Cartão-Resposta. Os rascunhos e as marcações assinaladas
+no Caderno de Questões NÃO serão levados em conta.
+11 - OtempodisponívelparaestaProvaobjetivaéde3(três)horase30(trinta)minutos,jáincluídootempoparamarcaçãodoCartão-
+Resposta, findo o qual o candidato deverá, obrigatoriamente, entregar o Cartão-Resposta, o Caderno de Questões e assinar a lista
+de presença.
+12 - As questões e os gabaritos das Provas Objetivas serão divulgados a partir do primeiro dia útil após sua realização, na página do
+Concurso Público Nacional Unificado (https://www.gov.br/gestao/pt-br/concursonacional).
+FUNDAÇÃO
+TECNOLOGIA,DADOSEINFORMAÇÃO
+Concurso Público Nacional
+Unificado do Governo Federal
+EDITAL N o
+02/2024
+de 10 de janeiro de 2024.
+PROVASOBJETIVAS
+BLOCO2-TARDE 10 1
+Gabarito 1
+Me deixe mudo.R
+A
+SC
+U
+N
+H
+O3
+CONCURSO PÚBLICO
+NACIONAL UNIFICADO
+PROVA 10 - GABARITO 1 - TECNOLOGIA,
+DADOS E INFORMAÇÃO
+BLOCO 2 - TARDE
+EIXO 1
+1
+Em um esforço para implementar a sua política de gestão
+de riscos, uma entidade pública optou por iniciar o pro-
+cesso de identificação e avaliação de riscos que estejam
+associados aos seus sete projetos estratégicos definidos
+para o quadriênio. Para os riscos identificados, foi gerado
+o mapa de calor apresentado no quadro a seguir.
+Impacto Muito Baixo
+[1]
+Baixo
+[2]
+Médio
+[3]
+Alto
+[4]
+MuitoAlto
+[5]
+MuitoAlta [5] R1 R7
+Alta [4] R6 R4
+Média [3]
+Baixa [2] R5 R3
+Muito Baixa [1] R2
+Probabilidade
+Nota: R1, R2, ... Rn = riscos identificados e avaliados
+Considerando-se os principais referenciais de gestão de
+riscos e o mapa de calor apresentado, a entidade deve
+tratar os riscos identificados
+(A) que forem priorizados pelo comitê de auditoria.
+(B) relativos aos projetos com menor nível de controle.
+(C) situados acima do nível de tolerância definido pela en-
+tidade.
+(D) indistintamente, por se referirem a projetos estratégi-
+cos da entidade.
+(E) com níveis médios de probabilidade e impacto, em ca-
+ráter facultativo.
+2
+As diretrizes básicas para divulgação dos instrumentos de
+transparência fiscal foram definidas há mais de 20 anos
+no Brasil pela Lei Complementar no
+101, de 4 de maio
+de 2000. Atualizações mais recentes dessa normativa
+acrescentaram a obrigatoriedade de os entes federativos
+disponibilizarem, em meio eletrônico de amplo acesso pú-
+blico, suas informações e dados contábeis, orçamentários
+e fiscais conforme periodicidade, formato e sistema esta-
+belecidos pelo órgão central de contabilidade da União.
+Caso um ente não observe esse requisito legal, e até que
+a situação seja regularizada, o referido ente estará impe-
+dido de
+(A) receber transferências voluntárias.
+(B) receber garantias em instrumentos de dívida.
+(C) aumentar despesa com pessoal, exceto nas áreas de
+educação e saúde.
+(D) aplicar recursos de transferências constitucionais em
+despesas correntes.
+(E) contratar operações de crédito, exceto para o paga-
+mento de restos a pagar.
+3
+Diferentes abordagens de planejamento estratégico
+orientado ao setor público foram desenvolvidas nos úl-
+timos anos, tais como: planejamento normativo tradicio-
+nal (PNT), planejamento estratégico situacional (PES),
+prospectiva estratégica foresight, metodologia da Global
+Business Network e planejamento não euclidiano.
+Diferentemente do PES, no PNT, segundo o(a)
+(A) autor do planejamento, o sujeito é parte do objeto pla-
+nejado, pois ele se encontra no contexto do plano e
+tem interesses e posições, em vez de existir um su-
+jeito que planeja um objeto, e uma separação entre
+quem planeja e quem faz.
+(B) perspectiva sobre o futuro, trabalha-se com um con-
+junto de apostas, a partir da explicação situacional dos
+atores sociais, em vez de se projetar o futuro, a partir
+de um diagnóstico supostamente objetivo do passado.
+(C) previsibilidade, assume-se a incerteza, em vez de se
+adotar um posicionamento determinístico, no qual a
+realidade pode ser transformada por meio de predi-
+ções únicas.
+(D) explicação e compreensão de processos sociais, bus-
+ca-se descobrir as leis que regem o sistema, em vez
+de se considerar que toda a explicação é situacional,
+feita a partir da visão particular de cada ator.
+(E) organização do plano, faz-se o planejamento a par-
+tir dos problemas políticos a serem enfrentados, em
+vez de o plano ser organizado por setores, embasado
+apenas no cálculo técnico.
+4
+Um gerente, ao elaborar o Balanced Scorecard (BSC) da
+sua organização, utilizou os seguintes indicadores:
+(i) satisfação dos funcionários, retenção dos empregos e
+produtividade;
+(ii) operações/processos sobre os quais existe informa-
+ção em tempo real sobre a qualidade, o tempo de exe-
+cução e o custo;
+(iii) número de melhorias propostas pelos funcionários e
+percentagem de melhorias implementadas.
+Esses indicadores estão relacionados à seguinte pers-
+pectiva do BSC:
+(A) financeira
+(B) de impacto social
+(C) de aprendizagem e crescimento
+(D) dos clientes
+(E) dos processos internos
+R
+A
+SC
+U
+N
+H
+O4
+CONCURSO PÚBLICO
+NACIONAL UNIFICADO
+PROVA 10 - GABARITO 1 - TECNOLOGIA,
+DADOS E INFORMAÇÃO
+BLOCO 2 - TARDE
+5
+No Brasil, o número de casos de gripe é maior entre os meses de abril e outubro. A Tabela a seguir mostra a distribuição
+das verbas de propaganda do Ministério da Saúde para campanha contra a gripe em determinado ano.
+Mês jan fev mar abr mai jun jul ago set out nov dez
+Gastos em
+propaganda
+R$ 0 R$ 0 R$ 0
+R$ 4
+milhões
+R$ 4
+milhões
+R$ 3
+milhões
+R$ 3
+milhões
+R$ 3
+milhões
+R$ 2
+milhões
+R$ 1
+milhão
+R$ 0 R$ 0
+Com base nessas informações, verifica-se que o planejador de mídia optou por uma programação
+(A) adversa (B) divergente (C) contínua (D) em pulso (E) em flight
+9
+Os fatores ambientais da empresa se referem às condi-
+ções fora do controle da equipe do projeto que influen-
+ciam, restringem ou direcionam um projeto. Essas condi-
+ções podem ser internas ou externas à organização.
+São fatores ambientais da empresa internos à organiza-
+ção
+(A) a distribuição geográfica de instalações e recursos,
+como localização de fábricas, equipes virtuais, siste-
+mas compartilhados e computação na nuvem.
+(B) as leis e regulamentos locais e nacionais relacionados
+à segurança e à proteção de dados.
+(C) as condições de mercado, como atuação dos concor-
+rentes, participação no mercado, reconhecimento de
+marca e marcas registradas.
+(D) os aspectos financeiros, como taxas de câmbio, taxas
+de juros e taxas de inflação.
+(E) os estudos acadêmicos publicados com resultados de
+benchmarking sobre o setor econômico da organiza-
+ção.
+10
+Processos são compostos por atividades inter-relaciona-
+das que solucionam uma questão específica. Essas ati-
+vidades são governadas por regras de negócio e vistas
+no contexto de seu relacionamento com outras atividades,
+fornecendo uma visão de sequência e fluxo. Os proces-
+sos de negócio podem ser classificados como primários,
+de suporte ou de gerenciamento.
+Os processos de negócio primários
+(A) entregam valor para outros processos, objetivando,
+indiretamente, gerar valor aos clientes.
+(B) têm o propósito de medir, controlar e administrar o
+presente e o futuro do negócio.
+(C) constroem a percepção de valor pelo cliente por esta-
+rem diretamente relacionados à experiência de consu-
+mo do produto ou serviço.
+(D) não são estruturados ponta a ponta, para que seja
+possível agregar valor diretamente ao cliente.
+(E) não podem fluir interfuncionalmente nem interorgani-
+zacionalmente, para que seja possível direcionar os
+resultados das atividades na construção da percep-
+ção de valor pelo cliente.
+6
+O diretor de um museu público resolve modificar o proces-
+so de compras para torná-lo mais sustentável.
+Qual é o principal desafio na implementação de um pro-
+cesso de compras públicas sustentável?
+(A) Dificuldade em medir o impacto ambiental e social de
+forma precisa.
+(B) Incentivo excessivo ao consumo de recursos naturais
+mais caros.
+(C) Facilidade de acesso ao mercado para as empresas
+locais.
+(D) Aumento da transparência e da participação pública
+nos processos de licitação.
+(E) Inclusão da sustentabilidade na avaliação de propostas.
+7
+M foi transferido para o departamento de compras de uma
+termoelétrica do setor público, com a missão de assegu-
+rar o sucesso dos projetos de TI, atendendo às exigências
+dos usuários nos menores tempos de desenvolvimento
+possíveis.
+Qual iniciativa M deve ter para assegurar o sucesso des-
+ses projetos?
+(A) Limitar o envolvimento dos usuários finais no desen-
+volvimento do projeto.
+(B) Restringir o projeto a eixos estratégicos específicos.
+(C) Adotar uma abordagem de desenvolvimento ágil e ite-
+rativo.
+(D) Acelerar a fase de testes de usabilidade e acessibilidade.
+(E) Limitar o escopo dos projetos a tecnologias específicas.
+8
+O público-alvo de uma campanha de vacinação é de 5 mi-
+lhões de pessoas.Ao final de um mês, a única informação
+que chegou ao planejador de mídia é que 80% do público-
+-alvo foi exposto pelo menos uma vez a alguma peça de
+propaganda da campanha de vacinação.
+Nesse caso, o planejador de campanha tem informações
+a respeito da(o)
+(A) elevação
+(B) alcance
+(C) first-run
+(D) syndication
+(E) gross rating point5
+CONCURSO PÚBLICO
+NACIONAL UNIFICADO
+PROVA 10 - GABARITO 1 - TECNOLOGIA,
+DADOS E INFORMAÇÃO
+BLOCO 2 - TARDE
+EIXO 2
+11
+Estudos sobre políticas públicas partem do princípio de
+que podemos analisá-las como um ciclo que, apesar de
+não condizer necessariamente com a realidade, perpas-
+sa pelas fases de agenda, formulação, implementação e
+avaliação.
+A fase de avaliação tem a função de
+(A) informar à sociedade, por meios midiáticos, as deci-
+sões governamentais.
+(B) identificar os problemas sociais que serão priorizados
+em ações do governo.
+(C) contribuir para a implementação de políticas públicas
+por meio de produção de dados e informações.
+(D) determinar os atores políticos que poderão definir a
+formação de agenda.
+(E) mobilizar a atenção da sociedade para a política públi-
+ca a ser implementada e obter engajamento.
+12
+Burocratas de nível de rua são os funcionários que traba-
+lham diretamente na interação com usuários para provi-
+são de serviços públicos. Uma de suas tarefas centrais é
+ensinar aos cidadãos o papel de ser cliente e usuário do
+Estado.
+Essa é uma função com muitos desafios porque
+(A) envolve processos carregados de julgamento moral e
+assimetria de poder.
+(B) envolve processos sem impacto nas vidas das pesso-
+as, o que gera apatia.
+(C) não dá aos profissionais envolvidos autonomia para a
+tomada de decisões.
+(D) não está incluída nas previsões orçamentárias do go-
+verno.
+(E) impossibilita a prestação de serviços de programas
+governamentais.
+13
+Considerando-se as normas do Decreto no
+10.332/2020,
+compete à Secretaria de Governo Digital da Secretaria
+Especial de Desburocratização, Gestão e Governo Digital
+do Ministério da Economia trabalhar para
+(A) apresentar os dados da Secretaria Executiva ou da
+unidade equivalente.
+(B) aprovar os planos de transformação digital dos órgãos
+e das entidades envolvidas.
+(C) atualizar o Governo Federal para torná-lo mais aces-
+sível à população e mais eficiente em prover os dados
+simples.
+(D) reestruturar, gerenciar, atualizar e monitorar a execu-
+ção das modernas estratégias digitais para os órgãos
+da Administração Pública direta.
+(E) reelaborar as unidades competentes dos órgãos e das
+entidades ligadas à governança digital, para atuarem
+em estratégias digitais atualizadas.
+14
+O dirigente de determinado órgão estadual foi designado
+para organizar as normas de utilização da internet no es-
+tado onde exerce suas funções. Para atingir seu objetivo,
+formata projeto piloto no qual inclui diversas normas de
+convivência.
+Nos termos da Lei no
+12.965/2014, a disciplina do uso da
+internet no Brasil tem, dentre outros, o seguinte princípio:
+(A) liberdade vigiada
+(B) soberania participativa
+(C) proteção da privacidade
+(D) regulação por agência
+(E) planos coletivos
+15
+O Secretário Municipal de Inovação de determinado mu-
+nicípio busca elementos para modernizar os serviços
+prestados aos cidadãos. Ao realizar consulta a diversos
+órgãos, verifica a existência de complexo rol de normas
+sobre o tema no âmbito federal.
+Nos termos do Decreto no
+11.260/2022, na elaboração da
+Estratégia Nacional de Governo Digital serão observados,
+dentre outros itens, a Política de Dados
+(A) Compartilhados
+(B) Relevantes
+(C) Solidários
+(D) Populares
+(E) Abertos
+16
+Determinado professor procura o diretor da escola onde
+exerce o magistério e questiona sobre a utilização da in-
+ternet no local e sobre a possibilidade de aquisição de
+equipamentos modernos para melhorar a comunicação e
+o ensino.
+De acordo com a Lei no
+12.965/2014, a disciplina do uso
+da internet no Brasil tem, dentre outros, os princípios de
+preservação da estabilidade, segurança e funcionalidade
+da rede, por meio de medidas técnicas compatíveis com
+os padrões
+(A) locais
+(B) tradicionais
+(C) ecossociais
+(D) internacionais
+(E) governamentais
+R
+A
+SC
+U
+N
+H
+O6
+CONCURSO PÚBLICO
+NACIONAL UNIFICADO
+PROVA 10 - GABARITO 1 - TECNOLOGIA,
+DADOS E INFORMAÇÃO
+BLOCO 2 - TARDE
+17
+O cidadão R é estudante de engenharia e pretende seguir
+carreira de pesquisador em instituição pública ou privada,
+sendo sua opção pelos órgãos que lhe possibilitarem me-
+lhores condições de trabalho.
+Nos termos da Lei no
+13.243/2016, são estabelecidas me-
+didas de incentivo à inovação e à pesquisa científica e
+tecnológica no ambiente produtivo, com vistas à capaci-
+tação, ao alcance da autonomia e ao desenvolvimento do
+sistema produtivo nacional e regional do País, que podem
+ser realizadas através do fortalecimento das capacidades
+das
+(A) Instituições Científicas, Tecnológicas e de Inovação
+(B) organizações do Terceiro Setor
+(C) economias locais de ponta
+(D) comunidades digitais
+(E) parceiras populares
+18
+O trabalhador S foi contratado para prestar serviços à
+distância em organização internacional com sede na
+Grã-Bretanha. Com o passar do tempo, os dirigentes da
+sociedade entenderam que seria melhor o trabalho pre-
+sencial. Esse trabalhador optou por buscar posição em
+entidade governamental brasileira para manter seu labor
+à distância.
+NostermosdaPolíticadeGovernoDigital,aLeino
+14.129/2021,
+dentre os princípios e diretrizes do governo digital, estabelece a
+disponibilização em plataforma única de acesso às informações
+e aos serviços públicos, observadas as restrições legalmente
+previstasesemprejuízo,quandoindispensável,da
+(A) assistência profissional on-line
+(B) cooperação humana
+(C) incorporação da inteligência artificial
+(D) mediação com funcionários
+(E) prestação de caráter presencial
+19
+Um grupo de pessoas resolve fundar um coletivo para
+buscar por serviços de transporte de qualidade, com o ob-
+jetivo de propiciar melhor qualidade de vida para o traba-
+lho e para o lazer. Nesse caminho, mapeiam quais são os
+serviços prestados por municípios, estados e União, bem
+como pela iniciativa privada.
+Segundo a Lei no
+13.460/2017, reclamações, denúncias,
+sugestões, elogios e demais pronunciamentos de usu-
+ários que tenham como objeto a prestação de serviços
+públicos e a conduta de agentes públicos na prestação e
+fiscalização de tais serviços são considerados
+(A) sanções
+(B) expressões
+(C) adequações
+(D) autenticações
+(E) manifestações
+20
+O servidor público F, após aprovação em processo seleti-
+vo interno, foi designado para integrar grupo de trabalho
+para estabelecer modificações nos vários órgãos estatais
+para melhorar a eficiência na prestação dos serviços, já
+que havia várias queixas de demora, causando prejuízos
+aos administrados.
+À luz dos termos do Decreto no
+10.332/2020, um dos itens
+para organizar o serviço público consiste na instituição de
+(A) Comitê de Governança Digital
+(B) Conselho de Fiscalização Popular
+(C) Comissão de Suporte Conjuntural
+(D) Convenção Regional Modernizadora
+(E) Congregação de Cidadãos Participantes
+EIXO 3
+21
+Ao enfrentar o desafio da escolha entre os protocolos
+IPv4 e IPv6, os projetistas de redes de computadores se
+deparam com uma decisão crucial que moldará a infra-
+estrutura e o funcionamento das redes modernas. Essa
+escolha envolve uma análise detalhada das característi-
+cas, vantagens e desvantagens de cada protocolo, con-
+siderando não apenas as necessidades presentes, mas
+também as demandas futuras de uma paisagem digital
+em constante evolução. Há que se considerar questões
+referentes a compatibilidade, capacidade e custo, a fim de
+garantir uma transição suave e eficiente para o protocolo
+que melhor atenda às exigências presentes e futuras da
+infraestrutura de rede.
+Em um comparativo entre essas duas opções, o endere-
+çamento IPv6
+(A) amplia a margem de endereçamento de hosts, com
+um endereço estruturado em 128 bits.
+(B) demanda a configuração de definição de endereços
+manualmente por meio dos servidores DHCP.
+(C) elimina a necessidade do uso da pilha dupla de pro-
+tocolos, por conta do campo “Limite de saltos” de seu
+cabeçalho.
+(D) oferece o método de endereçamento broadcast, no
+qual um pacote é entregue ao membro mais próximo
+de um grupo.
+(E) revela a necessidade premente do uso de Network
+Address Translation, opcional no protocolo IPv4.
+R
+A
+SC
+U
+N
+H
+O7
+CONCURSO PÚBLICO
+NACIONAL UNIFICADO
+PROVA 10 - GABARITO 1 - TECNOLOGIA,
+DADOS E INFORMAÇÃO
+BLOCO 2 - TARDE
+22
+Um gestor de TI enfrenta desafios complexos ao decidir
+sobre os procedimentos de segurança relacionados à au-
+tenticação e ao controle de acesso aos sistemas. Essas
+escolhas impactam diretamente a integridade dos dados
+e a proteção contra ameaças cibernéticas. A seleção de
+métodos de autenticação adequados requer a compreen-
+são das necessidades específicas da organização e das
+vulnerabilidades potenciais e uma análise criteriosa das
+funções dos usuários e dos recursos críticos do sistema.
+Ao enfrentar esses desafios com uma estratégia abran-
+gente e sólida, o gestor pode garantir uma proteção con-
+sistente contra ameaças cibernéticas e manter a integri-
+dade dos sistemas da organização.
+O gestor de TI, em reunião com seus auxiliares e con-
+siderando a importância da autenticação e do controle
+de acesso, solicita sugestões e opiniões com corretas e
+relevantes justificativas sobre o emprego de tecnologias
+seguras para aplicações empresariais sensíveis.
+Qual sugestão o gestor de TI implementará?
+(A) A autenticação por senhas, porque é uma forma sim-
+ples e segura de proteger as informações.
+(B) A biometria, porque é uma forma de autenticação que
+utiliza características físicas únicas, como impressões
+digitais ou reconhecimento facial, aumentando a se-
+gurança do acesso.
+(C) O controle de acesso por cartões de proximidade, por-
+que é uma tecnologia simples e de fácil utilização.
+(D) O controle de acesso baseado em função, porque per-
+mite que todos os usuários tenham acesso total aos
+recursos do sistema.
+(E) O controle de acesso discricionário, porque, uma vez
+que um usuário recebe permissão para acessar um
+objeto, ele pode conceder acesso a outros usuários
+conforme necessário.
+23
+As empresas enfrentam desafios ao decidir sobre a
+adoção de procedimentos relacionados à segurança de
+computadores. Isso envolve equilibrar a necessidade de
+proteger dados confidenciais e sistemas contra ameaças
+cibernéticas, enquanto garante a eficiência operacional e
+a acessibilidade para os usuários. A sociedade depende
+cada vez mais de redes de computadores e sistemas de
+informação disponíveis e seguros. As ameaças são as
+mais diversas, e alguns princípios de segurança da infor-
+mação são utilizados pelos desenvolvedores de sistemas
+e gerentes de TI para minimizá-las.
+Dentre esses princípios, um dos mais importantes é o da
+irretratabilidade, que tem por objetivo
+(A) alterar a informação ao longo da transmissão.
+(B) criptografar os dados em dispositivos de armazena-
+mento físico.
+(C) evitar a negação da autoria da informação fornecida.
+(D) manter a informação à disposição do usuário sempre
+que necessário.
+(E) realizar a autenticação de dois fatores para acesso
+aos sistemas.
+24
+Um projetista de sistema operacional pretende desenvol-
+ver um sistema multitarefa, no que concerne à criação de
+processos. Para isso, ele pretende que os seguintes re-
+quisitos sejam atendidos:
+I - a comunicação interprocessos deve ser eficiente;
+II - o processo de criação e destruição deve ser eficiente;
+III - deve ser permitido que os processos compartilhem
+um mesmo espaço de endereçamento e dados.
+Qual unidade de execução em sistemas operacionais
+atende aos requisitos apresentados?
+(A) build()
+(B) fork()
+(C) ioctl()
+(D) malloc()
+(E) thread()
+25
+Um dos desafios enfrentados por projetistas de redes de
+computadores é decidir entre os protocolos Transmission
+Control Protocol (TCP) e User Datagram Protocol (UDP)
+para diferentes aplicações e cenários de rede. A escolha
+envolve considerar cuidadosamente a natureza das trans-
+missões de dados necessárias para cada aplicação. A se-
+leção entre TCP e UDP exige uma análise minuciosa das
+exigências específicas da aplicação e das características
+da rede, garantindo uma escolha alinhada com os requi-
+sitos de desempenho e confiabilidade da infraestrutura de
+rede.
+No processo decisório, o projetista deve considerar que o
+protocolo UDP
+(A) encapsula, no modelo Internet, o dado na camada de
+transporte em um cabeçalho chamado segmento.
+(B) garante, na transmissão, a entrega e a sequência de
+dados, com o suporte da camada de sessão.
+(C) implementa a conexão lógica ligando as aplicações no
+modo full-duplex, com reconhecimento ACK e NAK.
+(D) localiza-se, por ser mais simples, na camada de rede,
+enquanto o TCP, na camada de transporte.
+(E) revela-se um serviço não orientado a conexão, sem
+que haja uma vinculação lógica entre origem e destino.
+26
+Um programador de softwares de rede está trabalhan-
+do num aplicativo que manipula um protocolo que ope-
+ra na camada de enlace, o High-Level Data Link Control
+(HDLC). No HDLC, existe um tipo de estação que opera
+sob o controle de outra estação, respondendo a requisi-
+ções, e que não tem capacidade ou responsabilidade di-
+reta para controlar o link de dados.
+Esse tipo de estação é a
+(A) Stuffing
+(B) Primária
+(C) Secundária
+(D) Desbalanceada
+(E) Check Sequence8
+CONCURSO PÚBLICO
+NACIONAL UNIFICADO
+PROVA 10 - GABARITO 1 - TECNOLOGIA,
+DADOS E INFORMAÇÃO
+BLOCO 2 - TARDE
+27
+O objetivo da multiprogramação é ter processos em exe-
+cução o tempo todo para maximizar a utilização de CPU.
+O escalonamento de CPU lida com o problema de decidir
+a quais processos na fila de processos prontos a CPU
+deverá ser alocada.
+No escalonamento não preemptivo, depois que a CPU é
+alocada a um processo, o processo só é removido da CPU
+quando ele passa para o estado de espera ou quando
+(A) outro processo mais prioritário fica pronto.
+(B) ele entra em loop infinito.
+(C) ele diminui a sua prioridade no sistema.
+(D) a sua fatia de tempo termina.
+(E) ele termina.
+28
+A natureza de acesso direto dos discos permite flexibili-
+dade na implementação de arquivos, mas é importante
+determinar a melhor forma para alocar espaço a esses ar-
+quivos de modo que o espaço em disco seja utilizado com
+eficácia e os arquivos sejam acessados rapidamente. A
+alocação encadeada resolve os problemas da alocação
+contígua.
+No entanto, quando a alocação encadeada não adota a
+File Allocation Table (FAT), ocorre
+(A) fragmentação externa
+(B) fragmentação de arquivos
+(C) falha de acesso aos blocos dos arquivos
+(D) ineficiência no acesso aos blocos dos arquivos
+(E) impedimento de acesso aos blocos dos arquivos
+29
+Para estabelecer uma conexão, o Transmission Control
+Protocol (TCP) usa um handshake de três vias. Esse
+handshake é necessário e suficiente para o sincronismo
+correto entre as duas extremidades da conexão. Em cada
+um dos segmentos transmitidos durante o handshake, o
+campo de bits de código do cabeçalho TCP é devidamen-
+te preenchido.
+No primeiro segmento, o(s)
+(A) bit SYN é marcado; no segundo, o bitACK é marcado;
+e, no terceiro, o bit FIN é marcado.
+(B) bit SYN é marcado; no segundo, os bits SYN e ACK
+são marcados; e, no terceiro, o bit ACK é marcado.
+(C) bit SYN é marcado; no segundo, os bits SYN e ACK
+são marcados; e, no terceiro, os bits ACK e FIN são
+marcados.
+(D) bits SYN e ACK são marcados; no segundo, os bits
+SYN e ACK também são marcados; e, no terceiro, o
+bit FIN é marcado.
+(E) bits SYN e ACK são marcados; no segundo, os bits
+SYN e ACK também são marcados; e, no terceiro, os
+bits SYN, ACK e FIN são marcados.
+30
+Um dos princípios do modelo COBIT é traduzir as neces-
+sidades das partes interessadas em uma estratégia exe-
+quível pela organização. Para isso, o modelo apresenta
+um mecanismo conhecido como cascata de objetivos,
+que suporta a tradução das necessidades das partes in-
+teressadas em objetivos corporativos específicos e objeti-
+vos de TI. Nesse contexto, o modelo COBIT apresenta os
+objetivos de TI estruturados de acordo com as dimensões
+do balanced scorecard de TI (BSC de TI).
+O objetivo “Compromisso da gerência executiva com a
+tomada de decisões de TI” está relacionado à seguinte
+dimensão do BSC de TI:
+(A) Financeira
+(B) Cliente
+(C) Legal
+(D) Interna
+(E) Treinamento e Crescimento
+EIXO 4
+31
+Em um ambiente de DevOps, várias equipes de desenvol-
+vimento utilizam Git para gerenciar o código-fonte de uma
+biblioteca de uso comum. Para isso, usam funções como
+branch, tag, fork, push e pull.
+Qual é o propósito de criar um fork no Git?
+(A) Marcar um ponto específico como importante no histó-
+rico de desenvolvimento.
+(B) Criar uma cópia independente do repositório para de-
+senvolvimento paralelo.
+(C) Enviar alterações locais para o repositório remoto.
+(D) Atualizar o repositório local com as alterações do re-
+positório remoto.
+(E) Isolar o desenvolvimento de uma funcionalidade es-
+pecífica sem afetar a linha principal do código, dentro
+do mesmo repositório.
+32
+Um programador deve desenvolver testes unitários para
+uma função que interage com uma API externa, forneci-
+da por um terceiro e acessada via internet.
+Para garantir que os testes sejam feitos de forma isolada,
+de acordo com as melhores práticas de testes, o progra-
+mador deve
+(A) substituir as chamadas à API por atribuições de cons-
+tantes.
+(B) estabelecer uma conexão VPN para a API externa.
+(C) criar um mock da API.
+(D) comentar as partes que chamam a API.
+(E) criar breakpoints antes das chamadas da API.9
+CONCURSO PÚBLICO
+NACIONAL UNIFICADO
+PROVA 10 - GABARITO 1 - TECNOLOGIA,
+DADOS E INFORMAÇÃO
+BLOCO 2 - TARDE
+33
+Para criar uma tabela em um banco de dados relacional, foi utilizado o seguinte comando:
+CREATE TABLE PESSOA (
+ID INTEGER PRIMARY KEY,
+NOME VARCHAR(255)
+);
+Qual comando SQL permite modificar a tabela para incluir o campo CPF do tipo VARCHAR(11)?
+(A) ALTER TABLE PESSOA ADD COLUMN CPF VARCHAR(11);
+(B) ALTER TABLE PESSOA INCLUDE COLUMN CPF VARCHAR(11);
+(C) ALTER TABLE PESSOA INSERT COLUMN CPF VARCHAR(11);
+(D) MODIFY TABLE PESSOA ADD COLUMN CPF VARCHAR(11);
+(E) MODIFY TABLE PESSOA INCLUDE COLUMN CPF VARCHAR(11);
+36
+Uma organização deseja implementar um software para
+lidar com seus documentos e que deve ter como carac-
+terística principal a variação dos campos descritivos de
+acordo com os vários tipos de documentos. Essa necessi-
+dade específica levou a organização a escolher um banco
+de dados NoSQL.
+A característica principal presente em alguns bancos de
+dados NoSQL que justifica essa escolha é a(o)
+(A) ausência de chaves primárias
+(B) organização por colunas
+(C) representação por meio de grafos
+(D) uso de esquemas flexíveis
+(E) uso do modelo estrela
+34
+O gerente de produção de uma grande indústria automo-
+bilística precisa avaliar o impacto de diferentes cenários
+de produção em resposta a flutuações na demanda do
+mercado. Para isso, ele utiliza um sistema que permite
+a simulação de diversos cenários, incorporando variáveis
+como custo de matérias-primas, capacidade de mão de
+obra e tempo de produção. Esse sistema facilita a visu-
+alização de resultados potenciais através de gráficos e
+relatórios detalhados.
+O tipo de sistema projetado especificamente para esse
+fim é o
+(A) Sistema de Planejamento de Recursos Empresariais
+(ERP)
+(B) Sistema de Processamento de Transações (SPT)
+(C) Sistema de Informações Gerenciais (SIG)
+(D) Sistema de Informações Executivas (SIE)
+(E) Sistema de Apoio à Decisão (SAD)
+35
+Uma organização está planejando iniciar um projeto para
+o desenvolvimento de uma aplicação móvel que deve fun-
+cionar com os sistemas operacionais Android e iOS, com
+um requisito importante de desempenho máximo. Para
+isso, foi decidido não só usar código nativo para cada
+sistema operacional, desenvolvendo duas aplicações si-
+milares em paralelo, mas também adotar as linguagens
+consideradas preferidas, e mais recentemente propostas,
+para esses sistemas pelas empresas Google e Apple, ao
+invés das linguagens usadas tradicionalmente.
+Considerando-se esse cenário, que linguagens devem
+ser adotadas, respectivamente, no desenvolvimento de
+tal aplicação para Android e para iOS?
+(A) JavaScript e TypeScript
+(B) Java e Objective-C
+(C) Kotlin e Swift
+(D) Python e C#
+(E) Golang e Rust
+R
+A
+SC
+U
+N
+H
+O10
+CONCURSO PÚBLICO
+NACIONAL UNIFICADO
+PROVA 10 - GABARITO 1 - TECNOLOGIA,
+DADOS E INFORMAÇÃO
+BLOCO 2 - TARDE
+37
+Um programador criou um método Java que recebe como parâmetro um inteiro maior ou igual a zero e retorna um inteiro
+cujos dígitos têm suas posições invertidas em relação ao inteiro recebido como parâmetro, conforme os exemplos apre-
+sentados a seguir:
+• Caso essa função receba o inteiro 1234 como parâmetro, ela retornará o inteiro 4321;
+• Caso essa função receba o inteiro 1000 como parâmetro, ela retornará o inteiro 1;
+• Caso essa função receba o inteiro 8 como parâmetro, ela retornará o inteiro 8.
+Qual método executa o que foi especificado?
+(A)		 import java.util.Stack; // presente no arquivo
+		 public static int inverte(int num) {
+			 Stack<Integer> pilha = new Stack<Integer>();
+		
+			do {
+				 int resto = num % 10;
+				 num /= 10;
+				 pilha.push(resto);
+			 } while(num > 0);
+		
+			 for (int i=1; ! pilha.isEmpty(); i*=10)
+				 num += pilha.pop() * i;
+			return num;
+}
+(B)		 import java.util.LinkedList; // presente no arquivo
+		 import java.util.Queue; // presente no arquivo
+		 public static int inverte(int num) {
+			 Queue<Integer> fila = new LinkedList<Integer>();
+		
+			 for ( ; num > 0; ) {
+				 int resto = num % 10;
+				 num /= 10;
+				 fila.offer(resto);
+		}
+		
+			 for (int i=1; ! fila.isEmpty(); i*=10)
+				 num += fila.poll() * i;
+			return num;
+}11
+CONCURSO PÚBLICO
+NACIONAL UNIFICADO
+PROVA 10 - GABARITO 1 - TECNOLOGIA,
+DADOS E INFORMAÇÃO
+BLOCO 2 - TARDE
+(C)		import java.util.LinkedList; // presente no arquivo
+		 import java.util.Queue; // presente no arquivo
+		 public static int inverte(int num) {
+			 Queue<Integer> fila = new LinkedList<Integer>();
+		
+			do {
+				 int resto = num % 10;
+				 num /= 10;
+				 fila.offer(num);
+			 } while(num > 0);
+		
+			 for (int i=1; ! fila.isEmpty(); i*=10)
+				 num += fila.poll() * i;
+			return num;
+}
+(D)		 import java.util.LinkedList; // presente no arquivo
+		 import java.util.Queue; // presente no arquivo
+		 public static int inverte(int num) {
+			 Queue<Integer> fila = new LinkedList<Integer>();
+		
+			 while (num > 0) {
+				 int resto = num % 10;
+				 num /= 10;
+				 fila.offer(resto);
+		}
+		
+			 for (int i=1; ! fila.isEmpty(); i*=10)
+				 num += fila.poll() * i;
+			return num;
+}
+(E)		 import java.util.Stack; // presente no arquivo
+		 public static int inverte(int num) {
+			 Stack<Integer> pilha = new Stack<Integer>();
+		
+			 while(num > 0) {
+				 int resto = num % 10;
+				 num /= 10;
+				 pilha.push(num);
+}
+		
+			 for (int i=1; ! pilha.isEmpty(); i*=10)
+				 num += pilha.pop() * i;
+		
+			return num;
+}12
+CONCURSO PÚBLICO
+NACIONAL UNIFICADO
+PROVA 10 - GABARITO 1 - TECNOLOGIA,
+DADOS E INFORMAÇÃO
+BLOCO 2 - TARDE
+38
+Um programador está desenvolvendo um programa Python que irá ler um texto e produzir um relatório contendo os subs-
+tantivos presentes nesse texto e o número de vezes que cada substantivo aparece no texto. Por exemplo, o texto “Hoje é
+domingo de carnaval. Hoje é dia de samba.” iria produzir o seguinte resultado:
+Hoje		 2
+domingo 1
+carnaval 1
+dia		 1
+samba		 1
+Os substantivos estão organizados de acordo com a lista inicial:
+[ ["Hoje", 2], ["domingo", 1], ["carnaval", 1], ["dia", 1], ["samba", 1] ]
+Para completar o programa, é necessário construir uma função, chamada inclui, que receba como parâmetros uma lista de
+palavras, como a lista acima, e a próxima palavra do texto. Caso essa palavra recebida como parâmetro já se encontre na
+lista, deve-se adicionar uma unidade à quantidade de palavras existentes no texto. Caso contrário, a nova palavra deverá
+ser inserida no final da lista com o valor da quantidade igual a 1.
+Por exemplo:
+• se a função inclui for chamada com a lista inicial e a palavra "carnaval" como parâmetros, a nova configuração da lista
+passará a ser:
+[ ["Hoje", 2], ["domingo", 1], ["carnaval", 2], ["dia", 1], ["samba", 1] ]
+• se a função inclui for chamada com a lista inicial e a palavra "folia" como parâmetros, a nova configuração da lista pas-
+sará a ser:
+[ ["Hoje", 2], ["domingo", 1], ["carnaval", 1], ["dia", 1], ["samba", 1], ["folia", 1] ]
+Qual implementação da função inclui executa o que foi descrito?
+(A)		 def incluiA(lista, subst):
+			 for elem in lista:
+					 if elem[0] == subst:
+							elem[1]+=1
+			lista.append([subst,1])
+(B)		 def inclui(lista, subst):
+			 for i in range(len(lista)):
+					 if lista[i][0] == subst:
+							lista[i][1]+=1
+							return
+			lista.append([subst,1])
+(C)		 def inclui(lista, subst):
+			res=0
+			try:
+						 res = lista.index( subst )
+			except ValueError:
+						 lista.append( [subst,1] )
+			lista[res][1]+=1
+(D)		 def inclui(lista, subst):
+				try:
+						 res = lista.index( [subst] )
+						lista[res][1]+=1
+				except ValueError:
+						 lista.append( [subst,1] )
+(E)		 def inclui(lista, subst):
+				try:
+						 res = lista.index( subst )
+						lista[res][1]+=1
+				except ValueError:
+						lista.append([subst,1])
+R
+A
+SC
+U
+N
+H
+O13
+CONCURSO PÚBLICO
+NACIONAL UNIFICADO
+PROVA 10 - GABARITO 1 - TECNOLOGIA,
+DADOS E INFORMAÇÃO
+BLOCO 2 - TARDE
+39
+Os conjuntos A, B, C, D e E a seguir fazem parte de um banco de dados.
+A = { x1, x2, x3, x4, x5, x6, x7, x8, x9, x10, x11, x12 }
+B = { x1, x2, x3, x4, x5, x6, x7, x8 }
+C = { x8, x9, x10 }
+D = { x1, x2, x3, x4, x5 }
+E = { x6, x7, x8 }
+Admita que esses conjuntos correspondam às entidades de mesmo nome de um diagrama Entidade-Relacionamento (E-R).
+Com qual diagrama E-R esse banco de dados é compatível?
+(A)14
+CONCURSO PÚBLICO
+NACIONAL UNIFICADO
+PROVA 10 - GABARITO 1 - TECNOLOGIA,
+DADOS E INFORMAÇÃO
+BLOCO 2 - TARDE
+(B)
+(C)15
+CONCURSO PÚBLICO
+NACIONAL UNIFICADO
+PROVA 10 - GABARITO 1 - TECNOLOGIA,
+DADOS E INFORMAÇÃO
+BLOCO 2 - TARDE
+(D)
+(E)
+40
+A Figura abaixo exibe uma árvore binária de busca balanceada.
+Um novo número inteiro foi inserido nessa árvore sem que suas propriedades tenham sido alteradas.Além disso, nenhuma
+transformação foi necessária para mantê-la balanceada.
+Qual foi o número inteiro inserido?
+(A) 20 (B) 45 (C) 55 (D) 65 (E) 7516
+CONCURSO PÚBLICO
+NACIONAL UNIFICADO
+PROVA 10 - GABARITO 1 - TECNOLOGIA,
+DADOS E INFORMAÇÃO
+BLOCO 2 - TARDE
+EIXO 5
+41
+Ao analisar dados de saúde da população brasileira em
+uma tarefa de classificação de risco para doenças coro-
+narianas, um pesquisador percebeu que o algoritmo es-
+colhido era muito sensível à diferença de ordem de gran-
+deza das variáveis que tinha a seu dispor. Ele decidiu que
+era importante fazer o pré-processamento dos dados por
+meio de um algoritmo de normalização.
+Levando em consideração que os dados possuem outliers
+que podem afetar negativamente a normalização, qual
+técnica de normalização seria adequada?
+(A) Distância de edição
+(B) Min-max
+(C) One-hot
+(D) PCA
+(E) Z-score
+42
+Em um projeto de desenvolvimento de um sistema de
+visão computacional para identificar e classificar diferen-
+tes tipos de objetos em imagens de tráfego urbano, uma
+equipe de engenheiros optou por utilizar uma rede neural.
+Para garantir eficiência computacional e uma eficaz pro-
+pagação do gradiente durante o treinamento do modelo,
+cada nó da rede foi implementado utilizando a função de
+ativação ReLU.
+A propriedade principal da função ReLU é
+(A) subtrair o viés do nó do valor de entrada.
+(B) calcular o valor máximo entre a entrada e o valor do
+viés associado ao nó.
+(C) transformar a entrada de acordo com a curva logística.
+(D) transformar a entrada em um, se for positiva, e em
+zero, se for negativa.
+(E) transformar em zero os resultados negativos, manten-
+do os outros valores.
+43
+Um órgão governamental precisa analisar a distribuição
+da população por faixa salarial, a partir de dados individu-
+ais do imposto de renda anonimizados. Para isso, dividirá
+os salários em faixas, para gerar um gráfico que indique
+a quantidade de contribuintes cujo salário está dentro de
+cada uma dessas faixas.
+Para esse fim, a visualização gráfica mais adequada é o
+(A) histograma
+(B) mapa de calor
+(C) gráfico de cascata
+(D) gráfico de dispersão
+(E) diagrama de caixa (boxplot)
+44
+Em um esforço para melhorar a análise e a tomada de
+decisão no setor agrícola, um órgão governamental bra-
+sileiro implementou um sistema OLAP para monitorar a
+produção agrícola nacional. O cubo OLAP foi estrutura-
+do para incluir as dimensões Tempo (Ano, Mês), Produto
+(Tipo de Cultura, Variedade) e Região (Estado, Cidade),
+com medidas de Área Plantada (hectares) e Produção (to-
+neladas). Em um certo momento de sua análise, um ana-
+lista estava vendo a produção total de soja do estado de
+Mato Grosso em 2023, mas decidiu que desejava ver ape-
+nas a produção da cidade de Sorriso, também em 2023.
+Considerando-se esse contexto, qual sequência de ope-
+rações OLAP o analista deverá realizar para, a partir da
+visão em que estava, obter a visão desejada?
+(A) Drill Down em Região de Estado para Cidade, Pivot
+em Cidade para Sorriso.
+(B) Drill Down em Região de Estado para Cidade, Slice
+em Cidade para Sorriso.
+(C) Pivot em Região de Estado para Cidade, Drill Down
+em Cidade para Sorriso.
+(D) Pivot em Região de Estado para Cidade, Slice em
+Cidade para Sorriso.
+(E) Slice em Região de Estado para Cidade, Drill Down
+em Cidade para Sorriso.
+45
+Um técnico fez três buscas em um banco de dados com
+600 alunos cadastrados. Na primeira busca, identificou
+que 450 alunos cursaram a disciplina A; a segunda busca
+gerou a informação de que 300 alunos cursaram a disci-
+plina B. E uma terceira busca identificou que 200 alunos
+cursaram as duas referidas disciplinas (A e B). Sabe-se
+que esse banco de dados não sofreu alterações quando
+as três buscas foram realizadas.
+Apartir dessas informações, constata-se que o número de
+alunos que não cursaram nenhuma dessas duas discipli-
+nas é igual a
+(A) 50
+(B) 100
+(C) 150
+(D) 200
+(E) 250
+R
+A
+SC
+U
+N
+H
+O17
+CONCURSO PÚBLICO
+NACIONAL UNIFICADO
+PROVA 10 - GABARITO 1 - TECNOLOGIA,
+DADOS E INFORMAÇÃO
+BLOCO 2 - TARDE
+46
+Um empreendimento de alta tecnologia pretende trabalhar com o framework Hadoop para o armazenamento e processa-
+mento de dados em larga escala. Pretende-se configurar o Sistema deArquivos Distribuídos do Hadoop (HDFS), de modo
+que ele atue como um sistema de arquivos bem distribuídos, atuando na camada de armazenamento do Hadoop.
+Aconfiguração adequada para esse sistema HDFS ser mais tolerante a falhas é aquela na qual o sistema se encarrega de
+(A) criar um diretório no cluster master, para servir de apoio aos dados de armazenamento temporário do sistema distribu-
+ído, formando um bloco de arquivos de 64MB associado às aplicações dos clientes, com cada bloco manipulado pelo
+HDFS.
+(B) designar as estruturas de dados como nós, associados às funções de monitoração e execução de dados, pretendendo,
+com isso, checar falhas de acesso aos nós e permitir o reacesso a um nó perdido.
+(C) estruturar os dados recebidos em blocos de 64 MB, de forma a estabelecer uma coleção de pares com a chave de
+identificação e o valor, que é o dado propriamente dito, sendo a manipulação realizada por funções construídas com
+linguagens específicas.
+(D) particionar os arquivos em blocos de 64 MB e replicar os blocos em três cópias no modo cluster e uma cópia no modo
+local, alocando os mesmos em servidores diferentes.
+(E) providenciar, para cada estrutura de dados, uma conexão ao nó ao qual ela está ligada por meio de um link utilizando
+o protocolo SSH, de modo a manter uma estrutura básica master-slave entre os nós do sistema distribuído de dados,
+facilitando a localização dos dados no cluster.
+47
+Considere as duas situações a seguir.
+Situação 1
+Um órgão do governo está lidando com um grande conjunto de dados contendo informações sobre as declarações fiscais
+históricas dos cidadãos, bem como erros e discrepâncias que tenham eventualmente sido encontrados nessas declara-
+ções. O órgão deseja desenvolver um modelo que possa prever se uma nova declaração fiscal provavelmente contém
+erros ou discrepâncias, auxiliando na identificação de casos potenciais para investigação adicional.
+Situação 2
+O departamento de transporte de uma cidade tem acesso a uma grande quantidade de imagens de câmeras de tráfego e
+deseja entender padrões e pontos de congestionamento na rede viária da cidade, sem categorias ou rótulos predefinidos.
+Os modelos que endereçam a situação 1 e a situação 2 são:
+(A) exemplos de modelos de aprendizagem não supervisionada e supervisionada, respectivamente
+(B) exemplos de modelos de aprendizagem supervisionada e não supervisionada, respectivamente
+(C) ambos exemplos de modelos de aprendizagem supervisionada
+(D) ambos exemplos de modelos de aprendizagem não supervisionada
+(E) ambos exemplos de modelos de aprendizagem por reforço
+48
+Na avaliação de políticas públicas, é muito comum que o impacto da política seja estimado por um intervalo de confiança.
+Assim, é possível incorporar à estimativa de impacto a incerteza que se tem a seu respeito.
+Nos casos em que se estima uma média populacional μ, o intervalo de confiança tem a forma
+a ≤ μ ≤ b,
+onde L= b - a é a largura do intervalo.
+A largura do intervalo de confiança para a média populacional pode ser reduzida
+(A) aumentando-se a média amostral.
+(B) aumentando-se o desvio padrão populacional.
+(C) reduzindo-se o nível de significância.
+(D) reduzindo-se o nível de confiança do intervalo.
+(E) reduzindo-se o tamanho da amostra.18
+CONCURSO PÚBLICO
+NACIONAL UNIFICADO
+PROVA 10 - GABARITO 1 - TECNOLOGIA,
+DADOS E INFORMAÇÃO
+BLOCO 2 - TARDE
+49
+O questionário básico do Censo 2022 trazia uma pergunta sobre o rendimento mensal do responsável pelo domicílio.
+Sabe-se que muitas pessoas não se sentem confortáveis revelando dados sobre renda. De fato, há evidências que suge-
+rem que pessoas de alta renda tendem a declarar uma renda menor do que sua renda real e, analogamente, pessoas de
+baixa renda tendem a declarar rendas maiores do que as que realmente têm.
+O impacto desse fenômeno sobre a distribuição dos dados de rendimento mensal do responsável pelo domicílio é de
+(A) aumentar sua média.
+(B) aumentar sua distância interquartílica.
+(C) aumentar o número de outliers.
+(D) reduzir seu desvio padrão.
+(E) reduzir sua covariância.
+50
+Considere a seguinte Tabela de valores críticos da estatística c2
+ao nível de significância 5%:
+Graus de liberdade c2
+crítico para α = 5%
+1 3,8
+2 6,0
+3 7,8
+4 9,5
+280 320,0
+Uma política pública visava capacitar profissionais em situação de desemprego, para facilitar-lhes a reinserção no merca-
+do de trabalho.
+Um estudo acerca da efetividade dessa política tomou uma amostra aleatória de 100 profissionais desempregados que
+foram capacitados no âmbito dessa política e outros 200 profissionais desempregados que, embora elegíveis para serem
+capacitados, não o foram.
+Aanálise descritiva da amostra concluiu que, um ano após o término do curso, 80 profissionais dentre os 100 profissionais
+que foram capacitados estavam empregados e 100 profissionais dentre os 200 profissionais que não foram capacitados
+também estavam empregados.
+Com o intuito de avaliar a efetividade dessa política pública, faz-se, dentre outras análises, um teste de independência c2
+que verifica se há (ou não) relação entre ter realizado a capacitação profissional e ser reinserido no mercado de trabalho.
+Ao nível de significância de 5%, conclui-se que a política pública
+(A) foi efetiva em reinserir seus beneficiários no mercado de trabalho, já que a estatística do teste foi superior ao seu valor
+crítico.
+(B) foi efetiva em reinserir seus beneficiários no mercado de trabalho, já que a estatística do teste foi inferior ao seu valor
+crítico.
+(C) não foi efetiva em reinserir seus beneficiários no mercado de trabalho, já que a estatística do teste foi superior ao seu
+valor crítico.
+(D) não foi efetiva em reinserir seus beneficiários no mercado de trabalho, já que a estatística do teste foi inferior ao seu
+valor crítico.
+(E) não foi efetiva, tendo em vista que há mais profissionais recolocados que não fizeram a capacitação do que profissio-
+nais recolocados que fizeram a capacitação.19
+CONCURSO PÚBLICO
+NACIONAL UNIFICADO
+PROVA 10 - GABARITO 1 - TECNOLOGIA,
+DADOS E INFORMAÇÃO
+BLOCO 2 - TARDE
+R
+A
+SC
+U
+N
+H
+O

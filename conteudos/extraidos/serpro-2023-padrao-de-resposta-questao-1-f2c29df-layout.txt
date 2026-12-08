@@ -1,0 +1,95 @@
+     SERVIÇO FEDERAL DE PROCESSAMENTO DE DADOS
+               ANALISTA – ESPECIALIZAÇÃO: TECNOLOGIA
+                   Prova de Conhecimentos Aplicados – Questão 1
+                                     Aplicação: 27/8/2023
+
+                           PADRÃO DE RESPOSTA
+CÓDIGO SEM ERROS
+
+def ordenacao(numeros):
+             for x in range(len(numeros)-1):
+                          for y in range(len(numeros)-1):
+                                       if(numeros[y]>numeros[y+1]):
+                                                    temp = numeros[y]
+                                                    numeros[y] = numeros[y+1]
+                                                    numeros[y+1] = temp
+             return numeros
+numeros = [5, 1, 4, 2, 8]
+print("Lista Desordenada: ")
+print (numeros)
+print("Lista Ordenada:\n" , ordenacao(numeros))
+
+
+
+
+ Linha           Código SEM erro                   Código COM erro           Descrição do erro
+         def ordenacao(numeros): # Erro    function ordenacao(numeros):    # Erro de
+         de SINTAXE. Correção:                                             SINTAXE.
+         Substituir FUNCTION por DEF.
+ 1
+                                                                           Correção: Substituir
+                                                                           “FUNCTION” por
+                                                                           “def”.
+             for x in                          for x in
+ 2       range(len(numeros)-1):            range(len(numeros)-1):
+                 for y in                          for y in
+ 3       range(len(numeros)-1):            range(len(numeros)-1):
+ 4       if(numeros[y]>numeros[y+1]):      if(numeros[y]>numeros[y+1]):
+                         temp =                            temp =          # Erro de LÓGICA.
+         numeros[y] # Erro de LÓGICA.      numeros[y+1]
+ 5       Correção:                                                         Correção: Substituir
+         Substituir numeros[y+1] por
+                                                                           “numeros[y+1]” por
+         numeros[y].
+                                                                           “numeros[y]”.
+                        numeros[y] =                        numeros[y] =
+ 6       numeros[y+1]                      numeros[y+1]
+                         numeros[y+1] =                     numeros[y] =   # Erro de LÓGICA.
+         temp # Erro de LÓGICA.            temp
+ 7       Correção: Substituir numeros[y]                                   Correção: Substituir
+         por numeros[y+1].
+                                                                           “numeros[y]” por
+                                                                           “numeros[y+1]”.
+             return numeros # Erro de         return { numeros }           # Erro de
+         SINTAXE: {}. Correção: Excluir                                    SINTAXE: {}.
+         as chaves: return numeros
+ 8                                                                         Correção: Excluir as
+                                                                           chaves, de modo que
+                                                                           fique somente "return
+                                                                           numeros".
+         numeros = [5, 1, 4, 2, 8]         numeros = (5, 1, 4, 2, 8)       # Erro de
+ 9                                                                         SINTAXE: ().
+                                                                                                Correção: Substituir os
+                                                                                                parênteses por
+                                                                                                colchetes: “[5, 1,
+                                                                                                4, 2, 8]”. Deve-se
+                                                                                                formar uma lista, não
+                                                                                                uma tupla.
+ 10        print("Lista Desordenada: ")               print("Lista Desordenada: ")
+ 11        print (numeros)                            print (numeros)
+           print("Lista Ordenada:\n" ,                print("Lista Ordenada:\n" +               # Erro de
+           ordenacao(numeros)) # Erro de              ordenacao(numeros))                       SINTAXE.
+           SINTAXE: +. Correção:
+ 12        Substituir + por ,
+                                                                                                Correção: Substituir o
+           ou
+           print("Lista Ordenada:\n" +                                                          símbolo “+” por uma
+           str(ordenacao(numeros)))                                                             vírgula: “,”.
+
+
+QUESITOS AVALIADOS
+
+Quesito 1
+Conceito 0 – Não apontou nem corrigiu nenhum erro corretamente; ou apontou apenas erros inexistentes; ou não apresentou o
+resultado esperado para a execução; ou não houve correta execução do código.
+Conceito 1 – Apontou e corrigiu apenas um erro corretamente, comprovado pela correta execução do código.
+Conceito 2 – Apontou e corrigiu apenas dois erros corretamente, comprovado pela correta execução do código.
+Conceito 3 – Apontou e corrigiu apenas três erros corretamente, comprovado pela correta execução do código.
+Conceito 4 – Apontou e corrigiu todos os erros corretamente, comprovado pela correta execução do código.
+
+Quesito 2
+Conceito 0 – Não apontou nem corrigiu nenhum erro corretamente; ou apontou apenas erros inexistentes; ou não apresentou o
+resultado esperado para a execução; ou não houve correta execução do código.
+Conceito 1 – Apontou e corrigiu apenas um erro corretamente, comprovado pela correta execução do código.
+Conceito 2 – Apontou e corrigiu todos os erros corretamente, comprovado pela correta execução do código.
+

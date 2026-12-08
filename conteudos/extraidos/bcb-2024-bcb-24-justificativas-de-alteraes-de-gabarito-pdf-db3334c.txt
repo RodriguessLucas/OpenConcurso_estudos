@@ -1,0 +1,38 @@
+BANCO CENTRAL DO BRASIL (BCB)
+CONCURSO PÚBLICO PARA O PROVIMENTO DE VAGAS E A
+FORMAÇÃO DE CADASTRO DE RESERVA NO CARGO DE ANALISTA
+Justificativas de alteração do gabarito de itens
+(Com base no caderno de prova modelo disponível no site do Cebraspe)
+CONHECIMENTOS BÁSICOS PARA TODOS OS CARGOS
+ITEM GABARITO PRELIMINAR GABARITO DEFINITIVO SITUAÇÃO
+44 C - Deferido com anulação
+O emprego da expressão “bens industriais teriam maior peso” prejudicou o julgamento objetivo do
+item.
+CARGO 1: ANALISTA – ÁREA: ECONOMIA E FINANÇAS
+ITEM GABARITO PRELIMINAR GABARITO DEFINITIVO SITUAÇÃO
+52 E - Deferido com anulação
+O fato de não ter sido especificado o produto como per capita prejudicou o julgamento objetivo do
+item.
+64 E - Deferido com anulação
+O item possibilita mais de uma interpretação, o que prejudicou seu julgamento objetivo.
+71 E C Deferido com alteração
+De fato, existe um equilíbrio de Nash em estratégias mistas no referido jogo.
+83 C - Deferido com anulação
+A ausência de informações relevantes na redação do item prejudicou seu julgamento objetivo.
+119 C - Deferido com anulação
+O item possibilita mais de uma interpretação, o que prejudicou seu julgamento objetivo.
+CARGO 2: ANALISTA – ÁREA: TECNOLOGIA DA INFORMAÇÃO
+ITEM GABARITO PRELIMINAR GABARITO DEFINITIVO SITUAÇÃO
+53 C - Deferido com anulação
+O emprego da expressão “descente de gradiente” prejudicou o julgamento objetivo do item.
+55 C - Deferido com anulação
+O item possibilita mais de uma interpretação, o que prejudicou seu julgamento objetivo.
+56 C - Deferido com anulação
+O emprego da expressão “garante que não haja discrepâncias” prejudicou o julgamento objetivo do
+item.
+61 E - Deferido com anulação
+O erro de grafia na palavra “convolucional” prejudicou o julgamento objetivo do item.
+101 E - Deferido com anulação
+O item possibilita mais de uma interpretação, o que prejudicou seu julgamento objetivo.
+118 E C Deferido com alteração
+De fato, o Kanban é uma ferramenta que prevê o progresso de uma sprint no Scrum.

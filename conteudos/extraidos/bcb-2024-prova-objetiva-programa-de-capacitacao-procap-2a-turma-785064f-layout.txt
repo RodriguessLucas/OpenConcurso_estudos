@@ -1,0 +1,427 @@
+                                                                                      CEBRASPE – PROCAP – BCB – Edital: 2024
+•   Nas questões a seguir, marque, para cada uma, a única opção correta, de acordo com o respectivo comando. Para as devidas
+    marcações, use a Folha de Respostas, único documento válido para a correção das suas respostas.
+•   As questões desta prova deverão ser respondidas exclusivamente à luz das apostilas do Programa de Capacitação (PROCAP),
+    desconsiderando-se quaisquer divergências entre estas e outras fontes.
+•   Eventuais espaços livres — identificados ou não pela expressão “Espaço livre” — que constarem deste caderno de prova poderão
+    ser utilizados para rascunho.
+
+                                                    -- PROVA OBJETIVA --
+
+           Questão 1                                                          Questão 5
+O período compreendido entre 1964 e a promulgação da                O órgão responsável por julgar, em segunda e última instância, os
+Constituição Federal de 1988 foi marcado por importantes            recursos de decisões do BCB relativas a penalidades por
+reformas do sistema financeiro nacional, com a criação de novos
+                                                                    infrações à legislação cambial é
+órgãos normativos e entidades supervisoras. Acerca das reformas
+instituídas durante esse período, julgue os itens subsequentes.
+                                                                    A o Conselho de Recursos do Sistema Financeiro Nacional.
+I   A Lei n.º 4.380/1964 permitiu a correção monetária nos          B a Secretaria-Executiva do Ministério da Fazenda.
+     contratos imobiliários de interesse social e instituiu o
+                                                                    C o Colegiado Recursal do Banco Central do Brasil.
+     Banco Nacional da Habitação.
+II A Lei n.º 4.728/1965, conhecida como Lei do Mercado de           D o Conselho Monetário Nacional.
+     Capitais, embora tenha criado a Comissão de Valores            E a Procuradoria-Geral da Fazenda Nacional.
+     Mobiliários, manteve sob competência do Banco Central do
+     Brasil algumas atividades relacionadas à regulação e à                   Questão 6
+     supervisão do mercado de valores mobiliários.
+                                                                    São garantidos pelo Fundo Garantidor de Crédito os depósitos
+III Com a edição da Lei n.º 4.595/1964, a Superintendência da
+     Moeda e do Crédito e seu Conselho foram extintos e             I de poupança.
+     substituídos, respectivamente, pelo Banco Central do Brasil
+     e pela Diretoria Colegiada do Banco Central do Brasil.         II à vista ou sacáveis, mediante aviso prévio.
+                                                                    III a prazo, com emissão obrigatória de certificado.
+Assinale a opção correta.
+A Apenas o item I está certo.                                       Assinale a opção correta.
+B Apenas o item II está certo.
+C Apenas os itens I e III estão certos.                             A Apenas o item II está certo.
+D Apenas os itens II e III estão certos.                            B Apenas o item III está certo.
+E Todos os itens estão certos.                                      C Apenas os itens I e II estão certos.
+           Questão 2                                                D Apenas os itens I e III estão certos.
+Com relação à composição do Sistema Financeiro                      E Todos os itens estão certos.
+Nacional (SFN), assinale a opção que apresenta instituições cuja
+operação está sob a fiscalização da SUSEP e cujo agente                       Questão 7
+normativo é o Conselho Nacional de Seguros Privados.                Acerca do Sistema de Informações de Créditos (SCR), julgue os
+A companhias securitizadoras                                        itens subsequentes.
+B sociedades distribuidoras de títulos e valores mobiliários
+C entidades fechadas de previdência complementar                    I   A inadimplência de cliente cadastrado no SCR impede que
+D sociedades de arrendamento mercantil                                   ele possa contratar novas operações de crédito no Sistema
+E sociedades de capitalização                                            Financeiro Nacional pelo prazo de cinco anos contado a
+           Questão 3                                                     partir da data da anotação negativa.
+São instituições aptas a captar depósitos à vista                   II O acesso às informações sobre os tomadores de crédito
+A as cooperativas de crédito.                                            constantes do SCR só é facultado às instituições financeiras
+B os bancos múltiplos de qualquer espécie.                               mediante a concessão de autorização específica por cada
+C as instituições de pagamento.                                          cliente tomador de crédito.
+D as sociedades de crédito, financiamento e investimento.
+E as corretoras de títulos e valores mobiliários.                   III Apenas as informações relativas a operações de crédito
+                                                                         constam do SCR, não estando no escopo desse sistema
+           Questão 4
+                                                                         informações sobre avais e fianças concedidos por
+Assinale a opção em que é corretamente apresentada a instituição
+financeira cujo objeto social é a concessão de financiamento de          instituições financeiras a pessoas físicas e jurídicas no país.
+capital fixo e de giro associado a projetos na unidade federativa
+                                                                    Assinale a opção correta.
+onde tenha sede, e que deve ser constituída sob a forma de
+sociedade anônima de capital fechado.                               A Apenas o item I está certo.
+A associação de poupança e empréstimo                               B Apenas o item II está certo.
+B agência de fomento
+                                                                    C Apenas os itens I e III estão certos.
+C sociedade de crédito, financiamento e investimento
+D sociedade de crédito imobiliário                                  D Apenas os itens II e III estão certos.
+E banco de investimento                                             E Todos os itens estão certos.
+                                                                                     CEBRASPE – PROCAP – BCB – Edital: 2024
+
+          Questão 8                                                           Questão 11
+A evolução histórica dos bancos centrais demonstra que essas        A partir de 2021, o BCB ampliou seus instrumentos para prover
+instituições surgiram a partir de diferentes contextos e            liquidez às instituições financeiras, introduzindo as
+necessidades. Considerando o processo de surgimento dos bancos      Linhas Financeiras de Liquidez (LFL). Considerando as
+                                                                    características das LFL e a classificação dos ativos aceitos como
+centrais no mundo, assinale a opção que apresenta uma das
+                                                                    garantia, assinale a opção que apresenta uma distinção entre os
+funções que determinados bancos comerciais privados passaram
+                                                                    ativos da cesta A e da cesta B.
+a concentrar ao longo do tempo, o que contribuiu para a definição
+do papel de um banco central.                                       A A cesta A é destinada exclusivamente a operações de curto
+                                                                      prazo, enquanto a cesta B atende as operações de longo prazo.
+A controle direto sobre as taxas de juros praticadas pelos bancos   B A cesta A é composta por debêntures e notas comerciais com
+  comerciais privados                                                 melhor avaliação de crédito, enquanto a cesta B inclui cédulas
+B concessão de empréstimos de última instância                        de crédito bancário (CCB) e debêntures e notas comerciais
+                                                                      não classificadas na cesta A.
+C administração exclusiva das políticas fiscais dos governos
+                                                                    C A cesta A exige transferência dos eventos financeiros para o
+  nacionais                                                           BCB, enquanto a cesta B mantém todos os eventos nas
+D regulamentação das atividades de seguros e previdência              instituições participantes.
+  complementar                                                      D A cesta A inclui exclusivamente títulos públicos federais,
+E supervisão das operações de mercado de capitais e valores           enquanto a cesta B aceita apenas cédulas de crédito
+  mobiliários                                                         bancário (CCB).
+                                                                    E A cesta A aceita apenas garantias de instituições financeiras
+          Questão 9                                                   públicas, enquanto a cesta B aceita garantias de instituições
+A criação da Superintendência da Moeda e do                           privadas.
+Crédito (SUMOC), em 1945, representou um marco importante                     Questão 12
+na trajetória institucional que culminou com a criação do BCB.      Os sistemas de pagamentos podem ser classificados de acordo
+Considerando-se o contexto e as atribuições da SUMOC, é             com o momento e a forma de liquidação das transações.
+correto afirmar que ela foi criada                                  Considerando as características da Liquidação Bruta em Tempo
+                                                                    Real (LBTR), assinale a opção em que é apresentado um
+A com a finalidade de administrar diretamente a política fiscal     benefício desse tipo de sistema.
+  do governo federal brasileiro.
+                                                                    A elimina a necessidade de capacidade de processamento do
+B para substituir integralmente o Banco do Brasil em todas as
+                                                                      sistema
+  suas funções bancárias e comerciais.                              B economia significativa de liquidez para os participantes
+C em função da necessidade de se criar um interlocutor para           através da compensação multilateral
+  atuar com o Fundo Monetário Internacional (FMI).                  C processamento diferido das transações em horários futuros
+D a fim de se implementar, pela primeira vez, o sistema de            predeterminados
+  metas de inflação no Brasil.                                      D liquidação baseada exclusivamente em posições líquidas
+                                                                      compensadas bilateralmente
+E para regular exclusivamente o mercado de valores mobiliários
+                                                                    E redução do risco de crédito para os participantes
+  e bolsas de valores.
+                                                                              Questão 13
+          Questão 10
+                                                                    A história dos bancos centrais apresenta diferentes modelos de
+As reformas institucionais implementadas entre 1986 e 1988          surgimento e evolução institucional. Considerando o caso do
+foram fundamentais para estabelecer a separação entre as            BOE (Bank of England), primeiro banco a assumir características
+políticas monetária e fiscal no Brasil. Considerando essas          de um banco central, assinale a opção correta acerca dos aspectos
+transformações, assinale a opção que apresenta uma das              que diferenciam sua origem da maioria dos outros bancos
+mudanças implementadas nesse período.                               centrais.
+                                                                    A O BOE foi criado especificamente para ser o banqueiro do
+A estabelecimento do sistema de metas de inflação e autonomia
+                                                                      governo inglês, não tendo surgido do desenvolvimento de
+  formal do BCB                                                       um banco comercial.
+B criação da Secretaria do Tesouro Nacional (STN) e                 B O BOE surgiu exclusivamente como resultado de crises
+  encerramento da conta-movimento que ligava o BCB ao                 bancárias nacionais que exigiram intervenção estatal
+  Banco do Brasil                                                     imediata.
+C privatização integral do Banco do Brasil e transferência de       C O BOE desenvolveu-se a partir de um banco comercial
+                                                                      privado que gradualmente assumiu funções de banco central.
+  suas funções para o BCB
+                                                                    D O BOE foi criado como resultado direto das recomendações
+D criação do Conselho Monetário Nacional (CMN) e início das
+                                                                      do Comitê de Supervisão Bancária de Basileia.
+  operações do BCB                                                  E O BOE foi estabelecido como instituição pública desde sua
+E implementação do Plano Real e adoção do regime de câmbio            criação em 1694, mantendo essa característica até os dias
+  flutuante no país                                                   atuais.
+                                                                                    CEBRASPE – PROCAP – BCB – Edital: 2024
+
+          Questão 14                                                         Questão 17
+O Sistema de Transferência de Reservas (STR) desempenha            No que se refere à função do BCB como executor da política
+papel fundamental no Sistema de Pagamentos Brasileiro (SPB),       cambial, assinale a opção correta.
+sendo considerado o coração desse sistema. No âmbito do STR,       A O BCB executa a política cambial e determina as normas de
+A são processadas exclusivamente operações de grande valor           operação do mercado de câmbio, sem participação do CMN
+  entre instituições financeiras bancárias.                          ou do Ministério da Fazenda.
+B a transferência de fundos é irrevogável, apenas sendo possível   B A política cambial é executada conjuntamente pelo BCB e
+                                                                     pelas instituições financeiras autorizadas a operar em câmbio,
+  desfazer uma transação por meio de outra transação no
+                                                                     sendo estas responsáveis pela definição das bandas cambiais
+  sentido contrário.                                                 utilizadas no regime de metas.
+C ocorre compensação multilateral das posições líquidas entre      C No regime cambial brasileiro, é vedado ao BCB realizar
+  participantes antes da liquidação final.                           operações compromissadas com reservas internacionais,
+D há possibilidade de lançamentos a descoberto durante o             sendo ele autorizado apenas a comprar moeda estrangeira à
+  horário comercial, com regularização obrigatória ao final          vista.
+  do dia.                                                          D Cabe ao BCB a execução da política cambial, com o intuito,
+E a liquidação das transações é diferida, realizada ao longo         conforme as normas vigentes, de garantir o funcionamento
+  do dia em horários específicos predeterminados.                    regular do mercado cambial, a estabilidade relativa das taxas
+                                                                     de câmbio e o equilíbrio no balanço de pagamentos.
+          Questão 15                                               E A determinação do regime cambial brasileiro é competência
+Considerando a atuação do BCB como executor da política              exclusiva do BCB, que também define as metas de taxa de
+monetária e o arcabouço do sistema de metas para a inflação,         câmbio e realiza intervenções diretas para manter o câmbio
+assinale a opção correta.                                            fixo.
+
+A O BCB, no regime de metas para a inflação, perde autonomia                 Questão 18
+  operacional, pois deve submeter previamente ao Senado            Em relação à administração das reservas internacionais
+  Federal qualquer alteração na taxa básica de juros.              brasileiras, assinale a opção correta.
+B A função do BCB na política monetária limita-se à fixação da     A A estrutura de governança das reservas internacionais é
+  meta de inflação, cabendo ao CMN a operacionalização dos           composta exclusivamente pelo presidente do BCB, que decide
+  instrumentos monetários.                                           sobre a alocação estratégica dos recursos.
+C Compete ao BCB operar instrumentos como operações de             B As reservas internacionais do Brasil são aplicadas em títulos
+  mercado aberto, redesconto bancário e recolhimento                 da dívida pública estadunidense, por exigência legal e
+  compulsório, além de executar as políticas necessárias para o      regulatória, o que garante segurança e elimina a necessidade
+  cumprimento das metas fixadas pelo CMN.                            de gestão de riscos.
+D A política monetária é executada exclusivamente por meio de      C O BCB administra as reservas internacionais com base em
+  recolhimentos compulsórios, cabendo ao BCB apenas a                princípios de segurança, liquidez e rentabilidade, sendo o
+  supervisão das instituições financeiras, sem interferência nos     arcabouço de gestão das referidas reservas baseado em
+  agregados monetários.                                              benchmark, limites operacionais e avaliação de resultados.
+E O BCB, por meio do COPOM, define a meta de inflação e            D O BCB pode aplicar reservas internacionais apenas em
+  executa os instrumentos de política cambial, cabendo ao            moedas conversíveis que componham os Direitos Especiais
+                                                                     de Saque (DES), sendo proibido investir em ativos
+  Ministério da Fazenda a operacionalização dos instrumentos
+                                                                     denominados em outras moedas.
+  de política monetária.                                           E A administração das reservas internacionais é descentralizada
+          Questão 16                                                 entre o BCB, o Tesouro Nacional e as instituições financeiras
+                                                                     internacionais, buscando-se diversificação e múltiplos
+Com relação aos instrumentos da política monetária, assinale a       gestores.
+opção correta.
+                                                                             Questão 19
+A As operações de mercado aberto são transações de compra
+  (venda) de títulos públicos federais com compromisso de          Com relação à estrutura de governança das reservas
+  revenda (recompra), realizadas pelo Banco Central com            internacionais e à gestão de riscos associada à política de
+                                                                   investimentos, assinale a opção correta.
+  instituições financeiras previamente credenciadas.
+B No Brasil, devido à adoção do sistema de metas para a            A As reservas internacionais são imunes a risco de mercado,
+  inflação, as operações de redesconto foram abolidas, sendo         pois são mantidas como ativos soberanos e, portanto, não
+  substituídas integralmente por operações compromissadas de         sofrem impacto de variações de preços e taxas de juros.
+  mercado aberto.                                                  B A administração de riscos das reservas internacionais envolve
+C Os recolhimentos compulsórios são definidos exclusivamente         o monitoramento diário dos riscos de mercado, de crédito, de
+  em lei complementar, de modo que as alíquotas não podem            liquidez e operacional.
+                                                                   C O processo de administração das reservas internacionais é
+  ser alteradas pelo BCB no curso da política monetária.
+                                                                     submetido a apenas quatro tipos de controle, dois internos e
+D O recolhimento compulsório é um instrumento utilizado              dois externos.
+  exclusivamente para prover liquidez aos bancos em                D A gerência efetiva das reservas internacionais se divide em
+  momentos de crise, funcionando como um empréstimo de               dois níveis: o de longo prazo, que corresponde à gerência
+  última instância do BCB.                                           ativa, e o de curto prazo, que corresponde à gerência passiva.
+E As operações de redesconto bancário consistem em depósitos       E A política de investimentos das reservas internacionais
+  compulsórios adicionais que o BCB exige dos bancos em              prioriza a busca de rentabilidade, uma vez que a liquidez não
+  momentos de expansão do crédito, com o objetivo de reduzir         é considerada relevante para instrumentos financeiros de
+  a base monetária.                                                  longo prazo.
+                                                                                     CEBRASPE – PROCAP – BCB – Edital: 2024
+
+          Questão 20                                                          Questão 23
+Acerca da organização institucional do Federal Reserve             A engenharia social é uma abordagem manipulativa que explora
+System (FED), assinale a opção correta.                            os aspectos psicológicos e sociais das pessoas para obter
+                                                                   informações confidenciais. Acerca dos princípios dessa
+A Os bancos-membros do FED são instituições públicas
+                                                                   abordagem, julgue os itens a seguir.
+  federais, sendo vedada a participação de bancos privados no
+  capital dos Federal Reserve Banks.                               I   O princípio da urgência é uma tática comum, na qual os
+B O FED está estruturado de forma centralizada por meio da              engenheiros sociais pressionam as vítimas a agir
+  Junta de Governadores, cujo objetivo é formular e executar a          rapidamente, alegando que há uma ameaça iminente ou uma
+  política monetária.                                                   oportunidade que não pode ser perdida.
+C O Federal Open Market Committee (FOMC) é um órgão                II O princípio do consenso/aprovação social explora o
+  componente do FED, cuja função básica é executar a política           comportamento humano de seguir a multidão, e, com base
+  monetária, por meio do estabelecimento da taxa de juros no            nele, os engenheiros sociais persuadem a vítima mediante o
+  mercado interbancário.                                                fornecimento de provas de que outros estão tomando a
+D Os Federal Reserve Banks, constituídos com o objetivo de              mesma ação.
+  descentralizar as operações do FED, são instituições sem fins    III O princípio da familiaridade/afinidade é utilizado quando o
+  lucrativos, visto que não geram receita por meio de juros e da        engenheiro social invoca uma posição de poder, alegando,
+  aquisição de títulos do governo.                                      por exemplo, ser um executivo de alto nível ou
+E A Junta de Governadores, responsável por supervisionar as             um representante governamental, para persuadir as vítimas a
+  operações do FED, é formada por representantes indicados              cumprir suas solicitações.
+  pelos bancos-membros, com mandato de dois anos, sem
+                                                                   Assinale a opção correta.
+  possibilidade de recondução.
+                                                                   A Apenas o item I está certo.
+          Questão 21
+                                                                   B Apenas o item III está certo.
+No que se refere à estrutura institucional do MERCOSUL,            C Apenas os itens I e II estão certos.
+assinale a opção correta.                                          D Apenas os itens II e III estão certos.
+A O Parlamento do MERCOSUL é o órgão que administra                E Todos os itens estão certos.
+  diretamente as reservas internacionais dos países-membros e                 Questão 24
+  coordena suas políticas cambiais.
+                                                                   Após um evento que impactou a imagem do Banco Central no
+B O Conselho do Mercado Comum é o órgão executivo do
+                                                                   Brasil e no exterior, a instituição decidiu fortalecer seu sistema de
+  MERCOSUL, sendo subordinado ao Grupo Mercado
+                                                                   segurança, o que acelerou a reformulação da área e culminou na
+  Comum (GMC) e responsável por administrar o orçamento da
+                                                                   criação do Departamento de Segurança (DESEG). Esse evento
+  secretaria administrativa.
+                                                                   foi o(a)
+C O Grupo Mercado Comum (GMC) é o órgão superior do
+  MERCOSUL, sendo de sua competência privativa firmar              A estabelecimento da sede do BCB em Brasília.
+  tratados internacionais em nome do bloco.                        B publicação dos Votos BCB n.º 176/2006 e 241/2006.
+D A Comissão de Comércio do MERCOSUL trabalha pela                 C início das operações do BCB, ocorrido no ano de 1965.
+  implementação       dos    procedimentos     internos    dos     D criação das nove representações regionais do BCB.
+  Estados-partes, bem como pela harmonização de legislações        E furto de Fortaleza, ocorrido em agosto de 2005.
+  nacionais.
+                                                                              Questão 25
+E A Secretaria Administrativa do MERCOSUL é um órgão de
+  apoio burocrático-operacional cuja sede é em Montevidéu.         O Departamento de Segurança (DESEG) do BCB atua com base
+                                                                   em cinco eixos estratégicos para cumprir sua missão. Entre eles,
+          Questão 22                                               o eixo relativo à segurança de numerário
+A tríade confidencialidade, integridade e disponibilidade (CID)
+                                                                   A envolve processos e iniciativas destinados a fornecer ao BCB
+representa os pilares fundamentais da segurança cibernética, que
+                                                                     as tecnologias essenciais para a proteção de seus ativos,
+proporcionam uma forma de organizar as ações de proteção da
+                                                                     mitigando riscos de vazamento de informações.
+informação. Nessa tríade, o pilar da disponibilidade
+                                                                   B abrange um conjunto de métodos e práticas destinados a
+A impede que algum usuário negue a autoria de determinada            assegurar a proteção patrimonial das instalações e a segurança
+  informação ou transação.                                           dos ocupantes dos edifícios do BCB.
+B garante que a informação é proveniente de uma fonte              C envolve um conjunto de métodos, práticas e tecnologias que
+  confiável, assegurando que cada dado pertence a quem diz           têm como objetivo garantir a proteção do numerário, tanto em
+  pertencer.                                                         sua guarda quanto durante sua movimentação externa.
+C exige que os dados estejam disponíveis para as pessoas,          D abarca os processos e as iniciativas que visam antecipar
+  recursos e processos autorizados, quando esperado.                 ameaças à segurança do BCB e garantir a conformidade dos
+D assegura que a informação não seja divulgada ou acessada por       processos de segurança.
+  pessoas, recursos ou processos não autorizados.                  E envolve o planejamento e a supervisão de todos os processos
+E é a qualidade relacionada à precisão, consistência e               de trabalho relacionados à segurança, assegurando a alocação
+  confiabilidade dos dados durante seu fluxo de processamento.       de profissionais qualificados.
+                                                                                    CEBRASPE – PROCAP – BCB – Edital: 2024
+
+          Questão 26                                                         Questão 31
+No âmbito do BCB, considera-se que a segurança da informação       Acerca das diretrizes do Plano Diretor de Gestão de
+é                                                                  Pessoas (PDGP) do Banco Central, julgue os itens seguintes.
+A independente do comportamento do usuário.                        I   A diretriz das inovações transformadoras baseia-se no fato de
+B atribuição técnica exclusiva da área de TI, devido ao tamanho        que, cada vez mais, as inovações sociais e tecnológicas têm
+  das chaves de criptografia de dados.                                 transformado a vida das pessoas e das organizações ao
+C atribuição exclusiva do departamento de segurança da                 integrar, automatizar e simplificar processos.
+  instituição, dadas as restrições de acesso físico.               II A valorização e o fortalecimento substancial do papel do
+                                                                       líder, para além da competência técnica, e a preocupação com
+D área restrita aos colaboradores que trabalham com TI ou
+                                                                       as pessoas em sua integralidade, em detrimento dos interesses
+  segurança cibernética.                                               institucionais, são pressupostos vinculados à diretriz de
+E responsabilidade dos vários atores que lidam com informação          liderança engajadora.
+  na instituição.                                                  III Conforme a diretriz do servidor protagonista, o perfil
+          Questão 27                                                   desejado do servidor se caracteriza por uma atitude proativa,
+                                                                       de modo que ele proponha soluções para desafios, assuma o
+Com base na Política de Segurança da Informação do Banco               protagonismo do seu desenvolvimento e reinvente-se
+Central do Brasil (PSIBC), assinale a opção que corresponde ao         constantemente, gerindo as mudanças em sua carreira.
+princípio da segurança da informação por meio do qual é
+                                                                   Assinale a opção correta.
+garantido o não repúdio às informações fornecidas.
+                                                                   A Apenas o item II está certo.
+A proteção da privacidade                                          B Apenas o item III está certo.
+B irretratabilidade                                                C Apenas os itens I e II estão certos.
+C necessidade de conhecer                                          D Apenas os itens I e III estão certos.
+D privilégio mínimo                                                E Todos os itens estão certos.
+E proteção de dados pessoais
+                                                                             Questão 32
+          Questão 28
+                                                                   O servidor do BCB poderá fazer simulações para conhecer
+Considerando as tendências básicas da natureza humana que são      melhor seu contracheque e os aspetos financeiros das férias
+comumente exploradas por engenheiros sociais, assinale a opção
+                                                                   A na intranet do BCB.
+que apresenta o nome dado à tendência das pessoas a retribuir      B na plataforma Meu Bolso em Dia.
+algo que alguém faz por elas.                                      C na Calculadora do Cidadão.
+A reciprocidade                                                    D no site da Receita Federal na Internet.
+B simpatia                                                         E no site do BCB na Internet.
+C validação social                                                           Questão 33
+D escassez
+                                                                   É frequente que orçamentos pessoais falhem e se tornem
+E consistência
+                                                                   frustrantes. Para que o indivíduo realmente se beneficie do
+          Questão 29                                               orçamento pessoal, uma solução proposta é
+No ciclo 2024-2027, o Programa Sistema Financeiro do Futuro        A copiar um modelo de fluxo de caixa.
+está sob responsabilidade do BCB. Um dos objetivos específicos     B utilizar apenas dinheiro em espécie.
+desse Programa é o(a)                                              C contratar um economista especializado.
+                                                                   D adotar uma força-tarefa disciplinada de 90 dias para registrar
+A promoção da transformação digital e da cooperação para             e analisar todos os gastos.
+  ampliar o acesso a transações e serviços financeiros.            E fazer um empréstimo de médio prazo.
+B contribuição para maior inclusão financeira de cidadãos e
+                                                                             Questão 34
+  empresas, bem como o incentivo às finanças sustentáveis.
+C promoção do fomento à eficiência e transformação digital dos     Há diversas formas de trilhar um caminho para sair do
+  sistemas financeiro e de pagamentos.                             endividamento excessivo. Um método sugerido consiste na
+D aprimoramento da resiliência operacional do SFN por meio da      adoção de determinada sequência de passos. Assinale a opção em
+  promoção de ações para o fortalecimento da gestão da             que essa sequência está apresentada na ordem correta.
+  resiliência nas entidades supervisionadas.                       A tomar consciência da situação; mapear as dívidas; descobrir o
+E ampliação do alcance da população a conteúdos de educação          número mágico; renegociar as dívidas; colocar o plano em
+  financeira e conceitos básicos de economia e sustentabilidade,     prática
+  em especial dos servidores do BCB.                               B tomar consciência da situação; descobrir o número mágico;
+                                                                     renegociar as dívidas; colocar o plano em prática; mapear as
+          Questão 30                                                 dívidas
+A área de atuação do BCB responsável por coordenar estudos e       C tomar consciência da situação; mapear as dívidas; renegociar
+desenvolver modelos necessários ao regime de metas para a            as dívidas; colocar o plano em prática; descobrir o número
+inflação está vinculada ao diretor de                                mágico
+                                                                   D tomar consciência da situação; colocar o plano em prática;
+A relacionamento, cidadania e supervisão de conduta.                 mapear as dívidas; descobrir o número mágico; renegociar as
+B política econômica.                                                dívidas
+C organização do sistema financeiro e de resolução.                E tomar consciência da situação; mapear as dívidas; descobrir o
+D política monetária.                                                número mágico; colocar o plano em prática; renegociar as
+E regulação.                                                         dívidas
+                                                                                    CEBRASPE – PROCAP – BCB – Edital: 2024
+
+          Questão 35                                                        Questão 39
+A respeito da diferença entre empréstimo e financiamento,         Assinale a opção correta acerca da relação entre o risco e a
+assinale a opção correta.                                         rentabilidade de um investimento.
+
+A Os bancos são obrigados a conceder financiamento a seus         A Quanto maior o risco, maior tende a ser a rentabilidade
+                                                                    esperada do investimento.
+  clientes, enquanto a concessão de empréstimo depende das
+                                                                  B Quanto maior o risco, menor tende a ser o retorno do
+  políticas de crédito de cada instituição financeira.              investimento.
+B O bem financiado serve como garantia do financiamento e,        C Risco e retorno são conceitos independentes, ou seja, não se
+  por isso, os juros, nesse caso, costumam ser maiores que os       relacionam.
+  dos empréstimos.                                                D Investimentos com risco zero costumam apresentar
+C O financiamento é uma operação exclusiva para a compra de         rentabilidade superior à média do mercado.
+                                                                  E A rentabilidade sempre será positiva se o investidor estiver
+  veículos, enquanto o empréstimo serve para a aquisição de
+                                                                    disposto a correr um alto risco.
+  outros bens.
+D A diferença fundamental é que, nos empréstimos, o uso do                  Questão 40
+  dinheiro tem restrições, diferentemente do que ocorre nos       No que concerne à prática de investir, recomenda-se que o
+  financiamentos.                                                 indivíduo
+E No empréstimo, o dinheiro pode ser usado livremente,            I   invista regularmente, uma vez que é mais fácil formar
+  enquanto no financiamento, o valor é destinado à aquisição de        reservas investindo pequenas quantias com regularidade do
+  um bem ou serviço específico.                                        que aguardar o recebimento de um grande valor para
+                                                                       investir.
+          Questão 36                                              II separe o dinheiro excedente no final do mês, depois de já ter
+O consumo planejado                                                    feito todos os gastos mensais, para, então, investi-lo.
+                                                                  III escolha seus investimentos com critério, identificando as
+A consiste exclusivamente na adoção de débito automático para          características de liquidez, segurança e rentabilidade de cada
+  pagamento de contas sem atraso.                                      um deles.
+B consiste em se fazer um pouco menos de cada coisa,              IV unifique suas aplicações, priorizando apenas um tipo de
+  realizando-se uma redução proporcional de todos os gastos.           investimento, para se organizar melhor.
+C deve ter como objetivo único a formação de uma poupança.        Estão certos apenas os itens
+D contempla meramente as ações de restringir gastos e deixar de   A I e II.
+  comprar.                                                        B I e III.
+E possibilita consumir mais e melhor, por meio da                 C II e IV.
+  potencialização do dinheiro e da eliminação de desperdícios e   D I, III e IV.
+  pagamento de juros.                                             E II, III e IV.
+
+          Questão 37                                              Espaço livre
+É uma ação que corresponde a uma estratégia para maximizar o
+consumo sem alterar a renda
+
+A evitar a ativação de aplicativos de lojas, que, normalmente,
+  enviam notificações excessivas e não oferecem descontos
+  reais.
+B usar unicamente o cartão de crédito, para condensar os gastos
+  em apenas uma via e permitir maior organização.
+C recusar planos de cashback, pois eles normalmente não valem
+  a pena.
+D pagar via pix ou dinheiro, pois o pagamento à vista pode
+  possibilitar bons descontos.
+E comprar os produtos apenas quando surgirem promoções
+  atrativas.
+
+          Questão 38
+Formar uma poupança significa
+A avaliar a rentabilidade de determinado investimento.
+B aplicar recursos, para fazê-los render.
+C acumular valores financeiros no presente, visando utilizá-los
+  no futuro.
+D compreender as relações entre risco, retorno e liquidez.
+E realizar um investimento denominado caderneta de poupança.
+
