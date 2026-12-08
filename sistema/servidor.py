@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+"""Aplicação pessoal local, sem dependências externas."""
+import json, sqlite3, mimetypes, argparse, re, os, sys
+from pathlib import Path
+from http.server import HTTPServer, ThreadingHTTPServer, BaseHTTPRequestHandler
+from datetime import datetime
+from contextlib import contextmanager
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+import exams, ai_service, ai_routes
+ROOT=Path(__file__).resolve().parents[1]
+DB=ROOT/'dados'/'estudos.sqlite3'
+@contextmanager
+def connect():
+ c=sqlite3.connect(DB)
+ try:
+  c.execute('CREATE TABLE IF NOT EXISTS estado (id INTEGER PRIMARY KEY CHECK(id=1), revision INTEGER NOT NULL, json TEXT NOT NULL)')
+  yield c
+  c.commit()
+ except Exception:
+  c.rollback();raise
+ finally:c.close()
+
+def initial():
+ return {'topics':json.loads((ROOT/'dados'/'conteudos.json').read_text()),'sessions':[],'questions':json.loads((ROOT/'dados'/'questoes.json').read_text()),'attempts':[],'reviews':[],'exams':[]}
+def backup_old(c):
+ old=c.execute('SELECT json FROM estado WHERE id=1').fetchone()
+ if old:
+  folder=ROOT/'dados'/'backups';folder.mkdir(exist_ok=True)
+  (folder/(datetime.now().strftime('%Y%m%d-%H%M%S-%f')+'.json')).write_text(old[0])
+def migrate(data):
+ changed=False
+ if 'exams' not in data:data['exams']=[];changed=True
+ seeds=json.loads((ROOT/'dados'/'questoes.json').read_text());known={q['id']:q for q in data['questions']}
+ for q in seeds:
+  if q['id'] not in known:data['questions'].append(q);changed=True
+  elif known[q['id']] != {**known[q['id']],**q}:
+   known[q['id']].update(q);changed=True
+ return changed
+def read():
+ with connect() as c:
+  c.execute('BEGIN IMMEDIATE');row=c.execute('SELECT revision,json FROM estado WHERE id=1').fetchone()
+  if not row:
+   value=initial();c.execute('INSERT INTO estado VALUES(1,0,?)',(json.dumps(value),));return {'revision':0,'data':value}
+  value=json.loads(row[1]);changed=migrate(value);changed=exams.expire(value) or changed
+  if changed:
+   backup_old(c);c.execute('UPDATE estado SET revision=revision+1,json=? WHERE id=1',(json.dumps(value,ensure_ascii=False),))
+  return {'revision':row[0]+int(changed),'data':value}
+
+def validate(d):
+ if not isinstance(d,dict) or set(d) not in [{'topics','sessions','questions','attempts','reviews'},{'topics','sessions','questions','attempts','reviews','exams'}]: raise ValueError('Estrutura de backup inválida')
+ d.setdefault('exams',[])
+ for k,v in d.items():
+  if not isinstance(v,list) or any(not isinstance(x,dict) or not isinstance(x.get('id'),str) for x in v): raise ValueError('Registros inválidos em '+k)
+  ids=[x['id'] for x in v]
+  if len(set(ids))!=len(ids): raise ValueError('IDs repetidos em '+k)
+ for t in d['topics']:
+  if not all(isinstance(t.get(k),str) for k in ['title','group','status','notes']) or t['status'] not in ['pendente','estudando','concluido']: raise ValueError('Conteúdo inválido')
+ for q in d['questions']:
+  if not all(isinstance(q.get(k),str) for k in ['topic','prompt','answer','source','explanation']) or not q['prompt'].strip() or q['answer'] not in ['A','B','C','D','E','Certo','Errado','Anulada']: raise ValueError('Questão inválida')
+ for r in d['reviews']:
+  if not isinstance(r.get('topic'),str) or not isinstance(r.get('due'),str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}',r['due']) or not isinstance(r.get('done'),bool): raise ValueError('Revisão inválida')
+ for s in d['sessions']:
+  if not isinstance(s.get('minutes'),int) or not 1<=s['minutes']<=1440 or not isinstance(s.get('topic'),str): raise ValueError('Sessão inválida')
+ for a in d['attempts']:
+  if not isinstance(a.get('correct'),bool) or not isinstance(a.get('question'),str) or not isinstance(a.get('date'),str): raise ValueError('Resposta inválida')
+ for exam in d['exams']:exams.validate(exam)
+class Handler(BaseHTTPRequestHandler):
+ def response(self,value,status=200):
+  body=json.dumps(value,ensure_ascii=False).encode(); self.send_response(status); self.send_header('Content-Type','application/json; charset=utf-8'); self.send_header('Cache-Control','no-store'); self.send_header('Content-Length',str(len(body))); self.end_headers(); self.wfile.write(body)
+ def do_HEAD(self):
+  self.do_GET()
+ def do_GET(self):
+  path=self.path.split('?')[0]
+  if path=='/api/ai/config': return self.response(ai_service.public_config(ROOT))
+  if path=='/api/ai/history': return self.response(ai_routes.history(connect))
+  if path=='/api/health': return self.response({'ok':True})
+  if path=='/api/state': return self.response(read())
+  if path=='/api/library': return self.response(json.loads((ROOT/'dados'/'biblioteca.json').read_text()) if (ROOT/'dados'/'biblioteca.json').exists() else [])
+  if path=='/api/backup': return self.response({'version':1,**read()})
+  from urllib.parse import unquote
+  path=unquote(path)
+  target=(ROOT/path.lstrip('/')).resolve() if path.startswith('/materiais/') else (ROOT/'sistema'/('index.html' if path=='/' else path.lstrip('/'))).resolve()
+  permitted=ROOT/'materiais' if path.startswith('/materiais/') else ROOT/'sistema'
+  if not target.is_relative_to(permitted) or not target.is_file() or target.suffix not in ['.html','.js','.css','.pdf','.txt','.png','.jpg','.webp']: return self.response({'error':'Arquivo não encontrado'},404)
+  size=target.stat().st_size;start=0;end=size-1;status=200
+  requested=self.headers.get('Range')
+  if requested:
+   match=re.fullmatch(r'bytes=(\d*)-(\d*)',requested)
+   if match and (match[1] or match[2]):
+    if match[1]:start=int(match[1]);end=min(int(match[2]),end) if match[2] else end
+    else:start=max(0,size-int(match[2]))
+    if start>=size or start>end:
+     self.send_response(416);self.send_header('Content-Range',f'bytes */{size}');self.send_header('Content-Length','0');self.end_headers();return
+    status=206
+  self.send_response(status)
+  self.send_header('Content-Type',mimetypes.guess_type(target)[0] or 'application/octet-stream')
+  self.send_header('Accept-Ranges','bytes');self.send_header('Content-Length',str(end-start+1))
+  if status==206:self.send_header('Content-Range',f'bytes {start}-{end}/{size}')
+  if target.suffix=='.pdf':self.send_header('Content-Disposition','inline')
+  if path.startswith('/materiais/') and target.suffix=='.html':
+   self.send_header('Content-Security-Policy',"sandbox; default-src 'none'; style-src 'unsafe-inline'")
+  self.end_headers()
+  if self.command=='HEAD':return
+  try:
+   with target.open('rb') as file:
+    file.seek(start);remaining=end-start+1
+    while remaining:
+     chunk=file.read(min(65536,remaining))
+     if not chunk:break
+     self.wfile.write(chunk);remaining-=len(chunk)
+  except (BrokenPipeError,ConnectionResetError):pass
+ def do_POST(self):
+  # Rejeitar alterações vindas de outra origem, inclusive outros sites abertos no navegador.
+  if self.headers.get('Origin') not in [None,f'http://127.0.0.1:{self.server.server_port}',f'http://localhost:{self.server.server_port}']: return self.response({'error':'Origem não autorizada'},403)
+  if self.headers.get('Content-Type','').split(';')[0]!='application/json': return self.response({'error':'Use JSON'},415)
+  if self.path not in ['/api/state','/api/exams','/api/ai']: return self.response({'error':'Rota inexistente'},404)
+  try:
+   length=int(self.headers.get('Content-Length','0'))
+   if not 0<length<=10_000_000: raise ValueError('Tamanho inválido')
+   body=json.loads(self.rfile.read(length))
+   if self.path=='/api/ai':return self.response(ai_routes.handle(ROOT,connect,read,body))
+   if self.path=='/api/exams':
+    read()
+    with connect() as c:
+     c.execute('BEGIN IMMEDIATE');row=c.execute('SELECT revision,json FROM estado WHERE id=1').fetchone();data=json.loads(row[1]);eid=exams.action(data,body);validate(data);backup_old(c);c.execute('UPDATE estado SET revision=revision+1,json=? WHERE id=1',(json.dumps(data,ensure_ascii=False),))
+    return self.response({'revision':row[0]+1,'data':data,'examId':eid})
+   data=body['data'];validate(data)
+   with connect() as c:
+    c.execute('BEGIN IMMEDIATE'); current=c.execute('SELECT revision FROM estado WHERE id=1').fetchone()
+    if current is None: raise ValueError('Carregue o painel antes de salvar')
+    if body.get('revision')!=current[0]: return self.response({'error':'Há alterações em outra aba. Recarregue o painel.'},409)
+    backup_old(c)
+    c.execute('UPDATE estado SET revision=revision+1,json=? WHERE id=1',(json.dumps(data,ensure_ascii=False),))
+   return self.response({'revision':current[0]+1,'data':data})
+  except (ValueError,KeyError,TypeError) as e: return self.response({'error':str(e)},400)
+if __name__=='__main__':
+ p=argparse.ArgumentParser(); p.add_argument('--port',type=int,default=8765);p.add_argument('--host',default=os.environ.get('HOST','127.0.0.1')); a=p.parse_args(); read(); print(f'oConcurso disponível em http://127.0.0.1:{a.port}',flush=True); ThreadingHTTPServer((a.host,a.port),Handler).serve_forever()
