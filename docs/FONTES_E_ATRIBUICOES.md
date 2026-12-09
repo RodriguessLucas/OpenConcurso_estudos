@@ -16,7 +16,7 @@ Markdown usa Marked e DOMPurify incluídos em `sistema/vendor/`, com versões, o
 
 ## Licença do código
 
-Uma licença geral do código ainda não foi definida pelo mantenedor. A visibilidade pública do repositório não deve ser apresentada como concessão de uma licença permissiva. A escolha e publicação de uma licença explícita é uma pendência para facilitar contribuições e reutilização.
+O código original do aplicativo usa PolyForm Noncommercial 1.0.0, conforme LICENSE na raiz. Uso não comercial, modificações e redistribuição seguem seus termos; materiais de terceiros conservam suas licenças.
 
 ## Método de engenharia reversa e referências BB
 

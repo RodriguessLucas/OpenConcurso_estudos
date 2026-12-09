@@ -81,3 +81,7 @@ A extração assistida usa texto de páginas selecionadas e não constitui OCR o
 `concursos.js` apresenta a aba Concursos e estratégia; `concursos.py` atende `/api/concursos`. Perfis, tarefas e cartões usam JSON privado em `dados/concursos/`. A fila de até dois trabalhadores fixa modelo/configuração no início, limita chamadas e marca tarefas interrompidas após reinício. Segredos não são serializados nos resultados.
 
 A skill em `sistema/skills/engenharia-reversa/` orienta o mapeamento. O servidor valida citações literais por documento/página e atribuições por identificador antes de exibir propostas. Aplicar assuntos exige revisão explícita e transação no estado SQLite. Estatísticas usam contagem local; pesos dependem de confirmação humana. O catálogo externo é um seed separado, sem dados pessoais. Veja [fluxo detalhado](CONCURSOS_E_ENGENHARIA_REVERSA.md).
+
+## Versão 0.2.0
+
+O catálogo universal e as conversas usam tabelas relacionais no SQLite existente. Novas rotas: POST /api/catalog, GET /api/backup/full e POST /api/backup/restore. O estado de estudo legado mantém sua fonte de escrita; não há sincronização permanente com tabelas experimentais. Consulte [decisão e comportamento da transição](VERSAO_0_2.md).

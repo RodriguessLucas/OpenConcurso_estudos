@@ -6,13 +6,17 @@ from http.server import HTTPServer, ThreadingHTTPServer, BaseHTTPRequestHandler
 from datetime import datetime
 from contextlib import contextmanager
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-import exams, ai_service, ai_routes, seeding, acervo, concursos
+import exams, ai_service, ai_routes, seeding, acervo, concursos, catalog_service, catalog_import, conversation_service, backup_service, threading, base64
+APP_LOCK=threading.RLock()
+CATALOG_LOCK=threading.RLock()
+IN_FLIGHT=0
 ROOT=Path(__file__).resolve().parents[1]
 DB=ROOT/'dados'/'estudos.sqlite3'
 @contextmanager
 def connect():
  DB.parent.mkdir(parents=True,exist_ok=True)
  c=sqlite3.connect(DB)
+ c.execute('PRAGMA foreign_keys=ON')
  try:
   c.execute('CREATE TABLE IF NOT EXISTS estado (id INTEGER PRIMARY KEY CHECK(id=1), revision INTEGER NOT NULL, json TEXT NOT NULL)')
   yield c
@@ -78,6 +82,8 @@ class Handler(BaseHTTPRequestHandler):
   if self.path.startswith('/auth/'):return self.response({'error':'Use GET'},405)
   self.do_GET()
  def do_GET(self):
+  with APP_LOCK:return self.get_locked()
+ def get_locked(self):
   path=self.path.split('?')[0]
   if path=='/auth/callback':
    import oauth_login
@@ -94,7 +100,12 @@ class Handler(BaseHTTPRequestHandler):
    self.send_response(200);self.send_header('Content-Type','text/html; charset=utf-8');self.send_header('Cache-Control','no-store');self.send_header('Referrer-Policy','no-referrer');self.send_header('Content-Security-Policy',"default-src 'none'; frame-ancestors 'none'");self.send_header('Content-Length',str(len(body)));self.end_headers();self.wfile.write(body);return
   if path=='/api/ai/config': return self.response(ai_service.public_config(ROOT))
   if path=='/api/ai/history': return self.response(ai_routes.history(connect))
-  if path=='/api/health': return self.response({'ok':True})
+  if path=='/api/backup/full':
+   with APP_LOCK:
+    try:body=backup_service.export(ROOT,DB)
+    except ValueError as e:return self.response({'error':str(e)},400)
+   self.send_response(200);self.send_header('Content-Type','application/zip');self.send_header('Content-Disposition','attachment; filename=OpenConcursos-backup.zip');self.send_header('Cache-Control','no-store');self.send_header('Content-Length',str(len(body)));self.end_headers();self.wfile.write(body);return
+  if path=='/api/health': return self.response({'ok':True,'version':'0.2.0'})
   if path=='/api/state': return self.response(read())
   if path=='/api/library': return self.response(acervo.library(ROOT))
   if path=='/api/backup': return self.response({'version':1,**read()})
@@ -137,14 +148,47 @@ class Handler(BaseHTTPRequestHandler):
      self.wfile.write(chunk);remaining-=len(chunk)
   except (BrokenPipeError,ConnectionResetError):pass
  def do_POST(self):
+  global IN_FLIGHT
+  if self.path in ['/api/ai','/api/catalog']:
+   with APP_LOCK:IN_FLIGHT+=1
+   try:return self.post_locked()
+   finally:
+    with APP_LOCK:IN_FLIGHT-=1
+  else:
+   with APP_LOCK:return self.post_locked()
+ def post_locked(self):
   # Rejeitar alterações vindas de outra origem, inclusive outros sites abertos no navegador.
   if self.headers.get('Origin') not in [None,f'http://127.0.0.1:{self.server.server_port}',f'http://localhost:{self.server.server_port}']: return self.response({'error':'Origem não autorizada'},403)
   if self.headers.get('Content-Type','').split(';')[0]!='application/json': return self.response({'error':'Use JSON'},415)
-  if self.path not in ['/api/state','/api/exams','/api/ai','/api/acervo','/api/concursos']: return self.response({'error':'Rota inexistente'},404)
+  if self.path not in ['/api/state','/api/exams','/api/ai','/api/acervo','/api/concursos','/api/catalog','/api/backup/restore']: return self.response({'error':'Rota inexistente'},404)
   try:
    length=int(self.headers.get('Content-Length','0'))
-   if not 0<length<=(18_000_000 if self.path=='/api/acervo' else 10_000_000): raise ValueError('Tamanho inválido')
+   if not 0<length<=(120_000_000 if self.path=='/api/backup/restore' else 18_000_000 if self.path=='/api/acervo' else 10_000_000): raise ValueError('Tamanho inválido')
    body=json.loads(self.rfile.read(length))
+   if self.path=='/api/backup/restore':
+    import quality
+    if IN_FLIGHT or concursos.ACTIVE or quality.ACTIVE:raise ValueError('Aguarde as tarefas de IA antes de restaurar.')
+    return self.response(backup_service.restore(ROOT,DB,base64.b64decode(body.get('base64',''),validate=True),body.get('reviewed') is True))
+   if self.path=='/api/catalog':
+    if not isinstance(body,dict):raise ValueError('Informe objeto JSON.')
+    data=read()['data']
+    with connect() as c:
+     with CATALOG_LOCK:
+      if not c.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='schema_migrations'").fetchone():
+       snapshot=ROOT/'dados/backups'/('antes-catalogo-'+datetime.now().strftime('%Y%m%d-%H%M%S-%f')+'.sqlite3')
+       catalog_service.store.snapshot(c,snapshot)
+      catalog_service.setup(c);c.row_factory=sqlite3.Row;action=str(body.get('action',''))
+     if action.startswith('chat-'):result=conversation_service.handle(c,body)
+     elif action=='import-grade':result=catalog_import.import_grade(c,body)
+     elif action=='import-bnb-local':
+      file=ROOT/'dados/referencias/gran-bnb-desenvolvimento/grade-organizada.json'
+      if not file.is_file():raise ValueError('Grade local não encontrada. Selecione o JSON extraído para importar.')
+      result=catalog_import.import_grade(c,{**body,'grade':json.loads(file.read_text())})
+     elif action=='propose':result=catalog_import.propose(ROOT,c,body,acervo.library(ROOT))
+     elif action=='import-reviewed-map':result=catalog_import.import_reviewed_map(ROOT,c,body,data,acervo.library(ROOT))
+     elif action=='apply-proposal':result=catalog_import.apply(c,body,acervo.library(ROOT),data)
+     else:result=catalog_service.handle(c,body,data,acervo.library(ROOT))
+    return self.response(result)
    if self.path=='/api/concursos':
     if not isinstance(body,dict):raise ValueError('Informe um objeto JSON.')
     if body.get('action')!='apply-map':return self.response(concursos.handle(ROOT,read,body))
@@ -173,6 +217,6 @@ class Handler(BaseHTTPRequestHandler):
     backup_old(c)
     c.execute('UPDATE estado SET revision=revision+1,json=? WHERE id=1',(json.dumps(data,ensure_ascii=False),))
    return self.response({'revision':current[0]+1,'data':data})
-  except (ValueError,KeyError,TypeError) as e: return self.response({'error':str(e)},400)
+  except (ValueError,KeyError,TypeError,sqlite3.IntegrityError) as e: return self.response({'error':str(e)},400)
 if __name__=='__main__':
- p=argparse.ArgumentParser(); p.add_argument('--port',type=int,default=8765);p.add_argument('--host',default=os.environ.get('HOST','127.0.0.1')); a=p.parse_args(); read(); print(f'oConcurso disponível em http://127.0.0.1:{a.port}',flush=True); ThreadingHTTPServer((a.host,a.port),Handler).serve_forever()
+ p=argparse.ArgumentParser(); p.add_argument('--port',type=int,default=8765);p.add_argument('--host',default=os.environ.get('HOST','127.0.0.1')); a=p.parse_args(); backup_service.recover(ROOT); read(); print(f'oConcurso disponível em http://127.0.0.1:{a.port}',flush=True); ThreadingHTTPServer((a.host,a.port),Handler).serve_forever()

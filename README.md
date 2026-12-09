@@ -2,11 +2,17 @@
 
 Aplicação local para organizar estudos, praticar questões oficiais de tecnologia e acompanhar revisões e desempenho, com assistência opcional de IA.
 
-**Versão inicial, com foco na preparação em TI para o Banco do Nordeste (BNB).** O acervo inclui provas anteriores do BNB e de outros órgãos como referências de treino. O projeto é independente, sem vínculo com o Banco do Nordeste ou com bancas organizadoras. Os conteúdos iniciais não substituem a conferência do edital aplicável.
+**A versão 0.2.0 aceita concursos e programas de estudo próprios. O acervo inicial tem foco em TI para o Banco do Nordeste (BNB).** O acervo inclui provas anteriores do BNB e de outros órgãos como referências de treino. O projeto é independente, sem vínculo com o Banco do Nordeste ou com bancas organizadoras. Os conteúdos iniciais não substituem a conferência do edital aplicável.
 
 O nome público é **OpenConcursos**. Nesta versão, a interface, o executável `oConcurso` e o serviço Docker `oconcurso` ainda mantêm o nome original.
 
-![Visão geral no tema escuro](docs/imagens/visao-geral-escuro.jpg)
+![Visão geral da versão inicial no tema escuro](docs/imagens/visao-geral-escuro.jpg)
+
+As capturas existentes mostram a versão inicial; a interface universal da 0.2.0 está descrita no manual abaixo.
+
+## Nova versão 0.2.0
+
+Cadastro universal de concursos e programas hierárquicos, referências por conteúdo, grade revisável, conversas persistentes com abas e backup em Configurações. A grade comercial do BNB permanece particular; os seeds públicos continuam somente com o acervo permitido. Veja [uso, arquitetura de transição e limites](docs/VERSAO_0_2.md).
 
 ## O que já funciona
 

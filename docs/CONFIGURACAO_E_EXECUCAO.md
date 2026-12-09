@@ -177,3 +177,7 @@ Acesse Estudar → Inserir conteúdos para cadastrar assuntos, enviar PDF/texto,
 ## Concursos e estratégia
 
 A nova aba usa o provedor/modelo já selecionado no Assistente IA. Busca e mapeamento exigem internet; análise local de incidência não exige IA. Não é necessário instalar a skill no computador: o protocolo acompanha a imagem. Veja [uso, limites, custos e backup privado](CONCURSOS_E_ENGENHARIA_REVERSA.md).
+
+## Atualização 0.2.0
+
+Preserve dados/ e atualize com docker compose up -d --build. Abra Concursos e conteúdos para o programa universal, Conversas com IA para o histórico persistente e Configurações para backup. A primeira abertura do catálogo salva snapshot antes de criar tabelas. [Manual da nova versão](VERSAO_0_2.md).
