@@ -1,5 +1,14 @@
 # Histórico de versões
 
+## 0.2.1 — 09/12/2026
+
+- Chat flutuante com ícone, popup e abas persistentes sem abandonar a página.
+- Seleção de questões reais pelo assistente, com botões para lote exato e configuração de simulado.
+- Histórico seguro para o provedor e navegação por ações validadas.
+- Página ocupa a largura disponível ao reduzir zoom; popup limitado ao viewport.
+
+Veja docs/CHAT_E_ACOES.md para exemplos e limites.
+
 ## 0.2.0 — 09/12/2026
 
 - Concursos universais com cargos/edições e programas hierárquicos.
