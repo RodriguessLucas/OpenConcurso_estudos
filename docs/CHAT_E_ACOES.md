@@ -1,6 +1,6 @@
 # Chat em popup — 0.2.1
 
-O ícone de conversa no canto inferior direito abre o assistente sem trocar a página. No cabeçalho, + cria conversa, engrenagem abre conexões e X fecha o popup. As abas preservam mensagens e rascunhos separados; reabrir retoma a conversa atual. Escape fecha e devolve o foco à origem.
+O ícone de conversa no canto inferior direito abre o assistente sem trocar a página. No cabeçalho, + cria conversa, engrenagem abre conexões e X fecha o popup. Cada aba tem seu próprio X: fechar retira somente a aba, sem apagar mensagens ou rascunhos. Ao fechar a aba ativa, a próxima à direita (ou a anterior) é selecionada. Se todas forem fechadas, o popup permanece vazio até você usar + ou Reabrir conversa na seção de conversas fechadas. A lista de abas fechadas é lembrada neste navegador. As abas preservam mensagens e rascunhos separados; reabrir retoma a conversa atual. Escape fecha e devolve o foco à origem.
 
 Exemplos:
 
