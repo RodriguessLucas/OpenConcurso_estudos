@@ -4,7 +4,8 @@
 - [x] Registrar especificação, plano, dependências e critérios.
 - [x] Preparar skill de especificação adaptada com atribuição.
 - [x] Instalar as duas skills com os recursos de origem.
-- [ ] Criar esquema relacional e migrações reversíveis por snapshot.
+- [x] Criar fundação relacional e importação isolada do estado legado.
+- [ ] Migrar catálogos/perfis/histórico IA e validar corte de escrita com snapshot.
 - [ ] Implementar CRUD universal e contexto de plano.
 - [ ] Importar grade particular BNB com prévia e idempotência.
 - [ ] Integrar acervo, associações e propostas da IA.
