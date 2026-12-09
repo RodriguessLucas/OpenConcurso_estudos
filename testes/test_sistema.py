@@ -30,7 +30,7 @@ class SystemTest(unittest.TestCase):
   config=json.load(self.request('/api/ai/config'));self.assertNotIn('private-issued-key',json.dumps(config));self.assertEqual(config['authType'],'oauth')
   backup=json.load(self.request('/api/backup'));self.assertNotIn('private-issued-key',json.dumps(backup))
  def test_workflow_persistence_conflicts_backup(self):
-  state=json.load(self.request('/api/state')); self.assertEqual(len(state['data']['topics']),47);self.assertGreater(len(state['data']['questions']),40)
+  state=json.load(self.request('/api/state')); self.assertGreaterEqual(len(state['data']['topics']),47);self.assertGreater(len(state['data']['questions']),40)
   t=state['data']['topics'][0];t['status']='estudando';state['data']['sessions'].append(dict(id='s1',topic=t['id'],minutes=30,date='2026-12-08',notes='teste'));state['data']['reviews'].append(dict(id='r1',topic=t['id'],due='2026-12-09',done=False))
   result=json.load(self.request('/api/state',state));self.assertEqual(result['revision'],state['revision']+1);self.assertEqual(mod.read(),result)
   with self.assertRaises(urllib.error.HTTPError) as ctx:self.request('/api/state',state)
@@ -56,4 +56,13 @@ class SystemTest(unittest.TestCase):
   q=dict(number=1,prompt='Item de teste',type='ce',options={},answer=None,pages=[1],answerPages=[])
   draft=json.load(self.request('/api/acervo',dict(action='import-json',material=aid,first=1,last=1,questions=[q])))
   q=draft['questions'][0]|dict(answer='Certo',reviewed=True);tid=json.load(self.request('/api/state'))['data']['topics'][0]['id'];body=dict(action='save-questions',material=aid,draft=draft['id'],topic=tid,questions=[q]);saved=json.load(self.request('/api/acervo',body));self.assertEqual(saved['added'],1);self.assertEqual(json.load(self.request('/api/acervo',body))['added'],0);self.assertFalse(next(x for x in saved['data']['questions'] if x['id'] in saved['importedIds'])['official'])
+ def test_contest_profile_and_mapping_require_review(self):
+  import concursos,acervo
+  p=json.load(self.request('/api/concursos',dict(action='save-profile',name='BNB teste',board='Cebraspe',institute='BNB',years=[2022],exams=[],sourcePaths=[],urls=[],hours=2,dailyQuestions=30)))
+  detail=json.load(self.request('/api/concursos',dict(action='get',profile=p['id'])));self.assertGreater(detail['statistics']['total'],0)
+  material=acervo.upload(mod.ROOT,dict(title='Edital particular de teste',text='Disciplina: Tecnologia. Assunto: SQL.'))['material'];jid='22222222-2222-2222-2222-222222222222'
+  acervo.atomic(concursos.job_file(mod.ROOT,p['id'],jid),dict(id=jid,profile=p['id'],kind='map',status='completed',result=dict(disciplines=[dict(name='Tecnologia',topics=[dict(title='SQL',reference='D1:1',quote='Assunto: SQL.')])],sources=[dict(id='D1',path=material['path'])])))
+  body=dict(action='apply-map',profile=p['id'],job=jid,topics=['Tecnologia\nSQL'],reviewed=False)
+  with self.assertRaises(urllib.error.HTTPError):self.request('/api/concursos',body)
+  body['reviewed']=True;one=json.load(self.request('/api/concursos',body));two=json.load(self.request('/api/concursos',body));self.assertEqual(one['topicIds'],two['topicIds']);self.assertTrue(one['topicIds'])
 if __name__=='__main__':unittest.main()

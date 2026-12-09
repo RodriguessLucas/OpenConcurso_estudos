@@ -6,7 +6,7 @@ from http.server import HTTPServer, ThreadingHTTPServer, BaseHTTPRequestHandler
 from datetime import datetime
 from contextlib import contextmanager
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-import exams, ai_service, ai_routes, seeding, acervo
+import exams, ai_service, ai_routes, seeding, acervo, concursos
 ROOT=Path(__file__).resolve().parents[1]
 DB=ROOT/'dados'/'estudos.sqlite3'
 @contextmanager
@@ -140,11 +140,18 @@ class Handler(BaseHTTPRequestHandler):
   # Rejeitar alterações vindas de outra origem, inclusive outros sites abertos no navegador.
   if self.headers.get('Origin') not in [None,f'http://127.0.0.1:{self.server.server_port}',f'http://localhost:{self.server.server_port}']: return self.response({'error':'Origem não autorizada'},403)
   if self.headers.get('Content-Type','').split(';')[0]!='application/json': return self.response({'error':'Use JSON'},415)
-  if self.path not in ['/api/state','/api/exams','/api/ai','/api/acervo']: return self.response({'error':'Rota inexistente'},404)
+  if self.path not in ['/api/state','/api/exams','/api/ai','/api/acervo','/api/concursos']: return self.response({'error':'Rota inexistente'},404)
   try:
    length=int(self.headers.get('Content-Length','0'))
    if not 0<length<=(18_000_000 if self.path=='/api/acervo' else 10_000_000): raise ValueError('Tamanho inválido')
    body=json.loads(self.rfile.read(length))
+   if self.path=='/api/concursos':
+    if not isinstance(body,dict):raise ValueError('Informe um objeto JSON.')
+    if body.get('action')!='apply-map':return self.response(concursos.handle(ROOT,read,body))
+    read()
+    with connect() as c:
+     c.execute('BEGIN IMMEDIATE');row=c.execute('SELECT revision,json FROM estado WHERE id=1').fetchone();data=json.loads(row[1]);ids=concursos.apply_mapping(ROOT,body,data);validate(data);backup_old(c);c.execute('UPDATE estado SET revision=revision+1,json=? WHERE id=1',(json.dumps(data,ensure_ascii=False),))
+    return self.response({'revision':row[0]+1,'data':data,'topicIds':ids})
    if self.path=='/api/acervo':
     if not isinstance(body,dict):raise ValueError('Informe um objeto JSON.')
     if body.get('action')!='save-questions':return self.response(acervo.handle(ROOT,body))
