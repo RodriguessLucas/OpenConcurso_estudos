@@ -19,6 +19,10 @@ Critérios de evolução (alguns parcialmente atendidos na primeira entrega):
 
 O seed continuará sendo um pacote inicial reprodutível, não uma cópia da base de quem usa o sistema.
 
+## Entrega 0.2.0
+
+Cadastro universal com cargos/edições, programa hierárquico, grade revisável, vínculos de materiais e questões, propostas com evidências, conversas persistentes e backup em Configurações estão disponíveis. O estado legado foi preservado, conforme [decisão de transição e limites](VERSAO_0_2.md).
+
 ## Outras evoluções planejadas
 
 | Área | Evolução pretendida |

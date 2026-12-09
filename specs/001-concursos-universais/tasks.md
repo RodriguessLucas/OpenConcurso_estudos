@@ -5,11 +5,15 @@
 - [x] Preparar skill de especificação adaptada com atribuição.
 - [x] Instalar as duas skills com os recursos de origem.
 - [x] Criar fundação relacional e importação isolada do estado legado.
-- [ ] Migrar catálogos/perfis/histórico IA e validar corte de escrita com snapshot.
-- [ ] Implementar CRUD universal e contexto de plano.
-- [ ] Importar grade particular BNB com prévia e idempotência.
-- [ ] Integrar acervo, associações e propostas da IA.
-- [ ] Persistir conversas e criar interface com abas.
-- [ ] Implementar Configurações e backup/restauração completos.
-- [ ] Consolidar design global, navegação e acessibilidade.
-- [ ] Validar migração, jornadas, Docker e lançador; publicar entregas.
+- [x] Integrar persistência nova e snapshot sem duplicar legado (decisão 002).
+- [ ] Evolução posterior: corte integral do estado legado, não executado nesta versão.
+- [x] Implementar CRUD universal e contexto de plano.
+- [x] Importar grade particular BNB com prévia e idempotência.
+- [x] Integrar acervo, associações e propostas da IA.
+- [x] Persistir conversas e criar interface com abas.
+- [x] Implementar Configurações e backup/restauração completos.
+- [x] Consolidar design global, navegação e acessibilidade.
+- [x] Fechar validação automatizada: 111 testes Python, suíte JavaScript e HTTP no Docker.
+- [x] Atualizar Docker pessoal com snapshot e preservação do estado.
+- [ ] Publicar branches e versão 0.2.0.
+- [ ] Verificação visual real/mobile pendente por indisponibilidade do navegador nesta sessão.
