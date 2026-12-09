@@ -3,6 +3,9 @@ import ai_service,knowledge,connections,quality
 
 def handle(root,connect,read,body,port=8765):
  action=body.get('action')
+ if action=='assistant':
+  import chat_actions
+  return chat_actions.handle(root,connect,read,body,port)
  if str(action).startswith('oauth-'):
   import oauth_login
   if action=='oauth-start':return oauth_login.start(root,body,port)
