@@ -14,3 +14,5 @@ Capturas adicionais de 9 de dezembro de 2026, também em contêiner temporário 
 
 - `inserir-conteudos.jpg`: nova aba de cadastro/importação.
 - `alternativa-diagrama.jpg`: alternativa C da CNU 2024/39, com a imagem extraída do PDF e selecionável no banco.
+
+- `concursos-estrategia.jpg`: aba de estratégia em 9 de dezembro de 2026, em contêiner temporário sem conexões, com perfil histórico BNB criado para demonstração e contagens reais do seed.

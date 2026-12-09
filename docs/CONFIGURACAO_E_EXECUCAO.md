@@ -173,3 +173,7 @@ Todos os campos de seleção, incluindo os criados em modais, usam `sistema/sele
 ## Inserir conteúdos pela interface
 
 Acesse Estudar → Inserir conteúdos para cadastrar assuntos, enviar PDF/texto, baixar fontes HTTPS, buscar referências e revisar extrações de questões. Os arquivos ficam em dados/acervo, sem escrever nos seeds. Veja [fluxo, limites, busca e backup](IMPORTAR_CONTEUDOS.md).
+
+## Concursos e estratégia
+
+A nova aba usa o provedor/modelo já selecionado no Assistente IA. Busca e mapeamento exigem internet; análise local de incidência não exige IA. Não é necessário instalar a skill no computador: o protocolo acompanha a imagem. Veja [uso, limites, custos e backup privado](CONCURSOS_E_ENGENHARIA_REVERSA.md).

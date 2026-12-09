@@ -12,6 +12,8 @@ O nome público é **OpenConcursos**. Nesta versão, a interface, o executável 
 
 - Banco com **555 questões oficiais**, filtros, busca, ordem aleatória, favoritas, anotações e acesso aos documentos de origem. Anuladas ficam fora do treino por padrão.
 - **47 tópicos iniciais** e catálogo de **106 materiais**, com PDFs e referências locais.
+- **Concursos e estratégia:** perfis, busca e mapeamento de editais com evidências, incidência da amostra local, ciclos de estudo e cartões revisados para Anki. [Fluxo e limites](docs/CONCURSOS_E_ENGENHARIA_REVERSA.md).
+- **50 referências externas** catalogadas do edital-bb, separadas das questões oficiais e dos materiais locais.
 - **Inserir conteúdos:** cadastro de assuntos, importação de PDF/texto/URL, busca web e extração assistida de questões com revisão obrigatória.
 - Espaço de estudo por conteúdo: materiais relacionados, questões, sessões, notas e agendamento de revisões na mesma página.
 - Simulados com cronômetro, cartão de respostas, persistência e correção conforme a regra escolhida.
@@ -90,6 +92,7 @@ O clone inclui os seeds em [seeds/](seeds/README.md). O primeiro início cria `d
 | `seeds/questoes.json`: oficiais, com origem | Questões próprias/IA e tentativas |
 | `seeds/conteudos.json`: tópicos iniciais | Notas, sessões, revisões e simulados |
 | `seeds/biblioteca.json`: catálogo de referências | Histórico de IA, chaves, tokens e conexões |
+| `seeds/referencias_externas.json`: links atribuídos do edital-bb | Perfis de concursos, mapas e cartões revisados |
 | Documentos e textos de referência catalogados | Preferências privadas em `dados/` |
 
 ```bash
@@ -166,4 +169,4 @@ Alternativas gráficas da CNU 2024/39 e BB 2023/67 usam recortes conferidos do P
 
 A primeira entrega de **cadastro e importação de conteúdos pelo aplicativo** já está disponível em Inserir conteúdos, incluindo busca de fontes e extração assistida com conferência antes de salvar. O acervo pessoal não depende de editar seeds. Veja [o fluxo e seus limites](docs/IMPORTAR_CONTEUDOS.md). Edição/exclusão completa de documentos, OCR e melhor extração visual seguem como próximos passos; os seeds continuam disponíveis para iniciar uma instalação nova.
 
-Também estão previstos expansão para outros concursos, melhor preservação de figuras/código na extração, revisão editorial do acervo, avaliação com estudantes e empacotamento mais simples. São planos, sem prazo anunciado; veja o [roadmap](docs/ROADMAP.md).
+Perfis por concurso e mapeamento assistido já estão disponíveis em **Concursos e estratégia**. Também estão previstos aprimoramentos para outros concursos, melhor preservação de figuras/código na extração, revisão editorial do acervo, avaliação com estudantes e empacotamento mais simples. São planos, sem prazo anunciado; veja o [roadmap](docs/ROADMAP.md).

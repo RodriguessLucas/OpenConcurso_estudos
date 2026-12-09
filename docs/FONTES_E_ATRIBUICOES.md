@@ -17,3 +17,9 @@ Markdown usa Marked e DOMPurify incluídos em `sistema/vendor/`, com versões, o
 ## Licença do código
 
 Uma licença geral do código ainda não foi definida pelo mantenedor. A visibilidade pública do repositório não deve ser apresentada como concessão de uma licença permissiva. A escolha e publicação de uma licença explícita é uma pendência para facilitar contribuições e reutilização.
+
+## Método de engenharia reversa e referências BB
+
+O protocolo interno adapta [engenharia-reversa-concursos](https://github.com/thalleskayke6/engenharia-reversa-concursos), sob CC BY 4.0, com método creditado a Valter Rodrigues e sistematização independente de thalleskayke6. Textos originais e licença estão em `sistema/skills/engenharia-reversa/original/`; o SKILL.md identifica a adaptação. Os autores não endossam este projeto. A atribuição e a licença desse material continuam válidas independentemente da licença geral do aplicativo.
+
+O catálogo `seeds/referencias_externas.json` reúne metadados factuais de 50 links da lista [edital-bb](https://github.com/programacaodinamica/edital-bb), com revisão de origem registrada. Não foi encontrada licença no repositório consultado; seu README, livros e cursos não foram redistribuídos. Trata-se de referências históricas do Banco do Brasil, não de um banco de questões nem de um edital do BNB. Disponibilidade dos destinos não foi verificada. Veja [adaptação, procedência e limites](CONCURSOS_E_ENGENHARIA_REVERSA.md).

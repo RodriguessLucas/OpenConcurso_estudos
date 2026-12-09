@@ -75,3 +75,9 @@ Backups locais não têm política de retenção automática. A base não foi te
 Os arquivos do usuário são armazenados em dados/acervo, fora do Git e do build. O catálogo une referências do seed e uploads particulares; a busca lexical e o assistente podem consultar seus textos. PDFs são processados com Poppler, incluído na imagem; Pillow é usado somente na manutenção dos recortes públicos. A busca web usa resultados do feed público Bing; opcionalmente a IA prepara a consulta, mas não inventa a lista de URLs. Documentos remotos são baixados por HTTPS com resolução pública e IP fixado, limites e validação de redirecionamentos.
 
 A extração assistida usa texto de páginas selecionadas e não constitui OCR ou análise dos pixels. Os rascunhos são persistidos particularmente e validados antes de salvar. Questões importadas mantêm origem, página e conferência humana e ficam separadas de sementes oficiais e de questões geradas. Novos conteúdos e questões entram pelos endpoints da interface; não existe necessidade de SQL manual.
+
+## Perfis e mapeamento de concursos
+
+`concursos.js` apresenta a aba Concursos e estratégia; `concursos.py` atende `/api/concursos`. Perfis, tarefas e cartões usam JSON privado em `dados/concursos/`. A fila de até dois trabalhadores fixa modelo/configuração no início, limita chamadas e marca tarefas interrompidas após reinício. Segredos não são serializados nos resultados.
+
+A skill em `sistema/skills/engenharia-reversa/` orienta o mapeamento. O servidor valida citações literais por documento/página e atribuições por identificador antes de exibir propostas. Aplicar assuntos exige revisão explícita e transação no estado SQLite. Estatísticas usam contagem local; pesos dependem de confirmação humana. O catálogo externo é um seed separado, sem dados pessoais. Veja [fluxo detalhado](CONCURSOS_E_ENGENHARIA_REVERSA.md).

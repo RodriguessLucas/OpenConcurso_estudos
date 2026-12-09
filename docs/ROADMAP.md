@@ -23,7 +23,7 @@ O seed continuará sendo um pacote inicial reprodutível, não uma cópia da bas
 
 | Área | Evolução pretendida |
 | --- | --- |
-| Concursos | Perfis por edital, órgão e cargo, sem depender do foco inicial BNB |
+| Concursos | Ampliar os perfis e o mapeamento com evidências já disponíveis; melhorar processamento visual e fontes |
 | Acervo | Revisão editorial e melhor preservação de código, tabelas, figuras e textos compartilhados |
 | Qualidade | Calibração e avaliação humana das questões próprias e da classificação |
 | Experiência | Acessibilidade, avaliação com usuários e empacotamento do lançador |
