@@ -105,7 +105,7 @@ class Handler(BaseHTTPRequestHandler):
     try:body=backup_service.export(ROOT,DB)
     except ValueError as e:return self.response({'error':str(e)},400)
    self.send_response(200);self.send_header('Content-Type','application/zip');self.send_header('Content-Disposition','attachment; filename=OpenConcursos-backup.zip');self.send_header('Cache-Control','no-store');self.send_header('Content-Length',str(len(body)));self.end_headers();self.wfile.write(body);return
-  if path=='/api/health': return self.response({'ok':True,'version':'0.2.2'})
+  if path=='/api/health': return self.response({'ok':True,'version':'0.2.3'})
   if path=='/api/state': return self.response(read())
   if path=='/api/library': return self.response(acervo.library(ROOT))
   if path=='/api/backup': return self.response({'version':1,**read()})
