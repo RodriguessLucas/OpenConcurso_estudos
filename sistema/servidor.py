@@ -6,7 +6,7 @@ from http.server import HTTPServer, ThreadingHTTPServer, BaseHTTPRequestHandler
 from datetime import datetime
 from contextlib import contextmanager
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-import exams, ai_service, ai_routes, seeding
+import exams, ai_service, ai_routes, seeding, acervo
 ROOT=Path(__file__).resolve().parents[1]
 DB=ROOT/'dados'/'estudos.sqlite3'
 @contextmanager
@@ -30,6 +30,8 @@ def backup_old(c):
   (folder/(datetime.now().strftime('%Y%m%d-%H%M%S-%f')+'.json')).write_text(old[0])
 def migrate(data):
  changed=False
+ for topic in data['topics']:
+  if topic.get('group')=='Língua Portuguesa (Foco Padrão Cesgranrio)':topic['group']='Língua Portuguesa';changed=True
  if 'exams' not in data:data['exams']=[];changed=True
  seeds=seeding.official_questions(ROOT);known={q['id']:q for q in data['questions']}
  for q in seeds:
@@ -94,12 +96,17 @@ class Handler(BaseHTTPRequestHandler):
   if path=='/api/ai/history': return self.response(ai_routes.history(connect))
   if path=='/api/health': return self.response({'ok':True})
   if path=='/api/state': return self.response(read())
-  if path=='/api/library': return self.response(json.loads((ROOT/'seeds'/'biblioteca.json').read_text()) if (ROOT/'seeds'/'biblioteca.json').exists() else [])
+  if path=='/api/library': return self.response(acervo.library(ROOT))
   if path=='/api/backup': return self.response({'version':1,**read()})
   from urllib.parse import unquote
   path=unquote(path)
-  target=(ROOT/path.lstrip('/')).resolve() if path.startswith('/materiais/') else (ROOT/'sistema'/('index.html' if path=='/' else path.lstrip('/'))).resolve()
-  permitted=ROOT/'materiais' if path.startswith('/materiais/') else ROOT/'sistema'
+  if path.startswith('/acervo/'):
+   try:target=acervo.resolve(ROOT,path.lstrip('/'))
+   except ValueError:return self.response({'error':'Arquivo não encontrado'},404)
+   permitted=(ROOT/'dados/acervo').resolve()
+  else:
+   target=(ROOT/path.lstrip('/')).resolve() if path.startswith('/materiais/') else (ROOT/'sistema'/('index.html' if path=='/' else path.lstrip('/'))).resolve()
+   permitted=ROOT/'materiais' if path.startswith('/materiais/') else ROOT/'sistema'
   if not target.is_relative_to(permitted) or not target.is_file() or target.suffix not in ['.html','.js','.css','.pdf','.txt','.png','.jpg','.webp']: return self.response({'error':'Arquivo não encontrado'},404)
   size=target.stat().st_size;start=0;end=size-1;status=200
   requested=self.headers.get('Range')
@@ -115,6 +122,7 @@ class Handler(BaseHTTPRequestHandler):
   self.send_header('Content-Type',mimetypes.guess_type(target)[0] or 'application/octet-stream')
   self.send_header('Accept-Ranges','bytes');self.send_header('Content-Length',str(end-start+1))
   if status==206:self.send_header('Content-Range',f'bytes {start}-{end}/{size}')
+  if path.startswith('/acervo/'):self.send_header('Cache-Control','no-store')
   if target.suffix=='.pdf':self.send_header('Content-Disposition','inline')
   if path.startswith('/materiais/') and target.suffix=='.html':
    self.send_header('Content-Security-Policy',"sandbox; default-src 'none'; style-src 'unsafe-inline'")
@@ -132,11 +140,18 @@ class Handler(BaseHTTPRequestHandler):
   # Rejeitar alterações vindas de outra origem, inclusive outros sites abertos no navegador.
   if self.headers.get('Origin') not in [None,f'http://127.0.0.1:{self.server.server_port}',f'http://localhost:{self.server.server_port}']: return self.response({'error':'Origem não autorizada'},403)
   if self.headers.get('Content-Type','').split(';')[0]!='application/json': return self.response({'error':'Use JSON'},415)
-  if self.path not in ['/api/state','/api/exams','/api/ai']: return self.response({'error':'Rota inexistente'},404)
+  if self.path not in ['/api/state','/api/exams','/api/ai','/api/acervo']: return self.response({'error':'Rota inexistente'},404)
   try:
    length=int(self.headers.get('Content-Length','0'))
-   if not 0<length<=10_000_000: raise ValueError('Tamanho inválido')
+   if not 0<length<=(18_000_000 if self.path=='/api/acervo' else 10_000_000): raise ValueError('Tamanho inválido')
    body=json.loads(self.rfile.read(length))
+   if self.path=='/api/acervo':
+    if not isinstance(body,dict):raise ValueError('Informe um objeto JSON.')
+    if body.get('action')!='save-questions':return self.response(acervo.handle(ROOT,body))
+    read()
+    with connect() as c:
+     c.execute('BEGIN IMMEDIATE');row=c.execute('SELECT revision,json FROM estado WHERE id=1').fetchone();data=json.loads(row[1]);questions=acervo.prepared_questions(ROOT,body,data);known={q['id'] for q in data['questions']};added=[q for q in questions if q['id'] not in known];data['questions'].extend(added);validate(data);backup_old(c);c.execute('UPDATE estado SET revision=revision+1,json=? WHERE id=1',(json.dumps(data,ensure_ascii=False),))
+    return self.response({'revision':row[0]+1,'data':data,'importedIds':[q['id'] for q in questions],'added':len(added)})
    if self.path=='/api/ai':return self.response(ai_routes.handle(ROOT,connect,read,body,self.server.server_port))
    if self.path=='/api/exams':
     read()

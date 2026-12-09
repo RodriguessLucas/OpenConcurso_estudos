@@ -22,11 +22,12 @@ def search(root,query,limit=5):
  words=terms(query)
  if not words:return []
  matches=[]
- for item in json.loads(path.read_text()):
+ import acervo
+ for item in acervo.library(root):
   if item.get('status')!='baixado' or not item.get('path'):continue
-  source=(root/item['path']).resolve()
-  if not source.is_relative_to((root/'materiais').resolve()):continue
-  if source.suffix=='.pdf':file=root/'conteudos/extraidos'/(source.stem+'.txt')
+  try:source=acervo.resolve(root,item['path'])
+  except ValueError:continue
+  if source.suffix=='.pdf':file=source.parent/'extraido.txt' if item.get('imported') else root/'conteudos/extraidos'/(source.stem+'.txt')
   else:file=source
   if not file.is_file() or file.suffix not in ['.txt','.html']:continue
   content=file.read_text(errors='replace')[:1000000]

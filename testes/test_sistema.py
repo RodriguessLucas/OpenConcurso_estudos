@@ -47,4 +47,13 @@ class SystemTest(unittest.TestCase):
   self.assertEqual(self.request('/').status,200)
   with self.assertRaises(urllib.error.HTTPError) as ctx:self.request('/../dados/test.sqlite3')
   self.assertEqual(ctx.exception.code,404)
+ def test_private_content_upload_preview_and_servable_scope(self):
+  material=json.load(self.request('/api/acervo',dict(action='upload',title='Material particular',text='1 Questão de teste')));aid=material['material']['assetId']
+  with self.request('/acervo/'+aid+'/original.txt') as response:self.assertIn(b'Quest',response.read())
+  with self.assertRaises(urllib.error.HTTPError):self.request('/acervo/'+aid+'/extraido.txt')
+  with self.assertRaises(urllib.error.HTTPError):self.request('/acervo/'+aid+'/../../ia-config.json')
+  self.assertTrue(any(x.get('assetId')==aid for x in json.load(self.request('/api/library'))))
+  q=dict(number=1,prompt='Item de teste',type='ce',options={},answer=None,pages=[1],answerPages=[])
+  draft=json.load(self.request('/api/acervo',dict(action='import-json',material=aid,first=1,last=1,questions=[q])))
+  q=draft['questions'][0]|dict(answer='Certo',reviewed=True);tid=json.load(self.request('/api/state'))['data']['topics'][0]['id'];body=dict(action='save-questions',material=aid,draft=draft['id'],topic=tid,questions=[q]);saved=json.load(self.request('/api/acervo',body));self.assertEqual(saved['added'],1);self.assertEqual(json.load(self.request('/api/acervo',body))['added'],0);self.assertFalse(next(x for x in saved['data']['questions'] if x['id'] in saved['importedIds'])['official'])
 if __name__=='__main__':unittest.main()
