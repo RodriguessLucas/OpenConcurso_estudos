@@ -65,4 +65,15 @@ class SystemTest(unittest.TestCase):
   body=dict(action='apply-map',profile=p['id'],job=jid,topics=['Tecnologia\nSQL'],reviewed=False)
   with self.assertRaises(urllib.error.HTTPError):self.request('/api/concursos',body)
   body['reviewed']=True;one=json.load(self.request('/api/concursos',body));two=json.load(self.request('/api/concursos',body));self.assertEqual(one['topicIds'],two['topicIds']);self.assertTrue(one['topicIds'])
+ def test_catalog_http_and_full_backup_preview(self):
+  import base64
+  health=json.load(self.request('/api/health'));self.assertEqual(health['version'],'0.2.0')
+  result=json.load(self.request('/api/catalog',dict(action='save-contest',name='Teste universal',role='Desenvolvimento',year=2026)))
+  plan=result['plan'];node=json.load(self.request('/api/catalog',dict(action='save-node',plan=plan,title='Tópico de teste',kind='topic')))['program'][0]
+  detail=json.load(self.request('/api/catalog',dict(action='detail',plan=plan)));self.assertEqual(detail['program'][0]['id'],node['id'])
+  payload=self.request('/api/backup/full').read();self.assertEqual(payload[:2],b'PK')
+  preview=json.load(self.request('/api/backup/restore',dict(base64=base64.b64encode(payload).decode())))
+  self.assertGreater(preview['questions'],500)
+  with self.assertRaises(urllib.error.HTTPError) as ctx:self.request('/api/catalog',dict(action='list'),'https://externo.example')
+  self.assertEqual(ctx.exception.code,403)
 if __name__=='__main__':unittest.main()
