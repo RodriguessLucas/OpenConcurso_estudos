@@ -6,6 +6,8 @@
   "files": {
     "questoes.json": "cc8cc24c7c1485e970d005bd7d3a657f07dfb1a09f7fac118a4df6575289c1f4",
     "conteudos.json": "262f7bec0091740fb5a45d2ce34eaa2bcaf0738805be74a927fb0eabfd208129",
-    "biblioteca.json": "7a20132b207f3f23c8cbdb4ba525fe11626672f3f2de298b4ff83dc5de0d0fb5"
-  }
+    "biblioteca.json": "7a20132b207f3f23c8cbdb4ba525fe11626672f3f2de298b4ff83dc5de0d0fb5",
+    "referencias_externas.json": "4d4bcd873fba95e321c9fbeb18d9411b825b6d008a1aa04da24e1943d347a469"
+  },
+  "externalReferences": 50
 }
