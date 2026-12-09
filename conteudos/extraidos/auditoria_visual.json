@@ -1,0 +1,58 @@
+{
+  "total": 555,
+  "method": "Todos os itens verificados quanto a alternativas vazias; duas questões com recortes de limites conferidos visualmente; demais elementos visuais acessíveis nas páginas originais",
+  "items": [
+    {
+      "id": "cnu2024-bloco2-39",
+      "status": "alternativas gráficas extraídas",
+      "pages": [
+        13,
+        14,
+        15
+      ],
+      "options": {
+        "A": [
+          13
+        ],
+        "B": [
+          14
+        ],
+        "C": [
+          14
+        ],
+        "D": [
+          15
+        ],
+        "E": [
+          15
+        ]
+      }
+    },
+    {
+      "id": "bb2023-ti-67",
+      "status": "alternativas gráficas extraídas",
+      "pages": [
+        22,
+        23,
+        24
+      ],
+      "options": {
+        "A": [
+          22
+        ],
+        "B": [
+          22
+        ],
+        "C": [
+          22
+        ],
+        "D": [
+          23
+        ],
+        "E": [
+          23
+        ]
+      }
+    }
+  ]
+}

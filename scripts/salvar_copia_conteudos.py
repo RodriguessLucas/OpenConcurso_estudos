@@ -2,7 +2,7 @@
 from pathlib import Path
 import shutil,json,hashlib
 root=Path(__file__).resolve().parents[1];dest=root/'conteudos';dest.mkdir(exist_ok=True)
-for folder in ['provas','referencias']:
+for folder in ['provas','referencias','questoes']:
  shutil.copytree(root/'materiais'/folder,dest/folder,dirs_exist_ok=True)
 shutil.copy2(root/'seeds/biblioteca.json',dest/'fontes.json');shutil.copy2(root/'seeds/questoes.json',dest/'questoes-extraidas.json')
 for file in root.glob('dossi*.md'):shutil.copy2(file,dest/file.name)

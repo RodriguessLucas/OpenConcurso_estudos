@@ -2,13 +2,13 @@
 
 106 arquivos baixados; 58 PDFs; 537 páginas nos PDFs.
 
-Banco interativo: 435 questões extraídas; 22 anuladas ficam fora dos simulados.
+Banco interativo: 555 questões extraídas; 25 anuladas ficam fora dos simulados.
 
 ## Questões por órgão
 
 - BB: 35 questões.
 - BCB: 70 questões.
-- BNB: 70 questões.
+- BNB: 190 questões.
 - BNDES: 105 questões.
 - CAIXA: 35 questões.
 - CNU: 50 questões.
