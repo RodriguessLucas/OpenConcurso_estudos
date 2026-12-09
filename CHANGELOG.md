@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## 0.2.3 — 09/12/2026
+
+- Popup simplificado: mensagens, compositor e ações rápidas; opções secundárias recolhidas.
+- Ações registram pedido e resultado no chat, com indicadores de carregamento e prevenção de duplicatas.
+- Abas com fechamento individual e histórico preservado; resultados não invadem outra conversa.
+- Pedidos de ajuda contextuais automáticos e geração com botão de revisão.
+
 ## 0.2.2 — 09/12/2026
 
 - Enunciados, contextos e alternativas fluem pela largura disponível, sem manter colunas artificiais do PDF.
