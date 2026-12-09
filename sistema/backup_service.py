@@ -70,6 +70,8 @@ def restore(root,db,payload,reviewed=False):
    if not row:raise ValueError('Banco sem estado.')
    import servidor
    servidor.validate(json.loads(row[0]))
+   if test.execute("SELECT 1 FROM sqlite_master WHERE name='schema_migrations'").fetchone():
+    if [r[0] for r in test.execute('SELECT version FROM schema_migrations ORDER BY version')]!=[store.SCHEMA_VERSION]:raise ValueError('Versão de esquema não suportada por este aplicativo.')
    if test.execute('PRAGMA foreign_key_check').fetchone():raise ValueError('Banco com referências inválidas.')
    count=len(json.loads(row[0])['questions'])
   except sqlite3.Error:raise ValueError('Banco incompatível.') from None
