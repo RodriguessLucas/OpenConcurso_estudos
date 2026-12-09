@@ -15,5 +15,5 @@
 - [x] Consolidar design global, navegação e acessibilidade.
 - [x] Fechar validação automatizada: 111 testes Python, suíte JavaScript e HTTP no Docker.
 - [x] Atualizar Docker pessoal com snapshot e preservação do estado.
-- [ ] Publicar branches e versão 0.2.0.
+- [x] Publicar branches e integrar versão 0.2.0 na main com tag.
 - [ ] Verificação visual real/mobile pendente por indisponibilidade do navegador nesta sessão.
