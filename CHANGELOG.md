@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.2.2 — 09/12/2026
+
+- Enunciados, contextos e alternativas fluem pela largura disponível, sem manter colunas artificiais do PDF.
+- Recomposição visual de palavras partidas entre linhas; código, listas e tabelas preservam sua estrutura.
+- Dados originais e gabaritos permanecem intactos.
+
 ## 0.2.1 — 09/12/2026
 
 - Chat flutuante com ícone, popup e abas persistentes sem abandonar a página.
