@@ -43,12 +43,19 @@ def handle(c,body,state,library):
    cid=text(body.get('id'));status=text(body.get('status')) or 'pre_edital'
    if status not in ['pre_edital','publicado','encerrado']:raise ValueError('Situação inválida.')
    if cid:
-    old=next((r for r in listing(c)['contests'] if r['id']==cid),None)
+    old=next((r for r in listing(c)['contests'] if r['id']==cid and (not body.get('profileId') or r['profile_id']==body['profileId'])),None)
     if not old:raise ValueError('Concurso não encontrado.')
     c.execute('UPDATE contests SET name=?,institute=?,revision=revision+1 WHERE id=?',(name,text(body.get('institute')),cid));c.execute('UPDATE editions SET year=?,status=?,source=? WHERE id=?',(year,status,text(body.get('source'),1500),old['edition_id']));c.execute('UPDATE profiles SET name=?,board=? WHERE id=?',(role,text(body.get('board')),old['profile_id']));plan=old['plan_id']
    else:
     cid,eid,pid,plan=uid(),uid(),uid(),uid();c.execute('INSERT INTO contests(id,name,institute) VALUES(?,?,?)',(cid,name,text(body.get('institute'))));c.execute('INSERT INTO editions(id,contest_id,year,status,source) VALUES(?,?,?,?,?)',(eid,cid,year,status,text(body.get('source'),1500)));c.execute('INSERT INTO profiles(id,edition_id,name,board) VALUES(?,?,?,?)',(pid,eid,role,text(body.get('board'))));c.execute('INSERT INTO study_plans(id,profile_id,name) VALUES(?,?,?)',(plan,pid,name+' · '+role))
    c.execute("INSERT INTO catalog_settings VALUES('activePlan',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value",(plan,))
+  elif action=='add-profile':
+   contest=require(c,'contests',body['contest']);role=text(body.get('role'));year=int(body.get('year') or 2026)
+   if not role or not 1900<=year<=2200:raise ValueError('Informe cargo e ano válidos.')
+   edition=c.execute('SELECT id FROM editions WHERE contest_id=? AND year=?',(contest['id'],year)).fetchone()
+   eid=edition[0] if edition else uid()
+   if not edition:c.execute('INSERT INTO editions(id,contest_id,year,status) VALUES(?,?,?,?)',(eid,contest['id'],year,'pre_edital'))
+   pid,plan=uid(),uid();c.execute('INSERT INTO profiles(id,edition_id,name,board) VALUES(?,?,?,?)',(pid,eid,role,text(body.get('board'))));c.execute('INSERT INTO study_plans(id,profile_id,name) VALUES(?,?,?)',(plan,pid,contest['name']+' · '+role));c.execute("INSERT INTO catalog_settings VALUES('activePlan',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value",(plan,))
   elif action=='activate':
    require(c,'study_plans',plan);c.execute("INSERT INTO catalog_settings VALUES('activePlan',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value",(plan,))
   elif action=='archive-contest':

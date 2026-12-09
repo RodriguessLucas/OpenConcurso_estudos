@@ -80,3 +80,27 @@ def apply(c,body,library,state):
     mid=hashlib.sha256(m['path'].encode()).hexdigest();c.execute('INSERT OR IGNORE INTO materials(id,title,path,payload) VALUES(?,?,?,?)',(mid,m['title'],m['path'],store.encode(m)));c.execute('INSERT OR IGNORE INTO content_materials VALUES(?,?,?)',(cid,mid,'reviewed_ai_proposal'))
    applied.append(nid)
  return {'applied':applied}
+
+def import_reviewed_map(root,c,body,state,library):
+ plan=body['plan'];cat.require(c,'study_plans',plan)
+ job=concursos.get_job(root,body['profile'],body['job'])
+ if body.get('reviewed') is not True or job.get('status')!='completed' or job.get('kind')!='map':raise ValueError('Mapeamento precisa estar concluído e revisado.')
+ chosen=set(body.get('topics',[]));added=[]
+ with c:
+  for discipline in job['result'].get('disciplines',[]):
+   for topic in discipline.get('topics',[]):
+    key=discipline['name']+'\n'+topic['title']
+    if key not in chosen:continue
+    legacy=next((t for t in state['topics'] if t['title']==topic['title'] and t['group']==discipline['name']),None)
+    # A legacy topic ID anchors existing sessions and reviews without copying history.
+    cid=legacy['id'] if legacy else hashlib.sha256((body['profile']+key).encode()).hexdigest()
+    c.execute('INSERT OR IGNORE INTO contents(id,title,kind,payload) VALUES(?,?,?,?)',(cid,topic['title'],'topic',store.encode({'legacyTopic':legacy['id'] if legacy else None,'evidence':topic})))
+    found=c.execute('SELECT id FROM program_items WHERE plan_id=? AND content_id=?',(plan,cid)).fetchone()
+    nid=found[0] if found else cat.uid()
+    if not found:c.execute('INSERT INTO program_items(id,plan_id,content_id,position) VALUES(?,?,?,?)',(nid,plan,cid,len(added)))
+    source=next((s for s in job['result'].get('sources',[]) if s.get('id')==topic.get('reference','').split(':')[0]),None)
+    material=next((m for m in library if source and m.get('path')==source.get('path')),None)
+    if material:
+     mid=hashlib.sha256(material['path'].encode()).hexdigest();c.execute('INSERT OR IGNORE INTO materials(id,title,path,payload) VALUES(?,?,?,?)',(mid,material['title'],material['path'],store.encode(material)));c.execute('INSERT OR IGNORE INTO content_materials VALUES(?,?,?)',(cid,mid,'reviewed_web_mapping'))
+    added.append(nid)
+ return {'applied':added}

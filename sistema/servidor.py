@@ -185,6 +185,7 @@ class Handler(BaseHTTPRequestHandler):
       if not file.is_file():raise ValueError('Grade local não encontrada. Selecione o JSON extraído para importar.')
       result=catalog_import.import_grade(c,{**body,'grade':json.loads(file.read_text())})
      elif action=='propose':result=catalog_import.propose(ROOT,c,body,acervo.library(ROOT))
+     elif action=='import-reviewed-map':result=catalog_import.import_reviewed_map(ROOT,c,body,data,acervo.library(ROOT))
      elif action=='apply-proposal':result=catalog_import.apply(c,body,acervo.library(ROOT),data)
      else:result=catalog_service.handle(c,body,data,acervo.library(ROOT))
     return self.response(result)
