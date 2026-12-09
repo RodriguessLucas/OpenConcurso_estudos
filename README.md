@@ -10,8 +10,9 @@ O nome público é **OpenConcursos**. Nesta versão, a interface, o executável 
 
 ## O que já funciona
 
-- Banco com **435 questões oficiais**, filtros, busca, ordem aleatória, favoritas, anotações e acesso aos documentos de origem. Anuladas ficam fora do treino por padrão.
+- Banco com **555 questões oficiais**, filtros, busca, ordem aleatória, favoritas, anotações e acesso aos documentos de origem. Anuladas ficam fora do treino por padrão.
 - **47 tópicos iniciais** e catálogo de **106 materiais**, com PDFs e referências locais.
+- **Inserir conteúdos:** cadastro de assuntos, importação de PDF/texto/URL, busca web e extração assistida de questões com revisão obrigatória.
 - Espaço de estudo por conteúdo: materiais relacionados, questões, sessões, notas e agendamento de revisões na mesma página.
 - Simulados com cronômetro, cartão de respostas, persistência e correção conforme a regra escolhida.
 - Revisões, caderno de erros e relatórios de estudo e desempenho.
@@ -29,7 +30,7 @@ IA é opcional: banco de questões, PDFs, estudos, revisões e simulados funcion
 | Sem Docker | Python 3.10+, `pip`, ambiente virtual e dependências de `requirements.txt` |
 | Janela com ícone, opcional | Linux, Python GI, GTK 3, WebKitGTK 4.1 e Docker/Compose |
 | Testes de interface | Node.js 20+ e npm; dispensáveis para usar o app |
-| Recoletar/extrair PDFs | Internet, `curl` e Poppler (`pdftotext`, `pdftoppm`, `pdfinfo`) |
+| Importar PDFs sem Docker ou recoletar/extrair | Internet, `curl` e Poppler (`pdftotext`, `pdftoppm`, `pdfinfo`) |
 | IA remota / vídeos | Conta e acesso ao provedor; YouTube Data API v3 é opcional para resultados dentro do app |
 
 Internet é necessária para clonar o repositório e construir a imagem na primeira execução. A aplicação não instala modelos locais. Requisitos de RAM/GPU de Ollama dependem do modelo escolhido; não há benchmark de hardware mínimo publicado para o projeto.
@@ -118,6 +119,7 @@ Frontend sem framework ou etapa de build; backend baseado na biblioteca padrão 
 
 Os selects compartilham `sistema/ui-config.js`, `sistema/selects.js` e `sistema/selects.css`; a configuração de cores, dimensões e busca é global.
 
+- [Inserir conteúdos, buscar fontes e extrair questões](docs/IMPORTAR_CONTEUDOS.md)
 - [Descrição técnica, rotas, persistência e limites](docs/ARQUITETURA.md)
 - [Configuração, Docker, provedores, 9Router e OAuth](docs/CONFIGURACAO_E_EXECUCAO.md)
 - [Manual de uso completo](docs/MANUAL_DE_USO.md)
@@ -138,6 +140,10 @@ Capturas reais de uma instância separada criada com os seeds oficiais, sem prog
 | --- | --- |
 | ![Questões e filtros](docs/imagens/questoes-bnb.jpg) | ![Visão geral clara](docs/imagens/visao-geral-claro.jpg) |
 
+| Inserir conteúdos | Alternativa com diagrama |
+| --- | --- |
+| ![Cadastro e importação](docs/imagens/inserir-conteudos.jpg) | ![Diagrama oficial selecionável](docs/imagens/alternativa-diagrama.jpg) |
+
 ## Verificação
 
 ```bash
@@ -150,8 +156,14 @@ npm test --prefix testes
 
 Os testes usam bases temporárias e respostas simuladas dos provedores; não precisam das suas chaves e não consomem APIs pagas. Node é necessário apenas para a suíte JavaScript. Os testes não demonstram eficácia pedagógica nem equivalência das questões próprias às de uma banca.
 
+## Acervo BNB TI 2022 e questões visuais
+
+O banco reúne os três cadernos objetivos de TI do BNB 2022: **50 questões gerais compartilhadas** (30 de Português e 20 de Raciocínio Lógico e Quantitativo), **70 de Desenvolvimento de Sistemas** e **70 de Infraestrutura e Segurança da Informação**. São 190 questões únicas, com gabaritos definitivos, incluindo anuladas para consulta. Em cada perfil, o treino completo usa as 50 gerais e as 70 específicas. Isso não significa que cada subassunto do edital tenha uma questão própria.
+
+Alternativas gráficas da CNU 2024/39 e BB 2023/67 usam recortes conferidos do PDF oficial. Itens sinalizados como dependentes de figura, código ou contexto mostram as páginas originais abertas, inclusive nos simulados; Português e lógica incluem seus textos/situações de referência. A integração textual de IA é avisada quando não recebe as figuras. Veja [conferência do acervo](docs/ACERVO_E_ELEMENTOS_VISUAIS.md).
+
 ## Próximos passos
 
-A prioridade central é **cadastrar e importar conteúdos e materiais pelo aplicativo**, com edição, validação e vínculo às questões, para que a manutenção do acervo não dependa dos arquivos de seed. Os seeds continuarão disponíveis para iniciar uma instalação nova.
+A primeira entrega de **cadastro e importação de conteúdos pelo aplicativo** já está disponível em Inserir conteúdos, incluindo busca de fontes e extração assistida com conferência antes de salvar. O acervo pessoal não depende de editar seeds. Veja [o fluxo e seus limites](docs/IMPORTAR_CONTEUDOS.md). Edição/exclusão completa de documentos, OCR e melhor extração visual seguem como próximos passos; os seeds continuam disponíveis para iniciar uma instalação nova.
 
 Também estão previstos expansão para outros concursos, melhor preservação de figuras/código na extração, revisão editorial do acervo, avaliação com estudantes e empacotamento mais simples. São planos, sem prazo anunciado; veja o [roadmap](docs/ROADMAP.md).

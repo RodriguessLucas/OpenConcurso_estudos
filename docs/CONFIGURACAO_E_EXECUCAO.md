@@ -2,7 +2,7 @@
 
 ## Requisitos
 
-Docker Engine com Compose v2, ou Python 3.10+ e as dependências de `requirements.txt` para executar sem Docker com OAuth. O lançador de janela no Linux requer Python GI, GTK 3 e WebKitGTK 4.1. Em Debian/Ubuntu: `python3-gi gir1.2-gtk-3.0 gir1.2-webkit2-4.1`. O frontend não requer Node nem build; Node é usado apenas nos testes JavaScript.
+Docker Engine com Compose v2, ou Python 3.10+ e as dependências de `requirements.txt` para executar sem Docker com OAuth. O lançador de janela no Linux requer Python GI, GTK 3 e WebKitGTK 4.1. Em Debian/Ubuntu: `python3-gi gir1.2-gtk-3.0 gir1.2-webkit2-4.1`. Para processar PDFs enviados pela interface sem Docker, instale também Poppler (`poppler-utils`); a imagem Docker já o inclui. O frontend não requer Node nem build; Node é usado apenas nos testes JavaScript.
 
 ## Inicialização
 
@@ -169,3 +169,7 @@ A busca direta no YouTube não exige chave. Para listar vídeos dentro do app, h
 ### Aparência global dos selects
 
 Todos os campos de seleção, incluindo os criados em modais, usam `sistema/selects.js` e `sistema/selects.css`. A configuração central fica em `sistema/ui-config.js`: paletas clara/escura, largura e altura do menu e quantidade de opções que habilita a busca. Os textos longos quebram linha no menu; seleções múltiplas dispensam Ctrl/Cmd. O campo HTML original permanece responsável pelo valor e pela validação do formulário. Após alterações programáticas de valor sem evento `change`, use `OCSelect.refresh(campo)`.
+
+## Inserir conteúdos pela interface
+
+Acesse Estudar → Inserir conteúdos para cadastrar assuntos, enviar PDF/texto, baixar fontes HTTPS, buscar referências e revisar extrações de questões. Os arquivos ficam em dados/acervo, sem escrever nos seeds. Veja [fluxo, limites, busca e backup](IMPORTAR_CONTEUDOS.md).

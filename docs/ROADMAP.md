@@ -2,11 +2,12 @@
 
 Versão inicial voltada a TI para o Banco do Nordeste, com acervo complementar de outras seleções. Este documento registra intenção, sem cronograma ou promessa de entrega.
 
-## Prioridade central: conteúdos mantidos pelo app
+## Conteúdos mantidos pelo app: primeira entrega disponível
 
-Hoje os tópicos e o catálogo inicial entram pelos seeds e pelos scripts de manutenção. A próxima evolução central é permitir cadastrar, editar e importar conteúdos e materiais pela interface, sem editar JSON ou executar coletores manualmente.
+A aba Inserir conteúdos já permite cadastrar assuntos, importar PDF/texto/URL, buscar fontes e extrair questões com uma IA conectada, mantendo revisão humana antes de salvar. Os documentos e rascunhos ficam no acervo privado, sem editar seeds. Veja [uso e limites](IMPORTAR_CONTEUDOS.md).
 
-Critérios propostos de conclusão:
+A evolução seguinte inclui edição/exclusão completa dos materiais, OCR e melhor processamento visual.
+Critérios de evolução (alguns parcialmente atendidos na primeira entrega):
 
 - Criar, editar e organizar assuntos/disciplinas no app.
 - Importar PDF/texto/link com título, origem e metadados.

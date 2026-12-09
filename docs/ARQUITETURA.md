@@ -11,6 +11,7 @@ O serviço `oconcurso` do Compose reúne os três componentes: frontend estátic
 | Caminho | Responsabilidade |
 | --- | --- |
 | `sistema/servidor.py` | HTTP, arquivos estáticos, validação, revisão do estado e persistência |
+| `sistema/acervo.py`, `web_sources.py`, `ingest.js` | Acervo privado, importação, busca de fontes e revisão de extração pela interface |
 | `sistema/seeding.py` | Leitura e validação do conteúdo público inicial |
 | `sistema/exams.py` | Simulados, prazo no servidor e correção |
 | `sistema/ai_routes.py`, `ai_service.py`, `connections.py`, `oauth_login.py` | Ações de IA, adaptadores, catálogo e autenticação |
@@ -40,7 +41,9 @@ A configuração de provedores, chaves e tokens fica em `dados/ia-config.json`, 
 | `GET /api/health` | Saúde do serviço |
 | `GET /api/state` | Estado atual e revisão |
 | `POST /api/state` | Gravação validada do estado |
-| `GET /api/library` | Catálogo público dos materiais |
+| `GET /api/library` | Catálogo público e materiais particulares do computador |
+| `POST /api/acervo` | Upload, pesquisa, páginas, extração, rascunhos e salvamento revisado |
+| `/acervo/<id>/original.*`, `/acervo/<id>/pagina-*.jpg` | Originais e páginas particulares permitidos, sem acesso genérico a dados/ |
 | `GET /api/backup` | Exportação do progresso |
 | `POST /api/exams` | Criação, respostas e finalização de simulados |
 | `GET /api/ai/config` | Configuração pública, sem chaves |
@@ -66,3 +69,9 @@ O Docker monta `dados/` para escrita e seeds/materiais/textos para leitura. O pr
 O frontend é servido pelo mesmo backend. O SQLite não é distribuído na imagem. APIs externas e Ollama são acessados pelo backend, e o endereço do host dentro do Docker pode ser `host.docker.internal`. Não exponha o serviço na internet apenas mudando o endereço: autenticação de usuários, autorização, TLS e uma revisão de segurança para esse cenário ainda não fazem parte do produto.
 
 Backups locais não têm política de retenção automática. A base não foi testada para alta concorrência ou grande escala. Extração/classificação do acervo exige revisão editorial; tempo de estudo e acerto não estimam aprovação. A correção dos simulados segue a opção escolhida, sem reproduzir todas as condições de cada edital.
+
+## Acervo inserido pela interface
+
+Os arquivos do usuário são armazenados em dados/acervo, fora do Git e do build. O catálogo une referências do seed e uploads particulares; a busca lexical e o assistente podem consultar seus textos. PDFs são processados com Poppler, incluído na imagem; Pillow é usado somente na manutenção dos recortes públicos. A busca web usa resultados do feed público Bing; opcionalmente a IA prepara a consulta, mas não inventa a lista de URLs. Documentos remotos são baixados por HTTPS com resolução pública e IP fixado, limites e validação de redirecionamentos.
+
+A extração assistida usa texto de páginas selecionadas e não constitui OCR ou análise dos pixels. Os rascunhos são persistidos particularmente e validados antes de salvar. Questões importadas mantêm origem, página e conferência humana e ficam separadas de sementes oficiais e de questões geradas. Novos conteúdos e questões entram pelos endpoints da interface; não existe necessidade de SQL manual.

@@ -9,3 +9,8 @@ Telas reais da versão inicial OpenConcursos, cuja interface ainda usa o nome oC
 - `questoes-bnb.jpg`: banco com filtro de órgão BNB.
 
 Os números zerados refletem a instalação inicial, não resultados de avaliação pedagógica. As capturas não foram produzidas com mockups ou imagens geradas por IA.
+
+Capturas adicionais de 9 de dezembro de 2026, também em contêiner temporário com base limpa:
+
+- `inserir-conteudos.jpg`: nova aba de cadastro/importação.
+- `alternativa-diagrama.jpg`: alternativa C da CNU 2024/39, com a imagem extraída do PDF e selecionável no banco.
