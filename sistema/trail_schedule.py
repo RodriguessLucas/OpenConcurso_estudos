@@ -28,7 +28,7 @@ def preview(c,b,data):
  if not leaves:leaves=[n for n in nodes if n['id'] not in parents]
  days=[];cursor=t.today();target=t.date(cfg['targetDate'])
  while cursor<=target:
-  ds=cursor.isoformat();reserved=sum(r['estimated_minutes'] if r['status']=='running' else r.get('actual_minutes') or r['estimated_minutes'] for r in existing if r['scheduled_date']==ds and (r['status'] in ['running','done'] or r['status']=='pending' and r['source'].startswith('manual:')))
+  ds=cursor.isoformat();reserved=sum(r['estimated_minutes'] if r['status']=='running' else r.get('actual_minutes') or r['estimated_minutes'] for r in existing if r['scheduled_date']==ds and (r['status'] in ['running','done'] or r['status']=='pending' and (r['source'].startswith('manual:') or r['elapsed_seconds']>0)))
   capacity=cfg['weeklyMinutes'][cursor.weekday()];days.append({'date':ds,'capacity':capacity,'reserved':reserved,'remaining':max(0,capacity-reserved),'items':[]});cursor+=datetime.timedelta(days=1)
  proposed=[];unscheduled=[]
  def allocate(n,kind,minutes,source=None,due=None):
@@ -47,12 +47,12 @@ def preview(c,b,data):
   if remaining:unscheduled.append({'node':n['id'],'title':n['title'],'kind':kind,'minutes':remaining,'existing':source})
  # Reviews retain their original due dates; overdue ones may be placed today.
  for r in existing:
-  if r['status']=='pending' and r['kind']=='review' and r['scheduled_date']<=target.isoformat() and r['node_id'] in byid:allocate(byid[r['node_id']],'review',r['estimated_minutes'],r['id'],r['due_date'])
+  if r['status']=='pending' and not r['elapsed_seconds'] and r['kind']=='review' and r['scheduled_date']<=target.isoformat() and r['node_id'] in byid:allocate(byid[r['node_id']],'review',r['estimated_minutes'],r['id'],r['due_date'])
  # Round-robin blocks, priority order: every topic gets a turn before the next round.
  queue=[]
  for n in sorted(leaves,key=lambda n:-n['priority']):
   finished=sum(r.get('actual_minutes') or r['estimated_minutes'] for r in existing if r['content_id']==n['content_id'] and r['status'] in ['done','running'] and r['kind'] in ['study','video'])
-  reserved=sum(r['estimated_minutes'] for r in existing if r['content_id']==n['content_id'] and r['status']=='pending' and r['source'].startswith('manual:') and r['kind'] in ['study','video'])
+  reserved=sum(r['estimated_minutes'] for r in existing if r['content_id']==n['content_id'] and r['status']=='pending' and (r['source'].startswith('manual:') or r['elapsed_seconds']>0) and r['kind'] in ['study','video'])
   queue.append([n,max(0,cfg['effortPerTopic']-finished-reserved)])
  while any(x[1]>0 for x in queue):
   for entry in queue:
@@ -62,7 +62,7 @@ def preview(c,b,data):
   if n['questionIds'] and cfg['practiceMinutes']:
    done=sum(r.get('actual_minutes') or r['estimated_minutes'] for r in existing if r['content_id']==n['content_id'] and r['status'] in ['done','running'] and r['kind']=='questions')
    if done<cfg['practiceMinutes']:allocate(n,'questions',cfg['practiceMinutes']-done)
- result={'id':str(uuid.uuid4()),'plan':plan,'settings':cfg,'days':days,'items':proposed,'unscheduled':unscheduled,'replaced':sum(r['status']=='pending' and r['source'].startswith('calendar:') for r in existing),'summary':{'plannedMinutes':sum(x['minutes'] for x in proposed),'missingMinutes':sum(x['minutes'] for x in unscheduled),'overCapacityDays':sum(d['reserved']>d['capacity'] for d in days)},'notice':'Pesos só são usados quando confirmados no programa. Sem peso confirmado, os tópicos têm peso 1. Prioridade considera os últimos erros/chutes, não probabilidade de cair na prova. Esforço por tópico é uma estimativa editável. Datas de prova são informadas e conferidas por você.'}
+ result={'id':str(uuid.uuid4()),'plan':plan,'settings':cfg,'days':days,'items':proposed,'unscheduled':unscheduled,'replaced':sum(r['status']=='pending' and not r['elapsed_seconds'] and r['source'].startswith('calendar:') for r in existing),'summary':{'plannedMinutes':sum(x['minutes'] for x in proposed),'missingMinutes':sum(x['minutes'] for x in unscheduled),'overCapacityDays':sum(d['reserved']>d['capacity'] for d in days)},'notice':'Pesos só são usados quando confirmados no programa. Sem peso confirmado, os tópicos têm peso 1. Prioridade considera os últimos erros/chutes, não probabilidade de cair na prova. Esforço por tópico é uma estimativa editável. Datas de prova são informadas e conferidas por você.'}
  with c:c.execute('INSERT INTO trail_proposals VALUES(?,?,?,?,?,NULL)',(result['id'],plan,t.settings(c,plan)['revision'],fingerprint(c,plan,data),t.store.encode(result)))
  return {'proposal':result}
 
@@ -75,7 +75,7 @@ def apply(c,b,data):
   if row['fingerprint']!=fingerprint(c,b['plan'],data):raise ValueError('Seu progresso ou programa mudou. Gere uma nova prévia antes de aplicar.')
   p=json.loads(row['json']);cfg=p['settings'];revision=row['base_revision']+1
   c.execute('INSERT INTO trail_settings VALUES(?,?,?) ON CONFLICT(plan_id) DO UPDATE SET revision=excluded.revision,json=excluded.json',(b['plan'],revision,t.store.encode(cfg)))
-  c.execute("UPDATE trail_items SET status='archived' WHERE plan_id=? AND status='pending' AND source LIKE 'calendar:%'",(b['plan'],))
+  c.execute("UPDATE trail_items SET status='archived' WHERE plan_id=? AND status='pending' AND elapsed_seconds=0 AND source LIKE 'calendar:%'",(b['plan'],))
   nodes={n['id']:n for n in t.program(c,b['plan'],data)}
   for index,x in enumerate(p['items']):
    if x['existing']:c.execute("UPDATE trail_items SET scheduled_date=? WHERE id=? AND plan_id=? AND status='pending'",(x['date'],x['existing'],b['plan']))

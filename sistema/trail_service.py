@@ -25,9 +25,9 @@ def setup(c):
   c.execute('CREATE INDEX IF NOT EXISTS trail_day ON trail_items(plan_id,status,scheduled_date)')
   c.execute("CREATE UNIQUE INDEX IF NOT EXISTS trail_single_timer ON trail_items((1)) WHERE status='running'")
   c.execute('CREATE TABLE IF NOT EXISTS trail_proposals(id TEXT PRIMARY KEY,plan_id TEXT NOT NULL REFERENCES study_plans(id),base_revision INTEGER NOT NULL,fingerprint TEXT NOT NULL,json TEXT NOT NULL,applied_at TEXT)')
-  c.execute('CREATE TABLE IF NOT EXISTS trail_diagnostics(id TEXT PRIMARY KEY,plan_id TEXT NOT NULL REFERENCES study_plans(id),node_id TEXT NOT NULL REFERENCES program_items(id),attempt_id TEXT NOT NULL,question_id TEXT NOT NULL,json TEXT NOT NULL,reviewed INTEGER NOT NULL DEFAULT 0,created_at TEXT NOT NULL)')
-  c.execute('CREATE TABLE IF NOT EXISTS trail_videos(id TEXT PRIMARY KEY,plan_id TEXT NOT NULL REFERENCES study_plans(id),node_id TEXT NOT NULL REFERENCES program_items(id),url TEXT NOT NULL,json TEXT NOT NULL,UNIQUE(plan_id,node_id,url))')
-  c.execute('CREATE TABLE IF NOT EXISTS trail_video_searches(id TEXT PRIMARY KEY,plan_id TEXT NOT NULL REFERENCES study_plans(id),node_id TEXT NOT NULL REFERENCES program_items(id),json TEXT NOT NULL)')
+  c.execute('CREATE TABLE IF NOT EXISTS trail_diagnostics(id TEXT PRIMARY KEY,plan_id TEXT NOT NULL REFERENCES study_plans(id),node_id TEXT REFERENCES program_items(id) ON DELETE SET NULL,attempt_id TEXT NOT NULL,question_id TEXT NOT NULL,json TEXT NOT NULL,reviewed INTEGER NOT NULL DEFAULT 0,created_at TEXT NOT NULL)')
+  c.execute('CREATE TABLE IF NOT EXISTS trail_videos(id TEXT PRIMARY KEY,plan_id TEXT NOT NULL REFERENCES study_plans(id),node_id TEXT REFERENCES program_items(id) ON DELETE SET NULL,url TEXT NOT NULL,json TEXT NOT NULL,UNIQUE(plan_id,node_id,url))')
+  c.execute('CREATE TABLE IF NOT EXISTS trail_video_searches(id TEXT PRIMARY KEY,plan_id TEXT NOT NULL REFERENCES study_plans(id),node_id TEXT REFERENCES program_items(id) ON DELETE SET NULL,json TEXT NOT NULL)')
 
 def state(c,fallback=None):
  row=c.execute('SELECT json FROM estado WHERE id=1').fetchone()
@@ -107,7 +107,7 @@ def dashboard(c,plan,data):
  with c:sync_reviews(c,plan,nodes,data)
  rows=cat.rows(c,'SELECT * FROM trail_items WHERE plan_id=? ORDER BY scheduled_date,rowid',(plan,))
  for r in rows:r['meta']=json.loads(r.pop('payload'));r['elapsedSeconds']=elapsed(r)
- due=[r for r in rows if r['status'] in ['pending','running'] and r['scheduled_date']<=today().isoformat()]
+ due=[r for r in rows if (r['status']=='running' or r['status']=='pending' and r['scheduled_date']<=today().isoformat())]
  aliases={v for n in nodes for v in [n['content_id'],n['meta'].get('legacyTopic')] if v}
  sessions=[s for s in data['sessions'] if s.get('trailPlan')==plan or not s.get('trailPlan') and s['topic'] in aliases]
  config=settings(c,plan)
