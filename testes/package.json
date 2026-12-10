@@ -2,7 +2,7 @@
   "name": "oconcurso-ui-tests",
   "private": true,
   "scripts": {
-    "test": "node chat.test.cjs && node features.test.cjs && node providers.test.cjs && node bank.test.cjs && node markdown.test.cjs && node review.test.cjs && node study.test.cjs && node selects.test.cjs && node ingest.test.cjs && node concursos.test.cjs && node workspace.test.cjs && node chat-popup.test.cjs && node question-text.test.cjs && node chat-simple.test.cjs && node trail.test.cjs && node chat-actions-context.test.cjs && node answer-feedback.test.cjs && node bank-search-reset.test.cjs && node pdf-markdown.test.cjs"
+    "test": "node chat.test.cjs && node features.test.cjs && node providers.test.cjs && node bank.test.cjs && node markdown.test.cjs && node review.test.cjs && node study.test.cjs && node selects.test.cjs && node ingest.test.cjs && node concursos.test.cjs && node workspace.test.cjs && node chat-popup.test.cjs && node question-text.test.cjs && node chat-simple.test.cjs && node trail.test.cjs && node chat-actions-context.test.cjs && node answer-feedback.test.cjs && node bank-search-reset.test.cjs && node pdf-markdown.test.cjs && node content-locator.test.cjs"
   },
   "devDependencies": {
     "jsdom": "26.1.0"
