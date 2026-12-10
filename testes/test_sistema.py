@@ -67,7 +67,7 @@ class SystemTest(unittest.TestCase):
   body['reviewed']=True;one=json.load(self.request('/api/concursos',body));two=json.load(self.request('/api/concursos',body));self.assertEqual(one['topicIds'],two['topicIds']);self.assertTrue(one['topicIds'])
  def test_catalog_http_and_full_backup_preview(self):
   import base64
-  health=json.load(self.request('/api/health'));self.assertEqual(health['version'],'0.2.3')
+  health=json.load(self.request('/api/health'));self.assertEqual(health['version'],'0.3.0')
   result=json.load(self.request('/api/catalog',dict(action='save-contest',name='Teste universal',role='Desenvolvimento',year=2026)))
   plan=result['plan'];node=json.load(self.request('/api/catalog',dict(action='save-node',plan=plan,title='Tópico de teste',kind='topic')))['program'][0]
   detail=json.load(self.request('/api/catalog',dict(action='detail',plan=plan)));self.assertEqual(detail['program'][0]['id'],node['id'])
@@ -76,4 +76,13 @@ class SystemTest(unittest.TestCase):
   self.assertGreater(preview['questions'],500)
   with self.assertRaises(urllib.error.HTTPError) as ctx:self.request('/api/catalog',dict(action='list'),'https://externo.example')
   self.assertEqual(ctx.exception.code,403)
+ def test_trail_http_preview_timer_and_private_snapshot(self):
+  def post(body):
+   with self.request('/api/trail',body) as response:return json.load(response)
+  with self.request('/api/catalog',dict(action='save-contest',name='Trilha HTTP teste',role='TI',year=2026)) as response:plan=json.load(response)['plan']
+  with self.request('/api/catalog',dict(action='save-node',plan=plan,title='SQL da trilha')) as response:node=json.load(response)['program'][0]['id']
+  task=post(dict(action='add-task',plan=plan,node=node,minutes=25))['item'];post(dict(action='start',plan=plan,item=task));post(dict(action='pause',plan=plan,item=task));r=post(dict(action='complete',plan=plan,item=task,actualMinutes=20));self.assertTrue(any(s.get('trailItem')==task for s in r['state']['data']['sessions']));self.assertTrue(post(dict(action='complete',plan=plan,item=task))['alreadyCompleted'])
+  d=post(dict(action='dashboard',plan=plan));p=post(dict(action='preview',plan=plan,**{k:v for k,v in d['settings'].items() if k!='revision'}))['proposal'];post(dict(action='apply',plan=plan,proposal=p['id'],reviewed=True));self.assertTrue(list((mod.ROOT/'dados/backups').glob('antes-trilha-*.sqlite3')))
+  with self.assertRaises(urllib.error.HTTPError):post(dict(action='start',plan=plan,item='inexistente'))
+
 if __name__=='__main__':unittest.main()
