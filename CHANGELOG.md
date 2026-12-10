@@ -1,3 +1,12 @@
+# 0.5.0 — localizar, ler e estudar
+
+- Busca textual por página, filtros, trechos e leitura interna; PDFs com navegação entre páginas.
+- Acesso contextual à leitura pela trilha, assunto e programa; busca global com Ctrl K.
+- Conferência qualitativa da cobertura BNB TI / Desenvolvimento baseada no edital de 2022, com lacunas explícitas.
+- Preparação de Markdown para todos os materiais locais cadastrados, incluindo HTML/texto.
+- Guias próprios com IA, fontes locais e URLs públicas escolhidas, consentimento, prévia e revisão antes de salvar.
+- Materiais, guias, recortes, banco e credenciais permanecem privados.
+
 # 0.4.0 — PDFs em Markdown
 
 - Fila local de conversão por página, retomada de tarefas, cache por SHA-256 e nova tentativa.
