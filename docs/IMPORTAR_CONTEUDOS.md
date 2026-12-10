@@ -2,6 +2,8 @@
 
 Use **Estudar → Inserir conteúdos**. O fluxo é feito pela interface; não exige SQL, edição de seed nem acesso ao banco.
 
+PDFs agora são convertidos em segundo plano: acompanhe o status e leia/baixe o Markdown na Biblioteca. [Detalhes, limites e uso pela IA](PDF_E_MARKDOWN.md).
+
 ## Cadastro e material
 
 1. Cadastre a disciplina e o assunto. O conteúdo aparece imediatamente em Conteúdos, sessões, revisões e vínculos.

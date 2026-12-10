@@ -1,3 +1,11 @@
+# 0.4.0 — PDFs em Markdown
+
+- Fila local de conversão por página, retomada de tarefas, cache por SHA-256 e nova tentativa.
+- Biblioteca com status, leitor formatado e download do Markdown; originais preservados.
+- IA e organização de concursos utilizam o texto convertido, mantendo referências verificáveis.
+- Backup aguarda conversões; materiais privados continuam fora do Git e do build Docker.
+- Sem OCR ou interpretação de diagramas; extrações e questões exigem conferência.
+
 # Histórico de versões
 
 ## 0.3.3 — 10/12/2026
