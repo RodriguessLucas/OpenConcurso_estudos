@@ -2,13 +2,17 @@
 
 Aplicação local para organizar estudos, praticar questões oficiais de tecnologia e acompanhar revisões e desempenho, com assistência opcional de IA.
 
-**A versão 0.2.0 aceita concursos e programas de estudo próprios. O acervo inicial tem foco em TI para o Banco do Nordeste (BNB).** O acervo inclui provas anteriores do BNB e de outros órgãos como referências de treino. O projeto é independente, sem vínculo com o Banco do Nordeste ou com bancas organizadoras. Os conteúdos iniciais não substituem a conferência do edital aplicável.
+**A versão 0.3.0 aceita concursos e programas de estudo próprios. O acervo inicial tem foco em TI para o Banco do Nordeste (BNB).** O acervo inclui provas anteriores do BNB e de outros órgãos como referências de treino. O projeto é independente, sem vínculo com o Banco do Nordeste ou com bancas organizadoras. Os conteúdos iniciais não substituem a conferência do edital aplicável.
 
 O nome público é **OpenConcursos**. Nesta versão, a interface, o executável `oConcurso` e o serviço Docker `oconcurso` ainda mantêm o nome original.
 
 ![Visão geral da versão inicial no tema escuro](docs/imagens/visao-geral-escuro.jpg)
 
-As capturas existentes mostram a versão inicial; a interface universal da 0.2.0 está descrita no manual abaixo.
+A captura acima mostra a versão inicial. A [trilha 0.3.0, com captura de demonstração](docs/TRILHA_DE_ESTUDOS.md), está documentada no manual.
+
+## Nova versão 0.3.0
+
+**Meu estudo de hoje** conecta a trilha ao programa do concurso: atividades com contador, revisões de memória, diagnóstico de erros conferido pelo estudante e cronograma por disponibilidade com prévia. Referências em vídeo podem ser buscadas e vinculadas aos tópicos. [Como usar, dados e limites](docs/TRILHA_DE_ESTUDOS.md).
 
 ## Nova versão 0.2.0
 

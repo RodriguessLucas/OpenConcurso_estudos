@@ -6,6 +6,7 @@ from http.server import HTTPServer, ThreadingHTTPServer, BaseHTTPRequestHandler
 from datetime import datetime
 from contextlib import contextmanager
 sys.path.insert(0,str(Path(__file__).resolve().parent))
+import trail_service, trail_schedule, trail_diagnostics, trail_videos
 import exams, ai_service, ai_routes, seeding, acervo, concursos, catalog_service, catalog_import, conversation_service, backup_service, threading, base64
 APP_LOCK=threading.RLock()
 CATALOG_LOCK=threading.RLock()
@@ -105,7 +106,7 @@ class Handler(BaseHTTPRequestHandler):
     try:body=backup_service.export(ROOT,DB)
     except ValueError as e:return self.response({'error':str(e)},400)
    self.send_response(200);self.send_header('Content-Type','application/zip');self.send_header('Content-Disposition','attachment; filename=OpenConcursos-backup.zip');self.send_header('Cache-Control','no-store');self.send_header('Content-Length',str(len(body)));self.end_headers();self.wfile.write(body);return
-  if path=='/api/health': return self.response({'ok':True,'version':'0.2.3'})
+  if path=='/api/health': return self.response({'ok':True,'version':'0.3.0'})
   if path=='/api/state': return self.response(read())
   if path=='/api/library': return self.response(acervo.library(ROOT))
   if path=='/api/backup': return self.response({'version':1,**read()})
@@ -149,7 +150,7 @@ class Handler(BaseHTTPRequestHandler):
   except (BrokenPipeError,ConnectionResetError):pass
  def do_POST(self):
   global IN_FLIGHT
-  if self.path in ['/api/ai','/api/catalog']:
+  if self.path in ['/api/ai','/api/catalog','/api/trail']:
    with APP_LOCK:IN_FLIGHT+=1
    try:return self.post_locked()
    finally:
@@ -160,7 +161,7 @@ class Handler(BaseHTTPRequestHandler):
   # Rejeitar alterações vindas de outra origem, inclusive outros sites abertos no navegador.
   if self.headers.get('Origin') not in [None,f'http://127.0.0.1:{self.server.server_port}',f'http://localhost:{self.server.server_port}']: return self.response({'error':'Origem não autorizada'},403)
   if self.headers.get('Content-Type','').split(';')[0]!='application/json': return self.response({'error':'Use JSON'},415)
-  if self.path not in ['/api/state','/api/exams','/api/ai','/api/acervo','/api/concursos','/api/catalog','/api/backup/restore']: return self.response({'error':'Rota inexistente'},404)
+  if self.path not in ['/api/state','/api/exams','/api/ai','/api/acervo','/api/concursos','/api/catalog','/api/trail','/api/backup/restore']: return self.response({'error':'Rota inexistente'},404)
   try:
    length=int(self.headers.get('Content-Length','0'))
    if not 0<length<=(120_000_000 if self.path=='/api/backup/restore' else 18_000_000 if self.path=='/api/acervo' else 10_000_000): raise ValueError('Tamanho inválido')
@@ -169,6 +170,26 @@ class Handler(BaseHTTPRequestHandler):
     import quality
     if IN_FLIGHT or concursos.ACTIVE or quality.ACTIVE:raise ValueError('Aguarde as tarefas de IA antes de restaurar.')
     return self.response(backup_service.restore(ROOT,DB,base64.b64decode(body.get('base64',''),validate=True),body.get('reviewed') is True))
+   if self.path=='/api/trail':
+    if not isinstance(body,dict):raise ValueError('Informe objeto JSON.')
+    data=read()['data']
+    with connect() as c:
+     with CATALOG_LOCK:
+      catalog_service.setup(c);c.row_factory=sqlite3.Row
+      if not c.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='trail_items'").fetchone():
+       catalog_service.store.snapshot(c,ROOT/'dados/backups'/('antes-trilha-'+datetime.now().strftime('%Y%m%d-%H%M%S-%f')+'.sqlite3'))
+      trail_service.setup(c)
+     action=body.get('action');plan=body.get('plan');catalog_service.require(c,'study_plans',plan)
+     if action=='dashboard':result=trail_service.dashboard(c,plan,data)
+     elif action in ['add-task','start','pause','complete']:result=trail_service.operate(c,body,data,validate,backup_old)
+     elif action=='preview':result=trail_schedule.preview(c,body,data)
+     elif action=='apply':result=trail_schedule.apply(c,body,data)
+     elif action=='diagnose':result=trail_diagnostics.suggest(ROOT,c,body,data)
+     elif action=='confirm-diagnosis':result=trail_diagnostics.confirm(c,body,data,validate,backup_old)
+     elif action=='search-videos':result=trail_videos.search(ROOT,c,body,data)
+     elif action=='link-video':result=trail_videos.link(c,body,data)
+     else:raise ValueError('Ação da trilha inválida.')
+    return self.response(result)
    if self.path=='/api/catalog':
     if not isinstance(body,dict):raise ValueError('Informe objeto JSON.')
     data=read()['data']
