@@ -239,3 +239,7 @@ O botão de sol/lua na barra lateral, acima de **Seu progresso, no seu PC**, alt
 Cada conteúdo agora tem um **espaço de estudo** com materiais relacionados, questões para responder na própria página, registro de sessão, anotações e agendamento/conclusão de revisões. Os cartões de conteúdos mostram métricas e prioridade; Revisões apresenta agenda, pendências, histórico e pontualidade. A biblioteca permite vincular uma referência e abrir o conteúdo correspondente.
 
 Os botões de referência local mostram trechos e origem; a IA pode sugerir o que ler. A busca de vídeos oferece consulta direta no YouTube e integração opcional com YouTube Data API v3 para listar resultados reais, sem inventar vídeos ou afirmar que foram assistidos. Veja [funcionamento, métricas, privacidade e configuração](ESTUDO_INTEGRADO.md).
+
+## Meu estudo de hoje e trilha integrada (0.3.0)
+
+Selecione seu plano em Concursos e conteúdos e abra Meu estudo de hoje. Use Cronograma para conferir uma proposta antes de aplicar; Diagnóstico dos erros para revisar a causa e criar recuperação; Referências em vídeo para buscar e vincular aulas ao tópico. [Passos completos, critérios e limites](TRILHA_DE_ESTUDOS.md).

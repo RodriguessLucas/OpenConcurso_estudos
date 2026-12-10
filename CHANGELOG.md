@@ -1,5 +1,14 @@
 # Histórico de versões
 
+## 0.3.0 — 10/12/2026
+
+- Trilha por plano/cargo ligada à árvore de conteúdos, materiais e questões existentes.
+- Meu estudo de hoje com contador, registro de tempo e revisões de lembrança.
+- Raciocínio/confiança antes do gabarito, diagnóstico revisável e recuperação dos erros.
+- Cronograma por disponibilidade, pesos confirmados e lacunas, com prévia e alerta de insuficiência.
+- Busca de referências em vídeo, vínculo ao conteúdo e atividade na trilha.
+- Snapshot antes da migração e inclusão da trilha no backup completo; dados pessoais e chaves seguem privados.
+
 ## 0.2.3 — 09/12/2026
 
 - Popup simplificado: mensagens, compositor e ações rápidas; opções secundárias recolhidas.

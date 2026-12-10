@@ -9,3 +9,14 @@ Cada plano usa o programa existente em Concursos e conteúdos. Não duplicar tó
 5. Mesmo SQLite privado, tabelas adicionais e chaves estrangeiras; snapshot antes da primeira criação. Compatibilidade com estado de estudo, backup e fontes atuais. Nada de dados/, chaves ou grade particular no Git.
 
 Aceite: duas trilhas isoladas; pais/filhos e pesos herdados; agenda respeita dias/limites e informa insuficiência; prévia reaplicada não duplica; concorrência/staleness não apaga progresso; diagnóstico não muda gabarito; URLs inválidas e IDs de vídeo inventados rejeitados; seleção de questões exatas e revisões no programa; dados recuperáveis em backup.
+
+## Entregas implementadas
+
+- `codex/trilha-estudo-hoje`: serviço de atividades e revisões.
+- `codex/diagnostico-erros`: hipóteses revisáveis e recuperação.
+- `codex/cronograma-adaptavel`: capacidade, prévia e aplicação transacional.
+- `codex/referencias-video-trilha`: busca real e vínculos de vídeo.
+- `codex/interface-trilha-estudos`: interface integrada e captura pré-gabarito.
+- `codex/release-trilha-0-3`: testes, documentação e ajustes de integração.
+
+Aceite funcional exercitado com SQLite temporário, HTTP local e DOM simulado. Chamadas pagas não são feitas nos testes. Verificação visual real depende do navegador disponível; não se presume validada pelo DOM. O banco e as configurações pessoais não participam dos commits.

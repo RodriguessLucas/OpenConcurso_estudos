@@ -181,3 +181,7 @@ A nova aba usa o provedor/modelo já selecionado no Assistente IA. Busca e mapea
 ## Atualização 0.2.0
 
 Preserve dados/ e atualize com docker compose up -d --build. Abra Concursos e conteúdos para o programa universal, Conversas com IA para o histórico persistente e Configurações para backup. A primeira abertura do catálogo salva snapshot antes de criar tabelas. [Manual da nova versão](VERSAO_0_2.md).
+
+## Atualização 0.3.0 — trilha
+
+Preserve dados/ e execute `docker compose up -d --build`. A primeira abertura de Meu estudo de hoje cria snapshot privado antes das tabelas da trilha. Não precisa preencher chaves para usar agenda, contador, classificação manual ou busca pública de vídeos. A IA é opcional e usa o provedor já configurado. [Uso e backup completo](TRILHA_DE_ESTUDOS.md).
