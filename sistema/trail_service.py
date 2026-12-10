@@ -79,7 +79,7 @@ def sync_reviews(c,plan,nodes,data):
   for alias in [n['content_id'],n['meta'].get('legacyTopic')]:
    if alias:aliases.setdefault(alias,n)
  for r in data['reviews']:
-  n=aliases.get(r['topic'])
+  n=next((n for n in nodes if n['id']==r.get('trailNode')),None) if r.get('trailPlan')==plan else aliases.get(r['topic'])
   if not n or r.get('trailPlan') not in [None,plan]:continue
   source='legacy-review:'+r['id'];existing=c.execute('SELECT id,status FROM trail_items WHERE plan_id=? AND source=?',(plan,source)).fetchone()
   if r['done']:
@@ -89,6 +89,8 @@ def sync_reviews(c,plan,nodes,data):
 def project_topic(data,n,plan):
  tid=n['meta'].get('legacyTopic') or n['content_id']
  if not any(t['id']==tid for t in data['topics']):data['topics'].append({'id':tid,'title':n['title'],'group':'Trilha de estudos','notes':'','status':'estudando','personal':True,'materialPaths':[m['path'] for m in n['materials'] if m.get('path')]})
+ for topic in data['topics']:
+  if topic['id']==tid and topic.get('status')=='pendente':topic['status']='estudando'
  return tid
 
 def reviews(data,n,plan,source,days):
@@ -111,7 +113,7 @@ def dashboard(c,plan,data):
  aliases={v for n in nodes for v in [n['content_id'],n['meta'].get('legacyTopic')] if v}
  sessions=[s for s in data['sessions'] if s.get('trailPlan')==plan or not s.get('trailPlan') and s['topic'] in aliases]
  config=settings(c,plan)
- return {'plan':plan,'today':today().isoformat(),'settings':config,'nodes':nodes,'items':rows,'todayItems':due,'capacityMinutes':config['weeklyMinutes'][today().weekday()],'studiedMinutesToday':sum(s['minutes'] for s in sessions if s.get('date')==today().isoformat()),'completed':sum(r['status']=='done' for r in rows),'overdue':sum(r['scheduled_date']<today().isoformat() for r in due),'videos':[{**r,'meta':json.loads(r['json'])} for r in cat.rows(c,'SELECT * FROM trail_videos WHERE plan_id=? ORDER BY rowid DESC',(plan,))]}
+ return {'plan':plan,'today':today().isoformat(),'settings':config,'nodes':nodes,'items':rows,'todayItems':due,'capacityMinutes':config['weeklyMinutes'][today().weekday()],'studiedMinutesToday':sum(s['minutes'] for s in sessions if s.get('date')==today().isoformat()),'completed':sum(r['status']=='done' for r in rows),'overdue':sum(r['scheduled_date']<today().isoformat() for r in due),'diagnostics':[{**json.loads(r['json']),'reviewed':bool(r['reviewed'])} for r in t_diagnostics(c,plan)],'videos':[{**r,'meta':json.loads(r['json'])} for r in cat.rows(c,'SELECT * FROM trail_videos WHERE plan_id=? ORDER BY rowid DESC',(plan,))]}
 
 def operate(c,body,data,validate,backup):
  plan=body['plan'];action=body['action'];cat.require(c,'study_plans',plan);result={}
@@ -148,3 +150,6 @@ def operate(c,body,data,validate,backup):
     result['state']=save_state(c,data,validate,backup)
    else:raise ValueError('Ação de atividade inválida.')
  return result
+
+def t_diagnostics(c,plan):
+ return cat.rows(c,'SELECT json,reviewed FROM trail_diagnostics WHERE plan_id=? ORDER BY rowid DESC LIMIT 100',(plan,))

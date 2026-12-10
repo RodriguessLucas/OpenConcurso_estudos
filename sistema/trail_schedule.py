@@ -26,9 +26,12 @@ def preview(c,b,data):
  existing=t.cat.rows(c,'SELECT * FROM trail_items WHERE plan_id=? ORDER BY scheduled_date,rowid',(plan,));byid={n['id']:n for n in nodes};parents={n['parent_id'] for n in nodes}
  leaves=[n for n in nodes if n['id'] not in parents and n['kind']!='discipline']
  if not leaves:leaves=[n for n in nodes if n['id'] not in parents]
+ aliases={v for n in nodes for v in [n['content_id'],n['meta'].get('legacyTopic')] if v}
+ legacy_sessions=[s for s in data['sessions'] if not s.get('trailItem') and (s.get('trailPlan')==plan or not s.get('trailPlan') and s['topic'] in aliases)]
  days=[];cursor=t.today();target=t.date(cfg['targetDate'])
  while cursor<=target:
   ds=cursor.isoformat();reserved=sum(r['estimated_minutes'] if r['status']=='running' else r.get('actual_minutes') or r['estimated_minutes'] for r in existing if r['scheduled_date']==ds and (r['status'] in ['running','done'] or r['status']=='pending' and (r['source'].startswith('manual:') or r['elapsed_seconds']>0)))
+  reserved+=sum(s['minutes'] for s in legacy_sessions if s.get('date')==ds)
   capacity=cfg['weeklyMinutes'][cursor.weekday()];days.append({'date':ds,'capacity':capacity,'reserved':reserved,'remaining':max(0,capacity-reserved),'items':[]});cursor+=datetime.timedelta(days=1)
  proposed=[];unscheduled=[]
  def allocate(n,kind,minutes,source=None,due=None):
