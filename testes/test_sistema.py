@@ -67,7 +67,7 @@ class SystemTest(unittest.TestCase):
   body['reviewed']=True;one=json.load(self.request('/api/concursos',body));two=json.load(self.request('/api/concursos',body));self.assertEqual(one['topicIds'],two['topicIds']);self.assertTrue(one['topicIds'])
  def test_catalog_http_and_full_backup_preview(self):
   import base64
-  health=json.load(self.request('/api/health'));self.assertEqual(health['version'],'0.3.0')
+  health=json.load(self.request('/api/health'));self.assertEqual(health['version'],'0.3.1')
   result=json.load(self.request('/api/catalog',dict(action='save-contest',name='Teste universal',role='Desenvolvimento',year=2026)))
   plan=result['plan'];node=json.load(self.request('/api/catalog',dict(action='save-node',plan=plan,title='Tópico de teste',kind='topic')))['program'][0]
   detail=json.load(self.request('/api/catalog',dict(action='detail',plan=plan)));self.assertEqual(detail['program'][0]['id'],node['id'])
@@ -84,5 +84,18 @@ class SystemTest(unittest.TestCase):
   task=post(dict(action='add-task',plan=plan,node=node,minutes=25))['item'];post(dict(action='start',plan=plan,item=task));post(dict(action='pause',plan=plan,item=task));r=post(dict(action='complete',plan=plan,item=task,actualMinutes=20));self.assertTrue(any(s.get('trailItem')==task for s in r['state']['data']['sessions']));self.assertTrue(post(dict(action='complete',plan=plan,item=task))['alreadyCompleted'])
   d=post(dict(action='dashboard',plan=plan));p=post(dict(action='preview',plan=plan,**{k:v for k,v in d['settings'].items() if k!='revision'}))['proposal'];post(dict(action='apply',plan=plan,proposal=p['id'],reviewed=True));self.assertTrue(list((mod.ROOT/'dados/backups').glob('antes-trilha-*.sqlite3')))
   with self.assertRaises(urllib.error.HTTPError):post(dict(action='start',plan=plan,item='inexistente'))
+
+ def test_chat_prepares_bnb_exam_and_statistics_without_paid_provider(self):
+  from unittest.mock import patch
+  body={'action':'assistant','instruction':'crie um simulado BNB desenvolvimento com 4 questões de cada área'}
+  before=mod.read()['data']
+  with patch('ai_routes.ai_service.complete') as model:
+   with self.request('/api/ai',body) as response:result=json.load(response)
+  model.assert_not_called();action=result['actions'][0];self.assertEqual(action['type'],'exam');lookup={q['id']:q for q in before['questions']}
+  self.assertGreater(len(action['ids']),10)
+  for qid in action['ids']:self.assertEqual(lookup[qid]['institute'],'BNB');self.assertNotIn('Infraestrutura',lookup[qid]['exam'])
+  self.assertEqual(mod.read()['data']['exams'],before['exams'])
+  with self.request('/api/ai',{'action':'assistant','instruction':'mostre minhas estatísticas nos últimos 30 dias'}) as response:report=json.load(response)
+  self.assertEqual(report['actions'][0]['type'],'report');self.assertIn('tentativas',report['response'])
 
 if __name__=='__main__':unittest.main()

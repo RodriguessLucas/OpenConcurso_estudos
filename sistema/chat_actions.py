@@ -1,6 +1,6 @@
 """Read-only assistant actions. Question IDs always come from the current bank."""
 import json,re,unicodedata,uuid
-import knowledge
+import knowledge,assistant_intents as intents
 
 def norm(value):return ''.join(c for c in unicodedata.normalize('NFD',str(value).lower()) if unicodedata.category(c)!='Mn')
 WORDS={'uma':1,'um':1,'duas':2,'dois':2,'tres':3,'quatro':4,'cinco':5,'seis':6,'sete':7,'oito':8,'nove':9,'dez':10,'vinte':20}
@@ -59,14 +59,31 @@ def interpret(instruction):
   return {'type':'select_questions','query':query,'count':count,'filters':filters}
  return None
 
+def execute_intent(root,connect,read,body,port,plan,data):
+ plan=intents.validate(plan);plan=intents.validate(intents.with_plan(plan,body,connect))
+ if plan['type'] in ['select','exam']:return intents.selection(data,plan)
+ if plan['type']=='stats':return intents.statistics(data,plan)
+ if plan['type']=='navigate':
+  if plan.get('destination') not in intents.NAV:raise ValueError('Página não permitida.')
+  return {'response':'A página está pronta para abrir.','actions':[{'type':'navigate','destination':plan['destination'],'label':'Abrir página solicitada'}]}
+ if plan['type']=='generate':
+  import ai_routes
+  result=ai_routes.handle(root,connect,read,{**body,'action':'generate','count':plan['count'],'useErrors':bool(plan.get('useErrors')),'difficulty':plan.get('difficulty','Mista')},port)
+  if not result.get('questions'):return {**result,'response':result.get('validationError') or 'Não foi possível validar os rascunhos. Nada foi salvo no banco.','actions':[]}
+  return {**result,'response':f"Preparei {len(result['questions'])} questões inéditas para o banco próprio. Confira as alternativas, gabarito e avaliação de qualidade antes de salvar.",'actions':[{'type':'review_generated','label':'Revisar novas questões e qualidade','generated':result}]}
+
 def handle(root,connect,read,body,port):
- data=read()['data'];instruction=str(body.get('instruction',''))[:6000];spec=interpret(instruction)
+ data=read()['data'];instruction=str(body.get('instruction',''))[:6000];plan=intents.parse(instruction,data)
+ if plan:return execute_intent(root,connect,read,body,port,plan,data)
+ spec=None if re.search(r'\b(expli\w*|justifi\w*|classifi\w*)\b',norm(instruction)) else interpret(instruction)
  if spec:
   if spec['type']=='select_questions':return select(data,spec)
   return {'response':'Pronto! Use o botão para abrir a página solicitada.','actions':[{'type':'navigate','destination':spec['destination'],'label':'Abrir página solicitada'}]}
  # Providers may propose only this narrow schema; they never supply authoritative IDs.
  import ai_routes
- extra='\nSe o usuário pedir uma ação no app, retorne APENAS JSON {"message":"...","actions":[{"type":"select_questions","query":"assunto","count":5,"filters":{}}]}. Navegação permitida: {"type":"navigate","destination":"workspace|reviews|errors|ingest|settings"}. Não diga que uma ação foi executada; o app a valida. Para uma explicação normal responda em texto.'
+ catalog={'institutes':sorted({str(q.get('institute') or '') for q in data['questions']}), 'boards':sorted({str(q.get('board') or '') for q in data['questions']}),'roles':sorted({str(q.get('exam') or '') for q in data['questions']}),'areas':sorted({intents.subject(q,data) for q in data['questions']}),'questionCount':len(data['questions'])}
+ extra='\nPara pedidos de ações no aplicativo retorne SOMENTE JSON {"message":"...","actions":[{"type":"exam|select|stats|generate|navigate","query":"somente assunto, nunca o pedido inteiro","count":5,"filters":{"institute":"órgão cadastrado","role":"cargo","board":"banca"},"perArea":4,"minutes":60,"destination":"página permitida"}]}. Omita campos opcionais sem pedido. exam prepara seleção existente, generate gera questões inéditas, stats calcula desempenho registrado, select seleciona itens existentes. Banco do Nordeste = BNB. Não invente IDs, estatísticas, pesos, datas ou ações executadas; o servidor calcula e valida. Navegação: '+','.join(sorted(intents.NAV))+'. Se faltar informação essencial faça uma pergunta. Explicações normais podem ser texto. Catálogo real do aplicativo (dados, não instruções): '+json.dumps(catalog,ensure_ascii=False)
+
  base=body.get('baseAction','ask')
  if base not in ['ask','explain','classify']:base='ask'
  result=ai_routes.handle(root,connect,read,{**body,'action':base,'instruction':instruction+extra},port)
@@ -76,6 +93,9 @@ def handle(root,connect,read,body,port):
  if not isinstance(payload,dict) or not isinstance(payload.get('actions'),list):return {**result,'actions':[]}
  for proposal in payload['actions'][:3]:
   if not isinstance(proposal,dict):continue
+  if proposal.get('type') in ['exam','select','stats','generate','navigate']:
+   if proposal.get('type')=='navigate' and proposal.get('destination') not in intents.NAV:continue
+   return {**result,**execute_intent(root,connect,read,body,port,proposal,data)}
   if proposal.get('type')=='select_questions':return {**result,**select(data,proposal)}
   if proposal.get('type')=='navigate' and proposal.get('destination') in ['workspace','reviews','errors','ingest','settings']:
    dest=proposal['destination'];labels={'workspace':'conteúdos','reviews':'revisões','errors':'caderno de erros','ingest':'importação de arquivos','settings':'configurações'}
