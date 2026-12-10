@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## 0.3.1 — 10/12/2026
+
+- Chat interpreta pedidos de simulado, seleção, desempenho e geração inédita sem usar a frase inteira como filtro.
+- Simulados por área usam questões existentes e exibem faltas; abrem com seleção e configuração preenchidas.
+- Estatísticas reais no chat com relatório no mesmo período e recorte.
+- Geração inédita pelo pedido digitado abre revisão de qualidade; explicações mantêm seu contexto.
+- Filtros de ano funcionam também com anos numéricos dos seeds oficiais.
+
 ## 0.3.0 — 10/12/2026
 
 - Trilha por plano/cargo ligada à árvore de conteúdos, materiais e questões existentes.

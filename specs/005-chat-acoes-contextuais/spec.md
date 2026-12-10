@@ -18,3 +18,7 @@ Sem migração: metadados das ações no histórico existente, privado. Preparar
 - Branch codex/chat-acoes-contextuais: interpretação, seleção distribuída e estatísticas.
 - Integração da navegação e revisão em commit próprio.
 - Testes, documentação, Docker e versão em commits próprios.
+
+## Validação da entrega
+
+Implementados e exercitados os cenários 1–6: testes de serviço, seeds oficiais, HTTP e navegação em DOM. No navegador, o pedido original preparou 35 itens de nove áreas com aviso de insuficiência e abriu a página com 45 minutos quando solicitado. Consulta de 30 dias abriu relatório com o período correspondente. Geração e qualidade são verificadas com provedor simulado, sem chamadas pagas. Captura pública usa só dados de demonstração. Não houve migração nem exportação do banco pessoal.
