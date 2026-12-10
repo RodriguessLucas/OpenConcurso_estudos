@@ -14,6 +14,35 @@ def canonical(value):
  if not re.fullmatch(r'[A-Za-z0-9_-]{11}',vid):raise ValueError('Informe o link de um vídeo do YouTube, não de uma busca ou playlist.')
  return 'https://www.youtube.com/watch?v='+vid
 
+def parse_public_results(html):
+ # Parse data only; scripts and page instructions are never evaluated.
+ match=re.search(r'(?:var\s+)?ytInitialData\s*=\s*',html)
+ if not match:return []
+ try:root,_=json.JSONDecoder().raw_decode(html[match.end():])
+ except (ValueError,RecursionError):return []
+ stack=[root];found=[];seen=set();visited=0
+ def text(v):
+  if not isinstance(v,dict):return ''
+  return str(v.get('simpleText') or ''.join(str(r.get('text','')) for r in v.get('runs',[]) if isinstance(r,dict)))
+ while stack and visited<100000 and len(found)<6:
+  obj=stack.pop();visited+=1
+  if isinstance(obj,dict):
+   video=obj.get('videoRenderer')
+   if isinstance(video,dict):
+    vid=video.get('videoId');title=text(video.get('title'))
+    if isinstance(vid,str) and re.fullmatch(r'[A-Za-z0-9_-]{11}',vid) and title and vid not in seen:
+     seen.add(vid);found.append({'id':vid,'url':'https://www.youtube.com/watch?v='+vid,'title':title[:300],'channel':text(video.get('ownerText'))[:200],'description':text(video.get('descriptionSnippet'))[:1200],'duration':text(video.get('lengthText'))[:50],'source':'YouTube · busca pública','verifiedMetadata':False})
+   else:stack.extend(reversed(list(obj.values())))
+  elif isinstance(obj,list):stack.extend(reversed(obj))
+ return found
+
+def public_search(query):
+ url='https://www.youtube.com/results?'+urllib.parse.urlencode({'search_query':query})
+ try:
+  raw,_,_=web_sources.fetch(url,limit=5000000)
+  return parse_public_results(raw.decode('utf-8','replace'))
+ except (ValueError,OSError):return []
+
 def search(root,c,b,data):
  n=t.node(c,b['plan'],b.get('node'),data);query=t.cat.text(b.get('query'),180) or n['title'][:150]+' aula concurso';prepared=False
  if b.get('useAI') is True:
@@ -27,7 +56,9 @@ def search(root,c,b,data):
   try:videos=study_resources.youtube_search(query,key)
   except ValueError as e:notice=str(e)
  else:
-  found=web_sources.search(root,'site:youtube.com/watch '+query,use_ai=False)
+  videos=public_search(query)
+  try:found={'results':[]} if videos else web_sources.search(root,'site:youtube.com/watch '+query,use_ai=False)
+  except OSError:found={'results':[],'notice':'A busca pública não respondeu. Use a busca direta no navegador ou tente novamente.'}
   for r in found.get('results',[]):
    try:url=canonical(r['url'])
    except (ValueError,KeyError):continue
