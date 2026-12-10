@@ -67,7 +67,7 @@ class SystemTest(unittest.TestCase):
   body['reviewed']=True;one=json.load(self.request('/api/concursos',body));two=json.load(self.request('/api/concursos',body));self.assertEqual(one['topicIds'],two['topicIds']);self.assertTrue(one['topicIds'])
  def test_catalog_http_and_full_backup_preview(self):
   import base64
-  health=json.load(self.request('/api/health'));self.assertEqual(health['version'],'0.3.1')
+  health=json.load(self.request('/api/health'));self.assertEqual(health['version'],'0.3.2')
   result=json.load(self.request('/api/catalog',dict(action='save-contest',name='Teste universal',role='Desenvolvimento',year=2026)))
   plan=result['plan'];node=json.load(self.request('/api/catalog',dict(action='save-node',plan=plan,title='Tópico de teste',kind='topic')))['program'][0]
   detail=json.load(self.request('/api/catalog',dict(action='detail',plan=plan)));self.assertEqual(detail['program'][0]['id'],node['id'])

@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## 0.3.2 — 10/12/2026
+
+- Alternativa errada escolhida em vermelho e gabarito correto em verde, com rótulos textuais.
+- Acerto marcado mantém destaque verde; escolha antes de conferir fica azul/neutra.
+- Mesmo feedback no banco, estudo por conteúdo, correção de simulados e prévia de rascunhos.
+- Resumo de erro deixa de aparecer verde; temas claro/escuro e alternativas de imagem preservados.
+
 ## 0.3.1 — 10/12/2026
 
 - Chat interpreta pedidos de simulado, seleção, desempenho e geração inédita sem usar a frase inteira como filtro.
