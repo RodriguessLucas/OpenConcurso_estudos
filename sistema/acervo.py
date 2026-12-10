@@ -17,8 +17,8 @@ def library(root):
     file=root/'seeds/biblioteca.json'
     return pdf_markdown.enrich(root,(json.loads(file.read_text()) if file.exists() else [])+catalog(root))
 def resolve(root,path):
-    if re.fullmatch(r'acervo/markdown/[0-9a-f]{64}/documento\.md',str(path)):
-        target=(root/'dados'/path).resolve();allowed=(base(root)/'markdown').resolve()
+    if re.fullmatch(r'acervo/(?:markdown|textos)/[0-9a-f]{64}/documento\.md',str(path)):
+        target=(root/'dados'/path).resolve();allowed=(base(root)/str(path).split('/')[1]).resolve()
     elif re.fullmatch(r'acervo/[0-9a-f-]{36}/(?:original\.(?:pdf|txt)|pagina-\d{1,3}\.jpg)',str(path)):
         target=(root/'dados'/path).resolve();allowed=base(root).resolve()
     else:
@@ -160,13 +160,30 @@ def prepared_questions(root,body,data):
 
 def handle(root,body):
     action=body.get('action')
+    if action=='coverage-bnb':
+        import coverage_bnb
+        return coverage_bnb.report(root)
+    if action in ['guide-generate','guide-save']:
+        import study_guides
+        return study_guides.generate(root,body) if action=='guide-generate' else study_guides.save(root,body)
+    if action in ['search-local','read-local']:
+        import content_locator
+        return content_locator.search(root,body) if action=='search-local' else content_locator.read(root,body)
+    if action=='convert-all':
+        import content_locator
+        return content_locator.convert_all(root)
     if action=='markdown-preview':
         item=next((m for m in library(root) if m.get('path')==body.get('path') and m.get('format')=='pdf'),None)
         if not item:raise ValueError('PDF não encontrado na biblioteca.')
         job=pdf_markdown.ensure(root,item)
         if not job.get('path'):raise ValueError('Markdown ainda não está disponível. Aguarde a conversão ou confira o erro na Biblioteca.')
-        with resolve(root,job['path']).open() as f:text=f.read(60001)
-        return {'title':item['title'],'path':job['path'],'markdown':text[:60000],'truncated':len(text)>60000}
+        page=body.get('page')
+        if page is not None:
+            if not isinstance(page,int) or isinstance(page,bool) or not 1<=page<=job.get('pages',0):raise ValueError('Página inválida para este PDF.')
+            rows=pdf_markdown.pages(root,item);text='## Página '+str(page)+'\n\n'+rows[page-1]['text']
+        else:
+            with resolve(root,job['path']).open() as f:text=f.read(60001)
+        return {'title':item['title'],'path':job['path'],'markdown':text[:60000],'truncated':len(text)>60000,'page':page,'pages':job.get('pages',0),'format':'pdf'}
     if action=='markdown-status':return {'materials':library(root)}
     if action=='markdown-retry':
         item=next((m for m in library(root) if m.get('path')==body.get('path') and m.get('format')=='pdf'),None)

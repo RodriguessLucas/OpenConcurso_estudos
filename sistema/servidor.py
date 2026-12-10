@@ -107,7 +107,7 @@ class Handler(BaseHTTPRequestHandler):
     try:body=backup_service.export(ROOT,DB)
     except ValueError as e:return self.response({'error':str(e)},400)
    self.send_response(200);self.send_header('Content-Type','application/zip');self.send_header('Content-Disposition','attachment; filename=OpenConcursos-backup.zip');self.send_header('Cache-Control','no-store');self.send_header('Content-Length',str(len(body)));self.end_headers();self.wfile.write(body);return
-  if path=='/api/health': return self.response({'ok':True,'version':'0.4.0'})
+  if path=='/api/health': return self.response({'ok':True,'version':'0.5.0'})
   if path=='/api/state': return self.response(read())
   if path=='/api/library': return self.response(acervo.library(ROOT))
   if path=='/api/backup': return self.response({'version':1,**read()})
@@ -152,7 +152,7 @@ class Handler(BaseHTTPRequestHandler):
   except (BrokenPipeError,ConnectionResetError):pass
  def do_POST(self):
   global IN_FLIGHT
-  if self.path in ['/api/ai','/api/catalog','/api/trail']:
+  if self.path in ['/api/ai','/api/catalog','/api/trail','/api/guides']:
    with APP_LOCK:IN_FLIGHT+=1
    try:return self.post_locked()
    finally:
@@ -163,7 +163,7 @@ class Handler(BaseHTTPRequestHandler):
   # Rejeitar alterações vindas de outra origem, inclusive outros sites abertos no navegador.
   if self.headers.get('Origin') not in [None,f'http://127.0.0.1:{self.server.server_port}',f'http://localhost:{self.server.server_port}']: return self.response({'error':'Origem não autorizada'},403)
   if self.headers.get('Content-Type','').split(';')[0]!='application/json': return self.response({'error':'Use JSON'},415)
-  if self.path not in ['/api/state','/api/exams','/api/ai','/api/acervo','/api/concursos','/api/catalog','/api/trail','/api/backup/restore']: return self.response({'error':'Rota inexistente'},404)
+  if self.path not in ['/api/state','/api/exams','/api/ai','/api/acervo','/api/guides','/api/concursos','/api/catalog','/api/trail','/api/backup/restore']: return self.response({'error':'Rota inexistente'},404)
   try:
    length=int(self.headers.get('Content-Length','0'))
    if not 0<length<=(120_000_000 if self.path=='/api/backup/restore' else 18_000_000 if self.path=='/api/acervo' else 10_000_000): raise ValueError('Tamanho inválido')
@@ -219,6 +219,9 @@ class Handler(BaseHTTPRequestHandler):
     with connect() as c:
      c.execute('BEGIN IMMEDIATE');row=c.execute('SELECT revision,json FROM estado WHERE id=1').fetchone();data=json.loads(row[1]);ids=concursos.apply_mapping(ROOT,body,data);validate(data);backup_old(c);c.execute('UPDATE estado SET revision=revision+1,json=? WHERE id=1',(json.dumps(data,ensure_ascii=False),))
     return self.response({'revision':row[0]+1,'data':data,'topicIds':ids})
+   if self.path=='/api/guides':
+    if body.get('action') not in ['guide-generate','guide-save']:raise ValueError('Ação de guia inválida.')
+    return self.response(acervo.handle(ROOT,body))
    if self.path=='/api/acervo':
     if not isinstance(body,dict):raise ValueError('Informe um objeto JSON.')
     if body.get('action')!='save-questions':return self.response(acervo.handle(ROOT,body))

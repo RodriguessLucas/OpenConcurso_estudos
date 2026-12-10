@@ -24,6 +24,16 @@ class SystemTest(unittest.TestCase):
    self.assertIn('attachment',response.headers['Content-Disposition']);self.assertIn(b'## P',response.read())
   with self.assertRaises(urllib.error.HTTPError):self.request('/acervo/'+item['assetId']+'/extraido.txt')
   with self.assertRaises(urllib.error.HTTPError):self.request('/acervo/markdown/../../ia-config.json')
+ def test_guides_http_preview_review_and_read(self):
+  from unittest.mock import patch
+  item=json.load(self.request('/api/acervo',dict(action='upload',title='Fonte SQL teste HTTP',text='Normalização organiza tabelas.')))['material']
+  body=dict(action='guide-generate',title='Normalização SQL',paths=[item['path']],consent=True)
+  with patch('study_guides.ai_service.read_config',return_value=dict(model='teste')),patch('study_guides.ai_service.complete',return_value=json.dumps(dict(markdown='## Estudo\n\n'+'A normalização auxilia na organização dos dados. '*3+' [R1]'))):draft=json.load(self.request('/api/guides',body))
+  with self.assertRaises(urllib.error.HTTPError):self.request('/api/guides',dict(action='guide-save',draft=draft['id']))
+  saved=json.load(self.request('/api/guides',dict(action='guide-save',draft=draft['id'],reviewed=True)))
+  read=json.load(self.request('/api/acervo',dict(action='read-local',path=saved['material']['path'])))
+  self.assertTrue(read['generated']);self.assertIn('[R1]',read['markdown'])
+  with self.request('/'+read['path']) as response:self.assertIn(b'Guia',response.read())
  def test_oauth_callback_is_clean_and_credentials_stay_server_side(self):
   import oauth_login
   from unittest.mock import patch
@@ -77,7 +87,7 @@ class SystemTest(unittest.TestCase):
   body['reviewed']=True;one=json.load(self.request('/api/concursos',body));two=json.load(self.request('/api/concursos',body));self.assertEqual(one['topicIds'],two['topicIds']);self.assertTrue(one['topicIds'])
  def test_catalog_http_and_full_backup_preview(self):
   import base64
-  health=json.load(self.request('/api/health'));self.assertEqual(health['version'],'0.4.0')
+  health=json.load(self.request('/api/health'));self.assertEqual(health['version'],'0.5.0')
   result=json.load(self.request('/api/catalog',dict(action='save-contest',name='Teste universal',role='Desenvolvimento',year=2026)))
   plan=result['plan'];node=json.load(self.request('/api/catalog',dict(action='save-node',plan=plan,title='Tópico de teste',kind='topic')))['program'][0]
   detail=json.load(self.request('/api/catalog',dict(action='detail',plan=plan)));self.assertEqual(detail['program'][0]['id'],node['id'])
