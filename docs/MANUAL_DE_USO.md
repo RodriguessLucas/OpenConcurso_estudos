@@ -243,3 +243,11 @@ Os botões de referência local mostram trechos e origem; a IA pode sugerir o qu
 ## Meu estudo de hoje e trilha integrada (0.3.0)
 
 Selecione seu plano em Concursos e conteúdos e abra Meu estudo de hoje. Use Cronograma para conferir uma proposta antes de aplicar; Diagnóstico dos erros para revisar a causa e criar recuperação; Referências em vídeo para buscar e vincular aulas ao tópico. [Passos completos, critérios e limites](TRILHA_DE_ESTUDOS.md).
+
+## Correção visual das questões (0.3.2)
+
+Antes de conferir, azul indica apenas sua seleção. Depois de conferir ou ao abrir a correção do simulado: verde identifica o gabarito, vermelho a alternativa errada escolhida. Se acertou, sua escolha recebe verde e o rótulo “Sua resposta · correta”. Em branco, apenas o gabarito é destacado. Os rótulos também permitem identificar os estados sem depender da cor. Limpar questão retira o feedback para uma nova tentativa, preservando o histórico.
+
+O padrão vale para questões textuais/gráficas, estudo por conteúdo e prévia dos rascunhos próprios. No simulado ativo o gabarito permanece oculto. Pontuação e respostas antigas não foram alteradas.
+
+![Erro e gabarito com cores distintas em dados de demonstração](imagens/feedback-alternativas-0-3-2.jpg)
