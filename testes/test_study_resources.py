@@ -29,5 +29,5 @@ class StudyResourcesTest(unittest.TestCase):
    result=sr.handle(self.root,self.read,dict(topic='ti',mode='videos'));self.assertEqual(result['videos'][0]['id'],'abcdefghijk');self.assertIn('originais',result['summary'])
  def test_pdf_page_comes_from_form_feed_not_model(self):
   (self.root/'seeds').mkdir();(self.root/'materiais').mkdir();(self.root/'conteudos/extraidos').mkdir(parents=True);(self.root/'materiais/sql.pdf').write_bytes(b'placeholder');(self.root/'conteudos/extraidos/sql.txt').write_text('primeira pagina\f'+'isolamento serializable '*60);(self.root/'seeds/biblioteca.json').write_text(json.dumps([dict(title='SQL',status='baixado',path='materiais/sql.pdf',url='https://example.com/sql.pdf')]))
-  rows=knowledge.search(self.root,'isolamento serializable');self.assertTrue(rows);self.assertEqual(rows[0]['page'],1)
+  rows=knowledge.search(self.root,'isolamento serializable');self.assertTrue(rows);self.assertEqual(rows[0]['page'],2)
 if __name__=='__main__':unittest.main()

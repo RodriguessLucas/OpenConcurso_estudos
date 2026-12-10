@@ -35,9 +35,8 @@ def handle(root,connect,read,body,port=8765):
   from pathlib import Path
   path=acervo.resolve(root,item['path'])
   if path.suffix=='.pdf':
-   extracted=path.parent/'extraido.txt' if item.get('imported') else root/'conteudos/extraidos'/(path.stem+'.txt')
-   if not extracted.is_file():raise ValueError('Este PDF ainda não possui texto extraído. Cole um trecho no campo de referência.')
-   content=extracted.read_text()[:16000]
+   import pdf_markdown
+   content=pdf_markdown.content(root,item,16000)
   elif path.suffix in ['.html','.txt']:
    content=path.read_text(errors='replace')[:150000]
    if path.suffix=='.html':

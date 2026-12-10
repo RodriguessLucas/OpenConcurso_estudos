@@ -27,18 +27,29 @@ def search(root,query,limit=5):
   if item.get('status')!='baixado' or not item.get('path'):continue
   try:source=acervo.resolve(root,item['path'])
   except ValueError:continue
-  if source.suffix=='.pdf':file=source.parent/'extraido.txt' if item.get('imported') else root/'conteudos/extraidos'/(source.stem+'.txt')
-  else:file=source
-  if not file.is_file() or file.suffix not in ['.txt','.html']:continue
-  content=file.read_text(errors='replace')[:1000000]
-  if file.suffix=='.html':parser=TextParser();parser.feed(content);content=' '.join(parser.parts)
+  if source.suffix=='.pdf':
+   import pdf_markdown
+   rows=pdf_markdown.pages(root,item)
+   if rows is not None:sections=[(r['page'],r['text']) for r in rows]
+   else:
+    file=source.parent/'extraido.txt' if item.get('imported') else root/'conteudos/extraidos'/(source.stem+'.txt')
+    if not file.is_file():continue
+    sections=list(enumerate(file.read_text(errors='replace')[:1000000].split('\f'),1))
+  else:
+   if not source.is_file() or source.suffix not in ['.txt','.html','.md']:continue
+   content=source.read_text(errors='replace')[:1000000]
+   if source.suffix=='.html':parser=TextParser();parser.feed(content);content=' '.join(parser.parts)
+   sections=[(None,content)]
   title_words=terms(item['title'])
-  for index,chunk in enumerate(chunks(content)):
-   hits=words&terms(chunk)
-   if not hits:continue
-   score=len(hits)+.5*len(title_words&words)
-   page=content[:index*1400].count('\f')+1 if source.suffix=='.pdf' and '\f' in content else None
-   matches.append((score,dict(title=item['title'],path=item['path'],url=item.get('url',''),chunk=index+1,page=page,text=chunk)))
+  index=0;budget=1000000
+  for page,section in sections:
+   section=section[:budget];budget-=len(section)
+   for chunk in chunks(section):
+    index+=1;hits=words&terms(chunk)
+    if not hits:continue
+    score=len(hits)+.5*len(title_words&words)
+    matches.append((score,dict(title=item['title'],path=item['path'],url=item.get('url',''),chunk=index,page=page,text=chunk)))
+   if budget<=0:break
  matches.sort(key=lambda x:x[0],reverse=True);result=[];per_file={}
  for score,row in matches:
   if per_file.get(row['path'],0)>=2:continue

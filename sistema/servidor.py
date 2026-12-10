@@ -6,6 +6,7 @@ from http.server import HTTPServer, ThreadingHTTPServer, BaseHTTPRequestHandler
 from datetime import datetime
 from contextlib import contextmanager
 sys.path.insert(0,str(Path(__file__).resolve().parent))
+import pdf_markdown
 import trail_service, trail_schedule, trail_diagnostics, trail_videos
 import exams, ai_service, ai_routes, seeding, acervo, concursos, catalog_service, catalog_import, conversation_service, backup_service, threading, base64
 APP_LOCK=threading.RLock()
@@ -106,7 +107,7 @@ class Handler(BaseHTTPRequestHandler):
     try:body=backup_service.export(ROOT,DB)
     except ValueError as e:return self.response({'error':str(e)},400)
    self.send_response(200);self.send_header('Content-Type','application/zip');self.send_header('Content-Disposition','attachment; filename=OpenConcursos-backup.zip');self.send_header('Cache-Control','no-store');self.send_header('Content-Length',str(len(body)));self.end_headers();self.wfile.write(body);return
-  if path=='/api/health': return self.response({'ok':True,'version':'0.3.3'})
+  if path=='/api/health': return self.response({'ok':True,'version':'0.4.0'})
   if path=='/api/state': return self.response(read())
   if path=='/api/library': return self.response(acervo.library(ROOT))
   if path=='/api/backup': return self.response({'version':1,**read()})
@@ -119,7 +120,7 @@ class Handler(BaseHTTPRequestHandler):
   else:
    target=(ROOT/path.lstrip('/')).resolve() if path.startswith('/materiais/') else (ROOT/'sistema'/('index.html' if path=='/' else path.lstrip('/'))).resolve()
    permitted=ROOT/'materiais' if path.startswith('/materiais/') else ROOT/'sistema'
-  if not target.is_relative_to(permitted) or not target.is_file() or target.suffix not in ['.html','.js','.css','.pdf','.txt','.png','.jpg','.webp']: return self.response({'error':'Arquivo não encontrado'},404)
+  if not target.is_relative_to(permitted) or not target.is_file() or target.suffix not in ['.html','.js','.css','.pdf','.txt','.md','.png','.jpg','.webp']: return self.response({'error':'Arquivo não encontrado'},404)
   size=target.stat().st_size;start=0;end=size-1;status=200
   requested=self.headers.get('Range')
   if requested:
@@ -136,6 +137,7 @@ class Handler(BaseHTTPRequestHandler):
   if status==206:self.send_header('Content-Range',f'bytes {start}-{end}/{size}')
   if path.startswith('/acervo/'):self.send_header('Cache-Control','no-store')
   if target.suffix=='.pdf':self.send_header('Content-Disposition','inline')
+  if target.suffix=='.md':self.send_header('Content-Disposition','attachment; filename=documento.md')
   if path.startswith('/materiais/') and target.suffix=='.html':
    self.send_header('Content-Security-Policy',"sandbox; default-src 'none'; style-src 'unsafe-inline'")
   self.end_headers()
@@ -168,7 +170,7 @@ class Handler(BaseHTTPRequestHandler):
    body=json.loads(self.rfile.read(length))
    if self.path=='/api/backup/restore':
     import quality
-    if IN_FLIGHT or concursos.ACTIVE or quality.ACTIVE:raise ValueError('Aguarde as tarefas de IA antes de restaurar.')
+    if IN_FLIGHT or concursos.ACTIVE or quality.ACTIVE or pdf_markdown.active(ROOT):raise ValueError('Aguarde as tarefas de IA e conversões de PDF antes de restaurar.')
     return self.response(backup_service.restore(ROOT,DB,base64.b64decode(body.get('base64',''),validate=True),body.get('reviewed') is True))
    if self.path=='/api/trail':
     if not isinstance(body,dict):raise ValueError('Informe objeto JSON.')

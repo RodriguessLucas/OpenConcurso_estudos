@@ -128,11 +128,15 @@ def documents(root,p,pid,jid):
   item=library.get(path)
   if not item:continue
   source=acervo.resolve(root,path)
-  if source.suffix=='.pdf':file=source.parent/'extraido.txt' if item.get('imported') else root/'conteudos/extraidos'/(source.stem+'.txt')
-  else:file=source
-  if not file.exists():errors.append(dict(path=path,error='Texto não extraído. Importe o PDF pela aba Inserir conteúdos.'));continue
-  text=file.read_text(errors='replace')[:2000000]
-  if file.suffix=='.html':parser=acervo.ReadHTML();parser.feed(text);text=''.join(parser.parts)
+  if source.suffix=='.pdf':
+   import pdf_markdown
+   try:text=pdf_markdown.content(root,item,2000000)
+   except ValueError as error:errors.append(dict(path=path,error=str(error)));continue
+  else:
+   file=source
+   if not file.exists():errors.append(dict(path=path,error='Texto não encontrado.'));continue
+   text=file.read_text(errors='replace')[:2000000]
+   if file.suffix=='.html':parser=acervo.ReadHTML();parser.feed(text);text=''.join(parser.parts)
   allpages=text.split('\f')
   if allpages and not allpages[-1].strip():allpages.pop()
   did='D'+str(len(docs)+1);consumed=0;read_pages=[]
@@ -140,7 +144,7 @@ def documents(root,p,pid,jid):
    if budget<=0:break
    excerpt=content[:min(8000,budget)]
    if excerpt.strip():pages.append(dict(reference=did+':'+str(n),text=excerpt));read_pages.append(n);consumed+=len(excerpt);budget-=len(excerpt)
-  docs.append(dict(id=did,title=item['title'],path=path,url=item.get('url',''),pagesTotal=len(allpages),pagesRead=read_pages,charactersRead=consumed,totalCharacters=len(text),complete=consumed==sum(len(x) for x in allpages),sha256=hashlib.sha256(file.read_bytes()).hexdigest()))
+  docs.append(dict(id=did,title=item['title'],path=path,url=item.get('url',''),pagesTotal=len(allpages),pagesRead=read_pages,charactersRead=consumed,totalCharacters=len(text),complete=consumed==sum(len(x) for x in allpages),sha256=hashlib.sha256(source.read_bytes()).hexdigest()))
  return docs,pages,discover,errors
 
 def chunks(pages):

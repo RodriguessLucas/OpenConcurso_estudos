@@ -2,6 +2,7 @@
 import base64,hashlib,io,json,os,shutil,sqlite3,tempfile,zipfile
 from pathlib import Path,PurePosixPath
 import universal_store as store
+import pdf_markdown
 
 def recover(root):
  folder=root/'dados';journal=folder/'backups/restore-journal.json'
@@ -21,6 +22,7 @@ ALLOWED={'estudos.sqlite3','acervo','concursos','referencias'}
 MAX_EXPANDED=300_000_000
 
 def export(root,db):
+ if pdf_markdown.active(root):raise ValueError('Aguarde as conversões de PDF antes de exportar o backup completo.')
  folder=root/'dados';backups=folder/'backups';backups.mkdir(parents=True,exist_ok=True)
  with tempfile.TemporaryDirectory(dir=backups) as td:
   snapshot=Path(td)/'estudos.sqlite3'
@@ -58,6 +60,7 @@ def inspect(payload):
  return z,manifest
 
 def restore(root,db,payload,reviewed=False):
+ if pdf_markdown.active(root):raise ValueError('Aguarde as conversões de PDF antes de restaurar o backup.')
  z,manifest=inspect(payload);folder=root/'dados';backups=folder/'backups';backups.mkdir(parents=True,exist_ok=True)
  with tempfile.TemporaryDirectory(dir=backups) as td:
   stage=Path(td)/'new';stage.mkdir();old=Path(td)/'old';old.mkdir()

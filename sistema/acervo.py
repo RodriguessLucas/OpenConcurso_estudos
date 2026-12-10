@@ -2,7 +2,7 @@
 import base64,hashlib,json,os,re,shutil,subprocess,tempfile,threading,uuid,datetime
 from pathlib import Path
 from html.parser import HTMLParser
-import ai_service,web_sources
+import ai_service,web_sources,pdf_markdown
 LOCK=threading.RLock();MAX_FILE=12_000_000
 
 def base(root):return root/'dados/acervo'
@@ -15,9 +15,11 @@ def atomic(path,value):
     os.replace(name,path);path.chmod(0o600)
 def library(root):
     file=root/'seeds/biblioteca.json'
-    return (json.loads(file.read_text()) if file.exists() else [])+catalog(root)
+    return pdf_markdown.enrich(root,(json.loads(file.read_text()) if file.exists() else [])+catalog(root))
 def resolve(root,path):
-    if re.fullmatch(r'acervo/[0-9a-f-]{36}/(?:original\.(?:pdf|txt)|pagina-\d{1,3}\.jpg)',str(path)):
+    if re.fullmatch(r'acervo/markdown/[0-9a-f]{64}/documento\.md',str(path)):
+        target=(root/'dados'/path).resolve();allowed=(base(root)/'markdown').resolve()
+    elif re.fullmatch(r'acervo/[0-9a-f-]{36}/(?:original\.(?:pdf|txt)|pagina-\d{1,3}\.jpg)',str(path)):
         target=(root/'dados'/path).resolve();allowed=base(root).resolve()
     else:
         target=(root/path).resolve();allowed=(root/'materiais').resolve()
@@ -71,26 +73,31 @@ def upload(root,body):
     digest=hashlib.sha256(data).hexdigest()
     with LOCK:
         old=next((x for x in catalog(root) if x.get('sha256')==digest),None)
-        if old:return dict(material=old,reused=True)
+        if old:return dict(material=pdf_markdown.enrich(root,[old])[0],reused=True)
         aid=str(uuid.uuid4());folder=base(root)/aid;folder.mkdir(parents=True,mode=0o700);extension='pdf' if pdf else 'txt';path=folder/('original.'+extension)
         try:
             path.write_bytes(data);path.chmod(0o600)
             if pdf:
                 info=run(['pdfinfo',str(path)]).decode('utf8','replace');match=re.search(r'Pages:\s+(\d+)',info);count=int(match[1]) if match else 0
                 if not 1<=count<=250:raise ValueError('Envie PDFs com até 250 páginas; divida volumes maiores.')
-                text=run(['pdftotext','-layout',str(path),'-'],timeout=60).decode('utf8','replace')
-                if len(text)>2_000_000:raise ValueError('PDF muito extenso para esta versão. Divida o material.')
+                text=''  # Extração e Markdown são produzidos pela fila, fora da requisição de upload.
             else:count=1
-            (folder/'extraido.txt').write_text(text,encoding='utf8');(folder/'extraido.txt').chmod(0o600)
+            if not pdf:(folder/'extraido.txt').write_text(text,encoding='utf8');(folder/'extraido.txt').chmod(0o600)
             item=dict(assetId=aid,title=title,path=f'acervo/{aid}/original.{extension}',format=extension,status='baixado',group='Acervo pessoal',url=source,bytes=len(data),sha256=digest,pages=count,textAvailable=bool(text.strip()),imported=True,consultado_em=datetime.date.today().isoformat())
             rows=catalog(root);rows.append(item);atomic(base(root)/'catalog.json',rows)
+            if pdf:return dict(material=pdf_markdown.enrich(root,[item])[0],reused=False,notice='PDF salvo. Conversão para Markdown em segundo plano; acompanhe na Biblioteca.')
             return dict(material=item,reused=False,notice='Material salvo no acervo particular.' if text.strip() else 'PDF salvo, mas sem texto selecionável. Esta versão não faz OCR: cole uma transcrição ou use outro PDF.')
         except Exception:shutil.rmtree(folder);raise
 
 def page_text(root,item,first,last):
     first=int(first);last=int(last)
     if not 1<=first<=last<=item['pages'] or last-first>=8:raise ValueError('Selecione até oito páginas válidas por extração.')
-    text=(base(root)/item['assetId']/'extraido.txt').read_text();pages=text.split('\f')
+    if item.get('format')=='pdf':
+        cached=pdf_markdown.pages(root,item,markdown=False)
+        if cached is not None:return [p for p in cached if first<=p['page']<=last]
+    file=base(root)/item['assetId']/'extraido.txt'
+    if not file.is_file():raise ValueError('Texto ainda indisponível: aguarde a conversão do PDF na Biblioteca ou tente novamente se houve erro.')
+    text=file.read_text();pages=text.split('\f')
     return [dict(page=n,text=pages[n-1] if n<=len(pages) else '') for n in range(first,last+1)]
 
 def image_pages(root,item,numbers):
@@ -153,6 +160,18 @@ def prepared_questions(root,body,data):
 
 def handle(root,body):
     action=body.get('action')
+    if action=='markdown-preview':
+        item=next((m for m in library(root) if m.get('path')==body.get('path') and m.get('format')=='pdf'),None)
+        if not item:raise ValueError('PDF não encontrado na biblioteca.')
+        job=pdf_markdown.ensure(root,item)
+        if not job.get('path'):raise ValueError('Markdown ainda não está disponível. Aguarde a conversão ou confira o erro na Biblioteca.')
+        with resolve(root,job['path']).open() as f:text=f.read(60001)
+        return {'title':item['title'],'path':job['path'],'markdown':text[:60000],'truncated':len(text)>60000}
+    if action=='markdown-status':return {'materials':library(root)}
+    if action=='markdown-retry':
+        item=next((m for m in library(root) if m.get('path')==body.get('path') and m.get('format')=='pdf'),None)
+        if not item:raise ValueError('Escolha um PDF cadastrado na biblioteca.')
+        return {'conversion':pdf_markdown.ensure(root,item,retry=True)}
     if action=='upload':return upload(root,body)
     if action=='search':return web_sources.search(root,body.get('query',''),body.get('useAI') is True)
     if action=='extract':return extract(root,body)

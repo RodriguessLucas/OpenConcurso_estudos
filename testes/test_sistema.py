@@ -14,6 +14,16 @@ class SystemTest(unittest.TestCase):
  def request(self,path,data=None,origin=None):
   req=urllib.request.Request(self.url+path,data=json.dumps(data).encode() if data else None,headers={'Content-Type':'application/json',**({'Origin':origin} if origin else {})})
   return urllib.request.urlopen(req)
+ def test_pdf_markdown_http_download_and_private_paths(self):
+  import base64,pdf_markdown
+  source=next((self.original_root/'materiais/provas').glob('bnb-2022-prova-objetiva-conhecimentos-gerais-*.pdf'))
+  result=json.load(self.request('/api/acervo',dict(action='upload',title='PDF público teste HTTP',filename='prova.pdf',base64=base64.b64encode(source.read_bytes()).decode())))
+  item=result['material'];job=pdf_markdown.wait(mod.ROOT,item);self.assertEqual(job['status'],'completed')
+  preview=json.load(self.request('/api/acervo',dict(action='markdown-preview',path=item['path'])));self.assertIn('## Página 1',preview['markdown'])
+  with self.request('/'+job['path']) as response:
+   self.assertIn('attachment',response.headers['Content-Disposition']);self.assertIn(b'## P',response.read())
+  with self.assertRaises(urllib.error.HTTPError):self.request('/acervo/'+item['assetId']+'/extraido.txt')
+  with self.assertRaises(urllib.error.HTTPError):self.request('/acervo/markdown/../../ia-config.json')
  def test_oauth_callback_is_clean_and_credentials_stay_server_side(self):
   import oauth_login
   from unittest.mock import patch
@@ -67,7 +77,7 @@ class SystemTest(unittest.TestCase):
   body['reviewed']=True;one=json.load(self.request('/api/concursos',body));two=json.load(self.request('/api/concursos',body));self.assertEqual(one['topicIds'],two['topicIds']);self.assertTrue(one['topicIds'])
  def test_catalog_http_and_full_backup_preview(self):
   import base64
-  health=json.load(self.request('/api/health'));self.assertEqual(health['version'],'0.3.3')
+  health=json.load(self.request('/api/health'));self.assertEqual(health['version'],'0.4.0')
   result=json.load(self.request('/api/catalog',dict(action='save-contest',name='Teste universal',role='Desenvolvimento',year=2026)))
   plan=result['plan'];node=json.load(self.request('/api/catalog',dict(action='save-node',plan=plan,title='Tópico de teste',kind='topic')))['program'][0]
   detail=json.load(self.request('/api/catalog',dict(action='detail',plan=plan)));self.assertEqual(detail['program'][0]['id'],node['id'])
