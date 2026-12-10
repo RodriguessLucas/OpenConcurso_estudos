@@ -251,3 +251,9 @@ Antes de conferir, azul indica apenas sua seleção. Depois de conferir ou ao ab
 O padrão vale para questões textuais/gráficas, estudo por conteúdo e prévia dos rascunhos próprios. No simulado ativo o gabarito permanece oculto. Pontuação e respostas antigas não foram alteradas.
 
 ![Erro e gabarito com cores distintas em dados de demonstração](imagens/feedback-alternativas-0-3-2.jpg)
+
+## Buscar novamente e histórico de respostas (0.3.3)
+
+No Banco de questões, clicar em **Buscar** ou pressionar Enter no campo de busca libera uma nova tentativa em todos os resultados do filtro, incluindo outras páginas. O efeito é o mesmo de Limpar questão: remove a seleção e a correção visual, sem apagar respostas anteriores. Digitar ou alterar um filtro, por si só, não limpa; a limpeza acontece ao confirmar a busca. Questões fora do resultado e respostas dos simulados permanecem preservadas.
+
+Cada confirmação em **Conferir resposta** cria uma tentativa nova, mesmo quando a questão já foi respondida antes. As estatísticas incluem essas repetições. Selecionar uma alternativa sem conferir não cria uma tentativa. Limpar/buscar não registra resposta vazia nem apaga tentativas; o marcador para liberar o treino fica no navegador, enquanto as respostas confirmadas ficam no banco local.

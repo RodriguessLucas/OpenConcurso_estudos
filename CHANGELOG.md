@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 0.3.3 — 10/12/2026
+
+- Buscar/Enter no banco libera novas tentativas para todos os resultados do filtro, inclusive outras páginas.
+- Limpeza reaproveita a ação individual, preserva tentativas e não afeta questões fora da busca ou respostas de simulados.
+- Aviso de histórico preservado após a busca; marcadores de limpeza são gravados em lote no navegador.
+
 ## 0.3.2 — 10/12/2026
 
 - Alternativa errada escolhida em vermelho e gabarito correto em verde, com rótulos textuais.
