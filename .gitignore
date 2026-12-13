@@ -29,3 +29,6 @@ node_modules/
 
 # Documento particular, mantido somente neste computador
 /docs/PROPOSTA_ACADEMICA.md
+
+# Coleção didática particular e PDFs gerados
+/conteudos/livros-bnb-2022/
