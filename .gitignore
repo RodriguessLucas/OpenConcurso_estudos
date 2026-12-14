@@ -36,3 +36,5 @@ node_modules/
 # Ampliações didáticas e bancos próprios de treino
 /conteudos/preparacao-cesgranrio-2027/
 /conteudos/*.pdf
+
+/conteudos/BNB-TI-Cesgranrio-Suposicao/

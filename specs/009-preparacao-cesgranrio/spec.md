@@ -11,3 +11,7 @@
 ## Evidências desta entrega
 
 A amostra local contém 225 oficiais Cesgranrio, de BNDES, BB, Caixa e CNU. O pacote próprio tem 277 questões A–E: 169 editoriais (uma por capítulo) e 108 casos parametrizados calculados/executados. A matriz tem 301 segmentos textuais do programa; não são 301 conceitos necessariamente independentes, nem comprovação de exaustividade. Livros ampliados: 19 volumes, 203 páginas na edição reunida. Foram preservadas as questões e tentativas preexistentes na importação por API. A revisão normativa independente permanece não realizada; não existe selo de completude.
+
+## Complemento com BNB 2024
+
+Identificar a coleção como BNB TI · Cesgranrio · Hipótese de preparação, sem afirmar banca futura. Consultar caderno e gabarito de mesma versão; registrar anulação/alteração e distinguir cargo bancário de TI. Adicionar 23 exercícios próprios por capítulo com referências de forma, mantendo as 277 questões anteriores intactas. Migração por API: projeção apenas de exam/collection nos registros existentes, IDs e todo o histórico preservados; IDs determinísticos para novos itens e vínculos idempotentes. Validar a projeção em fixture antes da base real. Sem mudança de esquema ou inclusão de conteúdo privado no Git.
