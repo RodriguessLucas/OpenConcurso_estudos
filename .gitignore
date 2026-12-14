@@ -32,3 +32,7 @@ node_modules/
 
 # Coleção didática particular e PDFs gerados
 /conteudos/livros-bnb-2022/
+
+# Ampliações didáticas e bancos próprios de treino
+/conteudos/preparacao-cesgranrio-2027/
+/conteudos/*.pdf
