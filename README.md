@@ -2,13 +2,17 @@
 
 Aplicação local para organizar estudos, praticar questões oficiais de tecnologia e acompanhar revisões e desempenho, com assistência opcional de IA.
 
-**A versão 0.5.0 aceita concursos e programas de estudo próprios. O acervo inicial tem foco em TI para o Banco do Nordeste (BNB).** O acervo inclui provas anteriores do BNB e de outros órgãos como referências de treino. O projeto é independente, sem vínculo com o Banco do Nordeste ou com bancas organizadoras. Os conteúdos iniciais não substituem a conferência do edital aplicável.
+**A versão 0.5.1 aceita concursos e programas de estudo próprios. O acervo inicial tem foco em TI para o Banco do Nordeste (BNB).** O acervo inclui provas anteriores do BNB e de outros órgãos como referências de treino. O projeto é independente, sem vínculo com o Banco do Nordeste ou com bancas organizadoras. Os conteúdos iniciais não substituem a conferência do edital aplicável.
 
 O nome público é **OpenConcursos**. Nesta versão, a interface, o executável `oConcurso` e o serviço Docker `oconcurso` ainda mantêm o nome original.
 
 ![Visão geral da versão inicial no tema escuro](docs/imagens/visao-geral-escuro.jpg)
 
 A captura acima mostra a versão inicial. A [trilha 0.3.0, com captura de demonstração](docs/TRILHA_DE_ESTUDOS.md), está documentada no manual.
+
+## Ajuste 0.5.1 — pacotes pessoais de treino
+
+Pacotes particulares podem oferecer atalhos por assunto para praticar e configurar simulados. A interface distingue revisão editorial, revisão registrada e revisão pendente; materiais próprios são identificados como material de estudo. Livros e questões pessoais não integram os seeds públicos. [Uso e limites do treino Cesgranrio](docs/PREPARACAO_CESGRANRIO.md).
 
 ## Nova versão 0.5.0 — localizar, ler e estudar
 

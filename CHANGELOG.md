@@ -1,3 +1,10 @@
+# 0.5.1 — pacotes pessoais de treino
+
+- Atalhos por assunto na visão geral e Biblioteca para praticar um pacote pessoal ou configurar simulados com seus IDs exatos.
+- Recorte separado de oficiais Cesgranrio textuais, não anuladas, sem dependência de original marcada no catálogo.
+- Origem própria, limites da hipótese de banca e estágio de revisão explícitos; revisão editorial não recebe selo de validação independente.
+- Livros, banco próprio e scripts de elaboração ficam locais; seeds oficiais e dados anteriores preservados.
+
 # 0.5.0 — localizar, ler e estudar
 
 - Busca textual por página, filtros, trechos e leitura interna; PDFs com navegação entre páginas.
