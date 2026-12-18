@@ -1,3 +1,9 @@
+# Ajuste — comentários compactos
+
+- Justificativas em texto deixam de aparecer como uma lista numerada de caracteres.
+- Comentários longos têm prévia e Ler mais / Ler menos, com o mesmo comportamento no banco, estudo, simulados e prévia de qualidade.
+- Mapas de alternativas válidos são preservados; dados de estudo e questões não são alterados.
+
 # 0.5.1 — pacotes pessoais de treino
 
 - Atalhos por assunto na visão geral e Biblioteca para praticar um pacote pessoal ou configurar simulados com seus IDs exatos.

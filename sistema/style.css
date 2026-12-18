@@ -41,3 +41,15 @@ aside{overflow:hidden;padding:26px 18px}aside .brand{padding:0 8px}nav{display:f
 .choice .choice-feedback{display:block;width:fit-content;max-width:100%;margin-top:10px;padding:3px 8px;border:1px solid currentColor;border-radius:6px;font-size:.85rem;font-weight:700;white-space:normal}
 .answer.wrong,[data-theme=dark] .answer.wrong{background:var(--choice-bad-bg);color:var(--choice-bad-text)}
 .answer.unanswered,[data-theme=dark] .answer.unanswered{background:var(--choice-selected-bg);color:var(--choice-selected-text)}
+
+/* Comentários compactos, com expansão nativa acessível por teclado. */
+.question-commentary{margin-top:12px;overflow-wrap:anywhere;min-width:0}
+.question-commentary .markdown>:first-child{margin-top:0}
+.commentary-alternative{margin:12px 0}.commentary-alternative>.markdown{display:inline}
+.commentary-expand>summary{display:block;list-style:none;cursor:pointer}
+.commentary-expand>summary::-webkit-details-marker{display:none}
+.commentary-preview{display:block;line-height:1.7;margin-bottom:10px;font-weight:400}
+.commentary-more,.commentary-less{display:inline-block;padding:6px 10px;border:1px solid currentColor;border-radius:7px;font-size:.9rem;font-weight:700}
+.commentary-less,.commentary-expand[open]>summary .commentary-more,.commentary-expand[open]>summary .commentary-preview{display:none}
+.commentary-expand[open]>summary .commentary-less{display:inline-block}
+.commentary-full{line-height:1.7}
