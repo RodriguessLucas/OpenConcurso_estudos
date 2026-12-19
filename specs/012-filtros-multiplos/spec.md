@@ -1,0 +1,9 @@
+# Filtros múltiplos no banco, simulados e chat
+
+- Filtros categóricos aceitam vários valores: OU dentro do campo e E entre campos. Nenhuma seleção significa todos. Anuladas permanece seleção exclusiva. Campos escalares vindos de atalhos antigos continuam aceitos.
+- O seletor global pesquisável continua aberto para marcar/desmarcar vários valores. Buscar aplica e atualiza resultados; a seleção não apaga tentativas. Antes de aplicar, mostrar a quantidade no recorte e aviso para atualizar. Simulados usam os mesmos filtros/IDs e preservam duração, título e modo de correção enquanto se escolhem filtros.
+- Atalho explícito combina oficiais BNB e próprias identificadas como preparação BNB, sem capturar próprias de outros concursos. O painel permite escolher múltiplas provas/cargos, bancas, disciplinas e origens. Origem própria não equivale a prova oficial.
+- Chat entende oficiais, próprias e ambas, várias bancas/órgãos/disciplinas e listas propostas pelo modelo. Instituição BNB pode incluir próprias da coleção BNB quando a origem pedida permitir; não muda seus metadados. Perfil Desenvolvimento exclui Infraestrutura e inclui gerais compartilhados. A coleção própria conhecida tem mapeamento explícito por volume; sem evidência de perfil não adivinhar.
+- Seleção mista garante presença das duas origens quando solicitadas, disponíveis e quantidade >=2; exibe contagens e faltas. IDs são sempre calculados pelo servidor. O botão abre a configuração com o recorte exato, sem iniciar relógio. Penalidade continua restrita a Certo/Errado.
+- Não migrar banco nem alterar enunciados, gabaritos, classificações ou histórico. Sem chamadas pagas nos testes ou publicação de dados pessoais.
+- Validar listas vazias, opções desmarcadas, interseções vazias, compatibilidade escalar, IA com listas inválidas, perfil e origem cruzados, rascunho de simulado preservado, popup multisseleção e execução sem duplicatas.
