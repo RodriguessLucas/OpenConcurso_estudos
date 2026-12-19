@@ -10,6 +10,10 @@ O nome público é **OpenConcursos**. Nesta versão, a interface, o executável 
 
 A captura acima mostra a versão inicial. A [trilha 0.3.0, com captura de demonstração](docs/TRILHA_DE_ESTUDOS.md), está documentada no manual.
 
+## Qualidade do acervo BNB TI
+
+Acompanhe vínculos ao programa, alertas estruturais das questões próprias e revisões de conteúdo com evidências por critério. Escolha o perfil, filtre pendências e registre fonte/página/teste. Mudanças no item, arquivo ou programa tornam revisões desatualizadas. [Como medir e interpretar](docs/QUALIDADE_BNB_TI.md).
+
 ## Ajuste 0.5.1 — pacotes pessoais de treino
 
 Pacotes particulares podem oferecer atalhos por assunto para praticar e configurar simulados. A interface distingue revisão editorial, revisão registrada e revisão pendente; materiais próprios são identificados como material de estudo. Livros e questões pessoais não integram os seeds públicos. [Uso e limites do treino Cesgranrio](docs/PREPARACAO_CESGRANRIO.md).

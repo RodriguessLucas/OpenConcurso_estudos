@@ -1,3 +1,10 @@
+# Qualidade do acervo BNB TI
+
+- Painel por perfil com tópicos, materiais e questões próprias relacionados, alertas estruturais e medidas de evidência sem nota global artificial.
+- Revisão humana por critério com fonte/página/teste; histórico privado, validade por hash e controle de versões concorrentes.
+- Atalhos para leitor, referências e questões exatas; exportação de diagnóstico e inclusão no backup completo SQLite.
+- Nenhuma alteração dos seeds, questões, gabaritos ou histórico de estudo; nenhuma chamada de IA automática.
+
 # Ajuste — comentários compactos
 
 - Justificativas em texto deixam de aparecer como uma lista numerada de caracteres.
