@@ -57,4 +57,7 @@ class QualityTest(unittest.TestCase):
    result=ai_routes.handle(self.root,self.connect,lambda:{'data':{'questions':[],'topics':[dict(id='ti',title='TI')]}},dict(action='generate',count=1))
   self.assertIn('qualityJob',result);self.assertEqual(complete.call_count,1);self.assertEqual(result['qualityJob']['status'],'queued');self.assertNotIn('private-key',json.dumps(result))
   with quality.LOCK:quality.ACTIVE.discard(result['qualityJob']['id'])
+ def test_general_subjects_have_explicit_acceptance_criteria(self):
+  criterion=next(c for c in quality.CRITERIA if c[0]=='syllabus');self.assertIn('Língua Portuguesa',criterion[4]);self.assertIn('Raciocínio Lógico',criterion[4]);self.assertIn('Não exigir conteúdo técnico',criterion[4])
+  report=quality.parse_report(json.dumps(response('B')),Q,[dict(reference='O1')],[],False);self.assertEqual(report['verdict'],'needs_changes')
 if __name__=='__main__':unittest.main()

@@ -10,6 +10,10 @@ O nome público é **OpenConcursos**. Nesta versão, a interface, o executável 
 
 A captura acima mostra a versão inicial. A [trilha 0.3.0, com captura de demonstração](docs/TRILHA_DE_ESTUDOS.md), está documentada no manual.
 
+## Filtros múltiplos e simulados mistos
+
+Combine várias bancas, disciplinas, provas e origens no banco e nos simulados. O atalho BNB reúne oficiais e próprias, com recorte por perfil incluindo as matérias gerais. O chat também entende essa combinação e abre os IDs exatos. [Como selecionar e exemplos para a IA](docs/FILTROS_MULTIPLOS.md).
+
 ## Qualidade do acervo BNB TI
 
 Acompanhe vínculos ao programa, alertas estruturais das questões próprias e revisões de conteúdo com evidências por critério. Escolha o perfil, filtre pendências e registre fonte/página/teste. Mudanças no item, arquivo ou programa tornam revisões desatualizadas. [Como medir e interpretar](docs/QUALIDADE_BNB_TI.md).

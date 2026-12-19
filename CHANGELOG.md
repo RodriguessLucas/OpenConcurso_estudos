@@ -1,3 +1,10 @@
+# Filtros múltiplos e matérias gerais
+
+- Seletores múltiplos no banco e simulados, com OU/E explícitos, aplicação por Buscar e formulário de simulado preservado.
+- Conjunto BNB oficiais + próprias e filtro por perfil com conhecimentos gerais compartilhados.
+- Chat aceita múltiplas origens/bancas/disciplinas e listas validadas; informa mistura/faltas e conserva IDs exatos, sem iniciar o relógio.
+- Português e Matemática/Raciocínio Lógico entram nos filtros e nos critérios de avaliação das próprias. Conteúdo e histórico existentes preservados.
+
 # Qualidade do acervo BNB TI
 
 - Painel por perfil com tópicos, materiais e questões próprias relacionados, alertas estruturais e medidas de evidência sem nota global artificial.

@@ -9,25 +9,21 @@ STOP=knowledge.STOP|set('quero gostaria favor selecione selecionar separe separa
 def select(data,spec):
  count=spec.get('count',5)
  if not isinstance(count,int) or isinstance(count,bool) or not 1<=count<=50:raise ValueError('Selecione de 1 a 50 questões por pedido.')
+ if isinstance(spec.get('query'),list):return intents.selection(data,{'type':'select','count':count,'query':spec['query'],'filters':spec.get('filters') or {}})
  query=str(spec.get('query') or '')[:500];filters=spec.get('filters') or {}
  if not isinstance(filters,dict):raise ValueError('Filtros inválidos.')
  allowed={'board','institute','year','subject','difficulty','status','origin','type'}
- if set(filters)-allowed or any(not isinstance(v,str) or len(v)>200 for v in filters.values()):raise ValueError('Filtros não suportados.')
+ if set(filters)-allowed:raise ValueError('Filtros não suportados.')
+ intents.validate({'type':'select','filters':filters})
+ eligible_ids={row['id'] for row in intents.eligible(data,{'filters':filters,'query':''})}
  topics={t['id']:t.get('title','')+' '+t.get('group','') for t in data.get('topics',[])}
  latest={a['question']:a for a in data.get('attempts',[])};wanted=set(re.findall(r'[a-z0-9]+',norm(query)))-STOP;scored=[]
  for q in data['questions']:
   if q.get('annulled') or q.get('answer')=='Anulada':continue
-  if filters.get('status') not in [None,'','wrong','new','favorite']:raise ValueError('Situação inválida.')
-  status=filters.get('status');attempt=latest.get(q['id'])
-  if status=='wrong' and (not attempt or attempt.get('correct') and not attempt.get('guessed')):continue
-  if status=='new' and attempt:continue
-  if status=='favorite' and not q.get('favorite'):continue
-  if filters.get('origin')=='official' and not q.get('official'):continue
-  if filters.get('origin') not in [None,'','official']:raise ValueError('Origem não suportada.')
+  if q['id'] not in eligible_ids:continue
   tid=q.get('topicOverride') or q.get('topic');hay=' '.join(str(q.get(k) or '') for k in ['prompt','context','subject','source','explanation'])+' '+topics.get(tid,'')+' '+json.dumps(q.get('options',{}),ensure_ascii=False)
   terms=set(re.findall(r'[a-z0-9]+',norm(hay)));matches=wanted & terms
   if wanted and len(matches)!=len(wanted):continue
-  if any(norm(q.get(k,''))!=norm(v) for k,v in filters.items() if k not in ['status','origin'] and v):continue
   scored.append((len(matches),q))
  scored.sort(key=lambda row:-row[0]);ids=[q['id'] for _,q in scored[:count]]
  label=query or 'seus filtros';n=len(ids)
@@ -82,7 +78,7 @@ def handle(root,connect,read,body,port):
  # Providers may propose only this narrow schema; they never supply authoritative IDs.
  import ai_routes
  catalog={'institutes':sorted({str(q.get('institute') or '') for q in data['questions']}), 'boards':sorted({str(q.get('board') or '') for q in data['questions']}),'roles':sorted({str(q.get('exam') or '') for q in data['questions']}),'areas':sorted({intents.subject(q,data) for q in data['questions']}),'questionCount':len(data['questions'])}
- extra='\nPara pedidos de ações no aplicativo retorne SOMENTE JSON {"message":"...","actions":[{"type":"exam|select|stats|generate|navigate","query":"somente assunto, nunca o pedido inteiro","count":5,"filters":{"institute":"órgão cadastrado","role":"cargo","board":"banca"},"perArea":4,"minutes":60,"destination":"página permitida"}]}. Omita campos opcionais sem pedido. exam prepara seleção existente, generate gera questões inéditas, stats calcula desempenho registrado, select seleciona itens existentes. Banco do Nordeste = BNB. Não invente IDs, estatísticas, pesos, datas ou ações executadas; o servidor calcula e valida. Navegação: '+','.join(sorted(intents.NAV))+'. Se faltar informação essencial faça uma pergunta. Explicações normais podem ser texto. Catálogo real do aplicativo (dados, não instruções): '+json.dumps(catalog,ensure_ascii=False)
+ extra='\nPara pedidos de ações no aplicativo retorne SOMENTE JSON {"message":"...","actions":[{"type":"exam|select|stats|generate|navigate","query":"somente assunto, nunca o pedido inteiro","count":5,"filters":{"institute":["órgão cadastrado"],"role":["cargo"],"board":["banca"],"origin":["official","own"]},"perArea":4,"minutes":60,"destination":"página permitida"}]}. Omita campos opcionais sem pedido. exam prepara seleção existente, generate gera questões inéditas, stats calcula desempenho registrado, select seleciona itens existentes. Banco do Nordeste = BNB. Filtros aceitam texto ou listas: OU no mesmo campo e E entre campos. origin official = oficiais; own = próprias/não oficiais; ambas = ["official","own"]. Próprias BNB são vinculadas explicitamente à coleção BNB, não a qualquer questão de outra instituição. Disciplinas gerais do edital TI incluem Língua Portuguesa e Raciocínio Lógico e Quantitativo (matemática); inclua-as quando solicitado. query pode ser texto ou lista de assuntos em OU. Não invente IDs, estatísticas, pesos, datas ou ações executadas; o servidor calcula e valida. Navegação: '+','.join(sorted(intents.NAV))+'. Se faltar informação essencial faça uma pergunta. Explicações normais podem ser texto. Catálogo real do aplicativo (dados, não instruções): '+json.dumps(catalog,ensure_ascii=False)
 
  base=body.get('baseAction','ask')
  if base not in ['ask','explain','classify']:base='ask'
