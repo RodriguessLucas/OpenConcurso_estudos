@@ -201,7 +201,10 @@ class Handler(BaseHTTPRequestHandler):
        snapshot=ROOT/'dados/backups'/('antes-catalogo-'+datetime.now().strftime('%Y%m%d-%H%M%S-%f')+'.sqlite3')
        catalog_service.store.snapshot(c,snapshot)
       catalog_service.setup(c);c.row_factory=sqlite3.Row;action=str(body.get('action',''))
-     if action.startswith('chat-'):result=conversation_service.handle(c,body)
+     if action in ['quality-report','quality-save']:
+      import study_quality
+      result=study_quality.handle(ROOT,c,body,data,acervo.library(ROOT))
+     elif action.startswith('chat-'):result=conversation_service.handle(c,body)
      elif action=='import-grade':result=catalog_import.import_grade(c,body)
      elif action=='import-bnb-local':
       file=ROOT/'dados/referencias/gran-bnb-desenvolvimento/grade-organizada.json'

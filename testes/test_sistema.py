@@ -118,4 +118,11 @@ class SystemTest(unittest.TestCase):
   with self.request('/api/ai',{'action':'assistant','instruction':'mostre minhas estatísticas nos últimos 30 dias'}) as response:report=json.load(response)
   self.assertEqual(report['actions'][0]['type'],'report');self.assertIn('tentativas',report['response'])
 
+ def test_study_quality_http_report_and_evidence(self):
+  contest=json.load(self.request('/api/catalog',dict(action='save-contest',name='BNB TI teste qualidade',role='Desenvolvimento',year=2022)));plan=contest['plan']
+  node=json.load(self.request('/api/catalog',dict(action='save-node',plan=plan,title='Algoritmos do edital',kind='topic')))['program'][0]
+  report=json.load(self.request('/api/catalog',dict(action='quality-report',plan=plan)));self.assertEqual(report['summary']['topics'],1);self.assertEqual(report['summary']['topicsFullyReviewed'],0)
+  item=report['items'][0];body=dict(action='quality-save',plan=plan,target=item['id'],fingerprint=item['fingerprint'],reviewVersion=0,reviewer='Teste HTTP',confirmed=True,checks={key:dict(status='pass',evidence='Edital TI 2022, página 27: tópico conferido.') for key in ['alignment','depth']})
+  saved=json.load(self.request('/api/catalog',body));self.assertTrue(saved['saved']);current=json.load(self.request('/api/catalog',dict(action='quality-report',plan=plan)));self.assertEqual(current['summary']['targetsWithReview'],1);self.assertEqual(current['summary']['topicsFullyReviewed'],0,'Sem material/questões não se converte revisão em cobertura')
+
 if __name__=='__main__':unittest.main()
