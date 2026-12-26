@@ -11,7 +11,9 @@ def grade(exam):
   if a is None:blank+=1
   elif a==q['answer']:correct+=1
   else:wrong+=1
- total=len(exam['questions']);return dict(correct=correct,wrong=wrong,blank=blank,total=total,points=correct-wrong if exam['scoreMode']=='penalty' else correct,maxPoints=total,accuracy=round(correct/total*100,1) if total else 0)
+ total=len(exam['questions']);result=dict(correct=correct,wrong=wrong,blank=blank,total=total,points=correct-wrong if exam['scoreMode']=='penalty' else correct,maxPoints=total,accuracy=round(correct/total*100,1) if total else 0)
+ if 'bnb' in exam:result.update(bnb_score(exam))
+ return result
 def finish(state,exam,now=None,reason='manual'):
  if exam['status']=='completed':return
  now=now if now is not None else now_ms();exam.update(status='completed',finishedAt=min(now,exam['deadlineAt']),reason=reason,result=grade(exam))
@@ -42,6 +44,16 @@ def action(state,body,now=None):
    qs.append(copy.deepcopy(q))
   if mode not in ['simple','penalty'] or mode=='penalty' and any(q['answer'] not in ['Certo','Errado'] for q in qs):raise ValueError('Correção com penalidade exige apenas itens Certo/Errado.')
   exam=dict(id=str(uuid.uuid4()),title=str(body.get('title') or 'Simulado de TI')[:150],questions=qs,answers={},flagged=[],guessed=[],index=0,scoreMode=mode,startedAt=now,deadlineAt=now+minutes*60000,status='active')
+  if 'bnb' in body:
+   exam['bnb']=body['bnb']
+   bnb_score(exam)
+   if 'importAnswers' in body:
+    if exam['bnb']['code']!='D':raise ValueError('Importação apenas para diagnóstico.')
+    exam.update(answers=body['importAnswers'],guessed=body.get('importGuessed',[]))
+    validate(exam)
+    if len(exam['answers'])!=27 or any(a not in CHOICES[:5] for a in exam['answers'].values()):raise ValueError('Diagnóstico incompleto.')
+    if any(e.get('bnb',{}).get('code')=='D' and e['answers']==exam['answers'] for e in state['exams']):raise ValueError('Estas respostas já estão registradas.')
+    finish(state,exam,now,'import')
   state['exams'].append(exam);return exam['id']
  exam=next((e for e in state['exams'] if e['id']==body.get('id')),None)
  if not exam:raise ValueError('Simulado não encontrado.')
@@ -77,4 +89,37 @@ def validate(exam):
   a=exam['answers'].get(q['id']);allowed=['Certo','Errado'] if q['answer'] in ['Certo','Errado'] else ['A','B','C','D','E']
   if a is not None and a not in allowed:raise ValueError('Resposta inválida.')
  if not all(isinstance(exam.get(k),int) for k in ['startedAt','deadlineAt','index']) or not exam['startedAt']<exam['deadlineAt'] or not 0<=exam['index']<len(exam['questions']):raise ValueError('Relógio ou posição inválidos.')
+ if 'bnb' in exam and exam['status']=='active':bnb_score(exam)
  if exam['status']=='completed':exam['result']=grade(exam)
+
+# Cenários de treino. A configuração faz parte do snapshot da tentativa.
+def bnb_area(q):
+ import re
+ match=re.fullmatch(r't(\d+)',q.get('topic',''))
+ n=int(match[1]) if match else 0
+ return 0 if 1<=n<=6 else 1 if 7<=n<=10 else 2 if 11<=n<=42 else 3
+
+def bnb_score(exam):
+ cfg=exam['bnb']
+ if not isinstance(cfg,dict) or cfg.get('code') not in ('A','B','C','D'):
+  raise ValueError('Cenário inválido.')
+ size=4 if cfg['code']=='D' else 3
+ for field,lo,hi in [('weights',0.1,10),('minimum',0,100)]:
+  values=cfg.get(field)
+  if not isinstance(values,list) or len(values)!=size or any(type(x) not in (int,float) or not lo<=x<=hi for x in values):
+   raise ValueError('Pesos ou metas inválidos.')
+ rows=[dict(total=0,correct=0,safe=0) for _ in range(size)]
+ for q in exam['questions']:
+  area=bnb_area(q)
+  if area>=size or q['answer'] not in 'ABCDE':raise ValueError('Questão fora do perfil de treino.')
+  row=rows[area];row['total']+=1
+  if exam['answers'].get(q['id'])==q['answer']:
+   row['correct']+=1
+   row['safe']+=int(q['id'] not in exam.get('guessed',[]))
+ expected={'A':[15,15,40],'B':[15,15,40],'C':[10,10,40],'D':[6,6,12,3]}
+ if [r['total'] for r in rows]!=expected[cfg['code']]:raise ValueError('Distribuição incompatível com o cenário.')
+ for r,w,m in zip(rows,cfg['weights'],cfg['minimum']):
+  r.update(points=round(r['correct']*w,3),lost=round((r['total']-r['correct'])*w,3),met=r['correct']*100>=m*r['total'])
+ points=round(sum(r['points'] for r in rows),3)
+ maximum=round(sum(r['total']*w for r,w in zip(rows,cfg['weights'])),3)
+ return dict(areas=rows,points=points,maxPoints=maximum,weighted=round(100*points/maximum,1))

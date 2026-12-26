@@ -38,7 +38,19 @@ def save_state(c,data,validate,backup):
  c.execute('UPDATE estado SET revision=?,json=? WHERE id=1',(revision,store.encode(data)))
  return {'data':data,'revision':revision}
 
+def scenario_gaps(data):
+ import exams
+ latest=next((e for e in reversed(data.get('exams',[])) if e.get('bnb') and e.get('status')=='completed'),None)
+ if not latest:return {}
+ gaps={}
+ for q in latest['questions']:
+  correct=latest['answers'].get(q['id'])==q['answer']
+  if not correct or q['id'] in latest['guessed']:
+   gaps[q['id']]=latest['bnb']['weights'][exams.bnb_area(q)]*(0.5 if correct else 1)
+ return gaps
+
 def program(c,plan,data):
+ gaps=scenario_gaps(data)
  cat.require(c,'study_plans',plan);detail=cat.details(c,plan);nodes=detail['program'];lookup={n['id']:n for n in nodes};last={a['question']:a for a in data['attempts']}
  for n in nodes:
   aliases={n['content_id'],n['meta'].get('legacyTopic')};ids=set(n['questionIds'])|{q['id'] for q in data['questions'] if (q.get('topicOverride') or q.get('topic')) in aliases}
@@ -51,6 +63,10 @@ def program(c,plan,data):
    if cursor.get('weight_confirmed') and cursor.get('weight') is not None:weight=cursor['weight'];break
    cursor=lookup.get(cursor.get('parent_id'))
   n['confirmedWeight']=weight;n['priority']=(weight if weight is not None else 1)*(1+wrong/max(1,len(attempts))+(0.2 if not attempts else 0))
+  # Only affect linked topics. A later secure answer clears the bonus.
+  bonus=sum(gaps[qid] for qid in n['questionIds'] if qid in gaps and
+            (qid not in last or not last[qid].get('correct') or last[qid].get('guessed')))
+  n['priority']*=1+min(1,bonus/5)
  return nodes
 
 def node(c,plan,nid,data):
