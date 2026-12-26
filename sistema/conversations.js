@@ -102,6 +102,7 @@ async function conversationSend(messageOverride=null,kind='text'){
  // Read the typed value before a render and then clear only the submitted draft.
  const input=$('#conv-input');if(kind==='text'&&input)input.value='';
  return conversationRun(message,async({context,material,previous,cid,d})=>{
+  if(kind==='text'&&typeof bnbChat==='function'){const local=bnbChat(message);if(local)return local}
   if(kind==='organize')return {response:'Pronto! Abra seu programa para organizar os conteúdos e conferir as associações.',actions:[{type:'navigate',destination:'workspace',label:'Organizar conteúdos'}]};
   if(kind==='import')return {response:'Pronto! Escolha o arquivo na página de importação. Depois você poderá associá-lo ao conteúdo.',actions:[{type:'navigate',destination:'ingest',label:'Importar arquivo'}]};
   if(kind==='errors'){
@@ -128,6 +129,8 @@ async function conversationExecute(index,actionIndex){
   return {response:ids.length?`A seleção de ${ids.length} questões está pronta. Abrindo a página solicitada.`:'Pronto! Abrindo a página solicitada.',after:()=>{
    if(ids.length){bankFilters={text:'',board:'',institute:'',year:'',subject:'',exam:'',type:'',status:'',annulled:'no',ids,selectionLabel:action.query||'Seleção do assistente'};const selected=state.questions.filter(q=>ids.includes(q.id)).map(metadata);for(const key of ['institute','board','year']){const values=[...new Set(selected.map(q=>String(q[key]||'')))];if(values.length&&values.every(Boolean))bankFilters[key]=values.length===1?values[0]:values}bankFilters.origin=[...new Set(selected.map(q=>q.official?'official':q.aiGenerated?'ai':q.imported?'imported':'manual'))];bankPage=0;if(action.type==='exam'){examId=null;examFormDraft=null;examAssistantDraft={...(action.setup||{}),ids,distribution:action.distribution||[],query:action.query||''}}}
    if(action.type==='report'){reportStart=action.from||'';reportEnd=action.to||'';reportContext=Array.isArray(action.ids)?{ids:action.ids.filter(id=>state.questions.some(q=>q.id===id)),label:action.scope||'Recorte do chat'}:null}
+   if(action.bnbCode && destination==='exams'){examId=null;bnbPreset=action.bnbCode;bnbOpen=true}
+   if(action.bnbCycle && destination==='trail')trailPanel='cycle';
    conversationDialog.close();navigate(destination);$('#title').setAttribute('tabindex','-1');$('#title').focus();
   }};
  },{kind:'result:'+index+':'+actionIndex});
