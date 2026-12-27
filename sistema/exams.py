@@ -116,7 +116,7 @@ def bnb_score(exam):
   if exam['answers'].get(q['id'])==q['answer']:
    row['correct']+=1
    row['safe']+=int(q['id'] not in exam.get('guessed',[]))
- expected={'A':[15,15,40],'B':[15,15,40],'C':[10,10,40],'D':[6,6,12,3]}
+ expected={'A':[15,15,40],'B':[15,15,40],'C':[10,10,40],'D':[3,3,18,3]}
  if [r['total'] for r in rows]!=expected[cfg['code']]:raise ValueError('Distribuição incompatível com o cenário.')
  for r,w,m in zip(rows,cfg['weights'],cfg['minimum']):
   r.update(points=round(r['correct']*w,3),lost=round((r['total']-r['correct'])*w,3),met=r['correct']*100>=m*r['total'])

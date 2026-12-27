@@ -20,11 +20,11 @@ class Bnb(unittest.TestCase):
    self.assertEqual(e['result']['points'],total-b['bnb']['weights'][2])
    self.assertEqual(e['result']['blank'],1)
  def test_import(self):
-  s,b=self.build('D',[6,6,12,3])
+  s,b=self.build('D',[3,3,18,3])
   b.update(importAnswers=dict.fromkeys(b['ids'],'A'),importGuessed=['0-0'])
   exams.action(s,b)
   self.assertEqual(len(s['attempts']),27)
-  self.assertEqual(s['exams'][0]['result']['areas'][0]['safe'],5)
+  self.assertEqual(s['exams'][0]['result']['areas'][0]['safe'],2)
   with self.assertRaises(ValueError):exams.action(s,b)
  def test_invalid(self):
   s,b=self.build('B',[15,15,40])
