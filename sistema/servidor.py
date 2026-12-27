@@ -109,7 +109,7 @@ class Handler(BaseHTTPRequestHandler):
    self.send_response(200);self.send_header('Content-Type','application/zip');self.send_header('Content-Disposition','attachment; filename=OpenConcursos-backup.zip');self.send_header('Cache-Control','no-store');self.send_header('Content-Length',str(len(body)));self.end_headers();self.wfile.write(body);return
   if path=='/api/health': return self.response({'ok':True,'version':'0.5.1'})
   if path=='/api/state': return self.response(read())
-  if path=='/api/library': return self.response(acervo.library(ROOT))
+  if path=='/api/library': return self.response(acervo.lazy_library(ROOT,self.path.endswith('?status=1')))
   if path=='/api/backup': return self.response({'version':1,**read()})
   from urllib.parse import unquote
   path=unquote(path)
@@ -203,17 +203,17 @@ class Handler(BaseHTTPRequestHandler):
       catalog_service.setup(c);c.row_factory=sqlite3.Row;action=str(body.get('action',''))
      if action in ['quality-report','quality-save']:
       import study_quality
-      result=study_quality.handle(ROOT,c,body,data,acervo.library(ROOT))
+      result=study_quality.handle(ROOT,c,body,data,acervo.materials(ROOT))
      elif action.startswith('chat-'):result=conversation_service.handle(c,body)
      elif action=='import-grade':result=catalog_import.import_grade(c,body)
      elif action=='import-bnb-local':
       file=ROOT/'dados/referencias/gran-bnb-desenvolvimento/grade-organizada.json'
       if not file.is_file():raise ValueError('Grade local não encontrada. Selecione o JSON extraído para importar.')
       result=catalog_import.import_grade(c,{**body,'grade':json.loads(file.read_text())})
-     elif action=='propose':result=catalog_import.propose(ROOT,c,body,acervo.library(ROOT))
-     elif action=='import-reviewed-map':result=catalog_import.import_reviewed_map(ROOT,c,body,data,acervo.library(ROOT))
-     elif action=='apply-proposal':result=catalog_import.apply(c,body,acervo.library(ROOT),data)
-     else:result=catalog_service.handle(c,body,data,acervo.library(ROOT))
+     elif action=='propose':result=catalog_import.propose(ROOT,c,body,acervo.materials(ROOT))
+     elif action=='import-reviewed-map':result=catalog_import.import_reviewed_map(ROOT,c,body,data,acervo.materials(ROOT))
+     elif action=='apply-proposal':result=catalog_import.apply(c,body,acervo.materials(ROOT),data)
+     else:result=catalog_service.handle(c,body,data,acervo.materials(ROOT))
     return self.response(result)
    if self.path=='/api/concursos':
     if not isinstance(body,dict):raise ValueError('Informe um objeto JSON.')

@@ -13,9 +13,44 @@ def atomic(path,value):
     path.parent.mkdir(parents=True,exist_ok=True)
     with tempfile.NamedTemporaryFile('w',dir=path.parent,delete=False,encoding='utf8') as f:json.dump(value,f,ensure_ascii=False);name=f.name
     os.replace(name,path);path.chmod(0o600)
-def library(root):
+def materials(root):
     file=root/'seeds/biblioteca.json'
-    return pdf_markdown.enrich(root,(json.loads(file.read_text()) if file.exists() else [])+catalog(root))
+    return (json.loads(file.read_text()) if file.exists() else [])+catalog(root)
+
+def library(root):
+    return pdf_markdown.enrich(root,materials(root))
+
+# A single background sweep, only when the library is opened.
+_status={}
+_scanning=set()
+def lazy_library(root,scan=False):
+    import threading
+    rows=materials(root)
+    def refresh():
+        try:
+            for item in rows:
+                if item.get('format')!='pdf':continue
+                key=(root,item.get('path'),item.get('sha256'))
+                with LOCK: previous=_status.get(key,{})
+                if previous.get('status') in ('completed','needs_ocr','error'):continue
+                try:job=pdf_markdown.ensure(root,item)
+                except (OSError,ValueError):job={'status':'error','error':'PDF indisponível'}
+                if job:
+                    with LOCK:_status[key]=job
+        finally:
+            with LOCK:_scanning.discard(root)
+    with LOCK:
+        if scan and root not in _scanning:
+            _scanning.add(root)
+            threading.Thread(target=refresh,daemon=True).start()
+        result=[]
+        for item in rows:
+            if item.get('format')=='pdf':
+                job=_status.get((root,item.get('path'),item.get('sha256')),{'status':'pending'})
+                item={**item,'conversion':job,'textAvailable':job.get('textAvailable',item.get('textAvailable',False))}
+            result.append(item)
+        return result
+
 def resolve(root,path):
     if re.fullmatch(r'acervo/(?:markdown|textos)/[0-9a-f]{64}/documento\.md',str(path)):
         target=(root/'dados'/path).resolve();allowed=(base(root)/str(path).split('/')[1]).resolve()
@@ -173,7 +208,7 @@ def handle(root,body):
         import content_locator
         return content_locator.convert_all(root)
     if action=='markdown-preview':
-        item=next((m for m in library(root) if m.get('path')==body.get('path') and m.get('format')=='pdf'),None)
+        item=next((m for m in materials(root) if m.get('path')==body.get('path') and m.get('format')=='pdf'),None)
         if not item:raise ValueError('PDF não encontrado na biblioteca.')
         job=pdf_markdown.ensure(root,item)
         if not job.get('path'):raise ValueError('Markdown ainda não está disponível. Aguarde a conversão ou confira o erro na Biblioteca.')
@@ -186,9 +221,11 @@ def handle(root,body):
         return {'title':item['title'],'path':job['path'],'markdown':text[:60000],'truncated':len(text)>60000,'page':page,'pages':job.get('pages',0),'format':'pdf'}
     if action=='markdown-status':return {'materials':library(root)}
     if action=='markdown-retry':
-        item=next((m for m in library(root) if m.get('path')==body.get('path') and m.get('format')=='pdf'),None)
+        item=next((m for m in materials(root) if m.get('path')==body.get('path') and m.get('format')=='pdf'),None)
         if not item:raise ValueError('Escolha um PDF cadastrado na biblioteca.')
-        return {'conversion':pdf_markdown.ensure(root,item,retry=True)}
+        job=pdf_markdown.ensure(root,item,retry=True)
+        with LOCK:_status[(root,item['path'],item.get('sha256'))]=job
+        return {'conversion':job}
     if action=='upload':return upload(root,body)
     if action=='search':return web_sources.search(root,body.get('query',''),body.get('useAI') is True)
     if action=='extract':return extract(root,body)
