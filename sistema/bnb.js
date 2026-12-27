@@ -1,7 +1,7 @@
 'use strict';
 const bnbAreas=['Português','Raciocínio','TI • Desenvolvimento','Infra'];
 const bnbModels={A:[15,15,40,1],B:[15,15,40,2],C:[10,10,40,2]};
-const bnbWeeks=[[1,7,11,14,43],[2,8,12,13,15,44],[3,9,16,17,18,45],[4,10,19,20,21,46],[5,22,23,24,25,47],[6,26,27,28,29],[30,31,32,33,34],[35,36,37,38],[39,40,41,42]];
+const bnbWeeks=cycleWeeks
 const bnbDiag='1.1 7.2 11.1 22.1 17.1 28.1 32.1 38.1 43.3 4.1 9.2 14.3 24.1 18.1 29.1 34.4 39.1 44.2 6.1 10.1 15.1 25.1 20.2 30.1 35.1 41.1 45.2'.split(' ').map(x=>'priv-fgv27-'+x.split('.').map(v=>v.padStart(2,'0')).join('-')+'-0');
 let bnbPreset='B',bnbOpen=false;
 function bnbLatest(){return [...(state.exams||[])].reverse().find(e=>e.result?.areas)}
@@ -19,7 +19,7 @@ function bnbSetup(){
 }
 function bnbDraw(code,mix){
  const seen=new Set(state.attempts.map(x=>x.question)),used=new Set(),ids=[];
- const pool=shuffleQuestionRows(state.questions.filter(q=>/^priv-fgv27-\d\d-\d\d-[012]$/.test(q.id)&&!q.annulled&&!q.official&&q.options?.E))
+ const pool=shuffleQuestionRows(state.questions.filter(q=>(/^priv-fgv27-\d\d-\d\d-[012]$/.test(q.id)||/^priv-ciclo4-0[1-8]-[123]$/.test(q.id))&&!q.annulled&&!q.official&&q.options?.E))
  const rank=q=>2*Number(seen.has(q.id))+Number(!q.edition)
  pool.sort((a,b)=>rank(a)-rank(b))
  bnbModels[code].slice(0,3).forEach((n,i)=>{
@@ -69,21 +69,45 @@ function bnbPriorities(e){
  return Object.keys(gaps).sort((a,b)=>gaps[b]-gaps[a])
 }
 function bnbName(id){return state.topics.find(t=>t.id===id)?.title||id}
-function bnbCycle(){
+function bnbPlan(){return /bnb|banco do nordeste/i.test(wsActive()?.name||'')}
+function bnbCycle(weeksOnly=false){
+
  const recent=bnbLatest(),priority=bnbPriorities(recent),done=JSON.parse(localStorage.getItem('bnbWeeks')||'{}')
+ if(recent?.bnb?.code==='D'){
+  priority.sort((a,b)=>bnbWeeks.flat().indexOf(Number(a.slice(1)))-bnbWeeks.flat().indexOf(Number(b.slice(1))))
+ }
+ const volumes=library.filter(m=>m.title?.startsWith('BNB • Apostila ')).sort((a,b)=>a.title.localeCompare(b.title))
+ const topicName=n=>library.find(x=>x.title?.startsWith('FGV 2027 · V3 · '+String(n).padStart(2,'0')+' - '))?.title.split(' · ')[2].slice(5)||bnbName('t'+n)
+ const book=code=>{
+  const [v,ch]=code.split('.').map(Number)
+  const f=volumes.find(m=>m.title.startsWith('BNB • Apostila '+String(v).padStart(2,'0')+' - '))
+  return f?`<a class="cycle-link" target="_blank" rel="noopener" href="/${esc(f.path)}#page=${ch+2}">${esc(f.title.split(' - ').slice(1).join(' - '))} · cap. ${code} · p. ${ch+2}</a>`:'Cap. '+code
+ }
+ const total=bnbWeeks.flat().filter(n=>done[n]).length
+ const current=bnbWeeks.findIndex(w=>w.some(n=>!done[n]))
  const line=n=>{
+  const pending=state.reviews.filter(r=>r.topic==='t'+n&&!r.done).sort((a,b)=>a.due.localeCompare(b.due))
+  const dates=pending.map(r=>r.due.split('-').reverse().slice(0,2).join('/')).join(' · ')
+
   const prefix='FGV 2027 · V3 · '+String(n).padStart(2,'0')+' - '
   const files=library.filter(x=>x.title?.startsWith(prefix)).sort((a,b)=>a.title.localeCompare(b.title))
-  return `<div style="padding:10px 0"><label><input type="checkbox" style="width:auto" data-done="${n}" ${done[n]?'checked':''}> ${esc(files[0]?.title.split(' · ')[2]||bnbName('t'+n))}</label><div class="row">${files.map((f,i)=>`<a target="_blank" rel="noopener" href="/${esc(f.path)}">${['Guia','Exercícios','Mapa'][i]}</a>`).join('')}<button data-practice-bnb="t${n}">Praticar</button></div></div>`
+  return `<div class="bnb-topic"><label><input type="checkbox" style="width:auto" data-done="${n}" ${done[n]?'checked':''}> ${esc(files[0]?.title.split(' · ')[2]||bnbName('t'+n))}</label><div class="row">${files.map((f,i)=>`<a target="_blank" rel="noopener" href="/${esc(f.path)}">${['Guia','Exercícios','Mapa'][i]}</a>`).join('')}<button data-practice-bnb="t${n}">Praticar</button></div>
+  ${dates?`<button data-bnb-reviews>Revisões · ${esc(dates)}</button>`:''}</div>`
  }
- return `<section class="card"><span class="eyebrow">BNB TI 2027 · DESENVOLVIMENTO + INFRA</span><h2>Meu ciclo BNB</h2>
- <p>9 semanas · 5 sessões de 60 min e sábado de 90 min. Domingo livre.</p>
+ const intro=weeksOnly?"":`<section class="card"><span class="eyebrow">BNB TI 2027 · DESENVOLVIMENTO + INFRA</span><h2>Meu ciclo BNB</h2>
+ <p>9 semanas · segunda a sexta com carga ajustável, sábado de treino e domingo livre.</p>
  <button class="primary" data-diag>Diagnóstico · 27 questões em 54 min</button>
  <details><summary>Já fiz o teste no HTML</summary><p>Use Exportar para OpenConcursos no arquivo original e selecione o JSON aqui. As 27 respostas serão registradas no histórico.</p><input type="file" accept=".json" id="bnb-import"></details>
- ${bnbDiagnosticReport([...(state.exams||[])].reverse().find(e=>e.result&&e.bnb?.code==="D"))}<h3>Próximas sessões</h3>${priority.length?'<p>Último treino BNB · erros e brancos pelo peso, chutes certos pela metade. Antecipe estes dois temas.</p>'+priority.slice(0,2).map(t=>line(Number(t.slice(1)))).join(''):'Comece pela primeira semana ou faça o diagnóstico.'}
- <p>10 min de revisão • 25 min de Gran ou guia • 20 min de questões • 5 min para analisar erros. Revise em 1, 7 e 21 dias. Sábado reserve 45 min para 20 questões, 35 para correção e 10 para planejar.</p>
- <p class="muted">Marcação semanal salva neste navegador. Resultados dos testes ficam no sistema.</p></section>
- ${bnbWeeks.map((w,i)=>`<details class="card" ${i===0?'open':''}><summary>Semana ${i+1} · ${['Fundamentos','Objetos e algoritmos','Métodos e requisitos','Testes e qualidade','Arquitetura','Entrega e programação','Modelagem e SQL','Transações e nuvem','Segurança e revisão'][i]}</summary>${w.map(line).join('')}</details>`).join('')}`
+ ${bnbDiagnosticReport([...(state.exams||[])].reverse().find(e=>e.result&&e.bnb?.code==="D"))}<h3>Próximas sessões</h3>${priority.length?'<p>Lacunas do último treino BNB · no diagnóstico, comece pela ordem do ciclo. Nos simulados, priorize a maior perda ponderada.</p>'+priority.slice(0,2).map(t=>line(Number(t.slice(1)))).join(''):'Comece pela primeira semana ou faça o diagnóstico.'}
+
+ <p class="muted">Marque um tópico para agendar revisões em 1, 7 e 21 dias. Desmarcar mantém as revisões. O progresso semanal fica neste navegador e as revisões ficam no sistema.</p></section>
+`
+ return `${intro}<section class="card"><div class="row spread"><h2>Meu ciclo BNB</h2><strong>${total} de 47 tópicos estudados</strong></div>
+ <progress style="width:100%;accent-color:#168772" max="47" value="${total}"></progress>
+ <p>Ao marcar como estudado, você agenda revisões para daqui a 1, 7 e 21 dias. Desmarcar preserva sua agenda.</p>
+ <button data-bnb-reviews>Revisões de hoje e atrasadas · ${due().filter(r=>/^t([1-9]|[1-3]\d|4[0-7])$/.test(r.topic)).length}</button></section>
+ ${volumes.length?`<details class="card"><summary>Para imprimir · plano e apostilas por matéria</summary>${volumes.map(f=>`<p><a target="_blank" rel="noopener" href="/${esc(f.path)}">${esc(f.title.replace('BNB • Apostila ',''))}</a> · ${f.pages} pág.</p>`).join('')}</details>`:''}
+ ${cycleSchedule({line,book,done,topicName:n=>esc(topicName(n)),start:cycleStart()})}`
 }
 function bnbChat(message){
  const s=norm(message),match=s.match(/\b(?:cenario|modelo)\s*([abc])\b/)
@@ -112,6 +136,7 @@ function bnbDiagnostic(data){
 document.addEventListener('click',ev=>{
  const b=ev.target.closest('button')
  if(!b)return
+ if(b.hasAttribute('data-bnb-reviews'))navigate('reviews')
  if(b.dataset.model){bnbPreset=b.dataset.model;bnbOpen=true;$('#bnb-panel').outerHTML=bnbSetup()}
  if(b.hasAttribute('data-cycle')){trailPanel='cycle';navigate('trail')}
  if(b.hasAttribute('data-diag'))bnbStart(bnbDiagnostic())
@@ -128,11 +153,35 @@ document.addEventListener('input',ev=>{
 })
 document.addEventListener('change',async ev=>{
  const input=ev.target
+ if(input.id==='cycle-start'||input.id==='cycle-hours'){
+  if(!input.value||!input.checkValidity()){input.reportValidity();return}
+  localStorage.setItem(input.id==='cycle-start'?'bnbMonday4':'bnbHours4',input.value)
+  render();return
+ }
  if(input.dataset.done){
   const done=JSON.parse(localStorage.getItem('bnbWeeks')||'{}')
-  done[input.dataset.done]=input.checked
-  localStorage.setItem('bnbWeeks',JSON.stringify(done))
-  document.querySelectorAll('[data-done]').forEach(x=>{if(x.dataset.done===input.dataset.done)x.checked=input.checked})
+  const n=input.dataset.done,checked=input.checked,topic='t'+n
+  if(busy){input.checked=!checked;return}
+  const old=localStorage.getItem('bnbWeeks')
+  const opened=[...document.querySelectorAll('.bnb-week')].map(d=>d.open)
+  done[n]=checked
+  try{
+   localStorage.setItem('bnbWeeks',JSON.stringify(done))
+   if(checked)await change(()=>{
+    for(const offset of [1,7,21]){
+     const date=after(offset)
+     if(!state.reviews.some(r=>r.topic===topic&&r.due===date&&!r.done))
+      state.reviews.push({id:id(),topic,due:date,done:false,bnbCycle:true})
+    }
+   })
+   else render()
+   document.querySelectorAll('.bnb-week').forEach((d,i)=>d.open=opened[i])
+  }catch(err){
+   if(old===null)localStorage.removeItem('bnbWeeks')
+   else localStorage.setItem('bnbWeeks',old)
+   input.checked=!checked
+   alert(err.message)
+  }
  }
  if(input.id==='bnb-import'&&input.files[0])try{
   const data=JSON.parse(await input.files[0].text()),body=bnbDiagnostic(data)

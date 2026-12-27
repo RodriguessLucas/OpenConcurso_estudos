@@ -1,0 +1,17 @@
+const assert=require('node:assert/strict')
+const fs=require('fs'),vm=require('vm')
+const {JSDOM}=require('jsdom')
+const context={localStorage:{getItem:()=>null}}
+vm.runInNewContext(fs.readFileSync(__dirname+'/../sistema/cycle-bnb.js','utf8')+';this.weeks=cycleWeeks',context)
+assert.deepEqual(Array.from(context.weeks.flat()).sort((a,b)=>a-b),Array.from({length:47},(_,i)=>i+1))
+const chapters=new Set()
+const page=context.cycleSchedule({start:'2026-12-28',done:{4:true},line:n=>'topic'+n,topicName:n=>'t'+n,book:r=>{chapters.add(r);return r}})
+const d=new JSDOM(page).window.document
+assert.equal(d.querySelectorAll('.cycle-day').length,63)
+assert.equal(d.querySelectorAll('.cycle-review').length,135)
+assert.equal(chapters.size,169)
+assert.equal(d.querySelectorAll('#cycle-hours option').length,4)
+for(const i of [1,7,21])assert.match(d.querySelectorAll('.cycle-day')[i].textContent,/t4\b/)
+assert.equal(d.querySelectorAll('.cycle-day')[4].textContent.includes('7.5'),true)
+assert.equal(d.querySelectorAll('.bnb-week')[0].querySelector('summary span').textContent,'1 / 5')
+console.log('Ciclo BNB: 47 temas, 169 capítulos, 63 dias e 135 blocos de revisão.')
