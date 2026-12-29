@@ -32,6 +32,11 @@ def page_markdown(text):
  return '\n\n'.join(blocks)
 
 def ensure(root,item,retry=False):
+ try:return _ensure(root,item,retry)
+ except PermissionError:
+  return {'status':'error','error':'Sem permissão de leitura do PDF ou de acesso à pasta de conversão.'}
+
+def _ensure(root,item,retry=False):
  import acervo
  if item.get('format')!='pdf' or not item.get('path'):return None
  source=acervo.resolve(root,item['path'])
