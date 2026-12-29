@@ -25,7 +25,7 @@ const cycleRoutines={
  4:'Primeiras 2 h no roteiro essencial. Depois 45 min de ampliação, 50 de questões e 25 de correção.',
  6:'Siga o roteiro de 4 h e acrescente 45 min de laboratório, 45 de treino cronometrado e 30 para refazer erros.'
 }
-function cycleSchedule({line,book,done,topicName,start}){
+function cycleSchedule({line,book,done,topicName,start,practice=null}){
  const hours=Number(localStorage.getItem('bnbHours4'))||1
  const controls=`<section class="card cycle-settings"><h3>Planeje os dias</h3><div class="row"><label>Primeira segunda-feira <input type="date" id="cycle-start" value="${start}" min="2020-01-06" step="7"></label><label>Rotina de segunda a sexta <select id="cycle-hours">${[1,2,4,6].map(h=>`<option value="${h}" ${hours===h?'selected':''}>${h} h por dia</option>`).join('')}</select></label></div>
  <p>${cycleRoutines[hours]} Sábado, simulado de 90 min. Domingo livre.</p><small>As datas abaixo são o plano. Se estudar em outro dia, prevalecem as revisões registradas na data real. Alterar a segunda-feira não move o histórico. As leituras extras completam os capítulos da coleção.</small></section>`
@@ -37,14 +37,14 @@ function cycleSchedule({line,book,done,topicName,start}){
   return [1,7,21].map(g=>{
    const k=i-g, lesson=cycleDays[Math.floor(k/7)]?.[k%7]
    if(!lesson)return ''
-   return `<div class="cycle-review"><b>+${g}d</b> ${[].concat(lesson[0]).map(topicName).join(' e ')} · ${g===1?'recorde a regra sem olhar':g===7?'refaça dois erros':'resolva duas inéditas'}</div>`
+   return `<div class="cycle-review"><b>+${g}d</b> ${[].concat(lesson[0]).map(topicName).join(' e ')} · ${g===1?'recorde a regra sem olhar':g===7?'refaça dois erros':'resolva duas inéditas'} ${practice?practice([].concat(lesson[0]),g):''}</div>`
   }).join('')
  }
  const calendar=cycleDays.map((week,w)=>`<details class="card bnb-week" ${w===next?'open':''}><summary>Semana ${w+1} · ${cycleTitles[w]}<span>${cycleWeeks[w].filter(n=>done[n]).length} / ${cycleWeeks[w].length}</span></summary>${days.map((day,d)=>{
   const i=w*7+d,lesson=week[d],double=Array.isArray(lesson?.[0])
   return `<section class="cycle-day"><strong>${day} · ${date(i)} · ${d===6?'Descanso':d===5||double&&hours===1?'90 min':hours+' h'}</strong>
   ${reviews(i)}
-  ${lesson?`<p>${lesson[2]}</p><div class="row">${lesson[1].split(' ').map(book).join(' ')}</div>${[].concat(lesson[0]).map(line).join('')}<details ${hours>=4?'open':''}><summary>Ampliar a sessão</summary><div class="row">${cycleExtra[w*5+d].map(book).join(' ')}</div></details>`:d===5?`<p>${cycleTests[w]}. Faça 20 questões em 45 min, corrija em 35 e reserve 10 para a próxima semana. Priorize erros e chutes.</p>`:'<p>Deixe separado o material da segunda-feira. Sem conteúdo novo.</p>'}</section>`
+  ${lesson?`<p>${lesson[2]}</p><div class="row">${lesson[1].split(' ').map(book).join(' ')}</div>${[].concat(lesson[0]).map(line).join('')}<details ${hours>=4?'open':''}><summary>Ampliar a sessão</summary><div class="row">${cycleExtra[w*5+d].map(book).join(' ')}</div></details>`:d===5?`<p>${cycleTests[w]}. Faça 20 questões em 45 min, corrija em 35 e reserve 10 para a próxima semana. Priorize erros e chutes.</p>${practice?practice(w===8?cycleWeeks.flat():cycleWeeks[w],0,w+1):''}`:'<p>Deixe separado o material da segunda-feira. Sem conteúdo novo.</p>'}</section>`
  }).join('')}</details>`).join('')
  return controls+calendar+'<details class="card bnb-week"><summary>Após a semana 9 · revisões restantes</summary>'+Array.from({length:21},(_,j)=>reviews(j+63)?'<p><b>'+date(j+63)+'</b></p>'+reviews(j+63):'').join('')+'</details>'
 }
