@@ -1,4 +1,4 @@
-import sys,unittest,tempfile,json,time,urllib.parse
+import os,sys,unittest,tempfile,json,time,urllib.parse
 from pathlib import Path
 from unittest.mock import patch,MagicMock
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'sistema'))
@@ -9,6 +9,17 @@ class OAuthTest(unittest.TestCase):
  def tearDown(self):self.tmp.cleanup();oauth.ATTEMPTS.clear()
  def begin(self,kind='openrouter'):
   result=oauth.start(self.root,dict(kind=kind),8765);p=oauth.ATTEMPTS[result['ticket']];return result,p
+ def test_model_error_has_safe_stage(self):
+  r,p=self.begin()
+  with patch('oauth_login.http_json',return_value={'key':'private'}),patch('connections.discover',side_effect=RuntimeError('private')):
+   with self.assertRaises(oauth.OAuthFailure) as err:oauth.finish(self.root,dict(state=p['state'],code='abc'))
+  self.assertEqual(err.exception.code,'models')
+  self.assertNotIn('private',str(oauth.status(r['ticket'])))
+  self.assertFalse(ai.read_store(self.root)['connections'])
+ def test_missing_jwt_before_redirect(self):
+  with patch.dict(sys.modules,{'jwt':None}):
+   with self.assertRaisesRegex(ValueError,'requirements'):self.begin('chatgpt')
+   self.assertFalse(oauth.ATTEMPTS)
  def test_pkce_unique_not_exposed_and_state_rejected(self):
   r,p=self.begin();r2,p2=self.begin();q=urllib.parse.parse_qs(urllib.parse.urlsplit(r['url']).query)
   self.assertNotEqual(p['state'],p2['state']);self.assertNotIn(p['verifier'],r['url']);self.assertEqual(q['code_challenge_method'],['S256'])
@@ -27,7 +38,8 @@ class OAuthTest(unittest.TestCase):
   with patch('oauth_login.http_json',return_value={'key':'secret-oauth-key'}),patch('connections.discover',return_value=['chat-model']):oauth.finish(self.root,dict(state=p['state'],code='test'))
   config=ai.public_config(self.root);self.assertEqual(config['authType'],'oauth');self.assertNotIn('secret-oauth-key',json.dumps(config));self.assertNotIn('oauth',config)
   self.assertEqual(oauth.status(r['ticket'])['status'],'connected')
-  self.assertEqual(ai.read_config(self.root)['key'],'secret-oauth-key');self.assertEqual(ai.config_path(self.root).stat().st_mode&0o777,0o600)
+  self.assertEqual(ai.read_config(self.root)['key'],'secret-oauth-key')
+  if os.name=='posix':self.assertEqual(ai.config_path(self.root).stat().st_mode&0o777,0o600)
   with self.assertRaises(ValueError):oauth.finish(self.root,dict(state=p['state'],code='test'))
  def test_error_callback_does_not_exchange_or_save(self):
   r,p=self.begin()
@@ -50,6 +62,13 @@ class OAuthTest(unittest.TestCase):
   self.assertEqual(h,{'Authorization':'Bearer token','x-goog-user-project':'project-test'})
  def test_chatgpt_rejects_missing_plan_scope(self):
   with self.assertRaises(ValueError):oauth.credentials(dict(access_token='secret',scope='openid email'),dict(kind='chatgpt',client='oaiapp_test'))
+ def test_new_account_ignores_pending_workspace_registration(self):
+  store=ai.read_store(self.root)
+  store['unverifiedChatgptClient']='oaiapp_other_workspace'
+  ai.write_store(self.root,store)
+  with patch('oauth_login.openai_discovery',return_value={'authorization_endpoint':'https://auth.openai.com/api/accounts/authorize'}):
+   _,pending=self.begin('chatgpt')
+  self.assertEqual(pending['client'],'dynamic_agent_client')
  def test_chatgpt_registration_uses_issued_client_and_keeps_identity(self):
   metadata=dict(authorization_endpoint='https://auth.openai.com/api/accounts/authorize',token_endpoint='https://auth.openai.com/api/accounts/oauth/token',jwks_uri='https://auth.openai.com/jwks',issuer=oauth.OPENAI_ISSUER)
   with patch('oauth_login.openai_discovery',return_value=metadata):r,p=self.begin('chatgpt')

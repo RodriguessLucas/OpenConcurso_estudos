@@ -94,11 +94,17 @@ class Handler(BaseHTTPRequestHandler):
     raw=parse_qs(urlsplit(self.path).query,keep_blank_values=True,max_num_fields=20)
     if any(len(v)!=1 for v in raw.values()):raise ValueError('Retorno de login inválido.')
     oauth_login.finish(ROOT,{k:v[0] for k,v in raw.items()});ok=True
-   except ValueError:ok=False
-   self.send_response(303);self.send_header('Location','/auth/result?ok='+str(int(ok)));self.send_header('Cache-Control','no-store');self.send_header('Referrer-Policy','no-referrer');self.send_header('Content-Length','0');self.end_headers();return
+   except ValueError as exc:
+    ok=False
+    reason=getattr(exc,'code','callback')
+    if reason not in oauth_login.LOGIN_HELP:reason='callback'
+   self.send_response(303);self.send_header('Location','/auth/result?ok=1' if ok else '/auth/result?ok=0&reason='+reason);self.send_header('Cache-Control','no-store');self.send_header('Referrer-Policy','no-referrer');self.send_header('Content-Length','0');self.end_headers();return
   if path=='/auth/result':
+   import oauth_login
+   reason=self.path.partition('?ok=0&reason=')[2]
    ok=self.path.endswith('?ok=1');message='Conta conectada' if ok else 'Login não concluído'
-   body=('<!doctype html><html lang=pt-BR><meta charset=utf-8><title>oConcurso · Login</title><h1>'+message+'</h1><p>Volte à janela do oConcurso para conferir o resultado e continuar. Esta aba pode ser fechada.</p></html>').encode()
+   detail='' if ok else '<p>'+oauth_login.LOGIN_HELP.get(reason,oauth_login.LOGIN_HELP['callback'])+'</p>'
+   body=('<!doctype html><html lang=pt-BR><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>oConcurso · Login</title><h1>'+message+'</h1>'+detail+'<p>Volte à janela do oConcurso para conferir o resultado e continuar. Esta aba pode ser fechada.</p></html>').encode()
    self.send_response(200);self.send_header('Content-Type','text/html; charset=utf-8');self.send_header('Cache-Control','no-store');self.send_header('Referrer-Policy','no-referrer');self.send_header('Content-Security-Policy',"default-src 'none'; frame-ancestors 'none'");self.send_header('Content-Length',str(len(body)));self.end_headers();self.wfile.write(body);return
   if path=='/api/ai/config': return self.response(ai_service.public_config(ROOT))
   if path=='/api/ai/history': return self.response(ai_routes.history(connect))

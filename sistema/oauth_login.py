@@ -8,6 +8,26 @@ GOOGLE_TOKEN='https://oauth2.googleapis.com/token'
 class OAuthFailure(ValueError):
  def __init__(self,message,code):super().__init__(message);self.code=code
 
+LOGIN_HELP={
+ 'callback':'Retorno inválido, expirado ou já usado. Inicie um novo login no OpenConcursos.',
+ 'authorization':'O provedor não concluiu a autorização. Inicie um novo login e confira as permissões.',
+ 'workspace_scope_denied':'Esta conexão pertence a outro espaço de trabalho. Adicione uma nova conexão ChatGPT.',
+ 'policy_denied':'A organização bloqueou o uso do plano ChatGPT neste aplicativo. Consulte o administrador sobre acesso externo.',
+ 'registration':'O registro do aplicativo não foi confirmado pelo ChatGPT. Inicie uma nova conexão.',
+ 'exchange':'Falha ao trocar a autorização com o provedor. Confira a conexão e inicie um novo login.',
+ 'identity':'Não foi possível validar a identidade. Confira a hora do computador e a conexão com o provedor.',
+ 'permission':'O provedor não concedeu as credenciais ou permissões necessárias. Confira o acesso ao plano.',
+ 'models':'A autorização voltou, mas a lista de modelos não ficou disponível. Confira o acesso do plano e a conexão.',
+ 'save':'Não foi possível salvar a conexão. Confira se a tentativa continua ativa e se há permissão de gravação.'
+}
+
+def require_identity_support():
+ try:
+  import jwt,cryptography
+  if hasattr(jwt,'PyJWK') and hasattr(jwt,'decode'):return
+ except ImportError:pass
+ raise ValueError('Validação de identidade indisponível. Na pasta do projeto, execute python -m pip install -r requirements.txt e reinicie o servidor ou reconstrua o Docker.')
+
 def http_json(url,payload=None,form=False,headers=None):
  headers=dict(headers or {})
  if payload is not None:
@@ -59,6 +79,7 @@ def cleanup():
 def start(root,body,port):
  kind=body.get('kind')
  if kind not in ['chatgpt','google','openrouter']:raise ValueError('Login não disponível para este provedor.')
+ if kind in ('google','chatgpt'):require_identity_support()
  c=ai.read_store(root);old=next((r for r in c['connections'] if r['id']==body.get('id')),None)
  if old and old.get('authType')!='oauth':raise ValueError('Esta conexão usa chave de API.')
  if old and old.get('oauth',{}).get('kind')!=kind:raise ValueError('Provedor de login diferente da conexão selecionada.')
@@ -68,7 +89,7 @@ def start(root,body,port):
  params=dict(response_type='code',redirect_uri=redirect,state=state,nonce=nonce,code_challenge=challenge,code_challenge_method='S256')
  pending=dict(kind=kind,state=state,nonce=nonce,verifier=verifier,redirect=redirect,created=time.time(),status='pending',oldId=old['id'] if old else None)
  if kind=='chatgpt':
-  metadata=openai_discovery();host=c.setdefault('oauthHostId','urn:uuid:'+str(uuid.uuid4()));previous=(old or {}).get('oauth',{});client=previous.get('clientId') or c.get('unverifiedChatgptClient') or 'dynamic_agent_client'
+  metadata=openai_discovery();host=c.setdefault('oauthHostId','urn:uuid:'+str(uuid.uuid4()));previous=(old or {}).get('oauth',{});client=previous.get('clientId') or 'dynamic_agent_client'
   params.update(client_id=client,scope='openid profile email offline_access resource.invoke chatgpt.tokens.use.direct',resource=RESOURCE,ext_agent_host_id=host)
   if client=='dynamic_agent_client':params['agent_name_hint']='oConcurso'
   if previous.get('idToken'):params['id_token_hint']=previous['idToken']
@@ -115,6 +136,7 @@ def credentials(tokens,p,previous=None):
 
 def finish(root,query):
  state=query.get('state','')
+ if not isinstance(state,str) or not state.isascii():raise ValueError('Retorno inválido.')
  with LOCK:
   cleanup();match=next(((ticket,p) for ticket,p in ATTEMPTS.items() if p.get('status')=='pending' and secrets.compare_digest(p.get('state',''),state)),None)
   if not match:raise ValueError('Login desconhecido, já utilizado ou cancelado. Inicie novamente pelo app.')
@@ -122,9 +144,11 @@ def finish(root,query):
   if time.time()-p['created']>600:
    ATTEMPTS[ticket]={'created':p['created'],'status':'expired','message':'Login expirado. Inicie novamente.'};raise ValueError('Login expirado.')
   p['status']='processing'
+ stage='authorization'
  try:
   if query.get('error') or query.get('error_code'):
    diagnostic=' '.join(str(query.get(k,'')) for k in ['error','error_code','error_description'])
+   if '3p_login_workspace_scope_denied' in diagnostic:raise OAuthFailure('Este registro pertence a outro espaço de trabalho. Adicione uma nova conexão ChatGPT para trocar de conta.','workspace_scope_denied')
    if '3p_delegated_access_policy_denied' in diagnostic:raise OAuthFailure('A organização do ChatGPT bloqueou o uso do plano por este aplicativo. Peça ao administrador para revisar a permissão de acesso externo ou escolha outra conexão.','policy_denied')
    raise ValueError('Autorização não concluída. Você pode tentar entrar novamente pelo app.')
   code=query.get('code')
@@ -132,6 +156,7 @@ def finish(root,query):
   c=ai.read_store(root);old=next((r for r in c['connections'] if r['id']==p.get('oldId')),None)
   if p.get('oldId') and not old:raise ValueError('A conexão foi removida durante o login. Inicie novamente.')
   kind=p['kind'];row=dict(id=p.get('oldId') or str(uuid.uuid4()),enabled=True,authType='oauth',status='Conectado por login',name={'chatgpt':'ChatGPT','google':'Google Gemini','openrouter':'OpenRouter'}[kind])
+  stage='exchange'
   if kind=='openrouter':
    result=http_json('https://openrouter.ai/api/v1/auth/keys',dict(code=code,code_verifier=p['verifier'],code_challenge_method='S256'))
    key=result.get('key')
@@ -140,25 +165,32 @@ def finish(root,query):
   else:
    client=p['client']
    if kind=='chatgpt':
+    stage='registration'
     issued=query.get('client_id')
     if client=='dynamic_agent_client':
      if not issued or issued=='dynamic_agent_client' or len(issued)>300:raise ValueError('Registro do cliente ChatGPT incompleto.')
-     p['client']=client=issued;c['unverifiedChatgptClient']=client;ai.write_store(root,c)
+     p['client']=client=issued
     elif issued and issued!=client:raise ValueError('Registro ChatGPT diferente do solicitado.')
    form=dict(grant_type='authorization_code',code=code,client_id=client,code_verifier=p['verifier'],redirect_uri=p['redirect'])
    if kind=='chatgpt':form['resource']=RESOURCE;endpoint=p['metadata']['token_endpoint']
    else:
     endpoint=GOOGLE_TOKEN
     if p.get('clientSecret'):form['client_secret']=p['clientSecret']
-   result=http_json(endpoint,form,form=True);claims=identity(result.get('id_token',''),client,p['nonce'],kind,p.get('metadata'))
+   stage='exchange'
+   result=http_json(endpoint,form,form=True)
+   stage='identity'
+   claims=identity(result.get('id_token',''),client,p['nonce'],kind,p.get('metadata'))
    previous=(old or {}).get('oauth',{})
    if previous.get('subject') and previous['subject']!=claims['sub']:raise ValueError('O login retornou outra conta. Adicione uma conexão nova para usá-la.')
+   stage='permission'
    oauth=credentials(result,p,previous);oauth['subject']=claims['sub'];oauth['issuer']=claims['iss']
    row.update(kind='openai' if kind=='chatgpt' else 'gemini',provider='compatible' if kind=='chatgpt' else 'gemini',endpoint=RESOURCE if kind=='chatgpt' else ai.PRESETS['gemini'],key='',oauth=oauth,account=claims.get('email') or 'Conta conectada')
   import connections
+  stage='models'
   models=connections.discover(row);model=(old or {}).get('model')
   preferred=next((m for m in models if any(word in m.lower() for word in ['flash','mini','haiku','chat','llama'])),models[0])
   row.update(models=models,model=model if model in models else preferred)
+  stage='save'
   # Cancellation and publication are serialized: cancelled attempts never save credentials.
   with LOCK:
    if ATTEMPTS.get(ticket,{}).get('status')!='processing':raise ValueError('Login cancelado antes da conclusão.')
@@ -170,9 +202,10 @@ def finish(root,query):
    ATTEMPTS[ticket]=dict(created=p['created'],status='connected',message=message)
   return message
  except Exception as e:
-  message=str(e) if isinstance(e,ValueError) else 'Não foi possível concluir o login. Tente novamente pelo app.'
-  with LOCK:ATTEMPTS[ticket]=dict(created=p['created'],status='error',message=message,errorCode=getattr(e,'code','login_failed'))
-  raise ValueError(message) from None
+  reason=e.code if isinstance(e,OAuthFailure) and e.code in LOGIN_HELP else stage
+  message=str(e) if type(e) is ValueError or isinstance(e,OAuthFailure) else LOGIN_HELP[reason]
+  with LOCK:ATTEMPTS[ticket]=dict(created=p['created'],status='error',message=message,errorCode=reason)
+  raise OAuthFailure(message,reason) from None
 
 def access_token(root,row):
  if row.get('authType')!='oauth':return row.get('key','')
