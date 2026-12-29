@@ -157,6 +157,9 @@ class Handler(BaseHTTPRequestHandler):
      self.wfile.write(chunk);remaining-=len(chunk)
   except (BrokenPipeError,ConnectionResetError):pass
  def do_POST(self):
+  if self.path=='/api/mobile-link':
+   import mobile_link
+   return mobile_link.handle(self)
   global IN_FLIGHT
   if self.path in ['/api/ai','/api/catalog','/api/trail','/api/guides']:
    with APP_LOCK:IN_FLIGHT+=1
