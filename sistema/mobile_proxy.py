@@ -5,7 +5,7 @@ from pathlib import Path
 from urllib.parse import unquote
 
 POST = {
-    '/api/state': None, '/api/exams': None,
+    '/api/attempts': None, '/api/state': None, '/api/exams': None,
     '/api/catalog': 'list overview dashboard summary detail chat-list chat-new chat-get chat-save chat-update'.split(),
     '/api/concursos': ['list','get'],
     '/api/trail': 'dashboard preview apply add-task complete diagnose confirm-diagnosis link-video search-videos'.split(),
@@ -38,7 +38,7 @@ class Proxy(BaseHTTPRequestHandler):
         if self.headers.get('Transfer-Encoding'):return self.send_error(400)
         try:
             size=int(self.headers.get('Content-Length',0))
-            if not 0<=size<=10000000:return self.send_error(413)
+            if not 0<=size<=(32_000_000 if path=='/api/state' else 10_000_000):return self.send_error(413)
             raw=self.rfile.read(size)
             body=json.loads(raw) if self.command=='POST' else None
         except ValueError:return self.send_error(400)
