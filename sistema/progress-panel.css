@@ -1,0 +1,1 @@
+.metric-days{height:64px;display:flex;gap:3px;align-items:flex-end;border-bottom:1px solid currentColor}.metric-days span{flex:1;min-width:1px}.weekly-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}.weekly-grid .cycle-day{min-width:0}.weekly-grid [draggable]{cursor:grab;display:block;margin:.5em 0}.bnb-week[hidden]{display:none}
