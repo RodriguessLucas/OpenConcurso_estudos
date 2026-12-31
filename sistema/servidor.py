@@ -172,11 +172,30 @@ class Handler(BaseHTTPRequestHandler):
   # Rejeitar alterações vindas de outra origem, inclusive outros sites abertos no navegador.
   if self.headers.get('Origin') not in [None,f'http://127.0.0.1:{self.server.server_port}',f'http://localhost:{self.server.server_port}']: return self.response({'error':'Origem não autorizada'},403)
   if self.headers.get('Content-Type','').split(';')[0]!='application/json': return self.response({'error':'Use JSON'},415)
-  if self.path not in ['/api/state','/api/exams','/api/ai','/api/acervo','/api/guides','/api/concursos','/api/catalog','/api/trail','/api/backup/restore']: return self.response({'error':'Rota inexistente'},404)
+  if self.path not in ['/api/attempts','/api/state','/api/exams','/api/ai','/api/acervo','/api/guides','/api/concursos','/api/catalog','/api/trail','/api/backup/restore']: return self.response({'error':'Rota inexistente'},404)
   try:
    length=int(self.headers.get('Content-Length','0'))
-   if not 0<length<=(120_000_000 if self.path=='/api/backup/restore' else 18_000_000 if self.path=='/api/acervo' else 10_000_000): raise ValueError('Tamanho inválido')
+   if not 0<length<=(120_000_000 if self.path=='/api/backup/restore' else 18_000_000 if self.path=='/api/acervo' else 32_000_000 if self.path=='/api/state' else 10_000_000): raise ValueError('Tamanho inválido')
    body=json.loads(self.rfile.read(length))
+   if self.path=='/api/attempts':
+    attempt=body['attempt']
+    additions=body['topics']
+    reviews=body['reviews']
+    with connect() as c:
+     c.execute('BEGIN IMMEDIATE')
+     revision=c.execute('SELECT revision FROM estado WHERE id=1').fetchone()[0]
+     if revision!=body['revision']:
+      return self.response({'error':'O progresso foi atualizado.'},409)
+     def entries(field):
+      return c.execute("SELECT value FROM estado,json_each(estado.json,?) WHERE estado.id=1",('$.'+field,))
+     q=next((json.loads(row[0]) for row in c.execute("SELECT value FROM estado,json_each(estado.json,'$.questions') WHERE estado.id=1 AND json_extract(value,'$.id')=?",(attempt['question'],))),None)
+     if not q or q.get('annulled') or attempt['selected'] not in (('Certo','Errado') if q.get('type')=='ce' or q['answer'] in ('Certo','Errado') else ('A','B','C','D','E')):raise ValueError('Alternativa inválida')
+     attempt['correct']=attempt['selected']==q['answer']
+     if any(json.loads(row[0])['id']==attempt['id'] for row in entries('attempts')):raise ValueError('Tentativa já registrada')
+     topics=[json.loads(row[0]) for row in entries('topics')]+additions
+     validate(dict(topics=topics,reviews=reviews,attempts=[attempt],questions=[],sessions=[],exams=[]))
+     c.execute("UPDATE estado SET revision=revision+1,json=json_set(json_insert(json,'$.attempts[#]',json(?)),'$.topics',json(?),'$.reviews',json(?)) WHERE id=1",tuple(json.dumps(obj,ensure_ascii=False) for obj in (attempt,topics,reviews)))
+    return self.response({'revision':revision+1,'correct':attempt['correct']})
    if self.path=='/api/backup/restore':
     import quality
     if IN_FLIGHT or concursos.ACTIVE or quality.ACTIVE or pdf_markdown.active(ROOT):raise ValueError('Aguarde as tarefas de IA e conversões de PDF antes de restaurar.')
