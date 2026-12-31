@@ -1,7 +1,11 @@
 @echo off
-cd /d "%~dp0desktop"
-if not exist node_modules\electron\dist\electron.exe (
- call npm ci
- if errorlevel 1 exit /b 1
+setlocal
+cd /d "%~dp0"
+echo Iniciando oConcurso...
+docker compose up -d --wait --wait-timeout 120
+if errorlevel 1 (
+ echo Verifique se o Docker Desktop esta em execucao e tente novamente.
+ pause
+ exit /b 1
 )
-call npm start
+start "" "http://127.0.0.1:8765/"
