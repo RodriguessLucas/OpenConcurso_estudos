@@ -5,16 +5,14 @@
  const lookup=()=>new Map(state.questions.map(q=>[q.id,q]));
  function panel(){
   const questions=lookup(),start=after(1-period),end=day(),rows=state.attempts.filter(a=>a.date>=start&&a.date<=end&&(tab!=='trail'||a.trailPlan||a.bnbBatch));
-  const groups=new Map(), dates=new Map();let hits=0;
+  const groups=new Map(), dates={};
   for(const a of rows){
    const q=questions.get(a.question),subject=q?.analysisClassification?.subject||group(q?.topic)||'Outros';
-   const g=groups.get(subject)||[0,0],d=dates.get(a.date)||[0,0];g[+a.correct]++;d[+a.correct]++;groups.set(subject,g);dates.set(a.date,d);hits+=Number(a.correct)
+   const g=groups.get(subject)||[0,0],d=dates[a.date]??={n:0,c:0};g[+a.correct]++;groups.set(subject,g);d.n++;if(a.correct)d.c++
   }
   const list=[...groups].sort((a,b)=>b[1][0]+b[1][1]-a[1][0]-a[1][1]),total=rows.length;
   page=Math.max(0,Math.min(page,Math.ceil(list.length/5)-1));
-  const max=Math.max(1,...[...dates.values()].map(d=>d[0]+d[1]));
-  const bars=Array.from({length:period},(_,i)=>{const dt=after(i+1-period),[e,c]=dates.get(dt)||[0,0];return '<span title="'+dt+' · '+c+' certas · '+e+' erradas" style="height:'+100*(c+e)/max+'%;background:linear-gradient(to top,#108771 '+100*c/(c+e||1)+'%,#d96459 0)"></span>'}).join('');
-  return '<section class="card" id="progress-summary"><div class="row spread"><h2>'+ (tab==='trail'?'Desempenho na trilha':'Desempenho no período')+'</h2><select aria-label="Período de desempenho" data-metric-days>'+[7,14,30].map(n=>'<option '+(period===n?'selected':'')+' value="'+n+'">'+n+' dias</option>').join('')+'</select></div><p>'+total+' resoluções · '+hits+' certas · '+(total-hits)+' erradas · '+(total?Math.round(100*hits/total)+'% de acerto':'sem tentativas')+'</p><div class="metric-days">'+bars+'</div><small>'+start+' a '+end+' · verde: acertos · vermelho: erros</small>'+list.slice(page*5,page*5+5).map(([name,[e,c]])=>'<p>'+esc(name)+' · '+c+'/'+(e+c)+' <progress value="'+c+'" max="'+(e+c)+'"></progress></p>').join('')+(list.length>5?'<button data-mpage="-1" '+(!page?'disabled':'')+'>Anterior</button> <button data-mpage="1" '+((page+1)*5>=list.length?'disabled':'')+'>Próxima</button>':'')+'</section>'
+  return '<section class="card" id="progress-summary"><div class="row spread"><h2>'+ (tab==='trail'?'Desempenho na trilha':'Desempenho no período')+'</h2><select aria-label="Período de desempenho" data-metric-days>'+[7,14,30].map(n=>'<option '+(period===n?'selected':'')+' value="'+n+'">'+n+' dias</option>').join('')+'</select></div><small>'+start+' a '+end+' · '+total+' resoluções</small>'+dailyPerformanceChart(dates)+list.slice(page*5,page*5+5).map(([name,[e,c]])=>'<p>'+esc(name)+' · '+c+'/'+(e+c)+' <progress value="'+c+'" max="'+(e+c)+'"></progress></p>').join('')+(list.length>5?'<button data-mpage="-1" '+(!page?'disabled':'')+'>Anterior</button> <button data-mpage="1" '+((page+1)*5>=list.length?'disabled':'')+'>Próxima</button>':'')+'</section>'
  }
  function refresh(){
   if(!['home','reports','trail'].includes(tab)||!state?.questions)return;
